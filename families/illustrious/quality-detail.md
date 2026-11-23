@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — quality-detail
 
-43 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+46 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -30,12 +30,14 @@
 | `zoda-nsfw-detailer-ill` | zoda nsfw detailer ill | 0.5 - 1.0 | 1942 | v3_illustrious have 2 files: zoda_v3_illu_hires.safetensors (435MB, Hi-Res version , default option) zoda_v3_i | [link](https://civitai.com/models/1879987?modelVersionId=3130890) |
 | `realistic-cum-interaction-ill` | realistic cum interaction ill | 0.6 to 1 | 1574 | The goal of this LoRA is to make cum look more realistic, with better blending and interaction on skin and clo | [link](https://civitai.com/models/2877305?modelVersionId=3251710) |
 | `realistic-pussy-ill` | not stated | 0.5 to 0.9 | 1546 | The goal of this LoRA is to make generated pussies more anatomically realistic and improve their texture and o | [link](https://civitai.com/models/2946804?modelVersionId=3336977) |
+| `tentacles-under-skin-anm-il-noob-ill` | tentacles under skin, tentacles in breasts, tentacles in belly | 1.1 | 1524 | A LoRA for adding tentacles under the subject's skin, usually the breasts but also works with stomach bulges.  | [link](https://civitai.com/models/1831054?modelVersionId=2729793) |
 | `milking-table-diffusion-ill` | MilkingTablehdQuiron | 0.7 - 1.5 | 1416 | 👑 Milking Table Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious ✅ ✔️ 💬 This LORA is capable of gen | [link](https://civitai.com/models/683476?modelVersionId=1561218) |
 | `add-micro-details-concept-ill-10` | addmicrodetails | not stated | 1018 | Recommended settings: Steps: 25-40 CFG scale: 5-7 Strength – Varies (Sometimes it's hard to tell which one loo | [link](https://civitai.com/models/1377820?modelVersionId=1556762) |
 | `kinbaku-legs-ill` | kinbaku-legs, bdsm, bound legs | 0.8 | 908 | Version Update: v2 Edited dataset to reduce impact of blurry face and nasty monkey toes. Also removed hairy du | [link](https://civitai.com/models/622435?modelVersionId=1447270) |
 | `real-handcuffs-ill` | real-handcuffs, bound wrists, chain | not stated | 856 | I tried to improve the random shackle/cuff/handcuff things I was getting from Pony, and found out it's tough t | [link](https://civitai.com/models/609661?modelVersionId=1497903) |
 | `minotaurx-hyperrealistic-diffusion-ill` | minoTaurXQuiron, furry, furry with non-furry | 0.7 - 1 | 827 | 👑 MinoTaurX Hyperrealistic Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious Based on Illustrious th | [link](https://civitai.com/models/1310809?modelVersionId=1479390) |
 | `realistic-oiled-skin-natural-reflections-ill` | not stated | 0.5 to 0.9 | 660 | The goal of this LoRA is to improve how models interpret the oiled tag, making the oil on the skin and its ref | [link](https://civitai.com/models/3010482?modelVersionId=3416422) |
+| `tentacles-under-skin-anm-il-noob-ill-3` | tentacles under skin, tentacles in breasts, tentacles in belly | 1.1 | 524 | A LoRA for adding tentacles under the subject's skin, usually the breasts but also works with stomach bulges.  | [link](https://civitai.com/models/1831054?modelVersionId=2259302) |
 | `mercy-overwatch-pink-mercy-skin-il-ill` | pink_mercy | not stated | 451 | Tags for Pink Mercy pink_mercy, hair ribbon, mechanical wings, blonde hair, twintails, mechanical halo, pink w | [link](https://civitai.com/models/1619070?modelVersionId=3250520) |
 | `youtou-hime-classic-skin-set-onmyoji-ill` | 1girl,very long hair,yellow eyes,black hair,long hair,absurdly long hair,bangs,h | not stated | 393 | Youtou Hime (妖刀姫) [Classic Skin set] from Onmyoji Draft Skin: 1girl,very long hair,yellow eyes,black hair,long | [link](https://civitai.com/models/1978985?modelVersionId=2240085) |
 | `Tentacles_-_Enhacement_epoch_10` | tentacles_on_breasts, hands_on_tentacles, grabbing, both hands, tentacles_on_arm | not stated | 323 | This LoRa aims to maintain consistency with a tentacle-based style, featuring some common actions that are typ | [link](https://civitai.com/models/2767584?modelVersionId=3115398) |
@@ -53,3 +55,4 @@
 | `enhance-large-glans-nai-ill` | not stated | not stated | 60 | A concept enhancing glans size Trigger words: enhxglans (but not necessary). Using just Large glans is enough | [link](https://civitai.com/models/3009860?modelVersionId=3415584) |
 | `improves-details-lacike-ill` | not stated | not stated |  |  |  |
 | `smooth-detail-booster-xl` | smooth-detail-booster-xl | not stated |  | SMOOTH ANIMA BOOSTER Update! So no matter how hard I tried I could not make a lora that could work propely on  | [link](https://civitai.com/models/1145743?modelVersionId=1288620) |
+| `tentacles-under-skin-anm-il-noob-ill-2` | not stated | not stated |  |  |  |

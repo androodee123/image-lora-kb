@@ -1,11 +1,11 @@
 # Krea2 (detailed-krea2) — pose-composition
 
-113 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+126 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
 - Suggest ingest: [Riding Sex Scene [SMF]](https://civitai.com/models/107576) (krea2, 45,242 dl) — trigger not stated · strength not stated — **downloads 45242 >= 2x best available (5912) in same family+category**
-- Suggest ingest: [(Mainly) POV Blowjob](https://civitai.com/models/380283) (krea2, 14,112 dl) — `bjl0r4` · strength not stated — **downloads 14112 >= 2x best available (5912) in same family+category**
+- Suggest ingest: [(Mainly) POV Blowjob](https://civitai.com/models/380283) (krea2, 14,845 dl) — `bjl0r4` · strength not stated — **downloads 14845 >= 2x best available (5912) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -60,6 +60,8 @@
 | `leg-behind-pose-for-free-folded-pose-krea2` | f0lded, folded pose on back, legs behind head, | 0.5-0.9 | 797 | Join my Discord:https://discord.gg/tMbPUdkP27 No Early Access. I saw a lora like this is permanently for 2k. W | [link](https://civitai.com/models/3049733?modelVersionId=3467989) |
 | `st-real-femboy-from-behind-krea2` | not stated | not stated | 791 | This LoRA model can be used for a rear or side view. It’s up to you to choose based on your prompt. Example wi | [link](https://civitai.com/models/2915349?modelVersionId=3298137) |
 | `poses-2-v3886-krea2` | Seated Leg Hold | not stated | 767 | About: A collection of universal low-rank adaptation models that add advanced poses to Krea 2. Trained exclusi | [link](https://civitai.com/models/3003945?modelVersionId=3453886) |
+| `facesitting-pov-krea2` | Class37_pov_facesitting | not stated | 753 | Facesitting pov | [link](https://civitai.com/models/3013125?modelVersionId=3419927) |
+| `home-cctv-hd-clear-home-dorm-security-came-krea2` | not stated | not stated | 727 | Description Clear colour home-security stills: a camera mounted high in a room corner looks down across the wh | [link](https://civitai.com/models/3015044?modelVersionId=3450163) |
 | `ass-panties-from-behind-krea2` | not stated | not stated | 724 | This LoRA is designed to emphasize the buttocks of female subjects (18+) wearing particularly tight-fitting pa | [link](https://civitai.com/models/3000558?modelVersionId=3403648) |
 | `puffy-cheeks-krea2` | not stated | 0.3 | 705 | Try a strength between 0.3 and 1.0. This LoRA produces an extreme look when used on its own. Choose a higher s | [link](https://civitai.com/models/2713373?modelVersionId=3341834) |
 | `natural-gym-mirror-selfie-krea2` | gymmirrorcreator | 0.55–0.70 | 704 | Natural Gym Mirror Selfie is a Concept LoRA for creating realistic fitness lifestyle photos in modern gyms. It | [link](https://civitai.com/models/2924415?modelVersionId=3309071) |
@@ -75,6 +77,7 @@
 | `highstrut-sexy-pose-concept-krea2` | laying on her back, holding legs up, ass, holding legs together, camel-toe | not stated | 606 | A simple sexy pose concept . It should work with any characters and clothing. | [link](https://civitai.com/models/2909544?modelVersionId=3290872) |
 | `poses-2-v3087-krea2` | 3 Legged Dog Pose | not stated | 604 | About: A collection of universal low-rank adaptation models that add advanced poses to Krea 2. Trained exclusi | [link](https://civitai.com/models/3003945?modelVersionId=3463087) |
 | `Krea2 - Jack-o Pose lora - v1.0 - Krea2_jackOpose8` | not stated | 1.0 | 603 | Trigger: jack-o pose Full retrain of the jack-o pose LoRA, focused on the two weaknesses reported against v1:  | [link](https://civitai.com/models/2886093?modelVersionId=3262470) |
+| `bodycam-view-vlogger-chest-cam-pov-krea2` | not stated | not stated | 550 | A chest-mounted action camera POV: a low, chest-height wide-angle frame facing the person who is talking to th | [link](https://civitai.com/models/3021452?modelVersionId=3452410) |
 | `female-pov-krea2` | not stated | 0.6 | 524 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2838055?modelVersionId=3458125) |
 | `shirt-lift-mirror-selfie-krea2` | yt_takushiage, mirror selfie, smartphone, lifting shirt with one hand, bra visib | not stated | 518 | これは鏡越しのセルフィーで、女性がトイレなどのプライベートな空間で、鏡越しに片手で服を持ち上げて胸元を見せるシチュエーションを再現するためのLoRAです。 様々な衣装や世界観でも自然な「たくし上げセルフィー」を生成できま | [link](https://civitai.com/models/2788613?modelVersionId=3392746) |
 | `pov-missionary-krea2` | not stated | not stated | 513 | POV Missionary for Krea 2. The camera is the man kneeling between her legs, looking down at her as she lies on | [link](https://civitai.com/models/3043046?modelVersionId=3459072) |
@@ -82,6 +85,7 @@
 | `v67-pose-framing-krea2` | (Pose & Framing:1.1), PoseFraming, pose, framing, composition, camera angle, sho | not stated | 484 | V67 Pose & Framing – A Cinematic LoRA for Krea 2 and Z Image Turbo.  If you decide to use my model and your im | [link](https://civitai.com/models/2972585?modelVersionId=3368725) |
 | `hfp0ses 009` | not stated | not stated | 479 | The Chronos Dev 2 (Krea 2) Fine-Tune Model was used to generate the Lora A image Link: CHRONOS DEV2 (The chara | [link](https://civitai.com/models/2829596?modelVersionId=3192760) |
 | `double-handjob-pov-pose-krea2` | not stated | 0.6 | 475 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2817075?modelVersionId=3430270) |
+| `car-cabin-cctv-everything-the-backseat-cam-krea2` | not stated | not stated | 465 | A wide-angle inward-facing dash camera mounted at the top center of the windshield: the driver large in the ri | [link](https://civitai.com/models/3027467?modelVersionId=3456585) |
 | `0-5x-ultra-wide-selfie-krea2` | not stated | not stated | 464 | The selfie you get when the phone is switched to 0.5x: the outstretched hand, the face leaning in, the sole pu | [link](https://civitai.com/models/3032976?modelVersionId=3459335) |
 | `v67-camera-lens-krea2` | (V67 Camera & Lens:1.1), CamLens, camera, lens, photographic, analog, vintage, r | not stated | 464 | V67 Camera & Lens – A Cinematic LoRA for Krea 2 and Z Image Turbo. If you decide to use my model and your imag | [link](https://civitai.com/models/2949466?modelVersionId=3340291) |
 | `pov-ball-licking-ball-sucking-krea2` | blckng | not stated | 438 | POV Ball Licking & Ball Sucking for Krea 2. Seen from the man's point of view as a woman kneels between his le | [link](https://civitai.com/models/3047952?modelVersionId=3465626) |
@@ -91,6 +95,7 @@
 | `pov-cowgirl-over-camera-fisheye-krea2` | not stated | not stated | 407 | VR-style wide fisheye view from the man lying on his back, looking straight up at a woman who straddles him ri | [link](https://civitai.com/models/3025891?modelVersionId=3436520) |
 | `upright-kneeling-krea2` | upright-kneeling | not stated | 406 | Krea can do an upright kneeling pose but it's very hit and miss with the seeds. maybe this lora helps? try: up | [link](https://civitai.com/models/3023324?modelVersionId=3433196) |
 | `poses-2-v9505-krea2` | Legs Up Pose | not stated | 404 | About: A collection of universal low-rank adaptation models that add advanced poses to Krea 2. Trained exclusi | [link](https://civitai.com/models/3003945?modelVersionId=3469505) |
+| `underwater-action-cam-pool-sea-wide-angle-krea2` | not stated | not stated | 401 | Wide-angle frames from an action camera fully below the surface: sunlight refracted through moving water break | [link](https://civitai.com/models/3019299?modelVersionId=3452601) |
 | `applying-lotion-on-skin-krea2` | 4pply1ng-l0t10n, is {standing/leaning over/bending over} {one leg lifted,/} mass | not stated | 400 | try:  she is {standing/leaning over/bending over} {one leg lifted,/} massaging her {shoulder/arm/hand/breasts/ | [link](https://civitai.com/models/2984787?modelVersionId=3383928) |
 | `amazon-position-krea2-2` | 4m4z0n pose | not stated | 394 | Amazon position.  Works well if you say which direction they are facing, what is visible, etc. Trained lightly | [link](https://civitai.com/models/2813561?modelVersionId=3173087) |
 | `car-outside-in-view-krea2` | see notes | not stated | 394 | this lora generates images with an outside-in view into a car. I'm working on a separate lora for car interior | [link](https://civitai.com/models/3012349?modelVersionId=3418869) |
@@ -99,6 +104,9 @@
 | `side-view-arcade-fighters-krea2` | not stated | 2 | 334 | 中文描述 固定侧视镜头、完整的双人格斗画面，以及细腻的90年代街机像素质感。 两名格斗角色在同一条横向地面上对峙、出拳、踢击、跳跃或释放能量招式。阶梯状轮廓、清晰的像素色块和分层舞台背景，让画面呈现经典街机格斗游戏的感觉 | [link](https://civitai.com/models/2990884?modelVersionId=3391514) |
 | `handcuffing-standing-arrest-krea2` | not stated | 0.8–1.0 | 312 | One woman handcuffing another while both stand: wrists pulled behind the back, one cuff locked and the other c | [link](https://civitai.com/models/3031754?modelVersionId=3444289) |
 | `pov-strap-on-from-below-kneeling-krea2` | pvstrp9 strap-on POV | 0.8–1.0 | 308 | A submissive POV of a woman wearing a strap-on: you look up at her from below her hips, or from kneeling heigh | [link](https://civitai.com/models/3042252?modelVersionId=3458094) |
+| `chinese-regional-young-men-rural-urban-por-krea2` | not stated | 0.45–0.75 | 288 | 中文介绍 这是一个面向 18–25 岁中国年轻男性写实肖像的实验性 LoRA。训练集以普通、自然、不过度精修的青年面孔为主，其中约 70% 是县乡或农村生活环境，约 30% 是普通城市环境；18–22 岁约占 72%。  | [link](https://civitai.com/models/2850658?modelVersionId=3219076) |
+| `soft-film-2010-overexposed-pastel-snapshot-krea2` | not stated | not stated | 281 | The look of a 2010s film snapshot: overexposed, washed pastel colors, lifted cyan gray shadows, creamy highlig | [link](https://civitai.com/models/3058078?modelVersionId=3479353) |
+| `ar-filter-selfie-krea2` | not stated | not stated | 262 | AR filter selfie: phone camera UI, stickers and effect filters over a selfie. The UI eats prompt weight, so pu | [link](https://civitai.com/models/3043380?modelVersionId=3459483) |
 | `overhead-heart-pose-krea2` | not stated | 0.6 | 257 | Try a strength between 0.6 and 1.0. woman makes heart pose with her arms over head, heart pose | [link](https://civitai.com/models/2985358?modelVersionId=3384617) |
 | `pov-pantyhoselegs-krea2` | not stated | 0.6 | 257 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2654496?modelVersionId=3376591) |
 | `mancockselfie-krea2` | not stated | not stated | 252 | a man penis from different angles | [link](https://civitai.com/models/2975810?modelVersionId=3372744) |
@@ -107,18 +115,23 @@
 | `facesit-pov-krea2` | Class37_facesit_pov_ | not stated | 210 | Facesitting pov | [link](https://civitai.com/models/3016384?modelVersionId=3424111) |
 | `kneeling-krea2` | Class37_kneeling_domination | not stated | 210 | Kneeling on a person | [link](https://civitai.com/models/3018939?modelVersionId=3427490) |
 | `pov-prisoner-cuffs-mitts-leg-irons-krea2` | pvprsn7 POV prisoner | 0.8–1.0 | 192 | Hold still, this one's going on your ankles next. A first-person POV looking down at your own body as a restra | [link](https://civitai.com/models/3028752?modelVersionId=3440211) |
+| `japanese-adult-men-lifestyle-matsuri-portr-krea2` | not stated | not stated | 191 | # 日本传统服装与祭典成年男性 12种服装组合 English title: Japanese Traditional Clothing and Matsuri Men 12 Outfit Types ## 中文描述 以 | [link](https://civitai.com/models/2985403?modelVersionId=3384669) |
 | `spreader-gag-krea2` | spreader_gag | not stated | 164 | Trained on dental ring and spider style. As well as other spreader gags. Spreader_Gag as a trigger With descri | [link](https://civitai.com/models/3048909?modelVersionId=3466948) |
 | `german-assault-rifle-stg44-krea2` | $chmeisser-StG44 | not stated | 148 | Trigger: $chmeisser-StG44 Prompt example A highly realistic, detailed photo of a German soldier in spring 1945 | [link](https://civitai.com/models/2974933?modelVersionId=3371621) |
+| `facesitting-selfie-k2-krea2` | Class37_facesit_selfie_k2 | not stated | 144 | Facesitting selfie | [link](https://civitai.com/models/2960668?modelVersionId=3354085) |
 | `kawaii-wide-angle-krea2` | KawaiiWideRK | 1 | 144 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3034756?modelVersionId=3448169) |
 | `tsukatsuki-rio-elegant-pose-krea2` | rio battlesuit | not stated | 141 | Tsukatsuki Rio - elegant pose | [link](https://civitai.com/models/3028485?modelVersionId=3443588) |
 | `pov-human-ashtray-smoking-from-below-krea2` | pvsmk7 smoking POV | 0.8–1.0 | 140 | A human ashtray POV for smoking fetish fans: you're the ashtray. The camera sits just below her chest and look | [link](https://civitai.com/models/3039314?modelVersionId=3454159) |
 | `albino-glow-portraits-krea2` | AlbinoGlowRK | 1 | 132 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3036437?modelVersionId=3450390) |
 | `v67-floral-composition-krea2` | (Floral composition:1.1), ikebana, kadō, bouquet, floral still life, flower arra | 1.1 | 122 | V67 Floral Composition LoRA for Z Image Turbo and Krea 2 – Timeless Floral Art from Classical Bouquets to Japa | [link](https://civitai.com/models/2541590?modelVersionId=3310196) |
+| `chest-sitting-krea2` | Class37_chest_sitting_k2 | not stated | 121 | Classic chest sit | [link](https://civitai.com/models/2961905?modelVersionId=3355593) |
 | `2010-cybercam-selfies-krea2` | not stated | 1.5 | 104 | Selfiez gives casual indoor selfies an early-2010s compact digital camera look. It works well with a visible h | [link](https://civitai.com/models/3050965?modelVersionId=3469578) |
 | `graphic-portrait-krea2` | GP_K, Colored cheeks, illustration | not stated | 99 | • GᖇᗩᑭᕼIᑕ ᑭOᖇTᖇᗩIT • This template creates artistic portraits with an eye-catching graphic style. It is a mix  | [link](https://civitai.com/models/170039?modelVersionId=3465400) |
+| `co-op-split-screen-puzzle-krea2` | not stated | not stated | 98 | 做成双人合作游戏的分屏画面：屏幕竖着一分为二，中间一条细黑线，左右各是一名玩家的视角，顶角有小的玩家图标。两名成年男性在同一个关卡里分头操作机关：踩压力板、拉拉杆、摇绞盘、过踏石、推箱子。 画面是半写实 3D 游戏渲染， | [link](https://civitai.com/models/2999875?modelVersionId=3402728) |
 | `asuka-langley-neon-genesis-evangelion-krea2` | asuka | 0.8-1.0 | 78 | 明日香·兰格雷 / Asuka Langley (Krea 2 LoRA) 触发词 / Trigger word：asuka 中文说明 角色 《新世纪福音战士》的明日香·兰格雷·惣流。本 LoRA 以 cosplay 实 | [link](https://civitai.com/models/3043231?modelVersionId=3459298) |
 | `add-intricate-composition-krea2` | endlesspossibilities | not stated | 66 | this lora is meant to bring a lot of details and complexity. some use cases: from shield and weapon details, l | [link](https://civitai.com/models/739343?modelVersionId=3407505) |
 | `snofs-nsfw-lower-rank-krea2` | not stated | not stated | 42 | all credits go to SNOFS https://civitai.red/models/1972981/snofs-sex-nudes-other-fun-stuff @ https://civitai.r | [link](https://civitai.com/models/3052077?modelVersionId=3471000) |
 | `kreaclassicframing` | not stated | not stated | 9 | Unlock 3 premium checkpoints + the entire LoRA Lab with the Event Horizon Pass — just $20/month, and everythin | [link](https://civitai.com/models/2958510?modelVersionId=3354171) |
 | `endoscopicview-krea2-v1-e10` | not stated | not stated |  |  |  |
+| `mcb-photospread-krea2` | not stated | not stated |  |  |  |
 | `toilet-hidden-camera-krea2` | cepai | not stated |  | Download 厕拍-Toilet Hidden camera-Lora v1.0, a LORA for Krea 2. 1 file: krea2_cepai_lora.safetensors (448 MB).  | [link](https://civitai.com/models/2919523?modelVersionId=3303124) |

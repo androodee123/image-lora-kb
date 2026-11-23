@@ -1,6 +1,6 @@
 # Anima — pose-composition
 
-67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+71 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -32,6 +32,7 @@
 | `bound-to-desk-origin-anima` | bound to desk,, 1girl, bound to desk, school desk, shoulders spreading, lying on | not stated | 792 | (English) kohya_ss This is the first Anima model I built. As explained in the previous announcement, I lost mo | [link](https://civitai.com/models/2986167?modelVersionId=3385589) |
 | `amen-pose-meme-v1-anima` | amen pose (meme), from behind, bent over, own hands together | 1 | 769 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2625801?modelVersionId=2948071) |
 | `double-penetration-from-below-anima` | interracial, threesome, mmf, view from below, (below dick view:1.5), view from u | not stated | 732 | OG by TheOfficialPit "speech bubbles, dialogue, words, text, english text, comic, thought bubbles," in neg | [link](https://civitai.com/models/2776697?modelVersionId=3126724) |
+| `amen-pose-meme-anima-2` | ap0sexi, ass, bent over, from behind, ass focus, palms together | 0.8 - 1 | 711 | Trigger word: ap0sexi, ass, bent over, from behind, ass focus, palms together Suggested strength: 0.8 - 1 | [link](https://civitai.com/models/2724517?modelVersionId=3062172) |
 | `fixed-point_camera` | fpcfpc, fixed-point camera: | not stated | 681 | 必須要說不算很成功 雖然triger短 但是想要得到想要的結果還是要prompt下功夫的 I must say it wasn't a great success. Although the triger is shor | [link](https://civitai.com/models/1903155?modelVersionId=2977990) |
 | `instant-loss-straddling-multiple-views-2ko-anima` | crotchless, netorare, multiple condoms, pussy, condom belt, sex, defeat, instant | not stated | 675 | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/2993821?modelVersionId=3395208) |
 | `arms_held_behind_back-03` | arms_held_behind_back, standing sex, vaginal, anal | not stated | 656 | Arms Held Behind Back LoRA trained for the "arms held behind back" pose. This model focuses on holding both ar | [link](https://civitai.com/models/2783625?modelVersionId=3135369) |
@@ -48,10 +49,12 @@
 | `foot-archery-pose-anima` | foot archery,  standing on hands, handstand, straight arms, hands on ground, hol | 0.6-1.0 | 367 | Just a random fella doing random things in his spare time. Feel free to use the model or download it. Any feed | [link](https://civitai.com/models/2534845?modelVersionId=3296055) |
 | `fellatio-gesture-squat-blowjob-gesture-squ-anima` | fellgessquat, fellatio gesture, ok sign, tongue out, hand on own mouth, squattin | not stated | 344 | This LoRA generates a specific explicit pose: deep squat with spread legs + one hand spreading the pussy + the | [link](https://civitai.com/models/3039577?modelVersionId=3454553) |
 | `dildo-sitting-reveal-anima` | dildo reveal, sex toy, dildo, lower body, legs focus, multiple views , comic | not stated | 313 | Be creative with prompt | [link](https://civitai.com/models/2997054?modelVersionId=3399228) |
+| `fullweight-facesitting-anima` | Class37_anima_fullweightFS | not stated | 309 | Fullweight facesitting | [link](https://civitai.com/models/2742414?modelVersionId=3084310) |
 | `patdownpose-arms-out-behind-head-anima` | patdownpose, behindhead, armsout,arms stretched out | 0.8 - 1.2 | 292 | Anima LoRA for security patdown poses. Supports two selectable poses: - patdownpose, armsout - patdownpose, be | [link](https://civitai.com/models/2983743?modelVersionId=3382651) |
 | `body-archery-one-angle-anima` | humanbow, livingbow, body archery, A woman is acting as a living bow with her bo | not stated | 277 | All characters are above the age of 21 and consenting. Anime/illustrated style, fictional characters only All  | [link](https://civitai.com/models/2958014?modelVersionId=3350859) |
 | `viper poseV1-2` | not stated | not stated | 267 | Tag: multiple girls, 2girls, yuri, ass, cunnilingus, feet, ass grab, barefoot, top-down bottom-up, anilingus,  | [link](https://civitai.com/models/2831053?modelVersionId=3194547) |
 | `Pose Suspended Congress Anima - epoch 3 - Suspended congress anima epoch 3` | not stated | not stated | 243 | suspended missionary pose frame I like. epoch two is best for getting the pose alone.  Epoch 3 surprisingly ma | [link](https://civitai.com/models/2886562?modelVersionId=3263032) |
+| `facesitting-selfie-anima` | Class37_facesittting_selfie | not stated | 243 | Facesitting selfie | [link](https://civitai.com/models/2742059?modelVersionId=3083900) |
 | `sand-toilet-improvised-beach-sand-toilet-anima` | st_t01let, st_hole | 0.80 - 1.0 | 242 | Beach sand squat toilet : a hole with a sand pile (mound) behind it. 🔑 Trigger : st_toilet ✅ Always include :  | [link](https://civitai.com/models/2641001?modelVersionId=3416797) |
 | `mirror-selfie-cowgirl-anima` | OTSCowgirl, holding smartphone, mirror selfie, leaning backward, leaning back on | 0.6 - 0.8 | 228 | Rec. Strength: 0.6 - 0.8 if your characters have unwanted ponytails, add to negatives and/or reduce strength.  | [link](https://civitai.com/models/2924873?modelVersionId=3309626) |
 | `sword-clash-pose-anima` | fighting stance, sword clash, swords, weapon, | not stated | 227 | Sword Clash Pose | [link](https://civitai.com/models/2890714?modelVersionId=3268097) |
@@ -71,3 +74,4 @@
 | `romeo-to-cinderella-pose-meme-concept-anima` | RTCPC,  holding fruit, apple, open mouth, lying, on stomach, looking at viewer,  | not stated | 85 | Depending on the additional LoRAs you use the polka dot background can be cranky. So add weight or brackets to | [link](https://civitai.com/models/2498646?modelVersionId=3474229) |
 | `world-is-mine-pose-2-meme-concept-anima` | WIMEP, pink heart background, closed eyes, :o, hand up,, Outfit:, mini crown, cr | not stated | 78 | That song is stuck in my head for hours. Send help! | [link](https://civitai.com/models/2445698?modelVersionId=3466928) |
 | `endoscopicview-anima-v1-e10` | not stated | not stated |  |  |  |
+| `mcb-photospread-anima` | not stated | not stated |  |  |  |

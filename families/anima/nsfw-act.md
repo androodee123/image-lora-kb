@@ -1,6 +1,6 @@
 # Anima — nsfw-act
 
-211 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+218 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -76,6 +76,7 @@
 | `concept-stuck-in-trash-can-trash-can-sex-anima` | stuck in trash can | not stated | 816 | Trigger word: stuck in trash can I only found IL version, so I made a anima version. All training materials ar | [link](https://civitai.com/models/2988265?modelVersionId=3388180) |
 | `cunnilingus-anima` | cunniSP, 1girl, 1man, cunnilingus, pussy juice, man's mouth firmly against her c | not stated | 805 | This LoRA helps generate images of a man licking the vaginal or urethral opening, ensuring proper tongue conta | [link](https://civitai.com/models/3032384?modelVersionId=3445143) |
 | `ZP9AWVP303B1KCSJ2Q6380KVQ0` | Anal stretching, Hands on ass, Fingers inside anus, Small anal prolapse | not stated | 801 | This lora makes women who stretch their assholes open with their fingers. | [link](https://civitai.com/models/2725255?modelVersionId=3063065) |
+| `fuck-machine-concept-anima` | Fuck-Machine | 1.00 – 1.20 | 801 | AiMami's FUCK MACHINE A high-quality, precision-tuned LoRA is made to strap your character of choice into the  | [link](https://civitai.com/models/2739450?modelVersionId=3080690) |
 | `mass orgy 集団乱交 - v2.0 - mass_orgy11` | mass orgy,sex from background | not stated | 800 | This scenario involves groups of equal numbers of men and women having sex separately, rather than the so-call | [link](https://civitai.com/models/2770983?modelVersionId=3231113) |
 | `thrown-away-defeat-garbage-bags-alley-tras-anima` | Thr0wn4way, garbage dump, a lot of garbage bags, defeat, lying, legs apart, back | not stated | 789 | After you're down, throw her away. Have fun! | [link](https://civitai.com/models/2790715?modelVersionId=3144894) |
 | `sex-cowgirl-anima` | not stated | not stated | 775 | I set out to create a "Sex LoRA" that doesn't alter the face of your favorite character. After all, a sex LoRA | [link](https://civitai.com/models/3011807?modelVersionId=3418185) |
@@ -150,11 +151,15 @@
 | `Ass_Spread_Anal_Anima_v1-000003` | ass spread anal | not stated | 391 | Feel free to post your naughty generations as image post ^^ Ass Spread Anal :D | [link](https://civitai.com/models/2669980?modelVersionId=2998043) |
 | `cum-slime-spa-knmp-032-anima` | knmp_032, cumslime, cum bath, big belly, tattoo, knmp_032_vore, cumslime, cum ba | not stated | 391 | A woman is receiving a full-body spa treatment using semen slime. Normal knmp_032, cumslime,  Vore knmp_032_vo | [link](https://civitai.com/models/2619822?modelVersionId=3008707) |
 | `hidden-bottom-sex-toy-anima` | idden Bottom Sex Toy, lower body focus, spread legs, sex toy, under table, penet | not stated | 387 | concept | [link](https://civitai.com/models/3017922?modelVersionId=3426190) |
+| `mutual-masturbation-anima-2` | mutual_masturbationV2 | not stated | 383 | Trigger Word: mutual_masturbationV2 1.sitting,mutual masturbation <lora:mutual_masturbationV2:1>mutual_masturb | [link](https://civitai.com/models/3058647?modelVersionId=3480212) |
+| `elimi-licking-deepthroat-anima` | d33plick, deepthroat, licking scrotum, throat swelling, drool | not stated | 381 | ⚠️ Unauthorized Reproduction Notice I only publish my content on Civitai. Any content found elsewhere was not  | [link](https://civitai.com/models/3057156?modelVersionId=3477999) |
+| `ejaculation-scene-concept-anima` | not stated | not stated | 380 | ANIMA ver. | [link](https://civitai.com/models/3013595?modelVersionId=3420500) |
 | `straddling-handjob-caressing-testicles-anima` | straddlinghj, penis grab, handjob, straddling, erection, girl on top, cowgirl po | 0.7 - 1.0 | 380 | ☀️ Straddling Handjob Caressing Testicles 🎨 Want custom images or your own LoRAs? → Commissions open on Fiverr | [link](https://civitai.com/models/3026147?modelVersionId=3436845) |
 | `footjob-male-pov-anima` | footjob, male pov | not stated | 373 | Footjobs! Love them or hate them, you can make them with this model. I highly recommend adding embedding that  | [link](https://civitai.com/models/1607171?modelVersionId=3273646) |
 | `futa-glory-hole-anima` | glory hole, penis through wall, photo \(object\) on wall, picture frame, portrai | 0.6-1 | 372 | weight: 0.6-1 | [link](https://civitai.com/models/2769205?modelVersionId=3117432) |
 | `oblivious-sexualization-dumb-gullible-fema-anima` | not stated | not stated | 370 | Oblivious sexualization - dumb - gullible | [link](https://civitai.com/models/2989136?modelVersionId=3389309) |
 | `mounting-cowgirl-full-body-no-pov-anima` | 1girl, standing, 1boy, male on back,, hetero,  completely nude, penis, simple ba | not stated | 363 | Concept idea Watch your favorite waifu as she is ready to ride. The idea behind this Lora is a moment before t | [link](https://civitai.com/models/2965992?modelVersionId=3360641) |
+| `tentacle-masturbation-anm-il-anima` | tentacle masturbation, uncensored, explicit | not stated | 360 | LoRA for a character with tentacles using them to pleasure themselves. Trigger is "tentacle masturbation", det | [link](https://civitai.com/models/2411721?modelVersionId=3077235) |
 | `mutual-handjob-anima` | mutual handjob, jack off buddy, hand on another's penis, | not stated | 351 | This is a video of Lora and her partner giving each other handjobs. 相互に手コキをするloraになります。 | [link](https://civitai.com/models/2940034?modelVersionId=3328485) |
 | `zh-group-grab-sex-anima` | ZH_Gr0upGrab, group sex, gangbang, grabbing, nipple tweak, breast grab, multiple | not stated | 350 | UPDATE: Anima, Illustrious v2 models added! Q : Why early access? A: I do this for fun & make no money from th | [link](https://civitai.com/models/1205870?modelVersionId=3450050) |
 | `implied-sex-anima` | implied sex, out of frame, legs, lower body focus | not stated | 329 | concept | [link](https://civitai.com/models/3025293?modelVersionId=3435745) |
@@ -189,6 +194,7 @@
 | `anal-autograph-anima` | anal autograph, ass, anus, from behind, POV hand, holding paper | not stated | 190 | - | [link](https://civitai.com/models/2992048?modelVersionId=3392975) |
 | `Mutual penetration` | mutpen, futanari, mutual insertion, double penetration, double insertion | not stated | 185 | Mutual Penetration | [link](https://civitai.com/models/2333718?modelVersionId=3058548) |
 | `figure_bukkake8` | figure bukkake, sof, cum on figure, | not stated | 170 | I saw a video of a guy in drag ejaculating on a figure, so I decided to give it a try. Anyway, since “male mas | [link](https://civitai.com/models/2731955?modelVersionId=3125661) |
+| `air-blowjob-v2-anima` | not stated | not stated | 164 | 1.pretend blowjob, <lora:airblowjob_V2:0.9>, 1girl, pretend blowjob, air blowjob, white background, simple bac | [link](https://civitai.com/models/3058716?modelVersionId=3480335) |
 | `spanking-marks-bdsm-spanking-anima` | @spankingmarks | 0.8 to 1.0 | 164 | Adds red spanking marks to a character's butt. Anima LoRA. Trigger word: @spankingmarks. Recommended weight 0. | [link](https://civitai.com/models/3044857?modelVersionId=3461390) |
 | `monster-fucker-bundle-shrekman-hentai-lora-anima` | TMBXV1, monster boy, sex, vaginal, tentacle, tentacle monster, | not stated | 160 | WELCOME TO CUM ZONE My loras are available from my official accounts on: Tensor Art: https://tensor.art/u/8363 | [link](https://civitai.com/models/2191560?modelVersionId=3199575) |
 | `air-cup-onahole-handjob-concept-anima` | not stated | 0.8 – 1.0 | 154 | ；# Air Cup — Onahole Handjob Concept An Anima LoRA trained to reproduce one specific prop and one specific pla | [link](https://civitai.com/models/3048083?modelVersionId=3465826) |
@@ -217,5 +223,6 @@
 | `concept-deep-penetration-includes-ass-ripp-anima` | not stated | not stated |  |  |  |
 | `doggywith_analfingeringANIMA` | analfingeringV1 | not stated |  | Download doggy with anal fingering / バックでアナル指入れ (ANIMA) v1.0, a LORA for Anima. 1 file: doggywith_analfingerin | [link](https://civitai.com/models/2676899?modelVersionId=3005705) |
 | `golfcourse_sexANIMA` | golfcoursesex | not stated |  | Download golf course sex / ゴルフ場でのセックス (ANIMA) outdoors sex v1.0, a LORA for Anima. 1 file: golfcourse_sexANIMA | [link](https://civitai.com/models/2688629?modelVersionId=3018826) |
+| `mcb-cowgirl-anima` | not stated | not stated |  |  |  |
 | `nursing_handjob_anima10` | not stated | not stated |  |  |  |
 | `ヨガ教室でセックス yoga sex ANIMA - v1.0 - yoga_sex` | not stated | not stated |  |  |  |

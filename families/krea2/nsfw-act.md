@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — nsfw-act
 
-294 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+303 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -28,6 +28,7 @@
 | `krea2 sex 淫模 - RC - krea2 reverse_cowgirl` | kreareversecowgirl, reverse_cowgirl, 1girl, breasts, hetero, 1boy, sex, nipples, | 0.6–0.7 | 4056 | If you like my models, you can support me on Patreon for $3.99/mo. It is comics only—no videos or real-person  | [link](https://civitai.com/models/2801881?modelVersionId=3187128) |
 | `krea2 sex 淫模 - DT - deepthroat` | deepthroat, krea2deep, 1girl, hetero, oral, 1boy, blue eyes, hairband, nude, bla | 0.6–0.7 | 4021 | If you like my models, you can support me on Patreon for $3.99/mo. It is comics only—no videos or real-person  | [link](https://civitai.com/models/2801881?modelVersionId=3249084) |
 | `cumshot-krea2` | CUMSH0T | not stated | 3997 | Use The Trigger word "CUMSH0T" Strenght : 2.0 - 3.5. Works well with all Loras, models & styles I've tested. F | [link](https://civitai.com/models/2786616?modelVersionId=3139733) |
+| `eye-rolling-orgasm-face-expression-by-aima-krea2` | Intense orgasm expression | 0.1 – 1.2 | 3947 | Intense Orgasm Face LoRA I describe this face as the "She's getting fucked so hard she can't think straight fa | [link](https://civitai.com/models/2819228?modelVersionId=3180089) |
 | `absurd-deepthroat-bbc-gigantic-fellatio-krea2` | deepthroat, giant bbc, giant penis, fellatio, oral sex, saliva drooling, | 0.6 | 3938 | I maybe created a few funny pics with a slider and then trained something on it hahaha yes it won't look reali | [link](https://civitai.com/models/2617856?modelVersionId=3199585) |
 | `krea2 sex 淫模 - MT - man_on_top_epoch_10` | krea2man, man on top sex, 1girl, 1boy, nipples, hetero, nude, blonde hair, reali | 0.6–0.7 | 3929 | If you like my models, you can support me on Patreon for $3.99/mo. It is comics only—no videos or real-person  | [link](https://civitai.com/models/2801881?modelVersionId=3233965) |
 | `k_doggystyledp` | d0ggy,, double penetration, doggystyle, vaginal sex, anal sex, double penetratio | 0.7-1.0 | 3896 | This is double Penetration in Doggystyle, many think the cowgirl DP is Doggy-version. But no.. Krea 2  Trigger | [link](https://civitai.com/models/2213833?modelVersionId=3156267) |
@@ -123,6 +124,7 @@
 | `full-nelson-double-anal-dap-krea2` | n3lsond4p, full nelson position, legs up, folded, double anal sex, double anal p | 0.8-1.0 | 1316 | Join my discord:https://discord.gg/tMbPUdkP27 Works better in landscape format Initially I looked for Full Nel | [link](https://civitai.com/models/2923366?modelVersionId=3307785) |
 | `blacked-interracial-krea2` | A dark-skinned man standing beside her, his erect penis and legs are visible. Sp | not stated | 1315 | Collection of Blacked / Interracial LoRAs Doggystyle Basic Prompt: A nude woman kneels on a white bed, gazing  | [link](https://civitai.com/models/2674806?modelVersionId=3175435) |
 | `facefuck-krea2` | not stated | not stated | 1312 | I didn't really find this concept in this (or other) website. Basically is a woman lying on her stomach on ..  | [link](https://civitai.com/models/3002231?modelVersionId=3405763) |
+| `face-fuck-machine-by-aimami-s-krea2` | face-fuck-machine, wearing a metal collar and cuffs, restrained,, plastic (color | 0.75 – 1.2 | 1308 | Face Fuck Machine LoRA A clean, detailed scene & pose LoRA that adds a mechanical face-fucking machine. Featur | [link](https://civitai.com/models/2844934?modelVersionId=3211986) |
 | `otk-spanking-bdsm-krea2` | otk spanking | 0.6 | 1258 | Is with a great pleasure that i present this Lora. Change log Anima V1 Cleared motion lines, Made spanked butt | [link](https://civitai.com/models/979512?modelVersionId=3172810) |
 | `krea2-pegging-lora-krea2` | pegging | not stated | 1254 | Adds the pegging concept (female with strap-on penetrating male or female) with different camera angles | [link](https://civitai.com/models/2875491?modelVersionId=3249344) |
 | `ek-s-double-multi-anal-penetration-krea2` | not stated | not stated | 1221 | This is a dual anal / multi anal penetration lora Trained on 300 photo, comic and cartoon images It works with | [link](https://civitai.com/models/2965679?modelVersionId=3360281) |
@@ -202,17 +204,20 @@
 | `earfuck-ilxl-krea2` | not stated | not stated | 508 | When your waifu wants all holes filled, she means ALL use square resolutions Hi-Res and Adetailer recommended  | [link](https://civitai.com/models/862494?modelVersionId=3402322) |
 | `pov-penis-hand-job-with-cum-shot-for-krea2` | pov penis hand job with cum shot for krea2 | not stated | 499 | Trained from my existing dataset using quality photorealistic images. Not enough information? I’m kinda lazy,  | [link](https://civitai.com/models/2911648?modelVersionId=3293540) |
 | `cum on shoe - Krea 1.0 - cum_on_shoe_Krea_2_epoch_20` | not stated | 0.6 | 489 | Try a strength between 0.6 and 1.0. I used tags, becaus the results are better: high heels, black footwear, 1g | [link](https://civitai.com/models/2888310?modelVersionId=3265202) |
+| `facesitting-handjob-k2-krea2` | Class37_facesit_handjob_K2 | not stated | 486 | Facesitting handjob for Krea | [link](https://civitai.com/models/2988641?modelVersionId=3415405) |
 | `small-tits-cumshot-krea2` | not stated | 0.6 | 485 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2628784?modelVersionId=3399961) |
 | `Cum on Armpit - Krea 2 - cum_on_armpit` | armcm | 0.45 – 0.65 | 468 | Trigger: armcm, cum on armpit A concept LoRA trained to generate realistic cum on female armpits. It focuses o | [link](https://civitai.com/models/2868547?modelVersionId=3240833) |
 | `otk-spanking-bdsm-v2-krea2` | otk spanking, over the knee spanking | 0.6 | 464 | Is with a great pleasure that i present this Lora. Change log Anima V1 Cleared motion lines, Made spanked butt | [link](https://civitai.com/models/979512?modelVersionId=3447427) |
 | `pillory-stocks-bondage-restraint-krea2` | boundstock | not stated | 441 | LoRA focused on people locked in a pillory / stocks. Trigger word: boundstock Works for both women and men, va | [link](https://civitai.com/models/3045229?modelVersionId=3461836) |
 | `blow-job-krea2` | not stated | not stated | 437 | Based on my SDXL LoRA "Blowjob POV" | [link](https://civitai.com/models/2998848?modelVersionId=3401493) |
 | `double-vaginal-cowgirl-but-for-free-krea2` | d0ubl3, double vaginal penetration, two penises in vagina, threesome, | 0.5-0.9 | 425 | Join my Discord:https://discord.gg/tMbPUdkP27 It is so sad that I need to write in the title "for free" ... I  | [link](https://civitai.com/models/3053111?modelVersionId=3472400) |
+| `anal-on-side-for-v2-krea2` | onsideanal pose, a woman lies on her side, anal penetration from behind, penis i | 1.0 | 409 | LEAVE A LIKE & FOLLOW ! ANAL ON SIDE for Krea2 is a dedicated Krea 2 LoRA designed for generating high-quality | [link](https://civitai.com/models/2954548?modelVersionId=3480240) |
 | `gangbang-group-sex-gang-bang-improvement-krea2` | Gangbang pose, gangbang, group sex, multiple penetration | not stated | 397 | Tired of "gangbang" tags not giving your images enough oomph? This gangbang poses references hard gangbangs fo | [link](https://civitai.com/models/2930896?modelVersionId=3317121) |
 | `cooperative-fellatio-triple-oral-feast-krea2-2` | tripleoralfeast, | 0.6–1.0 | 380 | TripleOralFeast v2 - Stable Triple Oral Service LoRA (Illustrious/SDXL) Significantly more versatile than befo | [link](https://civitai.com/models/2297192?modelVersionId=3360778) |
 | `Knot Penis and Penetration Krea 2 - v1.0 - knot_cock_V1_krea2` | knot penis,, with knot penis, | 0.1 to 1 | 366 | ❤️Please Give a Like If You Like My Model ❤️ My Self im 26 year old Girl part time Making Ai Models Help Me to | [link](https://civitai.com/models/2889417?modelVersionId=3266543) |
 | `sandal-spanking-bdsm-spanking-krea2` | sandal spanking | 0.7 | 363 | Is with a great pleasure that i present this Lora. It's Composition Lora I recommend strength between 0.7 and  | [link](https://civitai.com/models/1729114?modelVersionId=3189646) |
 | `thick-cum-overload-male-female-krea2` | Excessive cum, Thick, creamy substance smeared all over her body., Covered in a  | 0.75 | 358 | Recommended LoRA Weight: ≤ 0.75 This LoRA is designed to generate extremely large amounts of thick cum, heavil | [link](https://civitai.com/models/3048673?modelVersionId=3466580) |
+| `rear-admiral-krea2` | not stated | not stated | 357 | Designed to produce rear admiral sex position. First run. Testing the LoRA | [link](https://civitai.com/models/3058294?modelVersionId=3479701) |
 | `cum-on-figure-xl-krea2` | not stated | not stated | 356 | A Lora of Cum on figure trigger tag: NM_s0f, cum, excessive cum, extremely excessive cum, anime figure, plasti | [link](https://civitai.com/models/2589725?modelVersionId=3385624) |
 | `having-sex-through-stockings-krea2` | not stated | 1 | 341 | Picture prompt words This photograph depicts a close-up, explicit sexual scene. Centered in the image is a wom | [link](https://civitai.com/models/3009924?modelVersionId=3415671) |
 | `gay-orgy-krea2` | not stated | not stated | 322 | This lora creates images of gay orgies/group sex scenes. | [link](https://civitai.com/models/2962058?modelVersionId=3355802) |
@@ -226,7 +231,7 @@
 | `transgender-anal-speculum-krea2` | Tsspeculum | not stated | 254 | Create transgender characters with Anal Speculum | [link](https://civitai.com/models/2989793?modelVersionId=3390144) |
 | `Premium_bukkake_krea2_epoch_20` | premiumbukkake, | not stated | 252 | Bring your girls to take a bukkake on their favourite site | [link](https://civitai.com/models/2230209?modelVersionId=3193680) |
 | `large-orgy-krea2` | not stated | not stated | 252 | This lora helps in creating orgy scenes. | [link](https://civitai.com/models/2959828?modelVersionId=3353052) |
-| `Male Stuck in Wall 男性壁尻 - v1.0 - Stuck in wall V1` | not stated | 0.85–1.0 | 233 | # Malestuckinwall / 男体卡墙 LoRA Civitai title (EN): Malestuckinwall / Male Stuck in Wall / Kabe-shiri (Krea2)  C | [link](https://civitai.com/models/2887531?modelVersionId=3264236) |
+| `male-stuck-in-wall-v1-krea2` | not stated | 0.85–1.0 | 233 | # Malestuckinwall / 男体卡墙 LoRA Civitai title (EN): Malestuckinwall / Male Stuck in Wall / Kabe-shiri (Krea2)  C | [link](https://civitai.com/models/2887531?modelVersionId=3264236) |
 | `self-suck-autofellatio-krea2` | selfsuck | not stated | 217 | Krea 2 v1: I remember when I could do this when I was a limber teen - ahh, the memories! Now I'm liable to bre | [link](https://civitai.com/models/3045512?modelVersionId=3462221) |
 | `gay-fingering-krea2` | not stated | not stated | 201 | This lora helps in creating guys fingering themselves. | [link](https://civitai.com/models/3053999?modelVersionId=3473645) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-3` | not stated | not stated | 193 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3450478) |
@@ -270,8 +275,11 @@
 | `reverse-titfuck-krea2` | RevTF | not stated |  | Supposed to help with reverse titfuck position when female is lying on her back. Experimental LoRA. Please pos | [link](https://civitai.com/models/2978108?modelVersionId=3377229) |
 | `aegir-darkroom-gotd-bdsm-exploration-krea2` | not stated | not stated |  |  |  |
 | `andrd_hugeanal-krea2-v2-000010.TA_trained` | not stated | not stated |  |  |  |
+| `artistic-doggystyle-krea2` | not stated | not stated |  |  |  |
 | `bdsm-expressions-gotd-fictional-scenes-krea2` | not stated | not stated |  |  |  |
 | `cum-dripping-from-anus-closeup-version-krea2` | not stated | not stated |  |  |  |
+| `cunnilingus-krea2-2` | not stated | not stated |  |  |  |
+| `extravaganzza-blowjob-krea2` | not stated | not stated |  |  |  |
 | `footjob-gotd-unbaked-version-krea2` | not stated | not stated |  |  |  |
 | `fuck-face-gotd-1-expression-version-krea2` | not stated | not stated |  |  |  |
 | `gotd-anal-plugs-krea2` | not stated | not stated |  |  |  |
@@ -291,6 +299,7 @@
 | `gotd-realistic-cum-on-x-krea2` | not stated | not stated |  |  |  |
 | `huge-anal-push-krea2-v1` | not stated | not stated |  |  |  |
 | `intense-blowjob-gotd-dick-eater-version-fr-krea2` | not stated | not stated |  |  |  |
+| `mcb-cowgirl-krea2` | not stated | not stated |  |  |  |
 | `nsfw-anal-krea2` | not stated | not stated |  |  |  |
 | `pressed-anal-gotd-firsttime-analsex-krea2` | not stated | not stated |  |  |  |
 | `rimjob-pose-e6-krea2` | not stated | not stated |  |  |  |

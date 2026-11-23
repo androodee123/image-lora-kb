@@ -2,6 +2,46 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-11-23
+
+Moved candidate→available 228, added 2637, became on Graydient 0, removed 0, new candidates 1178; HF files +3190/-0.
+
+Candidates now on Graydient (moved to available):
+- `tentacle-breast-latch-anm-il-anima` (anima/anatomy) — tentacles, double breast latch, skindentation, single breast latch, tentacle breast grab, — https://civitai.com/models/1892876?modelVersionId=2954001
+- `ass-grab-concept-anima` (anima/anatomy) — gr4bb, hetero, 1girl, 1boy, ass grab, groping, ass focus — https://civitai.com/models/3056441?modelVersionId=3476964
+- `annie-hughes-the-iron-giant-anima` (anima/character) — 2d animation, flat colors,, anniehij,, auburn hair, updo, green eyes,pink waitress uniform, knee length, white collar, white waist apron, short sleeves, white footwear,, auburn hair, green eyes, hairband,blue long sleeve shirt, dark purple apron, black capri leggings,black footwear, — https://civitai.com/models/2971105?modelVersionId=3366908
+- `wednesday-addams-the-addams-family-anima` (anima/character) — wednesdaya, black hair, long hair, twin braids, black eyes, black necktie, white collar, vest, school jacket, skirt, pantyhose — https://civitai.com/models/3049254?modelVersionId=3467384
+- `kaede-hozuki-onimai-i-m-now-your-sister-on-anima` (anima/character) — K&3d3H0zuk1,1girl, solo, pink eyes, pink hair, blue hair, multicolored hair, two-tone hair, large breasts, K&3d3un1f0rm, blue skirt, shirt, necklace, bow, bracelet, untucked shirt, red bowtie, side ponytail, K&3d3sw1msu1t, large breasts, eyewear on head, swimsuit, pink nails, heart-shaped pink-tinted eyewear, green bikini, sandals, navel, hair flower, side ponytail, K&3d3succu, horns, tail, demon tail, earrings, pink high heels, bridal gauntlets, wings, ponytail — https://civitai.com/models/1039717?modelVersionId=3473969
+- `evil-queen-grimhilde-snowwhite-and-the-sev-anima` (anima/character) — grimhilde, green eyes, red lips, black coif, crown, black cape, purple robe, necklace, white collar, high collar, red rope belt — https://civitai.com/models/1545805?modelVersionId=3477427
+- `blg-lol-gwen-anima` (anima/character) — shiyishang,(((single x-shaped eye))),(((different pupils:1.2))),one pupil no shaped,blonde hair,drill hair,hair bow,pink hair,twin drills,twintails,two-tone hair,frills,maid headdress,bangs,cone hair bun,hair bun,long sleeves,blue eyes,purple bow,blue dress,gem,double bun,purple bowtie,apron,, gewen,(((single x-shaped eye))),(((different pupils:1.2))),one pupil no shaped,twin drills,drill hair,hair bow,blue eyes,black bow,frills,blue hair,ahoge,black dress,black gloves,puffy short sleeves,collarbone,bare shoulders,frilled dress,detached sleeves,grey dress, — https://civitai.com/models/3053808?modelVersionId=3473385
+- `kirill-shounen-ga-otona-ni-natta-natsu-anima` (anima/character) — kirill (shounen ga otona ni natta natsu) — https://civitai.com/models/3054505?modelVersionId=3474309
+- `shelly-farm-lessons-jab-comix-anima` (anima/character) — Shelly_Farm, long hair, blonde hair, blue eyes, makeup, red lipstick, heart-shaped face, huge breasts, petite body, wide hips, bimbo ass, heart-shaped ass, pubic hair, trimmed pubic hair, innie pussy, long legs,, long dress, brown dress, large white sun hat, sun hat, yellow sash with red rose, spaghetti straps,, pink mini dress, spaghetti straps,, jewelry, pearl necklace, gold hoop earrings, earrings, — https://civitai.com/models/2505230?modelVersionId=3469136
+- `nana-black-pink-hair-goth-girl-anima` (anima/character) — nana_ofc — https://civitai.com/models/3056706?modelVersionId=3477340
+- `kimberly-renolds-kim-kummings-jab-comix-anima` (anima/character) — kimr_kimkum, makeup, eye shadow, brown eyes, brown hair, big breasts, petite body, bimbo ass, pubic hair,, short hair, bob cut, parted bangs,, long hair,, collared white shirt, pencil skirt, buttons,, pink lace bra, pink garter belt, pink lace panties, stockings,, grey sweatshirt, off the shoulder, long sleeve,, violet crop top, midriff, navel, burgundy capri jeans, — https://civitai.com/models/2678174?modelVersionId=3471734
+- `tsunade-naruto-anima` (anima/character) — TsunadeDM, 1girl, solo, blonde hair, brown eyes, forehead mark, mature female, large breasts, green haori, grey kimono, looking at viewer — https://civitai.com/models/3056406?modelVersionId=3476915
+- `aircraft-carrier-oni-kancolle-anm-il-anima` (anima/character) — aircraft carrier oni, aco_default, short dress, aco_summer, black straw hat — https://civitai.com/models/2349367?modelVersionId=3465327
+- `keisha-rabies-t-lagomorph-anima` (anima/character) — Keisha_kenny, long hair, brown hair, pink highlights, big breasts, fake breasts, dark skin, brown eyes, pink lips, lipstick, makeup, earrings, jewelry, nose ring, barbell nipple piercings, belly button piercing, petite body, abs, pink fingernails, wide hips, bubble butt, bimbo ass, athletic thighs,, pink cropped jacket, black mini bikini, thong, pink booty shorts, black choker,, pink top, off the shoulder, midriff, naval, pink lace panties, camel toe,, gold hoop earrings,, gold bangles,, black fishnet bodysuit, see-through, — https://civitai.com/models/2449954?modelVersionId=3467065
+- `cinzia-lingerie-anima` (anima/clothing) — C1nz14L1ng,, lace panties, lace bra,, lingerie, lace-trimmed legwear, halterneck, — https://civitai.com/models/2815591?modelVersionId=3175554
+- … and 213 more
+
+Newly available:
+- `tentacle-nipple-latch-anm-il-anima` (anima/anatomy) — nipple latch, tentacles, tentacles latched on to nipples — https://civitai.com/models/2150223?modelVersionId=3056957
+- `pussy-latch-anm-il-anima` (anima/anatomy) — pussy latch, living panties — https://civitai.com/models/1816043?modelVersionId=3051765
+- `4-finger-heart-hand-on-spread-pussy-anima` (anima/anatomy) — four-finger heart hands, spread pussy, — https://civitai.com/models/3056350?modelVersionId=3476833
+- `boa-hancock-one-piece-anima-2` (anima/anatomy) — Boa-Hancock, 1girl, breasts, black hair, long hair, jewelry, earrings, solo, navel, midriff, large breasts, boa-hancock, frontal image, outdoors forest, — https://civitai.com/models/2666726?modelVersionId=2994440
+- `corrupt-veins-anm-il-anima` (anima/anatomy) — corrupt veins, [color] veins, bulging veins — https://civitai.com/models/1874105?modelVersionId=3019110
+- `dick-eating-monster-onahole-parasite-anm-i-anima` (anima/anatomy) — onahole parasite — https://civitai.com/models/2136751?modelVersionId=3158845
+- `clayface-monster-form-anm-il-nb-pdxl-anima` (anima/anatomy) — clayface, monster, humanoid mud monster, absorption, restrained — https://civitai.com/models/1208754?modelVersionId=3083366
+- `abyssal-corruption-wa-class-anm-il-anima` (anima/anatomy) — transformed into wa-class, restrained, corruption,, Wa-class, abyssal ship, pale skin, restrained, — https://civitai.com/models/2290024?modelVersionId=3019698
+- `abyssal-corruption-wo-class-carrier-anm-il-anima` (anima/anatomy) — Wo-class corruption, headgear, wo-class collar, — https://civitai.com/models/2300786?modelVersionId=3025370
+- `cbt-testicles-grab-crush-pull-v2-anima` (anima/anatomy) — squeezing testicles, pulling testicles, crushing testicles, stretching testicles — https://civitai.com/models/3049286?modelVersionId=3478805
+- `chi-class-torpedo-cruiser-kancolle-anm-il-anima` (anima/anatomy) — chi-class, one eye covered, glowing eye, short hair, midriff, bare shoulders, two arm cannons, — https://civitai.com/models/2420148?modelVersionId=3276389
+- `dark-elbows-concept-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/3017378?modelVersionId=3425490
+- `ri-class-heavy-cruiser-kancolle-anm-il-anima` (anima/anatomy) — ri-class, black bikini, ri-rig, full body — https://civitai.com/models/2424700?modelVersionId=3157990
+- `mcb-bodypainting-anima` (anima/anatomy) — trigger not stated
+- `mcb-boobs-in-a-box-anima` (anima/anatomy) — trigger not stated
+- … and 2622 more
+
 ## 2026-11-18
 
 Moved candidate→available 0, added 1496, became on Graydient 0, removed 0, new candidates 964; HF files +12/-0.

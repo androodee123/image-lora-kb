@@ -1,6 +1,6 @@
 # Anima — lighting
 
-50 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+55 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -19,6 +19,7 @@
 | `love-hotel-bedroom-background-ad-anima` | LoHoIn | 0.8 to 1.25 | 277 | This is an Anima lora for Japanese love hotel backgrounds. In particular it is for the hotel bedrooms inside.  | [link](https://civitai.com/models/2929012?modelVersionId=3314781) |
 | `psychiatric-ward-cell-interior-anima` | psychiatric ward cell 1nt3r10r | not stated | 210 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2741104?modelVersionId=3082703) |
 | `flshpck-anima-v1-e16` | not stated | not stated | 208 | Combine with your own lora's to create a custom Fleshlight™ | [link](https://civitai.com/models/2856472?modelVersionId=3226301) |
+| `hand-shadow-covering-breasts-anima` | hsc8xi, outstretched arms, convenient censoring, shadow, palms | 0.8 - 1 | 197 | Trigger word: hsc8xi, outstretched arms, convenient censoring, shadow, palms Suggested strength: 0.8 - 1 | [link](https://civitai.com/models/2721705?modelVersionId=3058694) |
 | `drive-thru-anima` | dr1v3thru, open window, brick wall, car interior | not stated | 196 | Creates a Drive Thru scene Trigger: dr1v3thru Additional: open window, brick wall, car interior | [link](https://civitai.com/models/3021323?modelVersionId=3430599) |
 | `rei-ayanami3-xl` | Rei_Anima, 1girl, blue hair, short hair, hair between eyes, red eyes, school uni | not stated | 195 | Rei Ayanami from EVA Anima Trigger Word: Rei_Anima Suggested Prompts: Appearance: 1girl,blue hair,red eyes,sho | [link](https://civitai.com/models/1711753?modelVersionId=3430176) |
 | `ep113-flight-attendant-dragon-ball-anima` | (ep113_sutchadesu), (blue eyes, blonde hair, curly hair, afro, eyebrows hidden b | not stated | 173 | スッチャデス「ドラゴンボール 其之百十三 第22回天下一武道会」 | [link](https://civitai.com/models/2977085?modelVersionId=3374320) |
@@ -31,6 +32,7 @@
 | `monumental-luxury-art-deco-salon-interior-anima` | monumental luxury Art Deco salon 1nt3r10r | not stated | 121 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2776768?modelVersionId=3126820) |
 | `duplex-house-duplex-camper-animap2` | duplex house, interior layout, tv, bed, sofa, table, plant, steps, stairs, handr | 2.0 | 118 | Try size: 768 x 1024 or 768 x 1280 Weights: 0.7~1.0 (In krea2, you can use weight 2.0.) Clip skip: 2 Note: The | [link](https://civitai.com/models/2312795?modelVersionId=2954276) |
 | `rooms-onsen-anima` | z1os, animation style, ultra detailed, | 1 | 116 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2800138?modelVersionId=3246405) |
+| `locker-room-background-ad-anima` | LoRo locker room interior. | 0.8 to 1.15 | 114 | This is an Anima style lora for Locker Room backgrounds. Locker Rooms can be located anywhere from schools, bu | [link](https://civitai.com/models/3057768?modelVersionId=3478952) |
 | `private-sanctum-anima` | private sanctum | not stated | 112 | Test | [link](https://civitai.com/models/2981185?modelVersionId=3379438) |
 | `arcade-anima` | 4rc4d3, indoors, arcade machines, arcade, neon lights, carpet, joystick, stool | not stated | 108 | Creates an Arcade interior background Trigger: 4rc4d3 Additional: arcade, indoors, arcade machines, neon light | [link](https://civitai.com/models/2850019?modelVersionId=3467655) |
 | `SW Poetic 5 Minis 1 - Anima - Minis 1 - SW_PoeticV5_Minis1_Anima` | z1os. | 1 | 107 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2869844?modelVersionId=3242401) |
@@ -50,7 +52,10 @@
 | `olivia-from-lust-flight-by-awe-some-ryan-anima` | 0l1v14,blue eyes,blonde hair,braided bun,medium breasts,hair pulled back,lips,bl | not stated | 73 | Olivia was Shirley’s senior colleague, but despite being far more experienced, she ultimately shared her fate. | [link](https://civitai.com/models/2982517?modelVersionId=3381107) |
 | `colosseum-ruins-ani-anima` | romecolosseum, romecolosseumjail | not stated | 69 | 🌟 Welcome to the ultimate Anime Colosseum Ruins LoRA, designed specifically to bring breathtaking, highly deta | [link](https://civitai.com/models/2993679?modelVersionId=3394966) |
 | `rooms-tiny-house-anima` | z1os | 1 | 68 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3039692?modelVersionId=3454740) |
+| `space-worlds-space-stations-anima` | z1os | 1 | 64 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3058578?modelVersionId=3480116) |
 | `yuru-daemons-of-the-shadow-realm-yomi-no-t-anima` | yuru, 1boy, solo, blonde hair, red eyes, anime screencap,, blue kimono, bare sho | not stated | 63 | Did you like it? You can support me here: https://ko-fi.com/vdyzn Recommended Checkpoints: 20-30stps 4-5cfg: W | [link](https://civitai.com/models/2875173?modelVersionId=3248927) |
 | `alien-planets-anima` | alien planet | 2 | 60 | About version 1: Most examples are generated with strength of 2. Tried to mix in different things so single tr | [link](https://civitai.com/models/2994763?modelVersionId=3398632) |
 | `neon-nights-penny-anima` | nnpenny, blue shirt, collared shirt, black jacket, open jacket, pencil skirt, bl | not stated | 51 | Penny works as a financial advisor. She's insecure about her body and admires the workers at the Velvet Dreams | [link](https://civitai.com/models/3023643?modelVersionId=3433598) |
 | `neono-harem-heroes-anima` | hh_neono, white hairband, neono-dress, adventurer outfit, hh_neono,vr-dress, pur | not stated | 44 | Lora for generating images of character Neono, from Harem Heroes game. | [link](https://civitai.com/models/2844006?modelVersionId=3455282) |
+| `mcb-neon-anima` | not stated | not stated |  |  |  |
+| `mcb-ray-of-light-anima` | not stated | not stated |  |  |  |

@@ -1,6 +1,6 @@
 # Anima — quality-detail
 
-53 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+57 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -53,9 +53,13 @@
 | `enhanced-environment-restaurant-ee-12-anima` | intricate environment | not stated | 150 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3037055?modelVersionId=3451190) |
 | `zamorian-dancer-conan-exiles-enhanced-anima` | 1girl, solo, zamorian_dancer_cl, large breasts, gold choker, maroon wrap crop to | 0.8 | 148 | Information A Clothing LoRA from Conan Exiles Enhanced. The outfit is called Zamorian Dancer. It's part of the | [link](https://civitai.com/models/2950374?modelVersionId=3341398) |
 | `hollow-vore-skinsuit-monster-transform-seq-anima` | hollowskin_MST, 1,hollowskin_MST,scared face,tears,crying,orange tentacles,livin | 1 | 142 | A parasitic skinsuit monster grabbed ur waifu！ Use this LoRA and follow the steps below to easily envelop your | [link](https://civitai.com/models/2573907?modelVersionId=3304724) |
+| `enhanced-environment-cruise-ship-ee-46-anima` | intricate environment | not stated | 137 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3048713?modelVersionId=3466618) |
 | `enhanced-environment-office-ee-24-anima` | intricate environment | not stated | 132 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3041686?modelVersionId=3457368) |
 | `enhanced-environment-gym-ee-30-anima` | intricate environment | not stated | 130 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3043890?modelVersionId=3460131) |
+| `enhanced-environment-adriatic-port-ee-43-anima` | intricate environment | not stated | 127 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3047230?modelVersionId=3464455) |
+| `enhanced-environment-sakura-garden-ee-42-anima` | intricate environment | not stated | 120 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3047140?modelVersionId=3464330) |
 | `enhanced-environment-cave-ee-20-anima` | intricate environment | not stated | 117 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3040334?modelVersionId=3455686) |
+| `enhanced-environment-raft-ee-41-anima` | intricate environment | not stated | 111 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3047135?modelVersionId=3464325) |
 | `sakura-reverie-realistic-edition-anima` | z1os | 1 | 108 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2986906?modelVersionId=3386491) |
 | `mrw-glossy-skin-anima` | mrw_style | not stated | 105 | trigger word: mrw_style | [link](https://civitai.com/models/3039264?modelVersionId=3454083) |
 | `enhanced-environment-wild-beach-ee-38-anima` | intricate environment | not stated | 103 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3045654?modelVersionId=3462408) |

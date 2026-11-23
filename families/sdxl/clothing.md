@@ -1,6 +1,6 @@
 # SDXL — clothing
 
-22 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+24 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -16,11 +16,13 @@
 | `jockstrap-varied-colors-styles-and-concept-xl-4` | jockstrap | not stated | 319 | KREA2 Turbo version 2: Updated because the v1 version was messing with my character loras a bit too much, so I | [link](https://civitai.com/models/269777?modelVersionId=304137) |
 | `jockstrap-varied-colors-styles-and-concept-xl-2` | jockstrap | not stated | 303 | KREA2 Turbo version 2: Updated because the v1 version was messing with my character loras a bit too much, so I | [link](https://civitai.com/models/269777?modelVersionId=773558) |
 | `jockstrap-varied-colors-styles-and-concept-xl-3` | jockstrap | not stated | 226 | KREA2 Turbo version 2: Updated because the v1 version was messing with my character loras a bit too much, so I | [link](https://civitai.com/models/269777?modelVersionId=520828) |
+| `sparkling-party-dress-xl` | Sparkly_party_dress | not stated | 198 |  | [link](https://civitai.com/models/2059517?modelVersionId=2330587) |
 | `outfit-futa-xl` | not stated | not stated | 185 | V1 | [link](https://civitai.com/models/663022?modelVersionId=741974) |
 | `step-sis-pants-down-jeans-pulled-down-simu-xl` | pd_jeans, from behind, from front | 0.65–0.85 | 181 | STEP-SIS JEANS PULLED DOWN SIMULATOR XL SDXL + Illustrious XL + Realistic Pony XL / Front & Back View A LoRA f | [link](https://civitai.com/models/3015326?modelVersionId=3422758) |
 | `thong-upskirt-xl` | not stated | not stated | 178 |  | [link](https://civitai.com/models/2898091?modelVersionId=3276640) |
 | `condom-bikini-condoms-tied-to-bikini-il-sd-xl` | c0ndom_bikini, tied condom, used condoms, condoms tied to bikini | not stated | 135 | Lets your favorite character wear a condom bikini, or bikini with used condoms tied on it. Have fun! | [link](https://civitai.com/models/1584792?modelVersionId=1793388) |
 | `nhs-nurse-sister-uniform-v3-xl` | NHS Nurse Dress, short-sleeved dark_blue NHS Nurse Dress with white piping | not stated | 126 | Latest iteration of my NHS nurse dress - I wanted a low that consistently produced the dark blue dress of a Wa | [link](https://civitai.com/models/1150801?modelVersionId=1295407) |
+| `haillie-bodysuit-xl` | H4illieSu17,, bare shoulders, highleg leotard, shiny, shiny clothes, underboob, | not stated | 104 | Triggers; H4illieSu17, bare shoulders, highleg leotard, shiny, shiny clothes, underboob, | [link](https://civitai.com/models/2540870?modelVersionId=2867337) |
 | `condoms-in-stomach-il-sd-xl` | c0ndoms_in_st0mach, condoms in stomach, x-ray | not stated | 86 | Leaves condoms in her stomach, very few pics of this (and I love making rare concepts), have fun! | [link](https://civitai.com/models/1445083?modelVersionId=1633717) |
 | `jewelry-exclusive-xl` | HauteJewls, bracelet, anklet, necklace, toering, ring, gold, silver, diamond, th | not stated | 85 |  | [link](https://civitai.com/models/2665564?modelVersionId=2993145) |
 | `penis-under-another-s-bikini-penis-under-a-xl` | Penis under another's clothes, bikini | not stated | 82 | Have him stick his dick right under her bikini, the best spot! Have fun! | [link](https://civitai.com/models/2024170?modelVersionId=2290925) |

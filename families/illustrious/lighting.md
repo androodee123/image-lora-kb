@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — lighting
 
-42 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+47 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -11,6 +11,7 @@
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
 | `backgroundpurple-nightclub-ill` | nightclub | not stated | 3749 | The 'nightclub' tag works in regular Illustrious, but I wanted something slightly more defined and purple for  | [link](https://civitai.com/models/1232013?modelVersionId=1388252) |
+| `rei-ayanami-neon-genesis-evangelion-ill` | 1girl,blue hair,red eyes,short hair,bangs,pale skin,hair between eyes, tokyo-3 s | not stated | 2200 | Rei Ayanami from EVA Anima Trigger Word: Rei_Anima Suggested Prompts: Appearance: 1girl,blue hair,red eyes,sho | [link](https://civitai.com/models/1711753?modelVersionId=1937061) |
 | `backgroundchinese-interior-collection-ill` | chinese bedroom | not stated | 1379 | These LoRAs are not meant to replicate a specific design, but a general aesthetic! Is it obvious I started pla | [link](https://civitai.com/models/1585872?modelVersionId=1794609) |
 | `maya-ibuki-neon-genesis-evangelion-ill` | Maya_Ibuki, hat, uniform, black hair, beret, boots, black footwear, black eyes,  | not stated | 1222 | Maya Ibuki from EVA Tragger word: Maya_Ibuki Outfit 1: 1girl, uniform, brown hair, short hair, pantyhose, mili | [link](https://civitai.com/models/1613043?modelVersionId=1825441) |
 | `backgroundcolorful-bedroom-collection-ill` | black pink bedroom | not stated | 1213 | Filesize is ~200 MB. These were originally for personal use and I didn't care about making them smaller. I apo | [link](https://civitai.com/models/911052?modelVersionId=1019579) |
@@ -26,6 +27,7 @@
 | `backgroundchinese-interior-collection-ill-2` | chinese bathroom, bathtub | not stated | 364 | These LoRAs are not meant to replicate a specific design, but a general aesthetic! Is it obvious I started pla | [link](https://civitai.com/models/1585872?modelVersionId=1794605) |
 | `backgroundcolorful-bedroom-collection-ill-5` | teal white bedroom | not stated | 342 | Filesize is ~200 MB. These were originally for personal use and I didn't care about making them smaller. I apo | [link](https://civitai.com/models/911052?modelVersionId=1019608) |
 | `neon-nostrade-hunter-x-hunter-ill` | 1girl,blue eyes,aqua eyes,green eyes,bangs,hair between eyes,long hair,sidelocks | not stated | 342 | Neon Nostrade (ネオン＝ノストラード) from Hunter x Hunter Appearance: 1girl,blue eyes,aqua eyes,green eyes,bangs,hair be | [link](https://civitai.com/models/1973401?modelVersionId=2233688) |
+| `glowing-belly-il-ill` | glowing belly, [color] glow | not stated | 337 | LoRA for when a character's abdomen is glowing for some reason, whether it's an inner fire, something they ate | [link](https://civitai.com/models/2471766?modelVersionId=2779078) |
 | `naoko-akagi-neon-genesis-evangelion-ill` | 1girl,black eyes,short hair,black hair,bangs,brown hair,lipstick,purple lips, sk | not stated | 331 | Naoko Akagi (赤木ナオコ) from Neon Genesis Evangelion Appearance: 1girl,black eyes,short hair,black hair,bangs,brow | [link](https://civitai.com/models/2352008?modelVersionId=2645334) |
 | `backgroundcolorful-bedroom-collection-ill-3` | purple bedroom | not stated | 327 | Filesize is ~200 MB. These were originally for personal use and I didn't care about making them smaller. I apo | [link](https://civitai.com/models/911052?modelVersionId=1019551) |
 | `backgroundcolorful-bedroom-collection-ill-2` | green bedroom | not stated | 320 | Filesize is ~200 MB. These were originally for personal use and I didn't care about making them smaller. I apo | [link](https://civitai.com/models/911052?modelVersionId=1019589) |
@@ -51,4 +53,7 @@
 | `glow-semirealistic-ill` | Glow_Semirealistic | not stated | 56 | This model is focused on a semi-realistic manhwa with lighting sparks, neon colors, glittery fabric and glowin | [link](https://civitai.com/models/3002755?modelVersionId=3406404) |
 | `aspect-of-twilight-ill` | AspectTwiliv1,long hair, orange hair,multicolored hair,blue eye,purple eye,heter | not stated | 50 | Aspect of Twilight | [link](https://civitai.com/models/3047900?modelVersionId=3465562) |
 | `city-worlds-districkt-93-ill` | z1os | 1 | 42 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3055102?modelVersionId=3475095) |
+| `shania-shadow-hearts-ill` | not stated | 0.8 | 31 | shania - I didn't do any of her transformation stuff | [link](https://civitai.com/models/2528960?modelVersionId=3480452) |
 | `space-age-farming-background-ad-ill` | SpAgFa, agriculture | 0.6 to 1.15 | 27 | This is a NoobAI lora for Space Age style farming backgrounds.  A weight of 0.6 to 1.15 works well with this w | [link](https://civitai.com/models/2952642?modelVersionId=3344248) |
+| `mcb-neon-ill` | not stated | not stated |  |  |  |
+| `mcb-ray-of-light-ill` | not stated | not stated |  |  |  |

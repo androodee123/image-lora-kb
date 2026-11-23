@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — concept
 
-449 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+518 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -73,6 +73,7 @@
 | `dry_humping_Krea2_v1` | not stated | not stated | 974 | Dry humping - Prone position - Krea 2 First version - Works pretty good, but I will probably make a new one. I | [link](https://civitai.com/models/2854225?modelVersionId=3223511) |
 | `hipdips-krea2` | hipdips | not stated | 974 | hipdips. the effect is subtle. you may want to try my saddlebags lora to get a greater effect. effect is stron | [link](https://civitai.com/models/2826289?modelVersionId=3188640) |
 | `spit-swap-krea2` | spit swap krea2 | not stated | 950 | A fine tuned Krea 2 style lora trained off a highly curated set of pornographic images depicting cum and spit  | [link](https://civitai.com/models/2912469?modelVersionId=3294571) |
+| `peek-hiddenviewconcept-krea2` | not stated | 0.70–0.90 | 944 | Hiddenviewconcept / Concealed Camera Peek LoRA  隐藏镜头 / 家具内往外看 / Peek LoRA Trigger / 总触发词: hiddenviewconcept == | [link](https://civitai.com/models/2862797?modelVersionId=3233986) |
 | `emotion-puppeteer-krea2` | not stated | 0.7 to 1.0 | 942 | 🎭 Emotion Puppeteer - For Krea2 and SDXL 🎭 Krea2 - How to use (见下文中文) Krea2 can already make complex facial ex | [link](https://civitai.com/models/607937?modelVersionId=3365656) |
 | `tentacle-lactation-krea2` | tentacles on breasts, forced lactation | 1.0 | 940 | For support that tentacle like object grabbing breasts and milking. Main tags: tentacles on breasts, forced la | [link](https://civitai.com/models/1615758?modelVersionId=3187672) |
 | `bed-time-krea2` | not stated | not stated | 920 | Bedtime Krea is based on the same data set as my sleeping SDXL LoRA | [link](https://civitai.com/models/2997194?modelVersionId=3399414) |
@@ -84,6 +85,7 @@
 | `lewd-crest-womb-tattoo-krea2` | l3wdcr3st | not stated | 886 | Trained with about 40 real life(mostly close up) and some anime images of lewd crest crotch tattoos with Pony  | [link](https://civitai.com/models/378388?modelVersionId=3153962) |
 | `winged-eyeliner-krea2` | w1ng3d-3y3l1n3r, {spikey/} winged eye-liner | not stated | 883 | podcaster/youtuber/twitch streamer bold winged eyeliner. for the performer that wants to make a statement with | [link](https://civitai.com/models/2909132?modelVersionId=3290318) |
 | `coltish-legs-krea2` | not stated | not stated | 874 | This Lora is an attempt to turn the "long legs" dial up to 11, without introducing any weird alien proportions | [link](https://civitai.com/models/2907075?modelVersionId=3287737) |
+| `female-twilek-star-wars-krea2` | twi'lek-female, Bold tribal tattoos cover her body | 0.50 – 1.1 | 860 | Female Twi’lek Concept LoRA A clean, versatile character LoRA that generates beautiful Twi’lek females from th | [link](https://civitai.com/models/2797139?modelVersionId=3152884) |
 | `braces-st-kreal-femboy-s-krea2` | braces- St-kreal-femboy's, | not stated | 846 | This Lora was designed using a collection of images of women wearing braces, available in a wide variety of co | [link](https://civitai.com/models/2908626?modelVersionId=3289672) |
 | `landingstrip-krea2` | landingstrip | not stated | 832 | Landing Strip (Krea 2 and MOSS Image) Concept LoRA for Krea 2 and for MOSS Image. One grooming cut, not a char | [link](https://civitai.com/models/2988756?modelVersionId=3388827) |
 | `onsen v2 - krea2 v2.0 - onsen v2` | old man with hot lady,, krea2osen, onsen, breasts, nipples, realistic, nude, het | 0.9 | 818 | If you like my models and want to support my work, please subscribe to my Patreon! For only $3.99 a month, you | [link](https://civitai.com/models/2578912?modelVersionId=3252305) |
@@ -109,6 +111,7 @@
 | `luminnude-nsfw-ce-v02-krea2` | lmndeCE_style | not stated | 618 | A LoRA to improve the appearance of nipples, though you may like it for the tendency to produce smaller breast | [link](https://civitai.com/models/1657256?modelVersionId=3239781) |
 | `hijab-krea2` | h1j4b, hijab, layered hijab with folds in fabric on top, voluminous layered hija | not stated | 616 | multiple styles: hijab layered hijab with folds in fabric on top/voluminous layered hijab with pouffy folds in | [link](https://civitai.com/models/2869027?modelVersionId=3241390) |
 | `blowbang-but-for-free-krea2` | bl0wb4ng, blowbang, multiple penises, 6+ penises,, cum, facial, bukkake, | 0.5-0.9 | 609 | Join my Discord:https://discord.gg/tMbPUdkP27 No Early Access. It is so sad that I need to write in the title  | [link](https://civitai.com/models/3050315?modelVersionId=3468762) |
+| `shrunk-people-krea2` | not stated | not stated | 607 | Shrunk man: a tiny man on a desk, beside a shoe or a palm, everyday objects turned giant for scale contrast. | [link](https://civitai.com/models/3044870?modelVersionId=3461407) |
 | `dog-z-krea2` | not stated | not stated | 602 | 🐶 New LoRA Model: Dogs Hey everyone! 🐾 I’m excited to share my new LoRA model, Dogs, built on Krea 2 and Zeta  | [link](https://civitai.com/models/2961815?modelVersionId=3355599) |
 | `evasive-posture-krea2` | her posture is evasive, on one knee, shown mid-action scrambling dashing away, o | not stated | 602 | evasive posture, escaping, scrambling away, in a bit of a panic etc. try: her posture is evasive on one knee s | [link](https://civitai.com/models/2975739?modelVersionId=3372666) |
 | `under-desk-helper-krea2` | She is sneakilly hidden under the desk | not stated | 600 | It's now more easy to generate girls under table, this wasn't done yet with Krea 2 so here it goes. | [link](https://civitai.com/models/3035974?modelVersionId=3449778) |
@@ -120,6 +123,7 @@
 | `perfect-bussy-krea2` | not stated | not stated | 575 | Improves the shape of male butts + anus. | [link](https://civitai.com/models/2962273?modelVersionId=3356054) |
 | `magiccat-group-krea2` | mc_group | 0.85 | 570 | MagicCat Group is a Krea 2 LoRA for multi-person group scenes, triggered by mc_group. It covers five group con | [link](https://civitai.com/models/3037420?modelVersionId=3451662) |
 | `medical-checkup-medical-examinations-krea2` | not stated | not stated | 570 | A realistic hospital health-check center: paper-covered exam beds, a height scale and a floor scale, an ultras | [link](https://civitai.com/models/3029386?modelVersionId=3453988) |
+| `asianathman-natural-young-east-asian-athle-krea2` | not stated | not stated | 565 | 本LoRA已有一更好版本 https://civitai.red/models/3004112/sinomale-ultraor-krea2?modelVersionId=3408191 但并非在同一训练集完成 因此不作 | [link](https://civitai.com/models/2839911?modelVersionId=3205617) |
 | `maleanalhelper-krea2` | not stated | not stated | 560 | you have to stuff something, otherwise the anus looks bad. | [link](https://civitai.com/models/2935076?modelVersionId=3322297) |
 | `giantess_concept_krea2_v2_krea2-000006` | giantess | 1 | 558 | 【Added Anima 2.9B Support】: 40-layer remapped version (not retrained), natively compatible with 2.9B checkpoin | [link](https://civitai.com/models/2608748?modelVersionId=3190553) |
 | `half-robot-cyborg-101-krea2` | not stated | not stated | 557 | Half Robot Cyborg UNIT DESIGNATION: HALF ROBOT SYSTEM STATUS: ONLINE Human biological structure detected. Mech | [link](https://civitai.com/models/2927590?modelVersionId=3312990) |
@@ -134,6 +138,7 @@
 | `car-cabin-views-krea2` | see notes | not stated | 494 | generates candid-style photos inside car cabin. here's a few prompts you can try... view of a woman in front s | [link](https://civitai.com/models/3012400?modelVersionId=3418929) |
 | `ring-gag-for-free-krea2` | wearing a ring-gag, | 0.6-0.9 | 490 | Join my Discord:https://discord.gg/tMbPUdkP27 No Early Access. I saw a lora like this is permanently for 1.5k. | [link](https://civitai.com/models/3049595?modelVersionId=3467815) |
 | `pillory-wall-krea2` | woman in a trapwall | not stated | 484 | So this is something I've been trying to get right for a while now, and it still doesn't perform quite right.  | [link](https://civitai.com/models/3018471?modelVersionId=3426887) |
+| `malebulge-krea2` | not stated | 0.55–0.70 | 480 | Trigger: malebulge + erect bulge 或 soft bulge  Weight: start 0.55–0.70 model / clip 约减 0.05. Showcase stack of | [link](https://civitai.com/models/2898332?modelVersionId=3276948) |
 | `lesbian-anilingus-lovers-v6400-krea2` | 3lebb,, Sixty-nine postion, fingerinass | not stated | 479 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/2883205?modelVersionId=3266400) |
 | `artfull-cummingtime-krea2` | artfull cummingtime krea2 | not stated | 475 | fun | [link](https://civitai.com/models/2895669?modelVersionId=3273584) |
 | `nude-art-krea2` | nude_art | 0.7 – 1.0 | 474 | Nude Art – Elegant Artistic Nude LoRA (Krea 2) This LoRA is trained to generate high-quality artistic nude pho | [link](https://civitai.com/models/2914060?modelVersionId=3296545) |
@@ -144,7 +149,7 @@
 | `mlp-feral-ponify-krea2` | feral pony | not stated | 458 | -- MOSS -- Recaptioned to better support realistic styling and various concepts Use 1 - 0.5 strength Helps the | [link](https://civitai.com/models/2767788?modelVersionId=3115637) |
 | `sneer-krea2` | She is sneering sensually, lifting her upper lip. | not stated | 456 | Make sensual sneer | [link](https://civitai.com/models/3013819?modelVersionId=3420780) |
 | `male-everyday-spaces-dorms-locker-rooms-krea2` | male everyday spaces dorms locker rooms krea2 | not stated | 450 | Male Everyday Spaces / Dorms, Locker Rooms and Shared Apartments 中文介绍： 这是一个专门生成“男生日常活动空间”的场景概念 LoRA，重点表现真实、有人居 | [link](https://civitai.com/models/2874603?modelVersionId=3248203) |
-| `Male Milking LoRA 男性榨精 LoRA - V1 - MaleMilkV1` | not stated | 0.55–0.75 | 446 | Heads-up: Neither the LoRA training set nor the output set contains real people; this is intended solely for t | [link](https://civitai.com/models/2880597?modelVersionId=3255734) |
+| `male-milking-krea2` | not stated | 0.55–0.75 | 446 | Heads-up: Neither the LoRA training set nor the output set contains real people; this is intended solely for t | [link](https://civitai.com/models/2880597?modelVersionId=3255734) |
 | `lovense-lush-anima` | lovense lush, pink sex toy | not stated | 441 | Pik sex toy vibrator | [link](https://civitai.com/models/2661913?modelVersionId=3430595) |
 | `Underwater - Underwater V1 - Underwater V1` | not stated | not stated | 428 | LEAVE FEEDBACK! MAKE REQUESTS! LET ME KNOW WHAT YOU WANT TO SEE!!!! This lora is intended to create a better u | [link](https://civitai.com/models/2876447?modelVersionId=3250586) |
 | `amazon-position-femdom-krea2` | not stated | not stated | 428 | V1 test | [link](https://civitai.com/models/2920797?modelVersionId=3304678) |
@@ -160,13 +165,17 @@
 | `frottage-krea2` | Frot | not stated | 386 | V2 is a cleaner, more focused retrain of the original Frot LoRA, with the docking images removed so the model  | [link](https://civitai.com/models/2982998?modelVersionId=3381729) |
 | `locker-room-moss` | not stated | not stated | 383 | A gym or team locker room: full rows of lockers on both walls, some doors open with clothes hanging inside, a  | [link](https://civitai.com/models/3030890?modelVersionId=3454012) |
 | `ladyboys-krea2` | Ladyboys_Beauty | 1 | 379 | Lora to generate beautiful sexy Ladyboys mostly, but not exclusively, of Asian ethnicity. V1 - Original datase | [link](https://civitai.com/models/2913463?modelVersionId=3295806) |
+| `college-partys-krea2` | not stated | not stated | 374 | An American college house party: strings of fairy lights over the living room, red plastic cups, pizza boxes a | [link](https://civitai.com/models/3031310?modelVersionId=3456592) |
+| `natural-male-expression-control-krea2` | not stated | not stated | 371 | English Description Main trigger: malexpressionctrl Expression controls: neutral gaze, gentle smile, warm smil | [link](https://civitai.com/models/2879173?modelVersionId=3253898) |
 | `trad-goth-makeup-krea2` | tradgoth, A woman with heavy white makeup with black lips, A woman with dramatic | not stated | 366 | Depicts women with traditional gothic makeup, white facepaint, thin eyebrows, dramatic black eyeliner, etc. et | [link](https://civitai.com/models/2969901?modelVersionId=3365408) |
+| `collegemale-multifunction-campus-sports-krea2` | not stated | not stated | 365 | Collegemale｜中国男大学生·校园运动系【Early Beta】 Collegemale / Chinese Male College Student & Campus Sports Style [Early B | [link](https://civitai.com/models/2842845?modelVersionId=3209387) |
 | `v67-mood-atmosphere-krea2` | (Mood & Atmosphere:1.1), mood, atmosphere, ambiance, style, cinematic mood, atmo | not stated | 362 | V67 Mood & Atmosphere – A Cinematic LoRA for Krea 2 If you decide to use my model and your image is chosen for | [link](https://civitai.com/models/2958327?modelVersionId=3351229) |
 | `artfull-dp-krea2` | artfull dp krea2 | not stated | 354 | fun | [link](https://civitai.com/models/2895776?modelVersionId=3273706) |
 | `karen-haircut-krea2` | not stated | 0.6 | 353 | Try a strength between 0.6 and 1.0. Just for fun.  "Karen wants to talk to the manager" | [link](https://civitai.com/models/2711493?modelVersionId=3376336) |
 | `v67-environment-weather-krea2` | (Environment & Weather:1.1), envwea, environment, weather, atmosphere, climate,  | not stated | 350 | V67 Environment & Weather – A Cinematic LoRA for Krea 2 If you decide to use my model and your image is chosen | [link](https://civitai.com/models/2967611?modelVersionId=3362539) |
 | `bettie-bangs-bang-bang-krea2` | blunt bangs, vintage hair | not stated | 349 | Will make bettie bangs (deeper blunt bangs), trained on ZIT dataset no actual bettie mae page anywhere. blunt  | [link](https://civitai.com/models/2897462?modelVersionId=3275864) |
 | `uk-s-stck-blowbang-krea2` | not stated | not stated | 349 | HEEEELLOOOOOOOOO And WEEEELCOME If you in search of perfect teeth ladies look no further this is stickys UK´s_ | [link](https://civitai.com/models/911065?modelVersionId=3417878) |
+| `chinese-male-haircut-collection-krea2` | not stated | 0.7–0.9 | 346 | Chinese Male Short Hairstyles｜中国男生短发合集 建议：建议搭配其他面容LoRA使用。 PS：Do use with other Face LoRA. 中文说明： 这是一个面向中国年轻男性的短 | [link](https://civitai.com/models/2847198?modelVersionId=3214818) |
 | `alien-abduction-krea2` | alnabd | 0.8 | 341 | Classic alien-abduction concept: tractor beams under flying saucers, cold metallic UFO exam rooms with spotlig | [link](https://civitai.com/models/3028682?modelVersionId=3440115) |
 | `whipmarkv01-krea2` | not stated | 1.2 | 341 | add whiped marks on person' torso, and make them look tough. I normally use weight of 1.2  this lora will incr | [link](https://civitai.com/models/2925652?modelVersionId=3310558) |
 | `blacked-femboy-krea2` | bnwo_fboy, qos, blacked, | 0.6–0.85 | 339 | BNWO / BLACKED / QOS femboy concept LoRA Trigger: bnwo_fboy Trains the BNWO / BLACKED / Queen of Spades femboy | [link](https://civitai.com/models/2972584?modelVersionId=3368724) |
@@ -181,14 +190,20 @@
 | `Etherium_filigree_V1_ep4` | filigree | not stated | 321 | LORA is inspired by the Magic: The Gathering (MTG) Esper world. Especially by these cards: https://scryfall.co | [link](https://civitai.com/models/2833777?modelVersionId=3197943) |
 | `made-in-ghost-krea2` | gh0st, made in ghost | not stated | 319 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2949414?modelVersionId=3340343) |
 | `ready-to-burst-krea2` | 0m0r4sh1, a woman is standing clutching her crotch in desperation, shifting her  | not stated | 317 | generates images of woman struggling to contain themselves. try: a woman is standing clutching her crotch in d | [link](https://civitai.com/models/3018456?modelVersionId=3426863) |
+| `american-armed-forces-male-krea2` | not stated | 0.55–0.85 | 303 | American Armed Forces Male — Multi-Branch Uniform and Vibe LoRA This LoRA focuses on the uniforms, athletic bu | [link](https://civitai.com/models/2879014?modelVersionId=3253724) |
+| `sick-ollie-s-slime-time-krea2` | slimetime, completely smothered in an overwhelming amount of thick slime, heavy  | not stated | 303 | ✨Sup✨ it's SLIME TIME on Sickelodeon slimetime is the main trigger, pours neon green slime on literally anythi | [link](https://civitai.com/models/3057679?modelVersionId=3478815) |
 | `spanked-krea2` | not stated | not stated | 303 | Spanked butts for everyone! | [link](https://civitai.com/models/3014233?modelVersionId=3421310) |
 | `hustler-s-beaver-hunt-krea2` | not stated | not stated | 298 | fun thing | [link](https://civitai.com/models/2999613?modelVersionId=3402410) |
 | `reverse-headscissor-krea2` | Class37_reverse_scissor_k2 | not stated | 298 | Reverse headscissor for krea | [link](https://civitai.com/models/3010345?modelVersionId=3416227) |
 | `nerd-pink-bedroom-krea2` | bedroom, nerd | not stated | 291 | Let's showcase my room! | [link](https://civitai.com/models/2964059?modelVersionId=3358270) |
+| `trample-krea2` | Class37_trampling_K2 | not stated | 290 | Trample fetish for krea | [link](https://civitai.com/models/3011424?modelVersionId=3417692) |
 | `pierced-cervix-prolapse-krea2` | ngnb pierced cervix prolapse | not stated | 287 | This lora may generate fictional cervix prolapse with piercings on it. Style influence is heavy. | [link](https://civitai.com/models/3019966?modelVersionId=3428848) |
 | `巨人-st6000` | not stated | not stated | 287 | 推荐权重0.7 - 1.0，身高会在2m - 5m变化。 | [link](https://civitai.com/models/2838935?modelVersionId=3204387) |
+| `prison-krea2` | not stated | not stated | 280 | A prison seen from a fixed high surveillance camera: grey concrete, bars, steel doors and bolted metal tables— | [link](https://civitai.com/models/3058899?modelVersionId=3480592) |
 | `all-the-way-aa-cups-small-tits-flux-krea2` | AllTheWayAACups | not stated | 279 | Krea2 version added! They're not quite raisins glued to a board, but they're close! And while they may lack a  | [link](https://civitai.com/models/1186809?modelVersionId=3461994) |
 | `v67-era-genre-krea2` | (Era & Genre:1.1), 1920s, 1950s, 1960s, 1970s, 1980s, 1990s, Y2K, Victorian, ste | not stated | 277 | V67 Era & Genre – A Cinematic LoRA for Krea 2 If you decide to use my model and your image is chosen for the c | [link](https://civitai.com/models/2970592?modelVersionId=3366250) |
+| `sinomale-ultra-krea2-2` | not stated | not stated | 276 | 集成AAM，RSM和CM的优质人脸，得出最终精选，个人角度比单个模型要强 专门画真实感的东亚（华人）年轻成年男性：脸型、肤色、单双眼皮、眉形、短发的质感都比底模丰富，不会千人一面的"网红脸"。训练集一半是生活照、运动照， | [link](https://civitai.com/models/3004112?modelVersionId=3408191) |
+| `human-seat-krea2` | Class37_human_chair_k2 | not stated | 272 | Human seat for krea | [link](https://civitai.com/models/3021621?modelVersionId=3430982) |
 | `from-slightly-above-krea2` | from slightly above krea2 | not stated | 270 | Gives a slightly elevated view of women from different angles. It helps to describe the floor. During the trai | [link](https://civitai.com/models/2896481?modelVersionId=3274568) |
 | `ttrpg-dungeon-maps-krea2` | ttrpg dungeon maps krea2 | not stated | 269 | Test version of a new TTRPG map model, this time based on Krea. Expect a v2, as well as a Klein 9b version soo | [link](https://civitai.com/models/2873645?modelVersionId=3247006) |
 | `bon-belt-krea2` | bon_belt | not stated | 268 | a metal bondagebelt to restraint your girls :D | [link](https://civitai.com/models/3016430?modelVersionId=3424177) |
@@ -197,43 +212,62 @@
 | `twinkanaltng-v0902-krea2` | twinkAnal, ReverseCowboyPosition, CowboyPosition | not stated | 261 | twinkAnalTNG This is my 11th major publically posted LoRA. This is a LoRA series for Krea2. This is a LoRA ser | [link](https://civitai.com/models/3027361?modelVersionId=3450902) |
 | `techwear-fashion-krea2` | not stated | not stated | 259 | Techwear Fashion for Flux | [link](https://civitai.com/models/978787?modelVersionId=3336919) |
 | `billboards-krea2` | not stated | not stated | 255 | Big outdoor billboards in the city: rooftop steel-frame boards, single-pole roadside boards and commercial-str | [link](https://civitai.com/models/3046098?modelVersionId=3463012) |
+| `camel-clutch-krea2` | Class37_camelclutch_K2 | not stated | 249 | Camel clutch for krea | [link](https://civitai.com/models/3016296?modelVersionId=3424152) |
 | `gaping-cervix-prolapse-krea2` | not stated | not stated | 247 | cervix prolapse itself being gaped | [link](https://civitai.com/models/3040008?modelVersionId=3462073) |
 | `archery-physics-tool-krea2` | archery_physics | not stated | 245 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/2965224?modelVersionId=3359717) |
 | `v67-color-palette-krea2` | (color palette:1.1), chromatic signature, deep indigo, electric cyan, acid lime, | not stated | 245 | V67 Color Palette – A Chromatic LoRA for Krea 2 (Z Image Turbo end Flux 2) If you decide to use my model and y | [link](https://civitai.com/models/2554165?modelVersionId=3347852) |
 | `AlienAbductionBreedingProgram - V1 - AlienBreedingProgramKrea2V1` | AlienBreedingProgram | not stated | 239 | Lora for a specific concept I experimented with when grok was more lenient with NSFW content. | [link](https://civitai.com/models/2884392?modelVersionId=3260382) |
 | `luna-krea2` | not stated | not stated | 239 | for testing only | [link](https://civitai.com/models/2972041?modelVersionId=3368033) |
 | `redpubes-krea2` | redpubes | not stated | 238 | Generates red / ginger pubic hair Trigger: redpubes I used res_multistep and sgm_uniform at CFG 1 and 12 steps | [link](https://civitai.com/models/3033489?modelVersionId=3446589) |
+| `2003-china-summer-krea2` | not stated | not stated | 236 | Casual snapshots of a Chinese summer around 2008: dappled shade, faded warm colours and softly glowing highlig | [link](https://civitai.com/models/3051697?modelVersionId=3470521) |
+| `sinomale-ultra-krea2` | not stated | not stated | 236 | 集成AAM，RSM和CM的优质人脸，得出最终精选，个人角度比单个模型要强 专门画真实感的东亚（华人）年轻成年男性：脸型、肤色、单双眼皮、眉形、短发的质感都比底模丰富，不会千人一面的"网红脸"。训练集一半是生活照、运动照， | [link](https://civitai.com/models/3004112?modelVersionId=3417077) |
+| `young-medieval-european-men-knights-squire-krea2` | not stated | 0.7–0.9 | 236 | 中文介绍 名称： 写实西欧青年男性｜骑士、扈从、工匠与圣骑士 这是一款面向 Krea2 的写实中世纪西欧青年男性 LoRA，主要学习约十五世纪中后期的青年骑士、扈从、普通城镇男性、工匠和圣骑士。 模型强调自然年轻的男性面 | [link](https://civitai.com/models/2901097?modelVersionId=3280370) |
 | `decosplosion-krea2` | DecoDaal | 1.0 | 235 | DecoSplosion Activation keyword: DecoDaal DecoSplosion is a bright, intricate collision of decoupage, collage, | [link](https://civitai.com/models/2980147?modelVersionId=3378190) |
 | `stickys-cumfaces-krea2` | not stated | not stated | 232 | Stickys_cumfaces | [link](https://civitai.com/models/2411752?modelVersionId=3415768) |
 | `underground-parking-krea2` | not stated | not stated | 232 | A level of an underground car park: rows of cars in white-lined bays, a broad driving lane with painted white  | [link](https://civitai.com/models/3031038?modelVersionId=3472229) |
 | `blood-bath-gmr-flux-pdxl-krea2` | bloodbath | not stated | 231 | Blood Bath the new SDXL Lora perfect to give a bath of RED to enhance your scene and give that sense of suspen | [link](https://civitai.com/models/621272?modelVersionId=3447175) |
+| `ktv-room-drunk-enough-to-sing-anything-krea2` | not stated | not stated | 226 | A realistic Chinese karaoke (KTV) private room: a dark leather sectional sofa, a long black marble-pattern tab | [link](https://civitai.com/models/3029121?modelVersionId=3456610) |
+| `hotnerd-collegeengineeringmale-krea2` | not stated | not stated | 224 | # HotNerd-Engineering Male College Student LoRA / 工科男大学生 LoRA ## 中文说明 ### 模型简介 本 LoRA 用于生成真实、年轻、帅气的中国工科男大学生形象。 | [link](https://civitai.com/models/2854402?modelVersionId=3223713) |
+| `realsportsmale-krea2` | not stated | 0.6–0.9 | 223 | 本LoRA已有一更好版本 https://civitai.red/models/3004112/sinomale-ultraor-krea2?modelVersionId=3408191 但并非在同一训练集完成 因此不作 | [link](https://civitai.com/models/2900592?modelVersionId=3279741) |
 | `grid-tactics-concept-krea2` | not stated | not stated | 222 | Adventurers in a tactical RPG aesthetic: high three-quarter isometric view, hand-painted game-rendering finish | [link](https://civitai.com/models/2994351?modelVersionId=3395815) |
 | `living-suit-kr2-living-suit-v2-port-krea2` | livingsuitkr2 | not stated | 222 | Living Suit KR2 is a Krea2 port of Living Suit V2, originally made for Illustrious. This is not a new version  | [link](https://civitai.com/models/3001892?modelVersionId=3405338) |
 | `twinkanaltng-krea2` | twinkAnal, DoggystylePosition, OnAllFours | not stated | 222 | twinkAnalTNG This is my 11th major publically posted LoRA. This is a LoRA series for Krea2. This is a LoRA ser | [link](https://civitai.com/models/3027361?modelVersionId=3446344) |
 | `s2a-krea2` | 把草稿改成完成稿 | 1.0 | 221 | 【Krea 2 生态】KREA2 S2A LoRA：一键将草稿转为完成稿 模型简介 KREA2 S2A LoRA 是一款专为 Krea 2 底模生态打造的专属微调模型。它的核心功能非常纯粹：将用户的草稿直接转换为完成稿。 | [link](https://civitai.com/models/2847336?modelVersionId=3357549) |
 | `reacting-to-cold-krea2` | reacting to cold | not stated | 217 | A dip in cold water can take your breath away. This LoRA is intended to express that feeling. | [link](https://civitai.com/models/2262875?modelVersionId=3464676) |
 | `ancient-roman-men-tunics-courtyards-everyd-krea2` | not stated | not stated | 215 | # 古罗马成年男性｜短袍、庭院与日常生活 English title: Ancient Roman Men / Tunics, Courtyards & Everyday Life ## 中文描述 以古罗马风格的成年男性 | [link](https://civitai.com/models/2985399?modelVersionId=3384665) |
+| `shelter-cutaway-krea2` | not stated | not stated | 213 | 中文描述 聚焦半写实的避难所剖面：从正面看到被打开的房间、水平楼板、连接楼层的楼梯，以及居民日常生活和工作的细节。人物设定为18–24岁的青年成年健壮男性，穿着贴身、实用的工作服，保持正常成年比例。 场景包含工业地下避难 | [link](https://civitai.com/models/2989537?modelVersionId=3389827) |
 | `ancient-egyptian-men-linen-clothing-everyd-krea2` | not stated | not stated | 208 | 古埃及成年男性｜亚麻服饰与日常生活 English title: Ancient Egyptian Men / Linen Clothing & Everyday Life ## 中文描述 以古埃及风格日常生活中的成年男 | [link](https://civitai.com/models/2985392?modelVersionId=3384658) |
 | `online-meeting-video-conference-grid-scree-krea2` | not stated | not stated | 208 | A convincing online-meeting screenshot: several webcam tiles on a dark meeting interface — 2×2 grid, 3×2 grid, | [link](https://civitai.com/models/3014506?modelVersionId=3451935) |
-| `Defectmale - V1 - DefectmaleV1` | not stated | not stated | 206 | # Defectmale / Defeated Male Slave LoRA ## 中文说明 此lora来自漫画的击败英雄概念，训练集为纯粹漫画，输出也不建议包含真人 ### 触发词 defectmale 放在提示词最 | [link](https://civitai.com/models/2883201?modelVersionId=3258928) |
+| `defectmale-v1-krea2` | not stated | not stated | 206 | # Defectmale / Defeated Male Slave LoRA ## 中文说明 此lora来自漫画的击败英雄概念，训练集为纯粹漫画，输出也不建议包含真人 ### 触发词 defectmale 放在提示词最 | [link](https://civitai.com/models/2883201?modelVersionId=3258928) |
+| `male-product-box-toy-krea2` | not stated | 0.65–0.90 | 206 | 中文介绍 Male Product Box｜商品男性真人包装盒 LoRA 把一名真实成年中国男性作为“商品”陈列在透明零售包装盒中。人物保持真人皮肤、自然身体结构与正常关节，并搭配校园、足球、篮球、田径、休闲及换装服饰。 | [link](https://civitai.com/models/2905570?modelVersionId=3285895) |
 | `Cybernetic Arms - Multi_Concept - MrJohn - v1.0 - Cyber_epoch_8` | Mantis-Blades_ByMrJohn, mantis blades, cybernetic arm, mechanical forearm, retra | not stated | 205 | Un saludo a Dreamerland  Create 3 concepts of cybernetic weapons/arms | [link](https://civitai.com/models/2865084?modelVersionId=3236708) |
 | `lines-krea2` | striped lines, lines | 0.7 – 1.1 | 199 | KREA 2 This Low-Rank Adaptation (LoRA) is the culmination of an ongoing exploration into a specific photograph | [link](https://civitai.com/models/2994812?modelVersionId=3396398) |
 | `flashcup-krea2` | flashcup krea2 | not stated | 198 | 标题 FlashCup / Handheld Male Stroker / Clear Sleeve Concept LoRA (Krea2) 飞机杯 / 手持透明杯套概念 LoRA (Krea2) 中文 这是一个给 K | [link](https://civitai.com/models/2905644?modelVersionId=3285985) |
+| `musk-machine-teamrackmale-nsfw-only-krea2` | not stated | not stated | 195 | 展示虚拟概念一名队员被黑色绑带绑在训练架、长凳或倾斜板上，手腕、脚踝都扣着，戴眼罩，一直穿着球袜。旁边放一个大玻璃罐，塞满穿过的脏袜子，白标签写 "TEAM SOCKS"，一根细透明鼻管从他鼻子下连到罐子里。两三个队友围 | [link](https://civitai.com/models/3004128?modelVersionId=3408211) |
+| `mirror-cctv-chinese-male-concept-krea2` | not stated | 0.75 | 194 | 镜面监控男性 Concept LoRA 中文描述： 这是一个面向写实男性场景的镜面与监控视角概念 LoRA。训练集包含 200 张独立图片：100 张镜面场景和 100 张固定监控机位场景，单人、双人画面均有覆盖。 镜面 | [link](https://civitai.com/models/2879518?modelVersionId=3254318) |
 | `public-bathhouse-krea2` | not stated | not stated | 194 | Public bathhouse scenes. Start with bathhouseconcept, and name showers, scrub tables, hot pools and steam so i | [link](https://civitai.com/models/3037917?modelVersionId=3472151) |
 | `mr-piglets-bottlelizer-krea2` | Bottlestyle in a bottle | not stated | 192 | Pick an object of your choise and put it inside a bottle. Trigger: Bottlestyle in a bottle | [link](https://civitai.com/models/3040167?modelVersionId=3455425) |
 | `tan nylon trampling - V1 - V1` | not stated | not stated | 191 | Trampling with tan or black pantyhose feet on male victims | [link](https://civitai.com/models/2885250?modelVersionId=3261413) |
 | `livestream-krea2` | livestream krea2 | not stated | 190 | Share your Images! Leave Feedback! Leave Suggestions! This lora was designed to create a simple clutter free l | [link](https://civitai.com/models/2873893?modelVersionId=3247318) |
+| `gameid-krea2` | not stated | not stated | 188 | 中文介绍 GameID｜男性角色档案卡与全身展示 LoRA GameID 是一个用于生成男性游戏角色档案页、学生资料卡和全身角色展示图的构图型 LoRA。 它可以把一名男性角色组织成完整的游戏资料界面，包括： 主体全身立 | [link](https://civitai.com/models/2895507?modelVersionId=3273388) |
+| `chinese-folk-traditions-modern-guofeng-men-krea2` | not stated | not stated | 186 | 中国现代民俗与国风成年男性 17种类型 English title: Chinese Folk Traditions and Modern Guofeng Men 17 Themes ## 中文描述 以成年中国男性参与现 | [link](https://civitai.com/models/2985402?modelVersionId=3384668) |
 | `v67-graffiti-art-krea2` | (Graffiti art, realistic:1.2), wildstyle, burner piece, throw-up, aerosol spray  | not stated | 185 | V67 Graffiti art (Z Image Turbo, Anima and Krea 2) Anime Meets Urban Street Art – Spray, Tags & Wildstyle If y | [link](https://civitai.com/models/2686743?modelVersionId=3322110) |
+| `construction-site-scaffolding-rebar-hard-h-krea2` | not stated | not stated | 183 | Puts a scene on an ordinary construction site: scaffolding, exposed rebar, concrete, a tower crane, hard hats  | [link](https://civitai.com/models/3035037?modelVersionId=3461128) |
+| `living-display-male-museum-exhibit-concept-krea2` | not stated | not stated | 181 | ## 中文说明 ### 模型简介 这是一个用于控制 虚构成年男性作为博物馆人物陈设 的 SFW 概念 LoRA。核心画面包括全高封闭玻璃展柜、落地玻璃陈列室、半开放博物馆展台、体育荣誉墙和极简白盒展览。人物旁可出现简短中 | [link](https://civitai.com/models/2903041?modelVersionId=3282766) |
 | `punk-girls-krea2` | PunkGirls | 0.8 to 1 | 181 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3006579?modelVersionId=3411351) |
+| `rpg-party-turn-based-battle-concept-krea2` | not stated | not stated | 181 | 做成 3D 回合制 RPG 的战斗画面：左边一只巨大的敌人，右边四名成年男性队员排成一列（剑士、盾卫、弓手、治疗），当前行动的队员脚下有金色光圈、头顶有小金箭头。顶部一排回合头像，底部四个队员头像配绿色血条、蓝色资源条和 | [link](https://civitai.com/models/2999880?modelVersionId=3402735) |
 | `mr-piglets-xmasifier-krea2` | xmassout, xmassin, snow, fireplace | not stated | 180 | Pick an object of your choise and put a little xmas-feelings to it..for both inside and outside | [link](https://civitai.com/models/3038585?modelVersionId=3453177) |
 | `rdbt-krea2` | not stated | 1 | 180 | RDBT / Krea2 Improve aesthetic, details. More natural, less slop-ish. Supports both photograph and anime art.  | [link](https://civitai.com/models/2765400?modelVersionId=3339711) |
 | `fancy-fash-krea2` | not stated | not stated | 178 | We love the fashion choice | [link](https://civitai.com/models/2980528?modelVersionId=3378643) |
 | `steelpunk-interior-buildings-ad-krea2` | StePunInt | 0.8 to 1.25 | 178 | This is a Krea2 lora for the Steelpunk Interior architecture. A weight of 0.8 to 1.25 works well with this wit | [link](https://civitai.com/models/2926495?modelVersionId=3311572) |
+| `bbw-crush-krea2` | Class37_BBW_crush | not stated | 176 | Bbw crush and squash | [link](https://civitai.com/models/3022037?modelVersionId=3431545) |
 | `nasal-bridge-krea2` | nose bridge | not stated | 176 | generates a slightly more pronounced nasal bridge. try:  nose bridge the effect is subtle, dont expect crooked | [link](https://civitai.com/models/3010452?modelVersionId=3416372) |
 | `blacksmith-physics-tool-krea2` | Blacksmith_physics | not stated | 174 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/2965342?modelVersionId=3359865) |
 | `caporales-krea2` | not stated | not stated | 173 | Lora for creating coporales poses in krea2. Coporales is a type of clothes and dance in Bolivia. | [link](https://civitai.com/models/2993965?modelVersionId=3395356) |
+| `rubber-super-hero-krea2` | not stated | not stated | 173 | # RubberSuperhero / 胶衣超英 + 橡胶肉棒套 LoRA Civitai title (EN): RubberSuperhero / Latex Superhero Cock Sheath (Krea2 | [link](https://civitai.com/models/2887505?modelVersionId=3264201) |
 | `nurse-medical-clothes-krea2` | Sensual_Nurse | not stated | 172 | Nurse Medical - Krea2 Clothes | [link](https://civitai.com/models/3049277?modelVersionId=3467412) |
 | `me-love-you-long-time-krea2` | not stated | 0.8 | 171 | Someone asked if i was going to do a Ladyboy model... "there's others have you tried them?" There are others a | [link](https://civitai.com/models/3054513?modelVersionId=3474321) |
+| `urban-group-combat-concept-like-dragon-krea2` | not stated | not stated | 167 | 仿写实三维角色扮演游戏的回合制遭遇战截图。左下角是指令菜单，写着 ATTACK、SKILLS、ITEMS、GUARD。右下角三张队友头像卡，带绿色 HP 条和蓝色 MP 条。三名敌人头顶有红色血条。当前行动的己方脚下有青 | [link](https://civitai.com/models/2996400?modelVersionId=3398407) |
 | `ancient-cinema-krea2` | not stated | not stated | 166 | 此风格被我命名为金瓶梅金玉案式风格，后续可能创造更多的类似作品 Turns a scene into a still from a Chinese period drama: lakeshores and ferry l | [link](https://civitai.com/models/3046509?modelVersionId=3467565) |
 | `card-battle-console-card-game-ui-krea2` | not stated | not stated | 166 | 一整块卡牌对战游戏界面：上方是红框敌方阵列，中间是蓝框己方阵列，底部是扇形手牌，卡与卡之间用攻击箭头、防御箭头、瞄准圈、宝石和数字连起来。整张图读起来就是一局正在进行的卡牌游戏截图。 两种棋盘风格： - 奇幻木桌：烛光胡 | [link](https://civitai.com/models/2994814?modelVersionId=3396403) |
 | `double-above-knee-stubbies-krea2` | not stated | not stated | 165 | double above knee stubbies | [link](https://civitai.com/models/2507141?modelVersionId=3119047) |
@@ -241,9 +275,12 @@
 | `v67-iiyo-sumi-japanese-art-krea2` | (Iiyo-sumi Japanese art:1,1), Ukiyo-e, Sumi-e, Flat Art, Pop Art, 3D, Japanese a | not stated | 164 | V67 Iiyo-sumi Japanese art – A Fusion LoRA for Krea 2 If you decide to use my model and your image is chosen f | [link](https://civitai.com/models/2993053?modelVersionId=3394176) |
 | `dormitory-wall-poster-pin-up-posters-of-me-krea2` | not stated | not stated | 160 | A vertical paper poster taped or pinned to a wall: male basketball, football, tennis and boxing players, guita | [link](https://civitai.com/models/3049323?modelVersionId=3474323) |
 | `bit-gag-krea2` | bit_gag | not stated | 158 | Trained on various bit gags. If you want the full leather harness style bit gag, you will probably need to pro | [link](https://civitai.com/models/3048998?modelVersionId=3467027) |
+| `male-habitat-box-miniature-dorm-and-living-krea2` | not stated | not stated | 158 | 中文介绍 名称：男性生态箱｜微缩宿舍与生活空间 这是一款为 Krea2 制作的概念型 LoRA，用于生成放置在真实桌面、柜子或架子上的微缩透明男性生活箱。 画面类似人们观察鱼缸或仓鼠笼的视角：透明箱体足够小，能够完整出现 | [link](https://civitai.com/models/2901231?modelVersionId=3280534) |
 | `pakistani-nasal-bridge-krea2` | nose bridge | not stated | 158 | generates a slightly more pronounced nasal bridge, with a lean towards pakistani noses. try: nose bridge the e | [link](https://civitai.com/models/3010456?modelVersionId=3416377) |
 | `v67-hd-photo-video-krea2` | (HD Photo-Video:1.1), hyper-realism, ARRI Alexa, SVD, motion, stable, video, fra | not stated | 157 | V67 Foto-Video HD LoRA for Flux 2. From Still Frames to Fluid Motion – The Ultimate Video-Ready Generation Pre | [link](https://civitai.com/models/2652275?modelVersionId=3374791) |
 | `advertising-pylons-of-shopping-mall-krea2` | not stated | not stated | 155 | Freestanding advertising pylons outside shopping malls: aged small-town stacked lightboxes, modern lightboxes, | [link](https://civitai.com/models/3047708?modelVersionId=3465278) |
+| `cover-art-bold-color-book-magazine-covers-krea2` | not stated | not stated | 153 | 把任何主题做成一张完整的封面：竖幅构图，主体明确，环境层次分明，大块饱和的配色和清楚的光线方向——超现实海洋、民间木刻、复古未来城市、热带丛林、极简沙漠、宇宙奇景、彩色剪纸都能出。大部分画面可以完全不出人物，纯靠图形和色 | [link](https://civitai.com/models/3012870?modelVersionId=3452280) |
+| `visitor-check-male-krea2` | not stated | not stated | 152 | ### 中文描述 把写实成年男性人像和紧凑的摄影式对照检查表结合在一起：一侧是正常的身体部位，一侧是观察到的细节。画面始终保持照片质感，共三种呈现方式——泛黄纸质档案、克制的绿色 CRT 终端、干净的白色检查网格。 素材 | [link](https://civitai.com/models/2989539?modelVersionId=3389826) |
 | `numidium-morrowind-concept-worlds-krea2` | Morrowind style, Dunmer Architecture, Telvanni Mushroom Tower, dwemer ruins, ash | not stated | 151 | About this model Numidium is a Morrowind concept LoRA for Krea 2. It is not a visual style LoRA. It's meant to | [link](https://civitai.com/models/3031309?modelVersionId=3443704) |
 | `v67-rackham-gilt-krea2` | (Rackham-Gilt:1.5), engraved, gilded, ornamental, dotted, fairytale, whimsical,  | not stated | 150 | V67 Rackham-Gilt – for Flux and Krea 2- Gilded Illustrations, Storybook Dreams Premise: If you use my model an | [link](https://civitai.com/models/2706982?modelVersionId=3247633) |
 | `belle-epotris-kre-2-krea2` | not stated | not stated | 148 | Belle Epotris KRE 2 the dazzling world of Parisian cabaret, Belle Époque elegance, and the legendary spectacle | [link](https://civitai.com/models/2991912?modelVersionId=3392795) |
@@ -251,13 +288,17 @@
 | `tracksuit-krea2` | not stated | not stated | 145 | Street tracksuits: shiny nylon sets, concrete apartment blocks, squatting on a curb with sunflower seeds. Work | [link](https://civitai.com/models/3055927?modelVersionId=3476213) |
 | `1990s-chinese-wall-calendar-krea2` | not stated | not stated | 143 | 1990s Chinese wall calendar: glossy paper, soft studio light and saturated colour, a model posed before arches | [link](https://civitai.com/models/3044954?modelVersionId=3461515) |
 | `quadra-from-cyperpunk-2077-krea2` | quadra | not stated | 142 | Trigger:Quadra | [link](https://civitai.com/models/2961785?modelVersionId=3355440) |
+| `cinema-wide-lens-letterbox-bars-blue-flare-krea2` | not stated | not stated | 141 | Night scenes through an anamorphic lens: black bars at the top and bottom, and a thin blue horizontal flare fr | [link](https://civitai.com/models/3039943?modelVersionId=3479157) |
 | `ash-jbustandard-krea2` | JBU-ST, Barcode tattoo on upper right arm | not stated | 137 | ASH_JBUStandard is a LoRA designed to consistently reproduce the official uniform worn by Autonomous Synthetic | [link](https://civitai.com/models/2814652?modelVersionId=3364515) |
+| `front-headscissors-krea2` | Class37_front_scissor_k2 | not stated | 136 | Front headscissor for krea | [link](https://civitai.com/models/3055254?modelVersionId=3475294) |
 | `trileg-three-legs-krea2` | three-legged | not stated | 136 | Three Legs | [link](https://civitai.com/models/2977119?modelVersionId=3374362) |
+| `tavern-management-tavern-sim-krea2` | not stated | not stated | 135 | 做成 3D 酒馆经营游戏的画面：斜上方俯视一整层酒馆，白灰泥墙、深色木梁、石砖地，吧台、厨房、餐桌和门口都在画面里。几名成年男性各有岗位：端盘子的侍者、擦杯子的酒保、在灶台前的厨师、聊天吃饭的客人、刚进门的旅人。 顶部是 | [link](https://civitai.com/models/2999883?modelVersionId=3402740) |
 | `full-art-card-frames-krea2` | not stated | not stated | 132 | The model to create fantasy card frames. | [link](https://civitai.com/models/2927753?modelVersionId=3313195) |
 | `frottage-docking-krea2` | not stated | not stated | 129 | V2 is a cleaner, more focused retrain of the original Frot LoRA, with the docking images removed so the model  | [link](https://civitai.com/models/2982998?modelVersionId=3388910) |
 | `liquid-f1zz-krea2` | Liquid F1zz | 0.5 | 127 | Liquid F1zz is a World Morph, that turns parts or all of the image, into a cola-like fizzing liquid.  Krea-2 W | [link](https://civitai.com/models/675580?modelVersionId=3356752) |
 | `tavern-of-heroes-krea2` | not stated | not stated | 127 | A fantasy-themed image model dedicated to the vibrant world of tabletop gaming, roleplaying adventures, and fa | [link](https://civitai.com/models/2979303?modelVersionId=3377130) |
 | `bmw-m3-gtr-from-need-for-speed-most-wanted-krea2` | m3 | not stated | 126 | Trigger:M3 | [link](https://civitai.com/models/2949990?modelVersionId=3340936) |
+| `young-trail-cowboy-male-krea2` | not stated | not stated | 125 | 中文介绍 Young Trail Cowboy Male｜年轻美国赶牛线路牛仔 Krea2 这是一个以 1866—1890 年美国西部赶牛线路为背景的年轻男性概念 LoRA。 它学习的不是现代牧场时尚、竞技牛仔或者电影里 | [link](https://civitai.com/models/2908862?modelVersionId=3289995) |
 | `kaijurion-krea2` | kaijurion | not stated | 123 | KAIJURION — The Art of Impossible Monsters Unleash colossal beasts, bizarre biological mutations, surreal anim | [link](https://civitai.com/models/3005194?modelVersionId=3409603) |
 | `engine bay - KREA2 v1.0 - Engine bay KREA2` | engine | not stated | 119 | A lora for engine bays | [link](https://civitai.com/models/2882991?modelVersionId=3258683) |
 | `magiccat-toys-krea2` | MC_TOYS | 0.8 | 117 | MagicCat Toys — a Krea 2 concept LoRA for adult toys in use: vibrators, dildos, plugs, wands and couples' toys | [link](https://civitai.com/models/3050449?modelVersionId=3468928) |
@@ -266,10 +307,12 @@
 | `chola-clown-krea2` | not stated | not stated | 110 | Un LoRA inspirado en la auténtica cultura chicana y chola de la Costa Oeste de Estados Unidos, que captura el  | [link](https://civitai.com/models/3024162?modelVersionId=3434289) |
 | `insane-massage-water-jet-v1-krea2` | water jet | not stated | 109 | First version for Krea 2. I've seen a lot of creepy stuff transferring it from Anima. Might be a little bit un | [link](https://civitai.com/models/3010909?modelVersionId=3416992) |
 | `beach-girls-kadi-krea2` | not stated | not stated | 105 | beach_girls_kadi girls in bikinis with beach in bg .1.00 on slider :) | [link](https://civitai.com/models/3012893?modelVersionId=3419592) |
+| `male-parasite-concept-fungal-insect-plant-krea2` | not stated | not stated | 105 | 成年男性被寄生的写实电影感照片，三大类： - 真菌：伞菌、灵芝、木耳状子实体从肩、臂、胸、腿长出，白色菌丝爬满皮肤。 - 虫类：缠在脖子上的分节幼虫、钻进耳朵的细虫、扣在脸上的抱脸节肢、背上的琥珀色蛹壳。 - 植物：藤蔓 | [link](https://civitai.com/models/3005900?modelVersionId=3410470) |
 | `backrooms-endless-yellow-rooms-krea2` | not stated | 0.8 | 101 | The Backrooms as the original lore pictures them: mono-yellow wallpaper, damp beige carpet, humming fluorescen | [link](https://civitai.com/models/3029551?modelVersionId=3476061) |
 | `faces-krea2` | Faces | not stated | 101 | Just a collection of my favorite faces, .2 to 1.2 seems to work the best | [link](https://civitai.com/models/3030165?modelVersionId=3442180) |
 | `sassanid-cataphract-the-ancient-tanks-krea2` | Sassanid_cataphract, Aswaran, chained mail mask | not stated | 100 | Sassanid cataphracts were the elite heavy cavalry of the Persian Empire, descended from an older Iranian tradi | [link](https://civitai.com/models/2852939?modelVersionId=3221883) |
 | `2-font-design-2-krea2` | not stated | not stated | 98 | Krea 2 LoRA for stylized Chinese font and game title lettering. Suitable for experimental typography and graph | [link](https://civitai.com/models/2983232?modelVersionId=3382004) |
+| `penitent-engine-concept-krea2` | not stated | not stated | 97 | Penitent engine: a mechanical frame that suspends and holds a man inside, laid out like a concept sheet with m | [link](https://civitai.com/models/3054520?modelVersionId=3474330) |
 | `v67-multicolored-3d-fractal-world-krea2` | not stated | not stated | 95 | V67 Multicolored 3D Fractal World. Infinite Recursive Geometry, Vibrant Rainbow Palettes, 3D & 2D Fractal Art  | [link](https://civitai.com/models/3026561?modelVersionId=3438818) |
 | `v67-ultra-vision-krea2` | (Ultra Vision:1.2), ultra-cinematic, hyper-detailed, photorealistic, volumetric  | not stated | 94 | V67 Ultra Vision – A Hyper-Detailed Cinematic LoRA for Krea 2 and Z Image Turbo V67 Ultra Vision is the next e | [link](https://civitai.com/models/3047373?modelVersionId=3465741) |
 | `mr-piglets-chainsaw-art-krea2` | ,Stub_style, carved tree stump, The image shows a wooden sculpture of | not stated | 93 | Pick an object of your choise and turn it into wood, made of a piece of a tree stump. Charachters works if you | [link](https://civitai.com/models/3051653?modelVersionId=3470464) |
@@ -282,6 +325,7 @@
 | `1970s-soapstar-dropout-krea2` | not stated | not stated | 76 | A fictional nostalgic look at 1970 bad TV - The studio lights flicker, the tea urn wheezes, and the budget is  | [link](https://civitai.com/models/2973382?modelVersionId=3443769) |
 | `the-true-flags-of-iran-krea2` | read the description carefully | not stated | 74 | A concept LoRA bringing the true and original banners of Iran to life, from Derafshe Kaviani to the Lion and S | [link](https://civitai.com/models/2814769?modelVersionId=3174584) |
 | `toilet-transformation-toilet-objectificati-krea2` | toilet transformation, transformation, body modification, toilet modification | not stated | 73 | Transform characters into toilets. Have fun! | [link](https://civitai.com/models/2907619?modelVersionId=3288439) |
+| `arcade-people-reveal-gals-panic-krea2` | not stated | not stated | 71 | 复古街机占地盘揭图，做法照 Gals Panic。画面是一张连续照片，已经揭开的区域是一块阶梯形的占领区，其余被深蓝色棋盘遮罩盖住。遮罩不是死边框：里面有人物身体延续的粉色剪影描边，一只八条腿、红眼睛的巨型紫色像素蜘蛛在 | [link](https://civitai.com/models/2996402?modelVersionId=3398410) |
 | `rural-wall-print-krea2` | not stated | not stated | 71 | A printed picture fastened to a flaking plaster wall in a rural Chinese home: pine mountains with waterfalls a | [link](https://civitai.com/models/3047717?modelVersionId=3469575) |
 | `magiccat-sm-krea2` | MC_SM | 0.8 | 69 | MagicCat SM — a Krea 2 concept LoRA for power-exchange scenes: collars and leashes, crops and floggers, gags,  | [link](https://civitai.com/models/3050450?modelVersionId=3468929) |
 | `kroma-based-yaoi-finetune-krea2` | not stated | not stated | 51 | Trained on 900 AI yaoi imgs on the Kroma base model. | [link](https://civitai.com/models/3055542?modelVersionId=3476198) |
@@ -410,8 +454,33 @@
 | `louise-easy-attraction-krea2` | not stated | not stated |  |  |  |
 | `lucy-bladerunner-1997-krea2` | not stated | not stated |  |  |  |
 | `marinette-dupain-cheng-miraculous-ladybug-krea2` | not stated | not stated |  |  |  |
+| `mcb-bike-krea2` | not stated | not stated |  |  |  |
+| `mcb-candy-cane-krea2` | not stated | not stated |  |  |  |
+| `mcb-card-deck-krea2` | not stated | not stated |  |  |  |
+| `mcb-christmas-magic-krea2` | not stated | not stated |  |  |  |
 | `mcb-core-KREA2-24` | not stated | not stated |  |  |  |
 | `mcb-core-flux-v3-KREA2-1` | not stated | not stated |  |  |  |
+| `mcb-fairest-krea2` | not stated | not stated |  |  |  |
+| `mcb-fallout-4-krea2` | not stated | not stated |  |  |  |
+| `mcb-glamour-krea2` | not stated | not stated |  |  |  |
+| `mcb-judas-priest-krea2` | not stated | not stated |  |  |  |
+| `mcb-military-beach-krea2` | not stated | not stated |  |  |  |
+| `mcb-mon-coco-krea2` | not stated | not stated |  |  |  |
+| `mcb-monochrome-doorway-krea2` | not stated | not stated |  |  |  |
+| `mcb-monochrome-mirror-krea2` | not stated | not stated |  |  |  |
+| `mcb-nude-krea2` | not stated | not stated |  |  |  |
+| `mcb-pink-mermaid-krea2` | not stated | not stated |  |  |  |
+| `mcb-powergirl-krea2` | not stated | not stated |  |  |  |
+| `mcb-princess-of-darkness-krea2` | not stated | not stated |  |  |  |
+| `mcb-purple-wall-krea2` | not stated | not stated |  |  |  |
+| `mcb-rachnera-krea2` | not stated | not stated |  |  |  |
+| `mcb-red-stool-krea2` | not stated | not stated |  |  |  |
+| `mcb-redhead-krea2` | not stated | not stated |  |  |  |
+| `mcb-sexting-krea2` | not stated | not stated |  |  |  |
+| `mcb-sticky-bunny-krea2` | not stated | not stated |  |  |  |
+| `mcb-vampirella-krea2` | not stated | not stated |  |  |  |
+| `mcb-workout-krea2` | not stated | not stated |  |  |  |
+| `mcbrose-krea2` | not stated | not stated |  |  |  |
 | `meadow-krea2` | not stated | not stated |  |  |  |
 | `mn0001md-krea2` | not stated | not stated |  |  |  |
 | `molly-chen-krea2` | not stated | not stated |  |  |  |

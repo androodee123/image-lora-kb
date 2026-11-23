@@ -1,15 +1,16 @@
 # SDXL — anatomy
 
-37 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+43 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [Perfect Eyes XL](https://civitai.com/models/118427) (sdxl, 101,283 dl) — `green eyes`, `blue eyes`, `brown eyes`, `perfecteyes` · strength not stated — **downloads 101283 >= 2x best available (1707) in same family+category**
-- Suggest ingest: [Real Pussy - Lily](https://civitai.com/models/86788) (sdxl, 99,961 dl) — `pussy_front`, `pussy_rear`, `toys_front`, `toys_rear` · strength not stated — **downloads 99961 >= 2x best available (1707) in same family+category**
-- Suggest ingest: [DetailedEyes_XL](https://civitai.com/models/120723) (sdxl, 95,970 dl) — trigger not stated · strength not stated — **downloads 95970 >= 2x best available (1707) in same family+category**
+- Suggest ingest: [Perfect Eyes XL](https://civitai.com/models/118427) (sdxl, 101,283 dl) — `green eyes`, `blue eyes`, `brown eyes`, `perfecteyes` · strength not stated — **downloads 101283 >= 2x best available (2620) in same family+category**
+- Suggest ingest: [Real Pussy - Lily](https://civitai.com/models/86788) (sdxl, 99,961 dl) — `pussy_front`, `pussy_rear`, `toys_front`, `toys_rear` · strength not stated — **downloads 99961 >= 2x best available (2620) in same family+category**
+- Suggest ingest: [DetailedEyes_XL](https://civitai.com/models/120723) (sdxl, 95,970 dl) — trigger not stated · strength not stated — **downloads 95970 >= 2x best available (2620) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `ski-slope-breasts-mh3-ani-kr2-zit-f1d-pny-xl` | SteepSlopeTiddies, large swooping breasts, medium swooping breasts, small swoopi | 1.10 | 2620 | Moss XXL / MH3 XXL / Ani XXL / Krea2 XXL / ZiT XXL / ZiT 1.2 / F1D XXL / F1D 1.2 / PNY 1.2 / ILL 1.2 / SDXL 1. | [link](https://civitai.com/models/942483?modelVersionId=1642144) |
 | `male-blowing-futanari-hassaku-xl` | Futa_Blowing_Male, blowjob, futa on male | not stated | 1707 |  | [link](https://civitai.com/models/769133?modelVersionId=860275) |
 | `Hentai_Pussy_inspection2_SDXL` | Hentai_Pussy_inspection2, (wearing clothes, clothes cover body:1.5), solo, multi | not stated | 1554 |  | [link](https://civitai.com/models/1662102?modelVersionId=1881250) |
 | `cumface-xl` | facial, cumface | not stated | 1094 |  | [link](https://civitai.com/models/1382629?modelVersionId=1562351) |
@@ -25,6 +26,8 @@
 | `huge-sag-breasts-xl` | not stated | not stated | 223 |  | [link](https://civitai.com/models/2939810?modelVersionId=3328196) |
 | `forearm-cock-forearm-penis-il-sd-xl` | For4rm_c0ck | not stated | 201 | Creates a forearm cock pose, have fun! | [link](https://civitai.com/models/1250951?modelVersionId=1410241) |
 | `muscle-mommy-female-bodybuilder-fbb-flux-i-xl` | Muscl3-m0mmy | not stated | 179 | Create your own sexy muscle mommy, have fun! | [link](https://civitai.com/models/1262213?modelVersionId=1423389) |
+| `clayface-monster-form-anm-il-nb-pdxl-ill-2` | clayface, mud, mud creature, absorption | 0.8 | 163 | Oh no! The Muddy Monstrous Menace Clayface has come for your waifu! What will you do? ... Anm_v1: Perhaps a bi | [link](https://civitai.com/models/1208754?modelVersionId=1361374) |
+| `sit-on-belly-feet-on-face-xl` | Sit_on_belly_feet_on_face | not stated | 159 |  | [link](https://civitai.com/models/2044051?modelVersionId=2313452) |
 | `futa-female-xl` | not stated | not stated | 153 |  | [link](https://civitai.com/models/1365216?modelVersionId=1542390) |
 | `dragged-away-by-hair-dragging-away-il-sd-xl` | Dragged away by hair | not stated | 152 | Drag her away by her hair. Have fun! | [link](https://civitai.com/models/2146503?modelVersionId=2428102) |
 | `baseball-bat-in-ass-baseball-bat-insertion-xl` | Baseball bat insertion, object insertion, baseball bat | not stated | 145 |  | [link](https://civitai.com/models/1945755?modelVersionId=2202225) |
@@ -45,5 +48,8 @@
 | `blacked-eye-censor-il-z-sd-xl` | Black censor eye bar, text BLACKED, eye bar writing | not stated | 84 | Combines the eye censor fetish with some nice IR text. Now your favorite waifu can be blacked. Works well depe | [link](https://civitai.com/models/2330811?modelVersionId=2621907) |
 | `foot-on-breasts-step-on-breasts-trampling-xl` | St3pping_on_breast, foot on breast, breast trample, stepping, foot, stepping on  | not stated | 83 | Steps on her breasts, have fun! | [link](https://civitai.com/models/2486225?modelVersionId=2795252) |
 | `ass-storage-holding-object-with-ass-object-xl` | Ass storage, holding object between buttocks, object between ass | not stated | 82 | Lets your favorite character hold an object between their ass cheeks (like a wand, soda can, water bottle, pho | [link](https://civitai.com/models/1890769?modelVersionId=2140167) |
+| `breasts-ex-hanbok-xl` | not stated | not stated | 74 |  | [link](https://civitai.com/models/2301937?modelVersionId=2590140) |
+| `badhand-style-xl` | not stated | not stated | 70 |  | [link](https://civitai.com/models/2341371?modelVersionId=2633607) |
 | `covering-breasts-with-one-arm-armbra-il-sd-xl` | Covering breasts with one arm, armbra | not stated | 68 | This is a sexy and common pose, yet there was no good tag for it. After lots of searching I found "armbra" was | [link](https://civitai.com/models/2203024?modelVersionId=2480449) |
+| `beauty-hair-style-xl` | not stated | not stated | 59 |  | [link](https://civitai.com/models/2308718?modelVersionId=2597561) |
 | `solarum-lattice-touched-xl-glowing-teal-la-xl` | jlattice_touched | not stated | 19 | Retrained from scratch on a new dataset (147 DreamUp images, my own prompts). UNet-only training, epoch 4. Rec | [link](https://civitai.com/models/2855521?modelVersionId=3421397) |

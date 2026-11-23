@@ -1,29 +1,29 @@
 # Inventory summary (T2I LoRAs)
 
-Source: read-only Hugging Face listings of every repo under `Octavian123` (22 repos; weight files seen: **18053**), matched to CivitAI by file SHA256.
+Source: read-only Hugging Face listings of every repo under `Octavian123` (22 repos; weight files seen: **21243**), matched to CivitAI by file SHA256.
 
 Availability: **on Graydient** = file in `Octavian123/civit`, `civit2` or `private` (or identical sha to such a file). **HF repo only** = file only in another Octavian123 repo (flag: needs adding to Graydient).
 
 | family | on Graydient (slugs) | on Graydient, distinct files (excl. duplicate shas) | of which verified by CivitAI hash | other HF repo only | candidates (not available) |
 |---|---:|---:|---:|---:|---:|
-| illustrious | 4343 | 4280 | 4138 | 14 | 5056 |
-| sdxl | 280 | 279 | 278 | 0 | 1653 |
-| pony | 1023 | 1010 | 981 | 7 | 1380 |
-| anima | 4215 | 4129 | 4007 | 0 | 1991 |
-| krea2 | 4350 | 4297 | 4029 | 3 | 2244 |
-| moss | 814 | 812 | 740 | 0 | 918 |
-| **total** | **15025** | **14807** | **14173** | **24** | **13242** |
+| illustrious | 5652 | 5579 | 5356 | 14 | 5304 |
+| sdxl | 503 | 502 | 501 | 0 | 1727 |
+| pony | 1214 | 1200 | 1174 | 7 | 1565 |
+| anima | 4902 | 4814 | 4604 | 0 | 2163 |
+| krea2 | 4656 | 4592 | 4286 | 3 | 2434 |
+| moss | 963 | 959 | 866 | 0 | 1076 |
+| **total** | **17890** | **17646** | **16787** | **24** | **14269** |
 
 ## Row reliability (all families)
 
 | reliability | rows | meaning |
 |---|---:|---|
-| verified | 14376 | file hash matched on CivitAI; family/triggers from source |
-| name-only | 539 | no CivitAI hash match; family from file-name token or legacy 2026-09-09 enrichment |
+| verified | 17014 | file hash matched on CivitAI; family/triggers from source |
+| name-only | 766 | no CivitAI hash match; family from file-name token or legacy 2026-09-09 enrichment |
 | family-guess | 25 | family guessed from `-xl` suffix (no hash match); treated as Illustrious, unverified |
 | epoch-only | 85 | only an intermediate training-epoch file exists (mostly Andrew's own trained LoRAs in `private`/`mcb`); concept slug unverified |
 | manual-unverified | 24 | slugs from the owner's minekrea / kromoss skills; no matching HF file name, so 'on Graydient' is inferred |
-| duplicate (same sha as another slug) | 218 | extra names for an identical file; ignored by recipes |
+| duplicate (same sha as another slug) | 244 | extra names for an identical file; ignored by recipes |
 
 Note: `Octavian123/private` holds training-epoch files, and the matching Graydient concept slugs often differ from the file names, so 'on Graydient' is inferred for that repo.
 
@@ -33,20 +33,20 @@ Unclassifiable files (no family determinable): **194** (see `data/unclassified.j
 
 | reason | count |
 |---|---:|
-| intermediate epoch | 1504 |
-| out of scope family | 1232 |
+| intermediate epoch | 1656 |
+| out of scope family | 1403 |
 | checkpoint, not a LoRA | 89 |
-| minors/forbidden identity (inventory) | 7 |
+| minors/forbidden identity (inventory) | 8 |
 | not a plain weight file (zip/partial download) | 4 |
-| candidate rejected: minor-coded term | 2 |
+| candidate rejected: minor-coded term | 3 |
 | zero-byte placeholder | 1 |
 
 ## Weight files per HF repo
 
 | repo | weight files | on Graydient |
 |---|---:|---|
+| Octavian123/civit2 | 10361 | yes |
 | Octavian123/civit | 10169 | yes |
-| Octavian123/civit2 | 7171 | yes |
 | Octavian123/private | 530 | yes |
 | Octavian123/mcb | 116 | no |
 | Octavian123/mine | 27 | no |

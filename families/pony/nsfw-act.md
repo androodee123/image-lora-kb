@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — nsfw-act
 
-165 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+169 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -20,6 +20,7 @@
 | `hentai-gangbang-group-sex-gemuodou-gemuo-i-pony` | gangbang, group sex, handjob, oral, fellatio, 6+boys, 6+penis, triple penetratio | not stated | 7605 | Width:1216 Height:832 is best SAMPLE <LORA>Common prompts-- ---------------------------------------------  <lo | [link](https://civitai.com/models/575593?modelVersionId=641732) |
 | `fucked-silly-lewd-details-enchancer-v2-0-e-pony` | extreme sex | 1 | 7340 | 💖 Support & Share the Magic!  Love these tools? Like, add to collection, and tag this resource in your creatio | [link](https://civitai.com/models/1273929?modelVersionId=1448737) |
 | `xxx-hard-irrumatio-deepthroat-generator-il-pony` | ((facial)),(lube), cum on hair, cum on tongue, cum string, cum in mouth, bukkake | not stated | 7049 | This LORA was created to see if it could learn XXX(SWALLOWED) and produce hentai anime. With LORA applied, the | [link](https://civitai.com/models/843783?modelVersionId=943981) |
+| `tentaclesx-better-tentacle-sex-and-huge-mo-pony` | not stated | not stated | 6772 |  | [link](https://civitai.com/models/410091?modelVersionId=457118) |
 | `sex-machine-pony` | sex machine, restrained, bound, bdsm, stationary restraints, milking machine,hea | not stated | 6571 | The strength of Lora is recommended to be around 1.0. 使えそうなプロンプトをトリガーワードにいれましたので、好みで選択してください。 | [link](https://civitai.com/models/829330?modelVersionId=927540) |
 | `fingering-pony` | fingering | not stated | 6541 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/551963?modelVersionId=614217) |
 | `jav-hard-core-gangbang-generator-2tnoz-xl-pony` | 2tnoz, man in white mask, 1 girl,3 boys, male pubic hair, Ugly male, fat male, d | not stated | 6086 |  | [link](https://civitai.com/models/910062?modelVersionId=1018441) |
@@ -32,6 +33,7 @@
 | `hentai-futanari-girls-sex-random-generator-pony` | (2 girls:1.1),(2 penises:1.1), futanari, futa, (futa with futa:1.1), yuri, Homos | not stated | 4188 |  | [link](https://civitai.com/models/589732?modelVersionId=658463) |
 | `pov-small-penis-blowjob-spa-pony` | blowjob, 1girl,, crotch pov,, tongue,, small penis,, :>=,, from side, | not stated | 4002 |  | [link](https://civitai.com/models/951707?modelVersionId=1364244) |
 | `0565-bdsm-clothing-1-pony` | ruanyi0565,bdsm,white bondage outfit,barbell piercing,choker,clitoris piercing,h | not stated | 3844 | 0.9 | [link](https://civitai.com/models/465238?modelVersionId=517724) |
+| `prolapse-anal-vaginal-concept-pony` | anal prolapse, vaginal prolapse | not stated | 3785 | Initial release | [link](https://civitai.com/models/895416?modelVersionId=1001986) |
 | `small-penis-futa-femboy-trap-male-with-sex-pony` | gdfsppbh, , 1girl, dickgril, penis, testicles, large breasts,, 1boy, penis, test | not stated | 3781 | As requested, here's the LoRA. Comment or message me to let me know what to create next. I make whatever is mo | [link](https://civitai.com/models/1270359?modelVersionId=1444691) |
 | `Handjob with Handgag Femdom - PonyXL - V1 - g4gh4nd` | g4gh4nd,handjob | not stated | 3778 |  | [link](https://civitai.com/models/636063?modelVersionId=711159) |
 | `asshole-gape-missionary-pony` | assholeGapemissGirlsQuiron, analGapemissQuiron, anusGapeQuiron | not stated | 3764 | 👑 Asshole Gape Missionary - Pony - LORA 👑 ⚙️🔧Model base: Pony ______________ 📝🌟 Trigger: assholeGapemissGirlsQ | [link](https://civitai.com/models/693068?modelVersionId=775632) |
@@ -60,6 +62,7 @@
 | `Holding Chastity Cage Femdom BDSM PonyXL - v1.0 - holding_chastity_cage_PDXL_768_dim32-a1-adamW-000005` | holding chastity cage | not stated | 1780 |  | [link](https://civitai.com/models/603392?modelVersionId=674493) |
 | `jav-hard-bdsm-generator-bondage-wall-il-xl-pony-2` | 1girl, legs up, m legs, licking, slave, spread legs, wide spread legs, nude,  ab | not stated | 1760 | This LORA was created to see if it could learn JAV and produce hentai anime. Width:832 Height:1216 is better W | [link](https://civitai.com/models/903161?modelVersionId=1010672) |
 | `double-anal-front-dap-pony` | dapfrontQuiron, doubleAnalQuiron, multiple penises, anal | not stated | 1744 | 👑 Double anal front- Pony - LORA 👑 ⚙️🔧Model base: Pony ______________ 📝🌟 Trigger: dapfrontQuiron, doubleAnalQu | [link](https://civitai.com/models/706320?modelVersionId=790068) |
+| `real-wet-skin-snake-tentacle-sex-pony` | not stated | not stated | 1632 |  | [link](https://civitai.com/models/619287?modelVersionId=692272) |
 | `Dominatrix FEMDOM BDSM gear - V1 - Dominatrix` | Palidomme | not stated | 1629 |  | [link](https://civitai.com/models/924962?modelVersionId=1035346) |
 | `futadom-blowjob-kneeling-male-v1-pony` | futadom, kneeling male, standing futa, face fucking | not stated | 1625 |  | [link](https://civitai.com/models/569699?modelVersionId=634976) |
 | `trash-can-sex-garbage-can-sex-stuck-in-gar-pony` | tr4sh-can-s3x, trash can, in container, stuck, lower body, ass, anus, pussy | not stated | 1612 | Your favorite character is stuck in a trash can. What's a guy to do 🤣. Have fun! | [link](https://civitai.com/models/1535973?modelVersionId=1737912) |
@@ -75,6 +78,7 @@
 | `pov-double-buttjob-assjob-hetero-yaoi-femb-pony` | double buttjob, crotch pov, 1boy, 2girls, buttjob, ass-to-ass, , penis, , cum on | not stated | 1400 |  | [link](https://civitai.com/models/1349633?modelVersionId=1524430) |
 | `futa-autofellatio-pony` | Autofellatio | not stated | 1348 | The first version of which is in beta. | [link](https://civitai.com/models/1243434?modelVersionId=1401514) |
 | `Cunnilingus Femdom Bondage Chair Pose LoRA - V1.3 - bondage_chair-000023` | Bondage Stool, female sitting on chair, 1girl, 1boy, hetero,, Cunnilingus,, Impl | not stated | 1330 |  | [link](https://civitai.com/models/936010?modelVersionId=1058002) |
+| `robot-sex-pony` | 1 beautiful human girl is restrained and having vaginal sex with a robot  , 1 ro | not stated | 1310 |  | [link](https://civitai.com/models/621502?modelVersionId=694798) |
 | `Pegging Comic - Pegging Comic - Pegging_Comic-000003` | four comic panels, dominant girl getting naked and pegging a submissive male, fe | not stated | 1264 |  | [link](https://civitai.com/models/472022?modelVersionId=525107) |
 | `2-girls-blowjob-realistic-pony` | 2girlsblowjobquiron, multiple girls | not stated | 1228 | 👑 2 girls blowjob realistic - Pony - LORA 👑 ⚙️🔧Model base: Pony ⚙️ V2 ______________ 📝🌟 Trigger: 2girlsblowjob | [link](https://civitai.com/models/846078?modelVersionId=946566) |
 | `disinterested-sex-bored-female-commission-pony-3` | disinterested female, holding cellphone, 1girl, 1boy, , sex from behind,, handjo | not stated | 1162 | Commissioned LoRA Added the v1 of the second entry in the series, fist one is phone, second is book! For illus | [link](https://civitai.com/models/1134558?modelVersionId=1275606) |
@@ -149,7 +153,7 @@
 | `trans-girl-giving-facial-pony` | TGCumFacial | not stated | 157 | This one should help you make trans girls cumming on dude's faces and in their mouths. Should work for women,  | [link](https://civitai.com/models/2459284?modelVersionId=2765187) |
 | `trans-girl-fucks-guy-doggy-style-pony` | TGFG_Doggy | not stated | 153 | This is kind of like the other one I made but just focused on trans girls fucking dudes doggystyle. I'll have  | [link](https://civitai.com/models/2449793?modelVersionId=2754598) |
 | `transgirl-fucks-guy-mish-pony` | TGFG_Mish | not stated | 152 | This will help you make trans girls fuckin' dudes in a missionary or more vanilla style. | [link](https://civitai.com/models/2453008?modelVersionId=2758214) |
-| `Femdom Handjob Pony - v1.0 - fmdmhj` | fmdmhj | not stated | 151 |  | [link](https://civitai.com/models/2780261?modelVersionId=3131159) |
+| `Femdom Handjob Pony - v1.0 - fmdmhj` | fmdmhj | not stated | 151 | girl makes him squirt | [link](https://civitai.com/models/2780261?modelVersionId=3131159) |
 | `trans-girl-fucked-doggystyle-pony` | TGD0ggyV2 | not stated | 151 | This just focuses on a doggystyle rear shot / from behind pose. Should work fine with other Loras and in reali | [link](https://civitai.com/models/2025160?modelVersionId=2829689) |
 | `cum-from-ass-onto-face-il-sd-pony` | Cum from ass onto face | not stated | 150 | She's got an ass full of cum and it's gotta go somewhere, right? Where better than another bitch's face? Have  | [link](https://civitai.com/models/1911532?modelVersionId=2163545) |
 | `double-barrel-blowjob-double-blowjob-2-dic-pony` | Double_barrel_blowjob, double blowjob | not stated | 146 | One dick isn't enough for her mouth, so feed her two with a double barrel blowjob. Have fun! | [link](https://civitai.com/models/2392768?modelVersionId=2690431) |

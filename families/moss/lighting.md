@@ -1,14 +1,16 @@
 # MOSS (Moss Image / kromoss) — lighting
 
-12 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+14 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [[Moss] Afterlight](https://civitai.com/models/3016917) (moss, 2,476 dl) — trigger not stated · strength not stated — **downloads 2476 >= 2x best available (363) in same family+category**
+- Suggest ingest: [[Moss] Afterlight](https://civitai.com/models/3016917) (moss, 2,476 dl) — trigger not stated · strength not stated — **downloads 2476 >= 2x best available (774) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `better-light-shadow-moss` | not stated | not stated | 774 | Lived-in home interiors with bookshelves, plants and worn wood, lit through window lattices, shutters, skyligh | [link](https://civitai.com/models/3039481?modelVersionId=3454405) |
 | `realistic-night-outdoor-photo-real-streetl-moss` | not stated | not stated | 363 | Photos taken outdoors at night: bus stops, street food stalls, canal railings, parking lots, rooftops and alle | [link](https://civitai.com/models/3048122?modelVersionId=3465868) |
+| `internet-cafe-rows-of-pcs-gaming-chairs-in-moss` | not stated | not stated | 243 | Puts a scene inside an internet café: long rows of bright monitors and headsets, black gaming chairs, narrow p | [link](https://civitai.com/models/3034842?modelVersionId=3448275) |
 | `amish-barn-straw-hats-suspenders-light-thr-moss` | not stated | not stated | 187 | An Amish farm in Pennsylvania: weathered wide-plank barns, hay, wooden gates, gravel yards, buggies and green  | [link](https://civitai.com/models/3034848?modelVersionId=3448284) |
 | `strange-reverie-moss` | StrangeDaal | 0.5 to 1.5 | 181 | Strange Reverie Trigger word: StrangeDaal Strange Reverie is a painterly storybook style built around elegant  | [link](https://civitai.com/models/2930675?modelVersionId=3426757) |
 | `rooms-onsen-moss` | z1os | 1 | 143 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3025069?modelVersionId=3435474) |

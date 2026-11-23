@@ -1,19 +1,19 @@
 # Pony (Pony Diffusion XL) — text-to-image LoRAs
 
-On Graydient: **1010** distinct LoRAs · HF repo only (needs adding to Graydient): **7** · ingest candidates: **1380**
+On Graydient: **1200** distinct LoRAs · HF repo only (needs adding to Graydient): **7** · ingest candidates: **1565**
 
 Per-category pages (sorted: Graydient first, then by CivitAI downloads). Complete data: `data/loras.jsonl` (filter `family == pony`).
 
 | category | on Graydient | HF only | page |
 |---|---:|---:|---|
-| character | 96 | 0 | [character.md](character.md) |
-| style | 104 | 0 | [style.md](style.md) |
-| anatomy | 174 | 3 | [anatomy.md](anatomy.md) |
-| clothing | 228 | 0 | [clothing.md](clothing.md) |
-| pose-composition | 24 | 0 | [pose-composition.md](pose-composition.md) |
-| quality-detail | 23 | 0 | [quality-detail.md](quality-detail.md) |
-| nsfw-act | 165 | 0 | [nsfw-act.md](nsfw-act.md) |
-| concept | 184 | 4 | [concept.md](concept.md) |
+| character | 152 | 0 | [character.md](character.md) |
+| style | 126 | 0 | [style.md](style.md) |
+| anatomy | 189 | 3 | [anatomy.md](anatomy.md) |
+| clothing | 265 | 0 | [clothing.md](clothing.md) |
+| pose-composition | 31 | 0 | [pose-composition.md](pose-composition.md) |
+| quality-detail | 24 | 0 | [quality-detail.md](quality-detail.md) |
+| nsfw-act | 169 | 0 | [nsfw-act.md](nsfw-act.md) |
+| concept | 232 | 4 | [concept.md](concept.md) |
 | utility | 12 | 0 | [utility.md](utility.md) |
 
 ## In another HF repo, not on Graydient (flag: needs adding)

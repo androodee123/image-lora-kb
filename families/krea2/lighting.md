@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — lighting
 
-106 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+110 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -69,6 +69,7 @@
 | `rooms-luxury-bathrooms-part1-krea2` | z1os | 1 | 220 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3044266?modelVersionId=3460595) |
 | `rooms-onsen-krea2` | z1os, ultra detailed. | 0.8 to 1 | 220 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2798756?modelVersionId=3246450) |
 | `rooms-hotel-bedrooms-with-shower-krea2` | z1os | 1 | 219 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3050488?modelVersionId=3468980) |
+| `onsen-krea2` | 0n53n | 0.7 | 216 | ENGLISH — PUBLICATION DRAFT 0n53n — A luxury onsen ryokan after dark I designed 0n53n around a generic Japanes | [link](https://civitai.com/models/3058468?modelVersionId=3479952) |
 | `internet-cafe-rows-of-pcs-gaming-chairs-in-krea2` | not stated | not stated | 211 | Puts a scene inside an internet café: long rows of bright monitors and headsets, black gaming chairs, narrow p | [link](https://civitai.com/models/3034842?modelVersionId=3454299) |
 | `royal-casino-krea2` | r0y4l c4s1n0 | 0.6-0.9 | 204 | ENGLISH I designed r0y4l c4s1n0 as a background LoRA project built around one spectacular grand casino palace  | [link](https://civitai.com/models/3033616?modelVersionId=3446751) |
 | `japanese-school-hallway-background-ad-krea2` | JapHal | 0.8 to 1.25 | 200 | This is a Kera2 lora for Japanese School Hallway backgrounds. The samples largely came from anime looking pics | [link](https://civitai.com/models/2976602?modelVersionId=3373697) |
@@ -97,9 +98,11 @@
 | `fairy-hollow-krea2` | f41ry h0ll0w | 0.5-0.8 | 137 | ENGLISH I created f41ry h0ll0w as a background concept for a handcrafted, fairy-scale boudoir world on the for | [link](https://civitai.com/models/3020265?modelVersionId=3429193) |
 | `rooms-onsen-v5593-krea2` | z1os | 0.8 to 1 | 137 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2798756?modelVersionId=3475593) |
 | `rooms-weather-chamber-krea2` | z1os | 1 | 131 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2986969?modelVersionId=3386563) |
+| `amish-barn-straw-hats-suspenders-light-thr-krea2` | not stated | not stated | 124 | An Amish farm in Pennsylvania: weathered wide-plank barns, hay, wooden gates, gravel yards, buggies and green  | [link](https://civitai.com/models/3034848?modelVersionId=3454910) |
 | `city-worlds-minis-krea2` | z1os, toy | 1 | 124 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3008977?modelVersionId=3414477) |
 | `cyber-gangs-krea2` | z1os | 0.8 to 1 | 122 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2958706?modelVersionId=3351688) |
 | `american-motels-outdoors-part3-krea2` | z1os | 1 | 117 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3042688?modelVersionId=3471389) |
+| `y2k-neon-krea2` | not stated | not stated | 108 | A dreamy millennium neon palette: purple and pink skies, glowing city skylines and reflections on the water, o | [link](https://civitai.com/models/3049556?modelVersionId=3471745) |
 | `gantz-krea2` | G4ntz | not stated | 107 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2945811?modelVersionId=3335651) |
 | `rooms-onsen-v3294-krea2` | z1os | 0.8 to 1 | 106 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2798756?modelVersionId=3453294) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-4` | not stated | not stated | 94 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3193582) |
@@ -114,4 +117,5 @@
 | `m551-sheridan-krea2` | m551 | not stated | 77 | The M551 Sheridan was an airborne, amphibious light tank developed and operated by the U.S. military during th | [link](https://civitai.com/models/3039496?modelVersionId=3454425) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-5` | not stated | not stated | 68 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3193578) |
 | `pixxie-retro-neon-edition-krea2` | Pixxi3 | not stated | 48 | Based on a previous design of my character Pixxie. I abandoned the design because I couldn’t reliably prompt f | [link](https://civitai.com/models/3055235?modelVersionId=3475270) |
+| `mcb-neon-krea2` | not stated | not stated |  |  |  |
 | `shadow-circuit-style-for-krea2` | not stated | not stated |  |  |  |

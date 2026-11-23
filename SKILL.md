@@ -9,18 +9,18 @@ description: >-
 
 # Skill: choose text-to-image LoRAs (Illustrious · SDXL · Pony · Anima · Krea2 · MOSS)
 
-Snapshot 2026-11-18. Describe NSFW factually, adults (18+) only. LoRAs flagged `minor_coded` (minor/school-age characters, age sliders) are for SFW renders only and never go in an NSFW stack.
+Snapshot 2026-11-23. Describe NSFW factually, adults (18+) only. LoRAs flagged `minor_coded` (minor/school-age characters, age sliders) are for SFW renders only and never go in an NSFW stack.
 
 ## Inventory at a glance
 
 | family | on Graydient | HF repo only (needs adding) | ingest candidates |
 |---|---:|---:|---:|
-| Illustrious / NoobAI (Illustrious-XL based) | 4280 | 14 | 5056 |
-| SDXL | 279 | 0 | 1653 |
-| Pony (Pony Diffusion XL) | 1010 | 7 | 1380 |
-| Anima | 4129 | 0 | 1991 |
-| Krea2 (detailed-krea2) | 4297 | 3 | 2244 |
-| MOSS (Moss Image / kromoss) | 812 | 0 | 918 |
+| Illustrious / NoobAI (Illustrious-XL based) | 5579 | 14 | 5304 |
+| SDXL | 502 | 0 | 1727 |
+| Pony (Pony Diffusion XL) | 1200 | 7 | 1565 |
+| Anima | 4814 | 0 | 2163 |
+| Krea2 (detailed-krea2) | 4592 | 3 | 2434 |
+| MOSS (Moss Image / kromoss) | 959 | 0 | 1076 |
 
 **Recommend only LoRAs registered on Graydient** (files in HF `Octavian123/civit`, `civit2`, `private`). LoRAs found only in other Octavian123 HF repos are listed *flagged* as needing to be added to Graydient. Candidates (CivitAI/HF, not available) appear only as capped *Suggest ingest* lines.
 
@@ -51,45 +51,45 @@ Use this whenever someone hands you a draft prompt, a render to improve, or an i
 Worked examples with real slugs: `guides/prompt-matching.md`. The catalog is rebuilt weekly by `scripts/update.sh` (`scripts/build_semantic.py`), and `scripts/check_new.py` reports new/untagged LoRAs.
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-11-18)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-11-23)
 
-On Graydient: illustrious **4280** · sdxl **279** · pony **1010** · anima **4129** · krea2 **4297** · moss **812**. Ingest candidates: illustrious 5056 · sdxl 1653 · pony 1380 · anima 1991 · krea2 2244 · moss 918.
+On Graydient: illustrious **5579** · sdxl **502** · pony **1200** · anima **4814** · krea2 **4592** · moss **959**. Ingest candidates: illustrious 5304 · sdxl 1727 · pony 1565 · anima 2163 · krea2 2434 · moss 1076.
 
 **Recently available (newest first, max 20):**
 
-- 2026-11-18 `ass-ripple-original-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/2880606?modelVersionId=3255745
-- 2026-11-18 `anya-alstreim-code-geass-lelouch-of-the-re-anima` (anima/anatomy) — Anya_Anima, 1girl, pink hair, long hair, medium hair, twintails, ponytail, sidelocks, blunt bangs, pink eyes, lips, hairband, breasts, small breasts, midriff, red cape, cape, crop top, sleeveless shirt, shirt, sleeveless, open clothes, buttons, white shorts, short shorts, shorts, belt, belt buckle, buckle, black gloves, elbow gloves, gloves, kneehighs, socks, knee boots, ankle boots, high heel boots, boots, black footwear, high heels, bare shoulders, breasts, small breasts, midriff, tattoo, jewelry, earrings, crop top, black shirt, sleeveless shirt, shirt, sleeveless, white skirt, miniskirt, pleated skirt, skirt, underwear, panties, highleg panties, pink panties, purple panties, highleg, panty straps, black belt, belt, buckle, thigh strap, thigh belt, black gloves, elbow gloves, gloves, asymmetrical gloves, single glove, single elbow glove, latex gloves, pink thighhighs, purple thighhighs, thighhighs, thighhighs under boots, zettai ryouiki, high heel boots, knee boots, thigh boots, boots, black footwear, high heels, breasts, small breasts, midriff, black leotard, multicolored leotard, highleg leotard, leotard, highleg, clothing cutout, center opening, turtleneck, latex, white jacket, shrug (clothing), long sleeves, black gloves, gloves, pink thighhighs, thighhighs, thigh boots, high heel boots, boots, pink footwear, high heels, cropped jacket, jacket, open jacket, open clothes, shrug (clothing) — https://civitai.com/models/1615827?modelVersionId=3398415
-- 2026-11-18 `anya-alstreim2-xl` (anima/anatomy) — Anya_Anima, 1girl, pink hair, long hair, medium hair, twintails, ponytail, sidelocks, blunt bangs, pink eyes, lips, hairband, breasts, small breasts, midriff, red cape, cape, crop top, sleeveless shirt, shirt, sleeveless, open clothes, buttons, white shorts, short shorts, shorts, belt, belt buckle, buckle, black gloves, elbow gloves, gloves, kneehighs, socks, knee boots, ankle boots, high heel boots, boots, black footwear, high heels, bare shoulders, breasts, small breasts, midriff, tattoo, jewelry, earrings, crop top, black shirt, sleeveless shirt, shirt, sleeveless, white skirt, miniskirt, pleated skirt, skirt, underwear, panties, highleg panties, pink panties, purple panties, highleg, panty straps, black belt, belt, buckle, thigh strap, thigh belt, black gloves, elbow gloves, gloves, asymmetrical gloves, single glove, single elbow glove, latex gloves, pink thighhighs, purple thighhighs, thighhighs, thighhighs under boots, zettai ryouiki, high heel boots, knee boots, thigh boots, boots, black footwear, high heels, breasts, small breasts, midriff, black leotard, multicolored leotard, highleg leotard, leotard, highleg, clothing cutout, center opening, turtleneck, latex, white jacket, shrug (clothing), long sleeves, black gloves, gloves, pink thighhighs, thighhighs, thigh boots, high heel boots, boots, pink footwear, high heels, cropped jacket, jacket, open jacket, open clothes, shrug (clothing) — https://civitai.com/models/1615827?modelVersionId=3398415
-- 2026-11-18 `mao-hakawa-asuka-saki-hentai-renzu-futari-anima` (anima/anatomy) — Mao Hakawa, red hair, long hair, pink eyes, hairclip, hoop earrings, short red dress, star print, spaghetti straps, red rope, shibari, breast bondage, thigh strap, Asuka, short hair, brown hair, green eyes, freckles, stud earrings — https://civitai.com/models/2901846?modelVersionId=3281495
-- 2026-11-18 `c-c-code-geass-lelouch-of-the-rebellion-anima` (anima/anatomy) — C.C_Anima, See Model Info for outfit — https://civitai.com/models/1834731?modelVersionId=3474299
-- 2026-11-18 `sailor-uranus-sailor-moon-anima` (anima/anatomy) — sailoruranus_pb82,, blonde hair, short hair, parted bangs, blue eyes, golden tiara,   earrings, blue choker,  makeup, small breasts,, sailor senshi uniform, white leotard, blue sailor collar, brooch, jewelry, covered navel, blue skirt, miniskirt, pleated skirt, yellow bow, ribbon, back bow, bow, elbow gloves, white gloves, black boots, short  boots, high heels,, holding saber, — https://civitai.com/models/2313377?modelVersionId=3458251
-- 2026-11-18 `ubette-goth-futa-oc-anima` (anima/anatomy) — ubette — https://civitai.com/models/3046233?modelVersionId=3463199
-- 2026-11-18 `draco-malfoid-malfoy-redteneri-genderswap-anima` (anima/character) — femdraco, 1girl, blonde hair, long hair, asymmetrical bangs, parted hair, hair intakes, hair behind ear, light-blue eyes, ringed eyes, pale skin, black hoop earrings, small breasts, hogwarts school uniform, black robe, grey sweater, collared shirt, green necktie, black pleated skirt, pantyhose, black loafers — https://civitai.com/models/2967285?modelVersionId=3362156
-- 2026-11-18 `kugisaki-nobara-jujutsu-kaisen-2nd-season-anima` (anima/character) — kugisaki nobara, jujutsu kaisen — https://civitai.com/models/1266763?modelVersionId=2963822
-- 2026-11-18 `sailor-venus-anima` (anima/character) — sailor venus,(solo:1.4),blonde hair,blue eyes,tiara,red hair bow,half updo,long hair,yellow back bow,brooch,blue bow,(no symbol orange choker:1.4),(sleeveless:1.4),jewelry,leotard,orange sailor collar,orange skirt,sailor senshi uniform,elbow gloves,white gloves,, (super sailor venus:1.4),(solo:1.4),blonde hair,blue eyes,tiara,red hair bow,half updo,long hair,yellow back bow,heart brooch,blue bow,star orange choker,elbow gloves,jewelry,leotard,orange sailor collar,orange skirt,sailor senshi uniform,white gloves,, aino minako,blonde hair,long hair,blue eyes,medium breasts,earrings,school uniform,blue skirt,hair bow,white shirt,blue sailor collar,serafuku,shirt,long sleeves,pleated skirt,red bowtie,bowtie, — https://civitai.com/models/1001281?modelVersionId=3276532
-- 2026-11-18 `Meiko Shiraki 白木芽衣子 Prison School 監獄学園 - AnimaBaseV1 - Anima - Meiko-Shiraki-Prison-School-AnimaBaseV1-StrangestArt` (anima/character) — shiraki_meiko, 1girl, hair bun, grey hair, brown eyes, glasses, large breasts, Meiko_uniform, jacket, white button-up shirt, open shirt, black skirt, black thighhighs,, Meiko_crop_top,  yellow tank top, crop top, pink shorts, dolphin shorts,, Meiko_Prison, striped crop top, striped pants, navel — https://civitai.com/models/2836819?modelVersionId=3201804
-- 2026-11-18 `euphoria-nemu-manaka-anima` (anima/character) — <lora:NemuManaka-Anima-v1-08:0.9>, ChopioNemu, brown hair, short hair with long locks, french braid, single hair bun, blunt bangs, purple eyes, looking at viewer, source_anime,, outfit_1, collar, black serafuku, black sailor collar, black shirt, grey neckerchief, breast pocket, long sleeves, black pleated skirt, black thighhighs,, white bra, white panties,, outfit_2, bdsm, collar, bondage outfit, o-ring body harness, black thighhighs, — https://civitai.com/models/2711043?modelVersionId=3045547
-- 2026-11-18 `atelier-yumia-anima` (anima/character) — atelier yumia anima — https://civitai.com/models/1392646?modelVersionId=3247839
-- 2026-11-18 `leona-morimoto-hentai-discipline-record-of-anima` (anima/character) — Leona Morimoto, 1girl, blonde hair, long hair, twin drills, blue eyes, half updo, hair bow, white bow, purple school uniform, two-tone jacket, necktie, pleated skirt, purple thighhighs, yellow trim, red armband, o-ring top, bondage outfit, red panties, elbow gloves, red gloves, highleg panties, latex, thigh boots, chastity bra, chastity belt, black collar, padlock, padlock on chastity belt, orange cloak — https://civitai.com/models/1738464?modelVersionId=3378238
-- 2026-11-18 `malfoid-harry-potter-fanfic-anima` (anima/character) — malfoid, blonde hair, long hair, green eyes, earrings, school uniform, collared shirt, green necktie, striped necktie, sweater, pleated skirt, thighhighs, cloak, — https://civitai.com/models/3011024?modelVersionId=3417144
-- 2026-11-18 `hatsune-miku-rabbit-hole-vocaloid-anima` (anima/character) — rabbithole bunny, blue eyes, pink pupils, blue hair, pink hair, two-tone hair, hair intakes, twintails, ahoge, x hair ornament, white fake rabbit ears, teardrop facial mark, detached collar, red bowtie, heart cutout, playboy bunny, pink ribbon, red nails, fishnet pantyhose, pink single thigh strap, black high heels,, rabbithole hoodie, blue eyes, pink pupils, blue hair, pink hair, two-tone hair, medium hair, surgical mask around neck, the price tag is attached to the hem of the hoodie., hood up, black hoodie, red nails, no print, no animal ears, bandaid on leg, garter straps, fishnet thighhighs, black high heels, — https://civitai.com/models/2986359?modelVersionId=3385819
-- 2026-11-18 `furinji-miu-kenichi-the-mightiest-disciple-anima` (anima/character) — furinji miu, blonde hair, long hair, blue eyes, fair skin, large breasts, curvy, parted bangs, mole, mole under eye, jacket, cropped jacket, open jacket, rolled up sleeves, purple unitard, high collar, bike shorts, tight clothes,, dougi, white jacket, wide sleeves, purple bodysuit, high collar, red belt, shorts, school uniform, white shirt, collared shirt, button up, red ribbon, ribbon tie, pleated skirt, miniskirt, yellow trim — https://civitai.com/models/3039695?modelVersionId=3454744
-- 2026-11-18 `kasugano-sakura-street-fighter-alpha2-zero-anima` (anima/character) — (kasugano_sakura), (brown eyes, brown hair, short hair, large breasts, bursting breasts), (hachimaki, high neck sports bra, high neck, sailor shirt, sports bra under sailor shirt, sailor collar, neckerchief, puffy short sleeves, midriff peek, mma gloves, red gloves, pleated skirt, miniskirt), (socks, high tops), (wind lift, red buruma peek), (forehead:1.3), (red high neck sports bra, sleeveless, midriff, buruma), (barefoot) — https://civitai.com/models/2073054?modelVersionId=3405036
-- 2026-11-18 `shifty-nikke-anima` (anima/character) — shifty, blue eyes, blue hair, two side up, long hair, hair ornament, animal ear headphones, headset, medium breasts, sailor collar, button badge, serafuku, blue neckerchief, grey shirt, short sleeves, wrist cuffs, breast pockets, impossible clothes, pouch, white dress, covered navel, bare legs, white footwear, sneakers, socks — https://civitai.com/models/2844483?modelVersionId=3211418
-- 2026-11-18 `haramura-nodoka-saki-anima` (anima/character) — haramura_nodoka, blue eyes, pink hair, long hair, hair bow, kiyosumi school uniform, serafuku, shirt overhang, midriff, blue skirt, petticoat, white thighhighs, — https://civitai.com/models/3014157?modelVersionId=3421220
+- 2026-11-23 `tentacle-breast-latch-anm-il-anima` (anima/anatomy) — tentacles, double breast latch, skindentation, single breast latch, tentacle breast grab, — https://civitai.com/models/1892876?modelVersionId=2954001
+- 2026-11-23 `ass-grab-concept-anima` (anima/anatomy) — gr4bb, hetero, 1girl, 1boy, ass grab, groping, ass focus — https://civitai.com/models/3056441?modelVersionId=3476964
+- 2026-11-23 `annie-hughes-the-iron-giant-anima` (anima/character) — 2d animation, flat colors,, anniehij,, auburn hair, updo, green eyes,pink waitress uniform, knee length, white collar, white waist apron, short sleeves, white footwear,, auburn hair, green eyes, hairband,blue long sleeve shirt, dark purple apron, black capri leggings,black footwear, — https://civitai.com/models/2971105?modelVersionId=3366908
+- 2026-11-23 `wednesday-addams-the-addams-family-anima` (anima/character) — wednesdaya, black hair, long hair, twin braids, black eyes, black necktie, white collar, vest, school jacket, skirt, pantyhose — https://civitai.com/models/3049254?modelVersionId=3467384
+- 2026-11-23 `kaede-hozuki-onimai-i-m-now-your-sister-on-anima` (anima/character) — K&3d3H0zuk1,1girl, solo, pink eyes, pink hair, blue hair, multicolored hair, two-tone hair, large breasts, K&3d3un1f0rm, blue skirt, shirt, necklace, bow, bracelet, untucked shirt, red bowtie, side ponytail, K&3d3sw1msu1t, large breasts, eyewear on head, swimsuit, pink nails, heart-shaped pink-tinted eyewear, green bikini, sandals, navel, hair flower, side ponytail, K&3d3succu, horns, tail, demon tail, earrings, pink high heels, bridal gauntlets, wings, ponytail — https://civitai.com/models/1039717?modelVersionId=3473969
+- 2026-11-23 `evil-queen-grimhilde-snowwhite-and-the-sev-anima` (anima/character) — grimhilde, green eyes, red lips, black coif, crown, black cape, purple robe, necklace, white collar, high collar, red rope belt — https://civitai.com/models/1545805?modelVersionId=3477427
+- 2026-11-23 `blg-lol-gwen-anima` (anima/character) — shiyishang,(((single x-shaped eye))),(((different pupils:1.2))),one pupil no shaped,blonde hair,drill hair,hair bow,pink hair,twin drills,twintails,two-tone hair,frills,maid headdress,bangs,cone hair bun,hair bun,long sleeves,blue eyes,purple bow,blue dress,gem,double bun,purple bowtie,apron,, gewen,(((single x-shaped eye))),(((different pupils:1.2))),one pupil no shaped,twin drills,drill hair,hair bow,blue eyes,black bow,frills,blue hair,ahoge,black dress,black gloves,puffy short sleeves,collarbone,bare shoulders,frilled dress,detached sleeves,grey dress, — https://civitai.com/models/3053808?modelVersionId=3473385
+- 2026-11-23 `kirill-shounen-ga-otona-ni-natta-natsu-anima` (anima/character) — kirill (shounen ga otona ni natta natsu) — https://civitai.com/models/3054505?modelVersionId=3474309
+- 2026-11-23 `shelly-farm-lessons-jab-comix-anima` (anima/character) — Shelly_Farm, long hair, blonde hair, blue eyes, makeup, red lipstick, heart-shaped face, huge breasts, petite body, wide hips, bimbo ass, heart-shaped ass, pubic hair, trimmed pubic hair, innie pussy, long legs,, long dress, brown dress, large white sun hat, sun hat, yellow sash with red rose, spaghetti straps,, pink mini dress, spaghetti straps,, jewelry, pearl necklace, gold hoop earrings, earrings, — https://civitai.com/models/2505230?modelVersionId=3469136
+- 2026-11-23 `nana-black-pink-hair-goth-girl-anima` (anima/character) — nana_ofc — https://civitai.com/models/3056706?modelVersionId=3477340
+- 2026-11-23 `kimberly-renolds-kim-kummings-jab-comix-anima` (anima/character) — kimr_kimkum, makeup, eye shadow, brown eyes, brown hair, big breasts, petite body, bimbo ass, pubic hair,, short hair, bob cut, parted bangs,, long hair,, collared white shirt, pencil skirt, buttons, — https://civitai.com/models/2678174?modelVersionId=3471734
+- 2026-11-23 `tsunade-naruto-anima` (anima/character) — TsunadeDM, 1girl, solo, blonde hair, brown eyes, forehead mark, mature female, large breasts, green haori, grey kimono, looking at viewer — https://civitai.com/models/3056406?modelVersionId=3476915
+- 2026-11-23 `aircraft-carrier-oni-kancolle-anm-il-anima` (anima/character) — aircraft carrier oni, aco_default, short dress, aco_summer, black straw hat — https://civitai.com/models/2349367?modelVersionId=3465327
+- 2026-11-23 `keisha-rabies-t-lagomorph-anima` (anima/character) — Keisha_kenny, long hair, brown hair, pink highlights, big breasts, fake breasts, dark skin, brown eyes, pink lips, lipstick, makeup, earrings, jewelry, nose ring, barbell nipple piercings, belly button piercing, petite body, abs, pink fingernails, wide hips, bubble butt, bimbo ass, athletic thighs,, pink cropped jacket, black mini bikini, thong, pink booty shorts, black choker,, pink top, off the shoulder, midriff, naval, pink lace panties, camel toe,, gold hoop earrings, — https://civitai.com/models/2449954?modelVersionId=3467065
+- 2026-11-23 `cinzia-lingerie-anima` (anima/clothing) — C1nz14L1ng,, lace panties, lace bra,, lingerie, lace-trimmed legwear, halterneck, — https://civitai.com/models/2815591?modelVersionId=3175554
+- 2026-11-23 `micro-bra-goofy-ai-anima` (anima/clothing) — micro bra, string bra — https://civitai.com/models/715063?modelVersionId=3467196
+- 2026-11-23 `darla-mini-dress-anima` (anima/clothing) — D4rl4M1n1,, dress, halterneck, — https://civitai.com/models/2803213?modelVersionId=3160399
+- 2026-11-23 `princess-bodysuit-anima` (anima/clothing) — Pr1nc3ss_Su17,, bodysuit, — https://civitai.com/models/2971296?modelVersionId=3369933
+- 2026-11-23 `cock-sock-anima` (anima/clothing) — cock sock, opaque cock sock, transparent cock sock — https://civitai.com/models/1955767?modelVersionId=3477883
+- 2026-11-23 `clear-straps-chunky-platform-sandals-anima` (anima/clothing) — CTBH0, chunky platform sandals,, two transparent plastic straps across each foot,, two transparent plastic straps, clear see-through straps — https://civitai.com/models/3005954?modelVersionId=3461590
 
 **Newest ingest candidates from the weekly update (proposals only; max 10):**
 
-- 2026-11-18 Age Slider LoRA | PonyXL SDXL (pony/utility) — trigger not stated — https://civitai.com/models/402667
-- 2026-11-18 NSFW: flat chested (sdxl/quality-detail) — flat chested — https://civitai.com/models/155622
-- 2026-11-18 THE PONYDEX (POKEMON) - [PONY XL | INDIGO XL] (pony/character) — Abra — https://civitai.com/models/561630
-- 2026-11-18 Age Slider LoRA | Illustrious XL (illustrious/utility) — trigger not stated — https://civitai.com/models/1025710
-- 2026-11-18 BArtstyle | Blue Archive Art Style LoRA | Anime Flat Color | 蔚蓝档案画风模型  (krea2/style) — azure youth anime art style — https://civitai.com/models/29215
-- 2026-11-18 Age Slider (pony/utility) — trigger not stated — https://civitai.com/models/468265
-- 2026-11-18 Tifa Lockhart (Final Fantasy 7) (Outfit Collection 23 Outfits) (illustrious/clothing) — tfff7lckhrt, brown eyes, black hair, long hair, swept bangs, silver earring, jewelry, white tank top, black undershirt, midriff, bare shoulders, toned, black gloves, elbow pad, red arm guard, single arm guard, elbow gloves, fingerless gloves, belt, black skirt, miniskirt, suspender skirt, black thighhighs, zettai ryouiki, suspenders, navel, — https://civitai.com/models/1242549
-- 2026-11-18 [PonyXL + 1.5] Pokemon - Lillie (pony/character) — 1lillie1, blonde hair, long hair, green eyes, 2default2, twin braids, white sunhat, white dress, sleeveless dress, kneehighs, blue footwear, 3anniversary3, twin braids, blue dress, purple dress, white gloves, elbow gloves, blue footwear, 4ponytail4, ponytail, white shirt, white skirt, pink backpack, white socks, white footwear — https://civitai.com/models/56025
-- 2026-11-18 (SDXL/Pony/SD1.5)  Sono Bisque Doll wa Koi wo Suru - Marin Kitagawa (pony/character) — Kitagawa Marin — https://civitai.com/models/362837
-- 2026-11-18 Marin Kitagawa (My Dress-Up Darling) - All cosplays, appearances, and  (illustrious/clothing) — mar1n, 1girl, blonde hair, long hair, multicolored hair, red eyes | pink nails, nail polish, fingernails, jewelry, earrings, ear piercing, necklace, choker, barbell piercing, bracelet, Shizuku Kuroe, cosplay, leash, wig, purple eyes, solo, purple hair, thighhighs, apron, frills, black thighhighs, dress, indoors, wide sleeves, chain leash, makeup, black dress, smile, lipstick, nail polish, necktie, detached collar, hair ornament, breasts, flower, frilled dress, black headwear, bonnet, red rose, hairband, Black Lobelia, long hair, cleavage, black gloves, collarbone, leotard, corset,  cosplay, highleg, epaulettes, dress, heterochromia, blue eyes, cleavage, red eyes, hat, choker, large breasts, black headwear, black choker, grey hair, peaked cap, military hat, coat, hair between eyes, jacket, collarbone, white hair, Prisoner Veronica, sharp teeth, breasts, white hair, dark-skinned female, dark skin, collar, teeth, hair over one eye, yellow eyes, belt bra, large breasts, ahoge, short hair, buckle, collarbone, bare shoulders, belt, partially nude, underboob — https://civitai.com/models/975648
+- 2026-11-23 Lifting Shirt With Mouth | olaz (sdxl/clothing) — lifting shirt with mouth, clothes in mouth, mouth hold — https://civitai.com/models/800776
+- 2026-11-23 Character Concepts (sdxl/character) — Aegon Targaryen person — https://civitai.com/models/1881120
+- 2026-11-23 桜Saku-_0x | Shiiro's Styles (krea2/style) — 桜-_01 — https://civitai.com/models/2145702
+- 2026-11-23 Chun Li - Street Fighter (SF6) (pony/character) — ChnLixl, — https://civitai.com/models/180969
+- 2026-11-23 Red Sonja l Anima illustrious NoobAI-vPred & PonyXL (illustrious/character) — rsonjadg,, long hair, red hair, green eyes,, armor, bikini armor, fingerless gloves, boots, pauldrons, pelvic curtain,, fur trim, long cape, fur cape,  — https://civitai.com/models/946543
+- 2026-11-23 Make em Thicc! (Bustyfier) (krea2/concept) — chubby, busty, curvy, voluptuous — https://civitai.com/models/550708
+- 2026-11-23 Bounties / Commissions / Requests (illustrious/character) — 1girl, solo, furry, furry female, breasts, rabbit girl, animal nose, animal ears, monochrome, tail, short hair, rabbit ears, rabbit tail, body fur, greyscale, — https://civitai.com/models/2268015
+- 2026-11-23 DollCore fantasy creatures collection (moss/style) — DollcoreMouse — https://civitai.com/models/1974894
+- 2026-11-23 oval face slider (moss/utility) — trigger not stated — https://civitai.com/models/2306335
+- 2026-11-23 Jade - Mortal Kombat (MK11) (pony/character) — jadexl, — https://civitai.com/models/127970
 <!-- AUTO-UPDATE:END -->
 
 ## How to look up any LoRA
@@ -174,7 +174,7 @@ Pairs with a plain, believable scene description; avoid stacking with cinematic 
 
 **Pony (Pony Diffusion XL)**
 - `amateur-style-diffusion-pony` — `amateurQuironStyle`, `amateurQuiron`, `flash photo`, `webcam photo` · strength `0.7 - 1` (stated) · 4,157 dl · 👑 Amateur Style Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious Based on Illustrious thi · [source](https://civitai.com/models/745518?modelVersionId=833676)
-- `trans-girl-selfie-pony` — `tgselfie` · strength not stated · 401 dl · [source](https://civitai.com/models/2006272?modelVersionId=2270821)
+- `facesitting-femdom-selfie-pony` — `Femdom_selfie` · strength not stated · 551 dl · [source](https://civitai.com/models/1304489?modelVersionId=1472071)
 
 **Anima**
 - `ILANIMA Irrumatio selfie NSFW Concept - ANIMA - NSFW_selfie_epoch_3` — `1girl, solo focus, selfie, reaching towards viewer, looking at viewer,`, `deepthroat,`, `clothed female nude male` · strength `0.7-0.9` (stated) · 907 dl · Like my model? Review, like, and post an image! Hope you have a nice day! Thanks! Just because why n · [source](https://civitai.com/models/2253084?modelVersionId=3249951)
@@ -285,8 +285,8 @@ Name the decade in the prompt text as well as the trigger.
 - `hentai-comic-random-generator-hard-core-il-ill` — `fcomichardcore, (comic:1.25),(Multi view, Frame, Text, speech bubble, ` · strength not stated · 16,026 dl · ⬇️2026 Anima model⬇️ 📢The prompts for the Anima model and the Illustrious model are different. 🖼️Wid · [source](https://civitai.com/models/588622?modelVersionId=2166991)
 
 **SDXL**
+- `ouka-cartoon-style-xl` — trigger not stated · strength not stated · 49 dl · [source](https://civitai.com/models/2321501?modelVersionId=2611636)
 - `sano-comic-xl` — `1girl, aika, blonde hair, medium hair, hair down, hair in ponytail, br` · strength not stated · 32 dl · [source](https://civitai.com/models/3055031?modelVersionId=3474989)
-- `dizzycartoonstyle-e10-xl` — `dizzycartoonstyle` · strength not stated · 19 dl · [source](https://civitai.com/models/2950113?modelVersionId=3341094)
 
 **Pony (Pony Diffusion XL)**
 - `hentai-comic-random-generator-hard-core-il-pony` — `(comic:1.25),(Multi view, Frame, Text, speech bubble, frame, heart, tr` · strength not stated · 27,500 dl · ⬇️2026 Anima model⬇️ 📢The prompts for the Anima model and the Illustrious model are different. 🖼️Wid · [source](https://civitai.com/models/588622?modelVersionId=657169)
@@ -314,7 +314,8 @@ Name the decade in the prompt text as well as the trigger.
 - `japanese-style-toilet-girl-il-ill` — `((jptoilet)) , ((Thighs buried in wall)), solo, anus, pussy, ((from ab` · strength not stated · 2,304 dl · The learning materials are available here. Please feel free to use them. https://mega.nz/folder/Q0gn · [source](https://civitai.com/models/1899949?modelVersionId=2242138)
 
 **SDXL**
-- `Ink Splatter Abstract Art Style SDXL LoRA - v1.0 - art_ink_splatter_abstract_v1` — trigger not stated · strength not stated · 41 dl · [source](https://civitai.com/models/2870349?modelVersionId=3243001)
+- `shinkai-style-xl` — trigger not stated · strength not stated · 99 dl · [source](https://civitai.com/models/2316075?modelVersionId=2605675)
+- `kiritani-tsukiyo-xl` — trigger not stated · strength not stated · 53 dl · [source](https://civitai.com/models/2323585?modelVersionId=2613918)
 
 **Pony (Pony Diffusion XL)**
 - `hash sketch - v 8.26 noobai - Desenho_de_Rachurado` — trigger not stated · strength not stated · 17 dl · [source](https://civitai.com/models/2242730?modelVersionId=2524719)
@@ -373,8 +374,8 @@ Name the decade in the prompt text as well as the trigger.
 - `raven-mercer-a-gothic-beauty-with-a-danger-xl` — `cfRavenWoman` · strength not stated · 24 dl · [source](https://civitai.com/models/3047362?modelVersionId=3464623)
 
 **Pony (Pony Diffusion XL)**
-- `karin-cecil-vongielen-space-pirate-sara-uc-pony` — `vongielentwin`, `black hair`, `long hair`, `red eyes` · strength not stated · 302 dl · Base version, trained here on Civitai 6 Epochs, 99 uncropped pictures, 0.3 threshhold, 20 tags, 3 re · [source](https://civitai.com/models/1191236?modelVersionId=1341210)
-- `sara-scorpion-pirat-sala-uchuu-kaizoku-sar-pony` — `Sara_Scorpion`, `blonde hair, blue eyes, long hair, side-swept bangs, earrings,`, `dark blue coat, long coat, open coat, red inner coat, high collar, sho`, `visual novel style, game cg,` · strength not stated · 180 dl · First version of the 50th Lora. · [source](https://civitai.com/models/2486705?modelVersionId=2795758)
+- `monsterxgirl-pony` — `monsterXgirl` · strength not stated · 7,630 dl · V 1.0 trained with Pony Diffusion V6 XL V 1.0_SP trained with 2.5D_Prony C1.5 · [source](https://civitai.com/models/388308?modelVersionId=433421)
+- `monsterxgirl-hell-pony` — `monsterXgirl` · strength not stated · 4,718 dl · [source](https://civitai.com/models/414369?modelVersionId=461767)
 
 **Anima**
 - `moriimee-gothic-niji-journey-style-anima` — `realistic` · strength `0.8-1` (stated) · 3,603 dl · Trained on Anima with 36 pictures. Best result with weight between : 0.8-1. Prompts : realistic Insp · [source](https://civitai.com/models/2485109?modelVersionId=2945538)
@@ -430,8 +431,8 @@ Search `data/loras.jsonl` by the character name (`rg -i name`). Use ONE identity
 Describe a single motivated light source in prose too.
 
 **Illustrious / NoobAI (Illustrious-XL based)**
+- `rei-ayanami-neon-genesis-evangelion-ill` — `1girl,blue hair,red eyes,short hair,bangs,pale skin,hair between eyes`, `tokyo-3 school uniform,school uniform,black socks,socks,ribbon,white f`, `plugsuit,bodysuit,white bodysuit,breasts,interface headset,medium brea`, `plugsuit,bodysuit,black bodysuit,interface headset,breasts,small breas` · strength not stated · 2,200 dl · Rei Ayanami from EVA Anima Trigger Word: Rei_Anima Suggested Prompts: Appearance: 1girl,blue hair,re · [source](https://civitai.com/models/1711753?modelVersionId=1937061)
 - `maya-ibuki-neon-genesis-evangelion-ill` — `Maya_Ibuki`, `hat, uniform, black hair, beret, boots, black footwear, black eyes, mi`, `1girl, uniform, brown hair, short hair, pantyhose, military uniform, b` · strength not stated · 1,222 dl · Maya Ibuki from EVA Tragger word: Maya_Ibuki Outfit 1: 1girl, uniform, brown hair, short hair, panty · [source](https://civitai.com/models/1613043?modelVersionId=1825441)
-- `digitaldelights-impossible-downward-dog-ill` — `<Lora:DigitalDelights-impossible-downward-dog:1>, top-down bottom-up, ` · strength not stated · 1,130 dl · Name is self explanatory it's a yoga pose named dog down taking it to the extreme XD · [source](https://civitai.com/models/2143059?modelVersionId=2423989)
 
 **Anima**
 - `vixon-s-styles-gothic-neon-anima` — `g0thic n30n, neon lights, glowing` · strength not stated · 5,773 dl · the OG dataset now brought to anima! Hey guys! Hope you love using this new LoRA as much as I loved  · [source](https://civitai.com/models/888231?modelVersionId=3022620)
@@ -442,8 +443,8 @@ Describe a single motivated light source in prose too.
 - `fleshlight_000006750` — `fleshlight` · strength not stated · 992 dl · Man masturbating with a fleshlight. Training captions include the following (but does not always wor · [source](https://civitai.com/models/2766256?modelVersionId=3113736)
 
 **MOSS (Moss Image / kromoss)**
+- `better-light-shadow-moss` — trigger not stated · strength not stated · 774 dl · Lived-in home interiors with bookshelves, plants and worn wood, lit through window lattices, shutter · [source](https://civitai.com/models/3039481?modelVersionId=3454405)
 - `realistic-night-outdoor-photo-real-streetl-moss` — trigger not stated · strength not stated · 363 dl · Photos taken outdoors at night: bus stops, street food stalls, canal railings, parking lots, rooftop · [source](https://civitai.com/models/3048122?modelVersionId=3465868)
-- `amish-barn-straw-hats-suspenders-light-thr-moss` — trigger not stated · strength not stated · 187 dl · An Amish farm in Pennsylvania: weathered wide-plank barns, hay, wooden gates, gravel yards, buggies  · [source](https://civitai.com/models/3034848?modelVersionId=3448284)
 
 - Suggest ingest: [S1 Dramatic Lighting](https://civitai.com/models/661736) (illustrious, 63,463 dl) — `s1_dram` · strength not stated — **downloads 63463 >= 2x best available (3749) in same family+category**
 - Suggest ingest: [Smooth Lighting Enhancer (NoobAI/Illustrious)](https://civitai.com/models/1204179) (illustrious, 24,842 dl) — trigger not stated · strength `0.5` (stated) — **downloads 24842 >= 2x best available (3749) in same family+category**
@@ -554,8 +555,8 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 - `marie-breast-helper_epoch_12-ill` **[HF repo only - needs adding to Graydient]** _(epoch-only)_ — trigger not stated · strength not stated · no source link
 
 **SDXL**
+- `ski-slope-breasts-mh3-ani-kr2-zit-f1d-pny-xl` — `SteepSlopeTiddies`, `large swooping breasts`, `medium swooping breasts`, `small swooping breasts` · strength `1.10` (stated) · 2,620 dl · Moss XXL / MH3 XXL / Ani XXL / Krea2 XXL / ZiT XXL / ZiT 1.2 / F1D XXL / F1D 1.2 / PNY 1.2 / ILL 1.2 · [source](https://civitai.com/models/942483?modelVersionId=1642144)
 - `flat-chest-xl` — `flat body` · strength `1.0` (stated) · 605 dl · Updated dataset  Tags - flatties, flat-chest, flat, chest, petite, nipples, solo, 1girl, nude, navel · [source](https://civitai.com/models/2240675?modelVersionId=3145094)
-- `huge-sag-breasts-xl` — trigger not stated · strength not stated · 223 dl · [source](https://civitai.com/models/2939810?modelVersionId=3328196)
 
 **Pony (Pony Diffusion XL)**
 - `grabbing-breasts-pony` — `grabbing breasts` · strength not stated · 7,694 dl · The strength of Lora is recommended to be around 0.8. · [source](https://civitai.com/models/630699?modelVersionId=705069)
@@ -603,7 +604,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 - `flaccid-vtx-flaccid-uncut-penis-moss` — `flaccid penis` · strength not stated · 1,143 dl · Not sure if I like MOSS over Krea 2 for photorealism, but it's really fast and can do a wider variet · [source](https://civitai.com/models/3008280?modelVersionId=3413532)
 - `f-ing-dick-moss` — trigger not stated · strength not stated · 1,058 dl · Note: You can significantly improve the quality by using a BBOX (Bounding Box) to show the model whe · [source](https://civitai.com/models/3014843?modelVersionId=3422079)
 
-- Suggest ingest: [Nipples XL](https://civitai.com/models/171014) (sdxl, 73,706 dl) — `oval nipples`, `puffy nipples`, `dark nipples`, `ghost nipples` · strength not stated — **downloads 73706 >= 2x best available (1707) in same family+category**
+- Suggest ingest: [Nipples XL](https://civitai.com/models/171014) (sdxl, 73,706 dl) — `oval nipples`, `puffy nipples`, `dark nipples`, `ghost nipples` · strength not stated — **downloads 73706 >= 2x best available (2620) in same family+category**
 - Suggest ingest: [[PonyXL/ILXL] Pull out Penis Cumtrail](https://civitai.com/models/467896) (illustrious, 40,651 dl) — `cum string, cumtrail, solo focus`, `cumtrail vagina to penis, , after sex, pulling out penis, cum on penis`, `cumtrail mouth to penis, , pulling out penis, after oral, after ferrat`, `cumtrail breast to penis, , pulling out penis, after paizuri, cum on b` · strength not stated — **downloads 40651 >= 2x best available (10931) in same family+category**
 - Suggest ingest: [Penis Worship](https://civitai.com/models/514556) (illustrious, 39,536 dl) — `penis worship`, `heart-shaped pupils`, `penis on face`, `penis on head` · strength `0.4 - 0.6` (stated) — **downloads 39536 >= 2x best available (10931) in same family+category**
 
@@ -639,8 +640,8 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 - `better-pussy-moss` — trigger not stated · strength not stated · 1,113 dl · Moss knows anatomy pretty well out of the box but i find it likes to make multiple labia lips, or st · [source](https://civitai.com/models/3039119?modelVersionId=3453860)
 
 - Suggest ingest: [Labiaplasty Innie Pussy Adjuster [KR2 K9B ZImage SDXL Qwen Chroma SD1]](https://civitai.com/models/112299) (krea2, 176,773 dl) — trigger not stated · strength not stated — **downloads 176773 >= 2x best available (32481) in same family+category**
-- Suggest ingest: [Real Pussy - Lily](https://civitai.com/models/86788) (sdxl, 99,961 dl) — `pussy_front`, `pussy_rear`, `toys_front`, `toys_rear` · strength not stated — **downloads 99961 >= 2x best available (1707) in same family+category**
-- Suggest ingest: [Real Pussy - Peach](https://civitai.com/models/99174) (sdxl, 87,846 dl) — `pussy_scale1`, `pussy_scale2`, `pussy_scale3` · strength not stated — **downloads 87846 >= 2x best available (1707) in same family+category**
+- Suggest ingest: [Real Pussy - Lily](https://civitai.com/models/86788) (sdxl, 99,961 dl) — `pussy_front`, `pussy_rear`, `toys_front`, `toys_rear` · strength not stated — **downloads 99961 >= 2x best available (2620) in same family+category**
+- Suggest ingest: [Real Pussy - Peach](https://civitai.com/models/99174) (sdxl, 87,846 dl) — `pussy_scale1`, `pussy_scale2`, `pussy_scale3` · strength not stated — **downloads 87846 >= 2x best available (2620) in same family+category**
 
 ### 18. Hands, feet, face and small anatomy
 
@@ -667,7 +668,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 
 **MOSS (Moss Image / kromoss)**
 - `door-peephole-view-fisheye-visitor-at-the-moss` — trigger not stated · strength not stated · 729 dl · Looking out through an electronic door peephole: a high fisheye angle with the visitor in the center · [source](https://civitai.com/models/3019310?modelVersionId=3427972)
-- `feet-moss` — trigger not stated · strength `0.7` (stated) · 543 dl · A bare-feet concept LoRA for MOSS-Image. Trigger word: feet Trained on 300 real studio photographs ( · [source](https://civitai.com/models/3022702?modelVersionId=3432393)
+- `university-classroom-japanese-american-chi-moss` — trigger not stated · strength `0.6` (stated) · 607 dl · Description Four kinds of realistic university classrooms (all written as college classes, with adul · [source](https://civitai.com/models/3026202?modelVersionId=3436923)
 
 - Suggest ingest: [Hands XL + SD 1.5 + F1D + Pony + Illustrious + zit + ZIB](https://civitai.com/models/200255) (illustrious, 314,114 dl) — `detailed` · strength not stated — **downloads 314114 >= 2x best available (10931) in same family+category**
 - Suggest ingest: [NSFW POV All In One SDXL (Realistic/Anime/WD14 - 74MB Version Availabl](https://civitai.com/models/144203) (sdxl, 222,847 dl) — `blowjob`, `butterfly sex`, `cumshot`, `doggy style` · strength `0.5 - 0.8` (stated) — **downloads 222847 >= 2x best available (1779) in same family+category**
@@ -681,6 +682,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 
 **SDXL**
 - `muscle-mommy-female-bodybuilder-fbb-flux-i-xl` — `Muscl3-m0mmy` · strength not stated · 179 dl · Create your own sexy muscle mommy, have fun! · [source](https://civitai.com/models/1262213?modelVersionId=1423389)
+- `sit-on-belly-feet-on-face-xl` — `Sit_on_belly_feet_on_face` · strength not stated · 159 dl · [source](https://civitai.com/models/2044051?modelVersionId=2313452)
 
 **Pony (Pony Diffusion XL)**
 - `Foot Worship - Foot Licking - Femdom - Foot Fetish Poses Pony SDXL - V1 - Foot_Worship_-_Foot_Licking_-_Femdom_-Foot_Fetish_Poses-000002` — trigger not stated · strength not stated · 2,846 dl · V1. · [source](https://civitai.com/models/561477?modelVersionId=625393)
@@ -700,7 +702,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 
 - Suggest ingest: [[Flux/Pony] Perfect Full Round Breasts & Slim Waist](https://civitai.com/models/61099) (pony, 143,865 dl) — `busty breasts` · strength not stated — **downloads 143865 >= 2x best available (11319) in same family+category**
 - Suggest ingest: [BFS - Best Face Swap](https://civitai.com/models/2027766) (krea2, 110,251 dl) — `body_swap: replace the person with the reference person.` · strength not stated — **downloads 110251 >= 2x best available (32481) in same family+category**
-- Suggest ingest: [Real Pussy - Cameltoe](https://civitai.com/models/137423) (sdxl, 63,670 dl) — `cameltoe_body`, `cameltoe_hips`, `cameltoe_pussy` · strength not stated — **downloads 63670 >= 2x best available (1707) in same family+category**
+- Suggest ingest: [Real Pussy - Cameltoe](https://civitai.com/models/137423) (sdxl, 63,670 dl) — `cameltoe_body`, `cameltoe_hips`, `cameltoe_pussy` · strength not stated — **downloads 63670 >= 2x best available (2620) in same family+category**
 
 ### 20. Lingerie, latex, bodysuits, corsets
 
@@ -726,10 +728,10 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 
 **MOSS (Moss Image / kromoss)**
 - `micro-bikini-thong-pull-for-moss` — trigger not stated · strength `0.5` (stated) · 843 dl · This model generates a low cut sling style micro bikini. This model also does well with getting the  · [source](https://civitai.com/models/3022730?modelVersionId=3432428)
-- `base-candid-adjusting-panties-moss` — `4dju5t1ng-p4nt135	She is adjusting her panties.` · strength not stated · 277 dl · generates mid-action shots of a woman adjusting her underwear try: 4dju5t1ng-p4nt135 She is adjustin · [source](https://civitai.com/models/3048896?modelVersionId=3466869)
+- `bdsm-leather-metal-latex-gear-megapack-moss` — trigger not stated · strength `1.0` (stated) · 347 dl · All images posted on SFT model, 30 steps, CFG 3.5, strength of 1.0  See captions in sample images. P · [source](https://civitai.com/models/3056921?modelVersionId=3477691)
 
 - Suggest ingest: [クロッチずらし/panties aside(XL,Pony)](https://civitai.com/models/471385) (illustrious, 33,017 dl) — `panties aside, panties, pussy`, `anus` · strength not stated — **downloads 33017 >= 2x best available (6777) in same family+category**
-- Suggest ingest: [セクシーランジェリー/babydoll,sexy lingerie(SD,ILL,pony)](https://civitai.com/models/522201) (illustrious, 25,785 dl) — `babydoll` · strength not stated — **downloads 25785 >= 2x best available (6777) in same family+category**
+- Suggest ingest: [セクシーランジェリー/babydoll,sexy lingerie(SD,ILL,pony)](https://civitai.com/models/522201) (illustrious, 26,220 dl) — `babydoll` · strength not stated — **downloads 26220 >= 2x best available (6777) in same family+category**
 - Suggest ingest: [No Bra SDXL](https://civitai.com/models/137296) (sdxl, 17,694 dl) — `no bra`, `covered nipples` · strength not stated — **downloads 17694 >= 2x best available (1359) in same family+category**
 
 ### 21. Stockings, thigh-highs, heels and shoes
@@ -754,8 +756,8 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 - `glossy-pantyhose-flux-krea2` — `glossy pantyhose flux krea2` · strength not stated · 1,631 dl · You can use it for glossy or shiny pantyhose. Testet on white, black, tan and brown. · [source](https://civitai.com/models/1443102?modelVersionId=3247385)
 
 **MOSS (Moss Image / kromoss)**
+- `shoes-socks-realism-sneakers-sports-socks-moss` — trigger not stated · strength `0.6` (stated) · 212 dl · Description Clean, everyday, realistic photos of sneakers and sports socks: - Single-shoe product sh · [source](https://civitai.com/models/3025857?modelVersionId=3436481)
 - `heel-grabbers-base-moss` — trigger not stated · strength not stated · 190 dl · Its nice to see you again OBVIOUS PERSON OF TASTE! I spent some time making something your 1girl is  · [source](https://civitai.com/models/3047057?modelVersionId=3464228)
-- `10-inches-pleaser-heels-moss` — `101ph`, `[Infinity997,Beyond008,Beyond009,Beyond010LG,Beyond010LG],`, `10 inch platform heels, [color,clear] massive extreme platform soles, `, `[color,clear] [criss-cross,slender thin woven interlaced multi-strap,p` · strength not stated · 166 dl · My Character LoRA Gallery (1000+ Downloadable Character LoRAs & 500+ Runnable Online) Moss Image: St · [source](https://civitai.com/models/1777689?modelVersionId=3451681)
 
 - Suggest ingest: [Tifa Lockhart (Final Fantasy 7) (Outfit Collection 23 Outfits)](https://civitai.com/models/1242549) (illustrious, 25,090 dl) — `tfff7lckhrt, brown eyes, black hair, long hair, swept bangs, silver ea` · strength not stated — **downloads 25090 >= 2x best available (6777) in same family+category**
 - Suggest ingest: [pantyhose](https://civitai.com/models/26760) (sdxl, 24,942 dl) — `panntyhose`, `black pantyhose`, `white pantyhose` · strength `0.5` (stated) — **downloads 24942 >= 2x best available (1359) in same family+category**
@@ -788,7 +790,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 - `4472-swimsuit-party-xl` — `@ruanyi4472,areola slip,long sleeves,o-ring,revealing clothes,purple d` · strength not stated · 281 dl · Hello everyone! Whenever a new model is released, I just have to try training it and really put it t · [source](https://civitai.com/models/3010194?modelVersionId=3416032)
 
 - Suggest ingest: [Slingshot swimsuit [SD1.5/Pony/Illustrious/Anima]](https://civitai.com/models/7957) (illustrious, 133,438 dl) — `slingshot swimsuit` · strength not stated — **downloads 133438 >= 2x best available (6777) in same family+category**
-- Suggest ingest: [Cumflood](https://civitai.com/models/18665) (illustrious, 36,308 dl) — `cumallover`, `cumflooding`, `fillingpool`, `hyperejaculation` · strength not stated — **downloads 36308 >= 2x best available (9653) in same family+category**
+- Suggest ingest: [Cumflood](https://civitai.com/models/18665) (illustrious, 36,366 dl) — `cumallover`, `cumflooding`, `fillingpool`, `hyperejaculation` · strength not stated — **downloads 36366 >= 2x best available (9653) in same family+category**
 - Suggest ingest: [SDXL_Sexy underwear](https://civitai.com/models/124782) (sdxl, 10,105 dl) — `bikini`, `underwear`, `Lace` · strength `0.6-1.5` (stated) — **downloads 10105 >= 2x best available (1359) in same family+category**
 
 ### 23. Costumes, uniforms and cosplay (adult characters)
@@ -801,7 +803,7 @@ All characters must be adults.
 
 **SDXL**
 - `80s-aerobic-outfit-xl` — `a3robic`, `80s aerobic outfit` · strength not stated · 479 dl · [source](https://civitai.com/models/517542?modelVersionId=575094)
-- `outfit-futa-xl` — trigger not stated · strength not stated · 185 dl · V1 · [source](https://civitai.com/models/663022?modelVersionId=741974)
+- `sparkling-party-dress-xl` — `Sparkly_party_dress` · strength not stated · 198 dl · [source](https://civitai.com/models/2059517?modelVersionId=2330587)
 
 **Pony (Pony Diffusion XL)**
 - `costumefishnet-bodysuit-request-pony` — `fishnet bodysuit` · strength not stated · 4,406 dl · [source](https://civitai.com/models/815349?modelVersionId=911750)
@@ -849,7 +851,7 @@ All characters must be adults.
 - `deep-throat-dildo-gag-moss` — `deep throating deepdilgag`, `dildo gag strapped into throat`, `bulging throat` · strength not stated · 642 dl · Generates big, thick cock gags in the subject's throat. Currently only trained on a pool of female i · [source](https://civitai.com/models/2383141?modelVersionId=3425010)
 - `barbell-nipple-piercings-ultra-hd-moss` — `nipple piercings` · strength not stated · 532 dl · Barbell Nipple Piercings Trained with at 1024x1024 with hand cropped patches from 20MP images High d · [source](https://civitai.com/models/2357066?modelVersionId=3451406)
 
-- Suggest ingest: [Cumflood](https://civitai.com/models/18665) (illustrious, 36,308 dl) — `cumallover`, `cumflooding`, `fillingpool`, `hyperejaculation` · strength not stated — **downloads 36308 >= 2x best available (9653) in same family+category**
+- Suggest ingest: [Cumflood](https://civitai.com/models/18665) (illustrious, 36,366 dl) — `cumallover`, `cumflooding`, `fillingpool`, `hyperejaculation` · strength not stated — **downloads 36366 >= 2x best available (9653) in same family+category**
 - Suggest ingest: [乳首責め/nipple pull](https://civitai.com/models/627113) (illustrious, 33,549 dl) — `nipple pull,holding,1girl,nipples,1boy,nipple piercing,chain,` · strength not stated — **downloads 33549 >= 2x best available (10931) in same family+category**
 - Suggest ingest: [Milking Machines](https://civitai.com/models/419704) (pony, 16,179 dl) — `milking machine,suction device,milk machine,harness,object insertion,s` · strength not stated — **downloads 16179 >= 2x best available (7814) in same family+category**
 
@@ -866,8 +868,8 @@ Camera/framing LoRAs go early in the stack; keep strength moderate.
 - `bathroom-booty-selfie-pose-sink-butt-influ-xl` — `Bo0ty_s3lfie_p0se` · strength not stated · 193 dl · Improve your AI influencer with a classic fan-favorite pose of the booty selfie (also called "sink b · [source](https://civitai.com/models/2406389?modelVersionId=2705689)
 
 **Pony (Pony Diffusion XL)**
-- `tg-rear-shot-trans-girls-from-behind-pony` — `TGRearShot` · strength not stated · 265 dl · This is mostly to generate a better rear angle of trans women. I've had decent luck with at 0.6 to 1 · [source](https://civitai.com/models/2015785?modelVersionId=2281365)
-- `wide-shot-long-shot-zoom-out-pony` — `Wide shot` · strength not stated · 131 dl · Don't like how all your images are so close to the character? The wide shot view is zoomed out so yo · [source](https://civitai.com/models/2623769?modelVersionId=2946007)
+- `femdom-pov-v1-pony` — `Upskirt_POV_` · strength not stated · 1,024 dl · [source](https://civitai.com/models/1692530?modelVersionId=1915493)
+- `facesitting-femdom-selfie-pony` — `Femdom_selfie` · strength not stated · 551 dl · [source](https://civitai.com/models/1304489?modelVersionId=1472071)
 
 **Anima**
 - `fpov-anima` — `female pov looking down her breasts` · strength not stated · 6,246 dl · Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advic · [source](https://civitai.com/models/427349?modelVersionId=2948925)
@@ -939,7 +941,7 @@ Camera/framing LoRAs go early in the stack; keep strength moderate.
 
 **MOSS (Moss Image / kromoss)**
 - `cum-xl` — trigger not stated · strength not stated · 2,247 dl · Commonly used vocabulary in captioning: - Fluid states (use one or two): glossy · thick white · visc · [source](https://civitai.com/models/3012757?modelVersionId=3419412)
-- `pov-blowjob-moss` — `Highly explicit, high-angle, close-up photo of a nude woman. She is pe` · strength not stated · 1,272 dl · Basic Prompt: Highly explicit, high-angle, close-up photo of a nude woman. She is performing oral se · [source](https://civitai.com/models/2514609?modelVersionId=3434597)
+- `deepthroat-k3nk-moss` — trigger not stated · strength `0.7-1.0` (stated) · 1,276 dl · Deepthroat & Side-Throat - MOSS-Image LoRA - K3NK Trained on: 2944 images (997 deepthroat + 1947 sid · [source](https://civitai.com/models/3030010?modelVersionId=3441983)
 
 - Suggest ingest: [Subtle Poses](https://civitai.com/models/1444070) (sdxl, 43,698 dl) — `cum`, `cum on body`, `cum in mouth`, `cum on breasts` · strength `0.25-0.75` (stated) — **downloads 43698 >= 2x best available (7022) in same family+category**
 - Suggest ingest: [Pov Blowjob + Titjob + Handjob [updated]](https://civitai.com/models/446163) (illustrious, 40,457 dl) — `pov, 1girl, 1boy,`, `fellatio,`, `paizuri,`, `handjob,` · strength not stated — **downloads 40457 >= 2x best available (9704) in same family+category**
@@ -986,7 +988,7 @@ Use ONE position LoRA per image.
 
 **SDXL**
 - `pornmaster-projectile-cumejaculationcumsho-xl` — `projectile cum, penis,` · strength not stated · 4,139 dl · SDXL-V1培訓字幕excel檔案下載。 SDXL-V1 training subtitle excel file download. -- 培训图片包含男同性恋，要生成女性图片正面提示词放入女性聚 · [source](https://civitai.com/models/950655?modelVersionId=1064347)
-- `cumshot-xl` — trigger not stated · strength not stated · 455 dl · [source](https://civitai.com/models/1538069?modelVersionId=1740302)
+- `cumgalora-xl` — `CumgaLoRa` · strength not stated · 880 dl · [source](https://civitai.com/models/1933788?modelVersionId=2188713)
 
 **Pony (Pony Diffusion XL)**
 - `hentai-falling-into-the-toilet-girl-3-shot-pony` — `((3girls)), multiple views, multiple frame, (covered nipples),(covered` · strength not stated · 4,294 dl · This's LORA who turns cheeky girls into cum toilets.. Due to its structure, it is effective to gener · [source](https://civitai.com/models/677434?modelVersionId=758325)
@@ -1099,6 +1101,7 @@ Consensual adult scenes only.
 
 **MOSS (Moss Image / kromoss)**
 - `trio-for-threesomes-moss` — trigger not stated · strength not stated · 305 dl · Trio is a Krea 2 LoRA trained on 153 captioned images of threesomes.  Start your prompt with one of  · [source](https://civitai.com/models/3040250?modelVersionId=3475732)
+- `sleeper-train-twenty-hours-in-a-hard-sleep-moss` — trigger not stated · strength not stated · 223 dl · A Chinese train sleeper car: blue upper and lower berths, folded white quilts, a short metal ladder  · [source](https://civitai.com/models/3030594?modelVersionId=3442735)
 
 - Suggest ingest: [Multiple insertion / penetration](https://civitai.com/models/89125) (pony, 36,633 dl) — `multiple penetrations`, `multiple insertions`, `anal object insertion`, `vaginal object insertion` · strength not stated — **downloads 36633 >= 2x best available (14402) in same family+category**
 - Suggest ingest: [Fondled](https://civitai.com/models/705447) (illustrious, 30,962 dl) — `1girl surrounded by males, girl sandwiched by boys, group, multiple bo`, `groping,`, `breast grab,`, `fingering,` · strength `0.5-0.8` (stated) — **downloads 30962 >= 2x best available (9704) in same family+category**
@@ -1116,7 +1119,7 @@ Consensual adult scenes only.
 
 **Pony (Pony Diffusion XL)**
 - `milf-city-sexy-milfs-mature-moms-and-couga-pony` — `MilfCity` · strength not stated · 629 dl · I wanted a good MILF lora that could do both elegant and trashy older women. Have fun. Be responsibl · [source](https://civitai.com/models/1983105?modelVersionId=2244787)
-- `miami-beach-hotel-bedroom-background-ad-pony` — `MiaBeaHotBed`, `hotel bedroom`, `interior` · strength not stated · 77 dl · [source](https://civitai.com/models/2819331?modelVersionId=3180223)
+- `niconico-head-office-shibuya-pony` — `niconicohonsya, (three-storey building), blue sky, fence,lamppost, out` · strength not stated · 426 dl · [source](https://civitai.com/models/629919?modelVersionId=704256)
 
 **Anima**
 - `japanese-school-hallway-background-ad-anima` — `JapHal` · strength `0.8 to 1.25` (stated) · 328 dl · This is an Anima lora for Japanese School Hallway backgrounds. The samples largely came from anime l · [source](https://civitai.com/models/2976615?modelVersionId=3373714)
@@ -1127,12 +1130,12 @@ Consensual adult scenes only.
 - `cuckold-scene-concept-krea2` — `cuckold session` · strength not stated · 1,295 dl · Cuckold / hotwife concept LoRA for photorealistic multi-person scenes. Trained to reproduce cuckold  · [source](https://civitai.com/models/2893135?modelVersionId=3271126)
 
 **MOSS (Moss Image / kromoss)**
-- `realistic-night-outdoor-photo-real-streetl-moss` — trigger not stated · strength not stated · 363 dl · Photos taken outdoors at night: bus stops, street food stalls, canal railings, parking lots, rooftop · [source](https://civitai.com/models/3048122?modelVersionId=3465868)
-- `backrooms-endless-yellow-rooms-moss` — trigger not stated · strength `0.8` (stated) · 233 dl · The Backrooms as the original lore pictures them: mono-yellow wallpaper, damp beige carpet, humming  · [source](https://civitai.com/models/3029551?modelVersionId=3441279)
+- `locker-room-v3103-moss` — trigger not stated · strength not stated · 522 dl · A gym or team locker room: full rows of lockers on both walls, some doors open with clothes hanging  · [source](https://civitai.com/models/3030890?modelVersionId=3443103)
+- `ktv-room-drunk-enough-to-sing-anything-moss` — trigger not stated · strength not stated · 443 dl · A realistic Chinese karaoke (KTV) private room: a dark leather sectional sofa, a long black marble-p · [source](https://civitai.com/models/3029121?modelVersionId=3440713)
 
 - Suggest ingest: [Character Design Sheet (HELPER) (3-PERSPECTIVES)+(COLOR PALETTE) - Z-I](https://civitai.com/models/100435) (illustrious, 103,141 dl) — `CharacterDesignIllustrious,,`, `reference sheet, simple white background, (color guide:1.2), (multiple` · strength not stated — **downloads 103141 >= 2x best available (24024) in same family+category**
 - Suggest ingest: [T-Rex Studio V2 NEW!!- Hentai +18 - / STYLE / PONY XL / Illustrious XL](https://civitai.com/models/960593) (illustrious, 76,380 dl) — `TRexStyle,,`, `(anime coloring, anime screencap), shiny skin,,` · strength not stated — **downloads 76380 >= 2x best available (24024) in same family+category**
-- Suggest ingest: [Dark Ghibli Fairytales](https://civitai.com/models/1349631) (anima, 26,891 dl) — `Studio Ghibli Dark Fairytale` · strength not stated — **downloads 26891 >= 2x best available (10402) in same family+category**
+- Suggest ingest: [Dark Ghibli Fairytales](https://civitai.com/models/1349631) (anima, 27,289 dl) — `Studio Ghibli Dark Fairytale` · strength not stated — **downloads 27289 >= 2x best available (10402) in same family+category**
 
 ### 34. Character sheets, multi-view, reference layouts
 
@@ -1149,8 +1152,8 @@ Consensual adult scenes only.
 - `krea2_charactersheet_full_v1` — `Follow the prompt template I left in the workflow.` · strength not stated · 3,182 dl · TripleView is a LoRA trained on approximately 300 character sheet samples, with a strong focus on ge · [source](https://civitai.com/models/2764727?modelVersionId=3203877)
 
 **MOSS (Moss Image / kromoss)**
+- `famegrid-z-image-realism-moss` — `famegrid` · strength `1.0–2.0` (stated) · 1,146 dl · All gallery images were generated using the preview model and workflow linked below. 🔥 New Release — · [source](https://civitai.com/models/2088956?modelVersionId=3478421)
 - `person-file-a-dead-serious-profile-sheet-f-moss` — trigger not stated · strength not stated · 709 dl · A vertical profile / dossier sheet: big headline, ID photo, data table (name, age, height and so on) · [source](https://civitai.com/models/3018066?modelVersionId=3426379)
-- `online-meeting-video-conference-grid-scree-moss` — trigger not stated · strength not stated · 595 dl · A convincing online-meeting screenshot: several webcam tiles on a dark meeting interface — 2×2 grid, · [source](https://civitai.com/models/3014506?modelVersionId=3421649)
 
 - Suggest ingest: [BFS - Best Face Swap](https://civitai.com/models/2027766) (krea2, 110,251 dl) — `body_swap: replace the person with the reference person.` · strength not stated — **downloads 110251 >= 2x best available (32481) in same family+category**
 - Suggest ingest: [Character Design Sheet (HELPER) (3-PERSPECTIVES)+(COLOR PALETTE) - Z-I](https://civitai.com/models/100435) (illustrious, 103,141 dl) — `CharacterDesignIllustrious,,`, `reference sheet, simple white background, (color guide:1.2), (multiple` · strength not stated — **downloads 103141 >= 2x best available (24024) in same family+category**

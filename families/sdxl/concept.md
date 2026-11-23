@@ -1,6 +1,6 @@
 # SDXL — concept
 
-78 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+130 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -12,6 +12,7 @@
 |---|---|---|---:|---|---|
 | `pvc-figure-xl` | PVC figure | not stated | 2431 |  | [link](https://civitai.com/models/133558?modelVersionId=147033) |
 | `gstr-g-string-sd1-5-xl` | gstr, ystr | not stated | 1514 | Now with SDXL! | [link](https://civitai.com/models/325158?modelVersionId=388651) |
+| `cumgalora-xl` | CumgaLoRa | not stated | 880 |  | [link](https://civitai.com/models/1933788?modelVersionId=2188713) |
 | `takagi-and-chii-xl` | 2girls, mother and daughter, age difference, takagi-san, nishikata chii, | not stated | 568 |  | [link](https://civitai.com/models/976658?modelVersionId=1093774) |
 | `bagged-xl` | not stated | not stated | 414 | Plastic bag for consensual BDSM fun! | [link](https://civitai.com/models/853194?modelVersionId=954596) |
 | `toilet-slave-il-sd-xl` | T0ilet-sl4ve, toilet, bound, bdsm | not stated | 374 |  | [link](https://civitai.com/models/1561517?modelVersionId=1767032) |
@@ -25,6 +26,8 @@
 | `head-hold-victory-humiliation-il-sd-xl` | v1ct0ry, hold by head, head grab, legs off ground, legs dangling, arms dangling, | not stated | 146 | Creates a pose with a defeated heroine being held by their head as the winner humiliates them. Have fun! | [link](https://civitai.com/models/1257399?modelVersionId=1417818) |
 | `japanese-h-nude-xl` | H nude | not stated | 135 |  | [link](https://civitai.com/models/2903958?modelVersionId=3283886) |
 | `TealFreckle Home Tease - SDXL Tgirl LoRA - v1.0 - dinapzn_sdxl_lora` | dinapzn | not stated | 130 | Initial release. SDXL LoRA, trigger dinapzn @ 0.85. Home-tease / freckles / teal tips / lace + rear hang focus | [link](https://civitai.com/models/2797789?modelVersionId=3153690) |
+| `hairy-female-concept-xl-3` | not stated | not stated | 128 |  | [link](https://civitai.com/models/2532645?modelVersionId=2846360) |
+| `igarashi-emiri-xl` | not stated | not stated | 128 |  | [link](https://civitai.com/models/2290397?modelVersionId=2577418) |
 | `french-convent-cell-xl` | French convent c3ll | not stated | 127 |  | [link](https://civitai.com/models/2188937?modelVersionId=2464642) |
 | `instant-loss-2koma-bad-end-2koma-il-sd-xl` | inst4nt_l0ss_2k0ma, instant loss 2koma | not stated | 126 |  | [link](https://civitai.com/models/1622099?modelVersionId=1835827) |
 | `PublicPink Packin Flash - SDXL Tgirl LoRA - v1.0 - cutepnk_sdxl_lora` | cutepnk | not stated | 125 | Initial release. SDXL LoRA, trigger cutepnk @ 0.85. | [link](https://civitai.com/models/2797823?modelVersionId=3153723) |
@@ -32,37 +35,86 @@
 | `olga-v1-xl` | not stated | not stated | 124 |  | [link](https://civitai.com/models/3024098?modelVersionId=3434204) |
 | `human-motorcycle-living-bike-il-sd-xl` | hum4n_m0t0rcycle, motorcycle, object transformation | not stated | 116 |  | [link](https://civitai.com/models/1484425?modelVersionId=1679470) |
 | `civchan-sd-flux-xl` | Civchan, pink hair, purple eyes, maid outfit | not stated | 115 |  | [link](https://civitai.com/models/1444802?modelVersionId=1633388) |
+| `throat-sit-2-xl` | _throat_sit_V2_ | not stated | 108 |  | [link](https://civitai.com/models/1927379?modelVersionId=2181411) |
 | `toilet-symbol-il-sd-xl` | Toilet symbol on back, Toilet symbol on breast, Toilet symbol on shoulder, Toile | not stated | 106 | Puts a toilet symbol on your favorite character. Have fun! | [link](https://civitai.com/models/1714027?modelVersionId=1939682) |
 | `black-dames-xl` | BW3, 1girl, solo, dark-skinned female, black hair, jewelry, large breasts, looki | not stated | 97 |  | [link](https://civitai.com/models/2725597?modelVersionId=3063502) |
 | `fountain-transformation-il-sd-xl` | Fountain_transformation, fountain, change of status, petrification | not stated | 93 | Your favorite character has been defeated, petrified, and turned into a fountain for public use and humiliatio | [link](https://civitai.com/models/1862982?modelVersionId=2108517) |
+| `pyupyu-onaona-pararissa-xl` | not stated | not stated | 93 |  | [link](https://civitai.com/models/2296425?modelVersionId=2584093) |
 | `milkers-xl` | not stated | not stated | 92 |  | [link](https://civitai.com/models/2940831?modelVersionId=3329504) |
 | `Balloon Blowing 5.0 - SDXL - Balloon_Blowing_5.0` | balloon, blowing, overinflating, bursting, necking | not stated | 90 |  | [link](https://civitai.com/models/1745568?modelVersionId=1976450) |
+| `riko-xl` | not stated | not stated | 88 |  | [link](https://civitai.com/models/2326581?modelVersionId=2617195) |
 | `convent-cell-xl` | convent c3ll | not stated | 87 |  | [link](https://civitai.com/models/2188861?modelVersionId=2464551) |
 | `piddlefours-pet-play-human-dog-petgirl-il-xl` | Piddlefours, pet play, bound arms, bound legs | not stated | 87 | Creates piddlefours limbs, where the characters arms and legs are bound and they are forced to walk around lik | [link](https://civitai.com/models/1793971?modelVersionId=2030236) |
 | `Head scarves - Headscarf SDXL - Silk_head_scarf` | head_scarf | not stated | 84 |  | [link](https://civitai.com/models/1833008?modelVersionId=2074318) |
 | `meryl-dmitrys-xl` | not stated | not stated | 81 |  | [link](https://civitai.com/models/1192215?modelVersionId=1342306) |
 | `conveyor-belt-of-doom-sawmill-panic-tied-t-xl` | Imminent doom, Conveyor belt, bondage, tied up, circular saw | not stated | 80 | Creates the conveyor belt of doom trope, have fun! | [link](https://civitai.com/models/1943405?modelVersionId=2199614) |
 | `miss-pasternak-xl` | GrannyG, 1girl, solo, white hair, old, high heels,, thighhighs,, breasts, female | not stated | 76 |  | [link](https://civitai.com/models/2711732?modelVersionId=3046402) |
+| `perverted-passenger-xl` | not stated | not stated | 75 |  | [link](https://civitai.com/models/2321584?modelVersionId=2611728) |
 | `torso-onahole-il-z-sd-xl` | Torso_onahole | not stated | 75 | Why have a normal onahole when you can have a torso onahole? Way more fun and exciting. Have fun! | [link](https://civitai.com/models/2341734?modelVersionId=2634038) |
 | `hot-milf-kelli-w-xl` | HMKW | not stated | 71 | V1.0=Orginal | [link](https://civitai.com/models/2901956?modelVersionId=3281469) |
+| `hinano-xl-2` | not stated | not stated | 68 |  | [link](https://civitai.com/models/2354996?modelVersionId=2648652) |
+| `nanako-xl-2` | not stated | not stated | 67 |  | [link](https://civitai.com/models/2351735?modelVersionId=2645033) |
 | `halftone-orange-xl` | not stated | not stated | 65 |  | [link](https://civitai.com/models/3001547?modelVersionId=3404877) |
 | `hot-milf-randi-x-xl` | HMRX | not stated | 64 | V1.0 = Original | [link](https://civitai.com/models/2988594?modelVersionId=3388616) |
+| `yukari-xl` | not stated | not stated | 62 |  | [link](https://civitai.com/models/2299116?modelVersionId=2587025) |
+| `lee-shanfa-xl` | not stated | not stated | 61 |  | [link](https://civitai.com/models/2371720?modelVersionId=2667262) |
+| `tanaka-yumino-xl` | not stated | not stated | 60 |  | [link](https://civitai.com/models/2321483?modelVersionId=2611614) |
+| `kurosawa-mia-xl` | not stated | not stated | 59 |  | [link](https://civitai.com/models/2321469?modelVersionId=2611600) |
+| `caucasian-gf-xl` | not stated | not stated | 58 |  | [link](https://civitai.com/models/2311368?modelVersionId=2600475) |
 | `dorse-queen-s-stalliion-il-sd-xl` | dorse, what, futanari, penis, huge penis, fake horse tail, anal tail, big lips,  | not stated | 58 |  | [link](https://civitai.com/models/1831117?modelVersionId=2072187) |
+| `makimura-konomi-xl` | not stated | not stated | 58 |  | [link](https://civitai.com/models/2329585?modelVersionId=2620550) |
+| `naomi-april-xl` | not stated | not stated | 58 |  | [link](https://civitai.com/models/2334534?modelVersionId=2626074) |
 | `i-m-this-clingy-meme-il-sd-xl` | Clingy-meme, head between thighs, pillow, on bed | not stated | 57 | Makes the "I'm This Clingy" meme images. Have fun! | [link](https://civitai.com/models/2287486?modelVersionId=2577834) |
+| `hiramatsu-kaya-xl` | not stated | not stated | 56 |  | [link](https://civitai.com/models/2324252?modelVersionId=2614635) |
+| `margaret-xl-2` | not stated | not stated | 56 |  | [link](https://civitai.com/models/2377807?modelVersionId=2673995) |
+| `enkouji-kaori-xl` | not stated | not stated | 55 |  | [link](https://civitai.com/models/2401784?modelVersionId=2700508) |
+| `minakami-saki-xl` | not stated | not stated | 55 |  | [link](https://civitai.com/models/2308054?modelVersionId=2596842) |
+| `tomioka-yukino-xl` | not stated | not stated | 54 |  | [link](https://civitai.com/models/2312643?modelVersionId=2601888) |
+| `amano-saki-xl` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2407028?modelVersionId=2706386) |
+| `aunt-sayuri-xl` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2327082?modelVersionId=2617788) |
+| `kouchi-ayako-xl` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2407015?modelVersionId=2706366) |
 | `lunar-base-xl` | lunar b4s3 | not stated | 53 |  | [link](https://civitai.com/models/2986482?modelVersionId=3386114) |
+| `maka-albarn-xl` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2380795?modelVersionId=2677272) |
+| `jeanne-alter-xl` | not stated | not stated | 52 |  | [link](https://civitai.com/models/2406774?modelVersionId=2706098) |
+| `kawakami-xl` | not stated | not stated | 52 |  | [link](https://civitai.com/models/2321567?modelVersionId=2611708) |
+| `mariko-xl` | not stated | not stated | 52 |  | [link](https://civitai.com/models/2310359?modelVersionId=2599353) |
+| `tutor-aya-xl` | not stated | not stated | 52 |  | [link](https://civitai.com/models/2329600?modelVersionId=2620565) |
+| `honoka-xl` | not stated | not stated | 51 |  | [link](https://civitai.com/models/2329469?modelVersionId=2620419) |
+| `love-contessa-xl` | not stated | not stated | 51 |  | [link](https://civitai.com/models/2394113?modelVersionId=2691909) |
 | `tactical-reveling-combat-suit-xl` | TRCS_Mn | not stated | 51 |  | [link](https://civitai.com/models/2958145?modelVersionId=3351012) |
+| `aya-xl-2` | not stated | not stated | 50 |  | [link](https://civitai.com/models/2329490?modelVersionId=2620443) |
 | `m4vibro-xl` | m4vibro | not stated | 50 |  | [link](https://civitai.com/models/3024835?modelVersionId=3435162) |
+| `tashiro-rika-xl` | not stated | not stated | 50 |  | [link](https://civitai.com/models/2329526?modelVersionId=2620482) |
+| `nitta-yui-xl` | not stated | not stated | 49 |  | [link](https://civitai.com/models/2409642?modelVersionId=2709307) |
 | `atomicpunk-interior-buildings-ad-xl` | AtoPunInt, interior | not stated | 47 |  | [link](https://civitai.com/models/2949992?modelVersionId=3340943) |
 | `bb-fine-art-xl` | fine art | not stated | 47 |  | [link](https://civitai.com/models/3040989?modelVersionId=3456468) |
+| `kitagawa-xl` | not stated | not stated | 47 |  | [link](https://civitai.com/models/2310562?modelVersionId=2599583) |
 | `multiple-punches-rapid-punches-punch-barra-xl` | multi-punch, multiple punches, rapid punches, punch barrage, | not stated | 47 | Creates the iconic multiple punch barrage seen in action anime scenes. Have fun! | [link](https://civitai.com/models/1449374?modelVersionId=1638715) |
+| `sister-in-law-xl` | not stated | not stated | 47 |  | [link](https://civitai.com/models/2328844?modelVersionId=2619711) |
+| `chiharu-xl` | not stated | not stated | 46 |  | [link](https://civitai.com/models/2337331?modelVersionId=2629172) |
+| `isla-xl` | not stated | not stated | 46 |  | [link](https://civitai.com/models/2396396?modelVersionId=2694459) |
 | `the-overseer-xl` | overseer | not stated | 46 |  | [link](https://civitai.com/models/3022087?modelVersionId=3431892) |
+| `togashi-mayumi-xl` | not stated | not stated | 46 |  | [link](https://civitai.com/models/2399663?modelVersionId=2698107) |
+| `yamashina-ryouko-xl` | not stated | not stated | 46 |  | [link](https://civitai.com/models/2400520?modelVersionId=2699064) |
+| `russelior-von-diamante-xl` | not stated | not stated | 45 |  | [link](https://civitai.com/models/2305570?modelVersionId=2594097) |
+| `senior-ohkami-xl` | not stated | not stated | 45 |  | [link](https://civitai.com/models/2305717?modelVersionId=2594263) |
+| `hiromi-xl` | not stated | not stated | 44 |  | [link](https://civitai.com/models/2375395?modelVersionId=2671362) |
+| `asaka-xl` | not stated | not stated | 43 |  | [link](https://civitai.com/models/2324297?modelVersionId=2614680) |
+| `hairy-female-concept-xl` | not stated | not stated | 43 |  | [link](https://civitai.com/models/2532645?modelVersionId=3223978) |
+| `ichijou-fujiko-xl` | not stated | not stated | 43 |  | [link](https://civitai.com/models/2318906?modelVersionId=2608792) |
+| `naruse-ichigo-xl` | not stated | not stated | 43 |  | [link](https://civitai.com/models/2402172?modelVersionId=2700936) |
 | `repa-devi-dynamic-age-dora-xl` | devi_char, devi_prime, devi_mature, devi_elder | not stated | 42 |  | [link](https://civitai.com/models/2966023?modelVersionId=3360679) |
+| `yamamoto-natsuko-xl` | not stated | not stated | 42 |  | [link](https://civitai.com/models/2321448?modelVersionId=2611577) |
 | `sakura-haruno-nsfw-ultimate-ripped-clothes-xl` | sakura haruno, ripped cloths, clothing rip | not stated | 41 |  | [link](https://civitai.com/models/2999876?modelVersionId=3402731) |
+| `rinka-xl` | not stated | not stated | 40 |  | [link](https://civitai.com/models/2323809?modelVersionId=2614160) |
 | `tsuuki-xl` | Tsuuki | not stated | 40 |  | [link](https://civitai.com/models/2986878?modelVersionId=3386445) |
 | `atomicpunk-buildings-ad-xl` | Atompunk, buildings | not stated | 39 |  | [link](https://civitai.com/models/2949952?modelVersionId=3340893) |
 | `evie-von-vergin-xl` | not stated | not stated | 39 |  | [link](https://civitai.com/models/2786256?modelVersionId=3468416) |
 | `lenceria-de-lujo-en-maniquies-sin-cabeza-xl` | luxheadlingerie | not stated | 39 |  | [link](https://civitai.com/models/3023735?modelVersionId=3433732) |
+| `maeda-hiromi-xl` | not stated | not stated | 39 |  | [link](https://civitai.com/models/2329040?modelVersionId=2619924) |
+| `suzui-takako-xl` | not stated | not stated | 37 |  | [link](https://civitai.com/models/2332904?modelVersionId=2624218) |
 | `yord-xl` | not stated | not stated | 36 |  | [link](https://civitai.com/models/2999455?modelVersionId=3402214) |
+| `hairy-female-concept-xl-2` | not stated | not stated | 35 |  | [link](https://civitai.com/models/2532645?modelVersionId=3223976) |
 | `miami-beach-hotel-interior-background-ad-xl` | MiaBeaHotInt, interior | not stated | 35 |  | [link](https://civitai.com/models/2819289?modelVersionId=3180166) |
 | `slutty-necromancer-xl` | ncr_ | not stated | 33 |  | [link](https://civitai.com/models/3049379?modelVersionId=3467537) |
 | `Penthouse Floor Window Lifestyle Scene Backdrop SDXL LoRA - v1.0 - scene_penthouse_floor_window_v1` | not stated | not stated | 32 |  | [link](https://civitai.com/models/2871727?modelVersionId=3244663) |

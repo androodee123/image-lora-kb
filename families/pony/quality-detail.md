@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — quality-detail
 
-23 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+24 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -30,6 +30,7 @@
 | `giantess-vore-dangling-tiny-overbaked-low-pony` | not stated | not stated | 459 |  | [link](https://civitai.com/models/981360?modelVersionId=1099196) |
 | `hq-fdau-pony` | fdau | 0.7 | 412 | This Lora was created to reproduce a specific pose, similar to my other lora, but with more images and with a  | [link](https://civitai.com/models/622781?modelVersionId=696219) |
 | `kinbaku-legs-pony-v1` | kinbaku-legs | 0.8 | 368 | Version Update: v2 Edited dataset to reduce impact of blurry face and nasty monkey toes. Also removed hairy du | [link](https://civitai.com/models/622435?modelVersionId=695832) |
+| `jenny-human-skin-pony` | jennyhs, 1girl, twintails, solo, dress, black eyes, blush stickers, red hair | not stated | 300 |  | [link](https://civitai.com/models/761323?modelVersionId=854034) |
 | `legalporno-vibes-analvids-aesthetic-pony` | legalpvibes, dildo decor | not stated | 291 |  | [link](https://civitai.com/models/2004399?modelVersionId=2268725) |
 | `drag-queen-il-sd-flux-pony` | dr4g-queen, 1femboy, drag makeup, big hair | not stated | 104 | Creates lovely drag queens, have fun! | [link](https://civitai.com/models/1544954?modelVersionId=1748109) |
 | `egirlcore-style-aesthetic-pony` | egirlcore | not stated | 85 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) V 1. | [link](https://civitai.com/models/1441771?modelVersionId=3160328) |

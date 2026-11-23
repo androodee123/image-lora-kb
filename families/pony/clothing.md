@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — clothing
 
-228 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+265 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -32,7 +32,6 @@
 | `costumeopen-chest-top-pony` | open-chest top, high collar, long sleeves, bow, breasts out, nipples | not stated | 1051 | TAGS: breastless clothes, bow, (color) shirt ============================= pony description: TAGS: open-chest  | [link](https://civitai.com/models/799094?modelVersionId=893543) |
 | `costumetoga-request-pony` | toga, greek clothes | not stated | 1045 |  | [link](https://civitai.com/models/819976?modelVersionId=916911) |
 | `costumewhite-swimsuit-request-pony` | white one-piece swimsuit, highleg swimsuit | not stated | 1030 |  | [link](https://civitai.com/models/820309?modelVersionId=917281) |
-| `Femdom POV - V1 - Upskirt_pov` | Upskirt_POV_ | not stated | 1024 |  | [link](https://civitai.com/models/1692530?modelVersionId=1915493) |
 | `costumeplain-white-lingerie-request-pony` | white bra, white panties | not stated | 1022 |  | [link](https://civitai.com/models/838019?modelVersionId=937569) |
 | `costumelong-pencil-skirt-request-pony` | longpencilskirt, long skirt | not stated | 1021 |  | [link](https://civitai.com/models/823870?modelVersionId=921276) |
 | `boyshorts-pony` | b0ysh0rts | not stated | 997 | A Lora for female boyshorts. Trained with 226 images, 10 epochs.  It works very well with animated checkpoints | [link](https://civitai.com/models/306080?modelVersionId=624442) |
@@ -109,6 +108,7 @@
 | `costumered-lingerie-request-pony` | red bra, red panties | not stated | 597 |  | [link](https://civitai.com/models/840522?modelVersionId=940367) |
 | `costumesilver-bodysuit-request-pony` | silver bodysuit | not stated | 597 |  | [link](https://civitai.com/models/817129?modelVersionId=913734) |
 | `costumepink-lingerie-request-pony` | pink bra, pink panties | not stated | 595 |  | [link](https://civitai.com/models/827466?modelVersionId=925378) |
+| `gold-saint-armor-pony` | wearing gold saint armor | not stated | 595 |  | [link](https://civitai.com/models/499980?modelVersionId=555758) |
 | `costumepurple-lingerie-02-request-pony` | purple bra, purple panties | not stated | 592 |  | [link](https://civitai.com/models/827319?modelVersionId=925211) |
 | `costumelingerie-with-robe-request-pony` | white bra, white panties, white robe | not stated | 588 |  | [link](https://civitai.com/models/820500?modelVersionId=917506) |
 | `costumelace-lingerie-with-shirt-request-pony` | black bra, lace bra, black panties, lace panties, see-through shirt | not stated | 585 |  | [link](https://civitai.com/models/820341?modelVersionId=917322) |
@@ -190,6 +190,8 @@
 | `costumepalm-tree-bikini-request-pony` | white bikini, palm tree print | not stated | 360 |  | [link](https://civitai.com/models/819711?modelVersionId=916620) |
 | `venus-bikini-pony` | Pony, venus bikini | not stated | 356 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2073281?modelVersionId=2362455) |
 | `costumefishnet-top-request-pony` | fishnet top | not stated | 350 |  | [link](https://civitai.com/models/807651?modelVersionId=903086) |
+| `sexy-hogwarts-uniforms-illus-pony` | S3xyH0gw4r7s, skirt, shirt, crop top, midriff, capelet, | not stated | 346 | Trigger; S3xyH0gw4r7s, skirt, shirt, jacket, Optional for reinforcement and HOUSE COLORS!; grey skirt, white s | [link](https://civitai.com/models/1913712?modelVersionId=2171351) |
+| `black-dress-pony` | Black_dress_pony | not stated | 343 |  | [link](https://civitai.com/models/1579795?modelVersionId=1787707) |
 | `costumeshort-dress-08-pony` | strapless dress, (color) dress | not stated | 341 | TAGS: strapless dress, (color) dress not sure how many simultaneous releases I can do (rip buzz) but I'll do m | [link](https://civitai.com/models/1057103?modelVersionId=1186208) |
 | `costumechaeyoung-request-pony` | asymmetrical skirt | not stated | 325 |  | [link](https://civitai.com/models/810885?modelVersionId=906767) |
 | `costumedaisy-ashnikko-pony` | daisyashnikko, spiked collar, bodystocking, shiny outfit, chest belt, blue panti | not stated | 325 | illustrious description: TAGS: spiked collar, bodystocking, blue shorts, shiny outfit, belt, arm belt, leg bel | [link](https://civitai.com/models/789556?modelVersionId=882925) |
@@ -198,14 +200,17 @@
 | `costumeheart-goggles-pony` | goggles on head | not stated | 314 |  | [link](https://civitai.com/models/817406?modelVersionId=914042) |
 | `jockstrap-varied-colors-styles-and-concept-pony` | jockstrap, jockstrapfacemask, jocksniff, jockworship | not stated | 311 | KREA2 Turbo version 2: Updated because the v1 version was messing with my character loras a bit too much, so I | [link](https://civitai.com/models/269777?modelVersionId=1127806) |
 | `costumecaveira-elite-request-pony` | crop top, belt, pants, necklace, bandaged arm | not stated | 302 |  | [link](https://civitai.com/models/841586?modelVersionId=941545) |
+| `onepiece-swimsuit-pony` | Onepiece_swimsuit_pony | not stated | 299 |  | [link](https://civitai.com/models/1593916?modelVersionId=1803740) |
 | `costumeaqua-floral-lingerie-pony` | aqua bra, aqua panties | not stated | 291 | TAGS: aqua bra, aqua panties | [link](https://civitai.com/models/1090103?modelVersionId=1224276) |
 | `condom-left-inside-pony` | condom in ass, condom in pussy | not stated | 285 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2088112?modelVersionId=2362540) |
 | `costumebowler-hat-request-pony` | bowler hat | not stated | 285 |  | [link](https://civitai.com/models/817843?modelVersionId=914529) |
 | `mirrored-sunglasses-concept-for-pony` | mirrored sunglasses, sunglasses, reflection, | 1.2-1.5 | 284 | Mirrored sunglasses with reflections. Anima version: It handles simple sentences well—those that include chara | [link](https://civitai.com/models/733687?modelVersionId=820470) |
 | `trans-girl-butt-plug-pony` | TGPlugged | not stated | 277 | This LORA was created to let you make better butt plugs in trans girls.  I run on that free life and would GLA | [link](https://civitai.com/models/2006555?modelVersionId=2271130) |
 | `suspender-stockings-pony` | not stated | not stated | 271 | A lora for a one-piece garment integrating stockings and garter belt. Keywords include fishnet, torn, and lace | [link](https://civitai.com/models/2087323?modelVersionId=2364295) |
+| `long-tight-dress-pony` | Tightlongdress | not stated | 258 |  | [link](https://civitai.com/models/1686518?modelVersionId=1908773) |
 | `costumela-flora-academy-request-pony` | white shirt, red bowtie, red blazer, red skirt | not stated | 251 |  | [link](https://civitai.com/models/817821?modelVersionId=914503) |
 | `condom-bikini-condoms-tied-to-bikini-il-sd-pony` | C0ndom_bikini, tied condom, used condoms, condoms tied to bikini | not stated | 248 | Lets your favorite character wear a condom bikini, or bikini with used condoms tied on it. Have fun! | [link](https://civitai.com/models/1584792?modelVersionId=1793364) |
+| `summer-dress-pony` | Summer_dress_pony | not stated | 248 |  | [link](https://civitai.com/models/1568941?modelVersionId=1775435) |
 | `costumelegwear-garter-request-pony` | sock garter | not stated | 232 | hopefully this is more stable! | [link](https://civitai.com/models/808089?modelVersionId=906519) |
 | `jacquard-leggings-pony` | jacquardleggings | not stated | 228 | Lora for ass lifting yoga pants, with or without texture. Add fishnet to your prompt for texture. | [link](https://civitai.com/models/1521437?modelVersionId=1809294) |
 | `costumemale-outfit-01-pony` | turtleneck, cardigan, argyle, brown pants | not stated | 227 |  | [link](https://civitai.com/models/805629?modelVersionId=900770) |
@@ -214,25 +219,57 @@
 | `western-chaps-pony` | westernchaps, cowboy western, chaps | not stated | 216 | This lora provides western style chaps, leather leg coverings used to protect the legs of riders from rough br | [link](https://civitai.com/models/1136766?modelVersionId=1278149) |
 | `costumebloomers-request-v1-pony` | bloomers | not stated | 215 |  | [link](https://civitai.com/models/836328?modelVersionId=935696) |
 | `costumemale-outfit-02-pony` | hoodie, fishnets, long sleeves | not stated | 213 |  | [link](https://civitai.com/models/821712?modelVersionId=918871) |
+| `waspie-short-corsets-illust-pony` | C0rs3t_W4sp13 | not stated | 181 | A flexible model to create the short aka Waspie corsets, with a good representation of waist training as well, | [link](https://civitai.com/models/1879110?modelVersionId=2126892) |
+| `roger-s-heels-collection-pony` | phh3, transparent platform high heels, and the sandal has clear transparent stra | not stated | 179 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072438) |
+| `longline-underbust-corsets-illust-pony` | C0rs3t_und3rbus7 | not stated | 171 | A flexible model to create Long Underbust Corsets, with a good representation of waist training as well, creat | [link](https://civitai.com/models/1879087?modelVersionId=2126870) |
+| `heart-top-skirt-pony` | SC23LL4PLZ4, camisole, skirt, pink skirt,, boots, white boots, | not stated | 156 | Sabrina Carpenter's Pink Heart top, skirt, and boots combo from her Lollapalooza show. | [link](https://civitai.com/models/1897517?modelVersionId=2147942) |
+| `lesbian-pride-dress-pony` | Lesbianpridedress | not stated | 156 |  | [link](https://civitai.com/models/1699450?modelVersionId=1923313) |
+| `devilish-nun-pony` | D3v1l1shNun, nun, habit, white stockings, elbow gloves | not stated | 155 | What's to say? It's a sexy nun costume, that's not over the top. Triggers; D3v1l1shNun, nun, habit,  Optional; | [link](https://civitai.com/models/1886274?modelVersionId=2135088) |
+| `over-knee-socks-pony` | _over_knee_sock_pony_ | not stated | 155 |  | [link](https://civitai.com/models/1925658?modelVersionId=2179511) |
+| `longline-overbust-corsets-illust-pony` | C0rs3t_L0ngL1n3 | not stated | 143 | A flexible model to create Longline Overbust corsets, with a good representation of waist training as well, cr | [link](https://civitai.com/models/1878988?modelVersionId=2126765) |
 | `condoms-in-stomach-il-sd-pony` | c0ndoms_in_st0mach, condoms in stomach, x-ray | not stated | 137 | Leaves condoms in her stomach, very few pics of this (and I love making rare concepts), have fun! | [link](https://civitai.com/models/1445083?modelVersionId=1638071) |
 | `penis-under-another-s-bikini-penis-under-a-pony` | Penis under another's clothes, bikini | not stated | 135 | Have him stick his dick right under her bikini, the best spot! Have fun! | [link](https://civitai.com/models/2024170?modelVersionId=2290923) |
+| `roger-s-heels-collection-pony-10` | transparent ankle-length platform boot with heels, boots are transparent, allowi | not stated | 133 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072239) |
+| `roger-s-heels-collection-pony-12` | black high-heeled sandals | not stated | 131 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072863) |
+| `roger-s-heels-collection-pony-9` | (white pointed toe heels with clear strap,PointedToeHeels,pointed toe heels, Poi | not stated | 123 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072924) |
 | `nhs-nurse-sister-uniform-v3-pony` | NHS nurse dress | not stated | 121 | Latest iteration of my NHS nurse dress - I wanted a low that consistently produced the dark blue dress of a Wa | [link](https://civitai.com/models/1150801?modelVersionId=1294470) |
+| `roger-s-heels-collection-pony-3` | girl wearing ((platform high heels, the sandal has thin, metallic silver straps  | not stated | 121 |  | [link](https://civitai.com/models/1831181?modelVersionId=2073133) |
+| `sabrina-carpenter-s-2025-met-gala-suit-pony` | SCM3tG4l42025, leotard, formal, suit, pinstripe pattern, long sleeves, jacket,   | not stated | 121 | A model of the Luis Vitton suit Sabrina Carpenter wore for the 2025 Met Gala. Trigger: SCM3tG4l42025, leotard, | [link](https://civitai.com/models/1883892?modelVersionId=2132335) |
 | `dildo-under-panties-dildo-under-thong-dild-pony` | Dildo under panties, thong | not stated | 120 | Stretch out panties or thong with a dildo. Have fun! | [link](https://civitai.com/models/2572798?modelVersionId=2895462) |
+| `roger-s-heels-collection-pony-2` | (clear heels, high heels with clear transparent straps  across the the top of th | not stated | 120 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072736) |
+| `sexy-hogwarts-uniforms-illus-pony-2` | S3xyH0gw4r7s, skirt, shirt, jacket, grey skirt, | not stated | 120 | Trigger; S3xyH0gw4r7s, skirt, shirt, jacket, Optional for reinforcement and HOUSE COLORS!; grey skirt, white s | [link](https://civitai.com/models/1913712?modelVersionId=2165999) |
 | `latex-women-submissive-dominatrix-pony` | not stated | not stated | 118 |  | [link](https://civitai.com/models/2995215?modelVersionId=3396904) |
+| `baroness-cosplay-pony` | B4r0n3ss, bodysuit, armor, gloves, belt, | not stated | 111 | Trigger; B4r0n3ss, bodysuit, armor, gloves, belt, Optional for reinforcement; skin tight, corset, glasses, bla | [link](https://civitai.com/models/1921849?modelVersionId=2175214) |
+| `roger-s-heels-collection-pony-5` | girl wearing (({color} sandals,chunky-heeled sandals. The sandals have a thick,  | not stated | 105 |  | [link](https://civitai.com/models/1831181?modelVersionId=2073070) |
+| `roger-s-heels-collection-pony-8` | ((white platform sandals. The sandals have a thick, chunky platform sole and a c | not stated | 104 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072321) |
 | `amateur-crossdressers-pony` | AmCDXX9, Amateur, Crossdresser | not stated | 103 | Trained on crossdresser porn — enjoy. Use my images as starting off points, if you need to. Toss a coin to you | [link](https://civitai.com/models/2685081?modelVersionId=3020588) |
+| `t-swift-s-2024-mtv-awards-outfit-pony` | TSw1f7MTV2024, shorts, thigh boots, dress, bare shoulders, choker, elbow gloves, | not stated | 101 | Taylor's outfit from the 2024 MTV Awards Red Carpet. | [link](https://civitai.com/models/1904456?modelVersionId=2155616) |
+| `roger-s-heels-collection-pony-4` | girl wearing white flip flops,flip flops, | not stated | 100 |  | [link](https://civitai.com/models/1831181?modelVersionId=2073247) |
+| `roger-s-heels-collection-pony-14` | girl wearing (SAS white platform heels,white platform sandals), | not stated | 95 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072978) |
+| `roger-s-heels-collection-pony-13` | girl wearing (SAS black platform heels,black platform sandals), | not stated | 94 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072963) |
 | `costumelegwear-garter-request-v1-pony` | legwear garter | not stated | 92 |  | [link](https://civitai.com/models/808089?modelVersionId=903592) |
+| `roger-s-heels-collection-pony-11` | transparent,PVC, high-heeled ankle-length boots | not stated | 89 |  | [link](https://civitai.com/models/1831181?modelVersionId=2073163) |
+| `roger-s-heels-collection-pony-6` | girl wearing ((white square toe platform sandals, The sandals have a thick, chun | not stated | 89 |  | [link](https://civitai.com/models/1831181?modelVersionId=2073108) |
+| `roger-s-heels-collection-pony-7` | white chunky-heeled sandal. The sandal has a thick, transparent strap across the | not stated | 89 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072656) |
+| `haillie-bodysuit-pony` | H4illieSu17,, bare shoulders, highleg leotard, shiny, shiny clothes, underboob, | not stated | 86 | Triggers; H4illieSu17, bare shoulders, highleg leotard, shiny, shiny clothes, underboob, | [link](https://civitai.com/models/2540870?modelVersionId=2866905) |
 | `conical-straw-hat-pony` | strawhat, conical hat | not stated | 80 |  | [link](https://civitai.com/models/2063350?modelVersionId=2334823) |
+| `roger-s-heels-collection-pony-15` | ThongPlatformHeels,The sandals have thin straps cross between toes | not stated | 79 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072901) |
 | `ruffle-lace-panties-pony` | rufflelace | not stated | 70 |  | [link](https://civitai.com/models/3022632?modelVersionId=3432307) |
 | `lace-pantyhose-hooked-on-heel-meme-il-sd-pony` | Pantyhose_hooked_on_heel, full body, from side, lying, on stomach, feet up, clot | not stated | 61 | Creates the meme/viral pose where the character's high heel shoe is hooked on lace pantyhose. Very sexy. Have  | [link](https://civitai.com/models/2212567?modelVersionId=2491064) |
+| `roger-s-heels-collection-pony-17` | (black sandals with a silver buckle. The sandals have a thick flat-bottomed  sol | not stated | 60 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072780) |
+| `roger-s-heels-collection-pony-16` | girl wearing white ((white flat buckle sandals, white  buckle sandals, white  gi | not stated | 59 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072993) |
+| `roger-s-heels-collection-pony-19` | (white flip-flops. The sandals have a white thong strap across the top of the fo | not stated | 58 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072823) |
+| `roger-s-heels-collection-pony-18` | (white flip-flops. The sandals have a white thong strap across the top of the fo | not stated | 57 |  | [link](https://civitai.com/models/1831181?modelVersionId=2072849) |
 | `snowflake-designs-competition-leotard-pony` | Competition leotard, long sleeve | not stated | 52 |  | [link](https://civitai.com/models/3023240?modelVersionId=3433079) |
 | `condom-hair-ornament-condom-in-hair-condom-pony` | Condom_hair_ornament, used condom | not stated | 51 | The best hair ornament is a used condom. Have fun! | [link](https://civitai.com/models/2671338?modelVersionId=2999638) |
 | `ahegao-hoodie-pony` | Ahegao_pattern hoodie | not stated | 47 | M'lady, do you like my ahegao hoodie? Have fun! | [link](https://civitai.com/models/2510578?modelVersionId=2822011) |
-| `micro-bikini-pony` | m1cr0 | not stated | 41 |  | [link](https://civitai.com/models/2958153?modelVersionId=3351021) |
+| `micro-bikini-pony` | m1cr0 | not stated | 41 | just a little malleable for nsfw | [link](https://civitai.com/models/2958153?modelVersionId=3351021) |
 | `seductress-witch-halloween-costume-cosplay-pony` | Sexy_Witch, Sexy_Witch, witch hat, front-tie cape, black bikini top, microskirt, | not stated | 39 | Seductress Witch Halloween Costume / Cosplay - t2ukmyjm | [link](https://civitai.com/models/2981843?modelVersionId=3380282) |
 | `heart-print-bikini-v-pony` | Red heart print ruffled bikini | not stated | 36 |  | [link](https://civitai.com/models/3037005?modelVersionId=3451134) |
-| `catwoman-costume-1989-pony` | bmcw | not stated | 35 |  | [link](https://civitai.com/models/3000665?modelVersionId=3403770) |
+| `catwoman-costume-1989-pony` | bmcw | not stated | 35 | this will not make any likeness of any celebrities, as only cosplay was used | [link](https://civitai.com/models/3000665?modelVersionId=3403770) |
 | `miss-information-gameoverse-2-outfits-pony` | Msinfo, Msinfo, blonde hair, long hair, ponytail, purple eyes, purple lips, purp | not stated | 32 | Create the beautiful Miss Information from Gameoverse. Have fun! | [link](https://civitai.com/models/2642509?modelVersionId=2967153) |
-| `xxx-mas-lingerie-pony` | xxxlin | not stated | 25 |  | [link](https://civitai.com/models/3040344?modelVersionId=3455698) |
+| `xxx-mas-lingerie-pony` | xxxlin | not stated | 25 | christmas lingerie | [link](https://civitai.com/models/3040344?modelVersionId=3455698) |
+| `pilgrim-pony` | pgrim | not stated | 22 | yar harvest time | [link](https://civitai.com/models/3037327?modelVersionId=3451533) |
 | `red-cockring-pony` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v3-14-pony-xl` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v4-pony-xl` | not stated | not stated |  |  |  |

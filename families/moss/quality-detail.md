@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — quality-detail
 
-40 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+45 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -15,13 +15,16 @@
 | `ultrareal-breast-nipple-detailer-xl` | not stated | not stated | 1641 | ULtraReal Breast & Nipple Detailer Works well to add realistic details and most angles and distances. Close up | [link](https://civitai.com/models/1259365?modelVersionId=3418844) |
 | `influencergram-moss` | influencergram, influencergram photo | 1.0 | 1286 | InfluencerGram / MOSS-Image LoRA New: if you want one slim, petite body type every time and better NSFW prompt | [link](https://civitai.com/models/3017967?modelVersionId=3426259) |
 | `morereal-moss` | not stated | 0.6 | 1199 | ☕Preface It is a A2R LoRA capable of converting any image into a photorealistic photograph.If you like my work | [link](https://civitai.com/models/2904424?modelVersionId=3420783) |
+| `famegrid-z-image-realism-moss` | famegrid | 1.0–2.0 | 1146 | All gallery images were generated using the preview model and workflow linked below. 🔥 New Release — Krea 2 Sp | [link](https://civitai.com/models/2088956?modelVersionId=3478421) |
 | `instagram-aesthetic-moss` | not stated | 0.6-1.0 | 1108 | Stop prompting from scratch, explore 11,000+ Prompts for free 👉 PromptDexter.com This LoRA is built to nail th | [link](https://civitai.com/models/2851933?modelVersionId=3423768) |
+| `realistic-nudes-nsfw-moss` | completely nude woman, shaved vagina, large prominent breasts | not stated | 1039 | LoRA for generating very high-quality Realistic NUDES. Basic Triggers: nude, completely nude, topless, large b | [link](https://civitai.com/models/1838378?modelVersionId=3478703) |
 | `influencergram-v2-moss` | not stated | 1.0 | 971 | InfluencerGram / MOSS-Image LoRA New: if you want one slim, petite body type every time and better NSFW prompt | [link](https://civitai.com/models/3017967?modelVersionId=3457544) |
 | `pale-skin-redhead-enhancer-xl` | not stated | not stated | 913 | Moss is neat for many things, but apparently it's never been trained on a single pale girl.  I love seeing you | [link](https://civitai.com/models/3008870?modelVersionId=3414308) |
 | `cybershot-realism-krea2` | cybershot | 1-1.5 | 876 | Sony Cyber-shot DSC-HX200V (released in 2012) LoRA made by using dataset from my old camera. MOSS Trained on M | [link](https://civitai.com/models/2854135?modelVersionId=3420864) |
 | `super-realistic-moss` | not stated | 0.8-1.2 | 873 | # MOSS Style v1, v2: Photorealistic LoRA for MOSS-Image Base A photorealistic style LoRA for MOSS-Image Base.  | [link](https://civitai.com/models/3025110?modelVersionId=3435528) |
 | `detailifier-moss` | detailerlora | 0.3 to 1 | 789 | This model is focused on improving the details in faces, skin, clothing, fur, and materials. It performs well  | [link](https://civitai.com/models/430687?modelVersionId=3430644) |
 | `saggy-breast-realistic-anime-moss` | saggy breasts | not stated | 729 | While the Moss checkpoint is incredible for many things, it notoriously struggles with capturing realistic, he | [link](https://civitai.com/models/3015274?modelVersionId=3422680) |
+| `telephoto-candid-shot-from-far-away-blurre-moss` | not stated | not stated | 573 | Like a paparazzo or street shooter on a long lens from far away: the subject and background squashed flat, lay | [link](https://civitai.com/models/3036309?modelVersionId=3450228) |
 | `wanderer-s-detailed-portraits-flux-zit-kle-xl` | D3tailedP0rtraits | not stated | 498 | Please post the first picture directly here in the Model Gallery. This is the best way to support me :) ______ | [link](https://civitai.com/models/1501328?modelVersionId=3416661) |
 | `realistic-photo-by-amateur-snapshot-moss` | not stated | not stated | 487 | How ordinary people actually shoot on their phones: mirror selfies, front-camera selfies, kitchen tables, elev | [link](https://civitai.com/models/3045089?modelVersionId=3461671) |
 | `4skin-moss` | 4skin, foreskin penis, intact foreskin, uncircumcised | 0.75-0.85 | 480 | UPDATE: MOSS version is out! Thank you to those of you who share your prompts. I featured some of your prompts | [link](https://civitai.com/models/2933003?modelVersionId=3451606) |
@@ -40,6 +43,8 @@
 | `wrinkled-nipples-realistic-anime-moss` | not stated | not stated | 231 | This LoRA specializes in generating realistic wrinkled, textured nipples. the kind that appear when it's cold, | [link](https://civitai.com/models/3015451?modelVersionId=3422909) |
 | `armpit-sex-realistic-anime-moss` | armpit sex, arm down, arm lowered | 0.7 – 0.8 | 230 | This LoRA was trained primarily on an anime dataset and performs best in anime style generations. It can also  | [link](https://civitai.com/models/3018676?modelVersionId=3427158) |
 | `base-candid-pulling-up-clothing-bottoms-moss` | pu11ng-up, She is pulling up her {underwear/boyshorts/leggings/yogapants/sweat p | not stated | 223 | generates mid-action shots of a woman pulling up panties, pants, shorts, leggings etc in a 'getting dressed' a | [link](https://civitai.com/models/3049141?modelVersionId=3467224) |
+| `eve-skin-suit-stellar-blade-moss` | eve \(stellar blade\), a woman with long black hair tied into a high ponytail ex | 0.8-1.3 | 210 | Trained on MOSS Best result with weight between : 0.8-1.3 Basic prompts : eve \(stellar blade\), a woman with  | [link](https://civitai.com/models/3058650?modelVersionId=3480217) |
+| `product-detail-seller-photo-vs-buyer-photo-moss` | not stated | not stated | 200 | A portrait shopping-app product page screenshot: a large hero product photo on top (with a 1/6 image counter), | [link](https://civitai.com/models/3021446?modelVersionId=3430750) |
 | `base-candid-inspecting-clothing-item-moss` | ch3ck1ng-cl0th1ng	She is checking an item of clothing in her hand. | not stated | 192 | generates mid-action shots of a woman candidly inspecting an item of clothing, in a getting dressed/undressed  | [link](https://civitai.com/models/3049154?modelVersionId=3467240) |
 | `photoreal-underwear-photography-no-waistba-moss` | Unbranded Underwear | not stated | 179 | Description: Trained on 300+ Only Textless Underwear, Boxer Briefs, & Briefs. Do not write generic or short de | [link](https://civitai.com/models/2995532?modelVersionId=3433752) |
 | `navel-hair-treasure-trail-realistic-anime-moss` | treasure trail, happy trail, navel hair | not stated | 164 | Designed to add a natural treasure trail / navel hair to your characters. It focuses on the abdominal midline  | [link](https://civitai.com/models/3023076?modelVersionId=3432868) |

@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — utility
 
-82 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+83 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -77,6 +77,7 @@
 | `toulouse-lautrec-the-soul-of-montmartre-tu-krea2` | not stated | 0.8–1.0 | 219 | TOULOUSE-LAUTREC — The Soul of Montmartre / LoRA (Krea2 Turbo) Toulouse-Lautrec brings the gaslit world of Mon | [link](https://civitai.com/models/2937206?modelVersionId=3325001) |
 | `honore-daumier-the-gritty-soul-of-19th-cen-krea2` | not stated | 0.85–1.0 | 213 | HONORÉ DAUMIER — The Gritty Soul of 19th-Century Paris / LoRA (Krea2 Turbo) Daumier brings the velvet blacks a | [link](https://civitai.com/models/2943861?modelVersionId=3333235) |
 | `the-twins-atomic-heart-turbo-krea2` | tw1n4t0m1c, metal skin, crown braid, | not stated | 205 | Krea 2 lora for the twins from atomic heart. Trigger : tw1n4t0m1c Help triggers : metal skin, crown braid both | [link](https://civitai.com/models/2979932?modelVersionId=3377911) |
+| `sockslider-krea2` | not stated | 0.75–0.90 | 192 | Civitai title (EN): Sockslider / Sock Sole Dirt Slider / Clean to Mud (Krea2) Civitai title (CN): 袜底污渍滑条 / 全新到 | [link](https://civitai.com/models/2892787?modelVersionId=3270689) |
 | `mort-kunstler-the-painter-of-american-wars-krea2` | mort kunstler the painter of american wars krea2 | not stated | 191 | Mort Künstler — The Painter of American Wars / Historical Accuracy, Dramatic Atmosphere & Epic Battle Scenes / | [link](https://civitai.com/models/2903227?modelVersionId=3283005) |
 | `Krea2Turbo_GlossMorph_XenoBio - v1.0 - Krea2Turbo_GlossMorph_XenoBio` | not stated | not stated | 186 | Krea2Turbo_GlossMorph_XenoBio is a LoRA designed for ultra-glossy bio-organic and xenobiological creations. It | [link](https://civitai.com/models/2873019?modelVersionId=3246238) |
 | `dylan-cole-epic-concept-vision-turbo-krea2` | not stated | 0.85–1.0 | 164 | DYLAN COLE — Epic Concept Vision / LoRA (Krea2 Turbo) One weight slider — and the frame becomes a monumental c | [link](https://civitai.com/models/2962897?modelVersionId=3356827) |
