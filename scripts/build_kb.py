@@ -416,7 +416,7 @@ def write_summary(loras, excluded, unclassified, ignored, nfiles, hf, cand_count
     repos = Counter(r["repo"] for r in hf if r["path"].lower().endswith(WEIGHT_EXT))
     L = ["# Inventory summary (T2I LoRAs)", "",
          f"Source: read-only Hugging Face listings of every repo under `Octavian123` (22 repos; weight files seen: **{nfiles}**), matched to CivitAI by file SHA256.", "",
-         "Availability: **on Graydient** = file in `Octavian123/civit`, `civit2` or `private` (or identical sha to such a file). **HF repo only** = file only in another Octavian123 repo (flag: needs adding to Graydient).", "",
+         "Availability: **on Graydient** = file in `Octavian123/civit`, `civit2`, `civit3` or `private` (or identical sha to such a file). **HF repo only** = file only in another Octavian123 repo (flag: needs adding to Graydient).", "",
          "| family | on Graydient (slugs) | on Graydient, distinct files (excl. duplicate shas) | of which verified by CivitAI hash | other HF repo only | candidates (not available) |", "|---|---:|---:|---:|---:|---:|"]
     for f in FAMILIES:
         L.append(f"| {f} | {g_rows[f]} | {g_dist[f]} | {g_ver[f]} | {o_rows[f]} | {cand_counts.get(f, 'pending')} |")

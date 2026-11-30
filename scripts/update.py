@@ -3,7 +3,7 @@
 
   bash scripts/update.sh [--dry-run] [--no-civitai] [--max-minutes 30] [--pages 3] [--allow-dirty] [--no-push]
 
-Steps: pull -> re-list EVERY Octavian123 HF repo (Graydient = civit/civit2/private) -> CivitAI hash/model lookup
+Steps: pull -> re-list EVERY Octavian123 HF repo (Graydient = civit/civit2/civit3/private) -> CivitAI hash/model lookup
 for new files (cached, incremental) -> pull newest CivitAI LoRAs into the candidate cache (monthly full refresh)
 -> rebuild catalogs/families/SKILL/accessibility/ingest queue/export pack (candidates now on Graydient move to
 available) -> proposals + CHANGELOG -> secret scan -> commit + push only if something changed -> ONE JSON line.
@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA, RAW = ROOT / "data", ROOT / "data" / "raw"
 REPO = "androodee123/image-lora-kb"
 PY = sys.executable
-GRAYDIENT_PREFIX = ("Octavian123/civit/", "Octavian123/civit2/", "Octavian123/private/")
+GRAYDIENT_PREFIX = ("Octavian123/civit/", "Octavian123/civit2/", "Octavian123/civit3/", "Octavian123/private/")
 EXPORT_DIR = "/workspace/share-image"
 
 def jl(p):

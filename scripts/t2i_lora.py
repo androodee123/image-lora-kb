@@ -7,7 +7,7 @@ FAMILY_LABEL = {
     "illustrious": "Illustrious / NoobAI (Illustrious-XL based)", "sdxl": "SDXL", "pony": "Pony (Pony Diffusion XL)",
     "anima": "Anima", "krea2": "Krea2 (detailed-krea2)", "moss": "MOSS (Moss Image / kromoss)",
 }
-GRAYDIENT_REPOS = ("Octavian123/civit", "Octavian123/civit2", "Octavian123/private")
+GRAYDIENT_REPOS = ("Octavian123/civit", "Octavian123/civit2", "Octavian123/civit3", "Octavian123/private")
 
 # CivitAI baseModel -> family (None = out of scope)
 def family_from_base(b: str | None):

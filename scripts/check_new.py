@@ -70,7 +70,7 @@ def main():
             for p in added:
                 by_repo[p.rsplit("/", 1)[0] if p.count("/") > 1 else p].append(p)
             for p in added[:200]:
-                gr = p.startswith(("Octavian123/civit/", "Octavian123/civit2/", "Octavian123/private/"))
+                gr = p.startswith(("Octavian123/civit/", "Octavian123/civit2/", "Octavian123/civit3/", "Octavian123/private/"))
                 L.append(f"- `{p}` — {'on Graydient repo' if gr else 'other HF repo, NOT on Graydient (needs adding)'}")
             for p in removed[:50]:
                 L.append(f"- removed: `{p}`")

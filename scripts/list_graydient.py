@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """List EVERY Hugging Face repo under the account (models + datasets) and their files.
-civit, civit2 and private are the Graydient source of truth; all other repos are flagged
+civit, civit2, civit3 and private are the Graydient source of truth; all other repos are flagged
 "in HF repo <name>, not on Graydient".
 
 Metadata only (paths, sizes, LFS sha256). NEVER downloads weights.
 Uses huggingface_hub's default credential store silently; never prints or stores a token.
-Writes data/raw/hf/{civit,civit2,private}.jsonl
+Writes data/raw/hf/{civit,civit2,civit3,private}.jsonl
 """
 from __future__ import annotations
 import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "raw" / "hf"
-GRAYDIENT_REPOS = ["Octavian123/civit", "Octavian123/civit2", "Octavian123/private"]
+GRAYDIENT_REPOS = ["Octavian123/civit", "Octavian123/civit2", "Octavian123/civit3", "Octavian123/private"]
 ACCOUNT = "Octavian123"
 
 

@@ -140,7 +140,7 @@ def main():
          "## Inventory at a glance", "", "| family | on Graydient | HF repo only (needs adding) | ingest candidates |", "|---|---:|---:|---:|"]
     for f in FAMILIES:
         S.append(f"| {FAMILY_LABEL[f]} | {counts[f][0]} | {counts[f][1]} | {counts[f][2]} |")
-    S += ["", "**Recommend only LoRAs registered on Graydient** (files in HF `Octavian123/civit`, `civit2`, `private`). LoRAs found only in other Octavian123 HF repos are listed *flagged* as needing to be added to Graydient. Candidates (CivitAI/HF, not available) appear only as capped *Suggest ingest* lines.", "",
+    S += ["", "**Recommend only LoRAs registered on Graydient** (files in HF `Octavian123/civit`, `civit2`, `civit3`, `private`). LoRAs found only in other Octavian123 HF repos are listed *flagged* as needing to be added to Graydient. Candidates (CivitAI/HF, not available) appear only as capped *Suggest ingest* lines.", "",
           "**Never invent a trigger or a strength.** If a pick says `trigger not stated` or `strength not stated`, say so and tune on a short test render. Workflow defaults (e.g. 0.7 on detailed-krea2) are workflow rules, not per-file data.", "",
           "### Suggest-ingest rule", "",
           "1. **Gap fill:** the family+category has no Graydient LoRA and the candidate has ≥ 2,000 downloads.",
@@ -218,7 +218,7 @@ Keep the identity LoRA highest; name condom details explicitly (transparent late
     R += ["", "## Updating", "", "```", "cd /workspace/image-lora-kb && bash scripts/update.sh", "```", "", "Idempotent: rematches Graydient availability, pulls new CivitAI LoRAs, rebuilds the catalog, commits and pushes only if something changed. Flags, weekly routine and the proposed-vs-applied policy: [UPDATING.md](UPDATING.md). History: [CHANGELOG.md](CHANGELOG.md), `proposals/`."]
     (ROOT / "README.md").write_text("\n".join(R) + "\n")
     rel = Counter(l["reliability"] for l in loras)
-    A = ["# Accessibility report", "", "Graydient availability = file in `Octavian123/civit`, `civit2` or `private` (identical sha counts). Other `Octavian123/*` repos = **HF only, needs adding to Graydient**.", "",
+    A = ["# Accessibility report", "", "Graydient availability = file in `Octavian123/civit`, `civit2`, `civit3` or `private` (identical sha counts). Other `Octavian123/*` repos = **HF only, needs adding to Graydient**.", "",
          f"- Available rows: {len(loras)} (Graydient {sum(1 for l in loras if l['graydient'])}, HF-only {sum(1 for l in loras if not l['graydient'])})", f"- Reliability: {dict(rel)}", "",
          "## HF-only LoRAs (needs adding to Graydient)", ""]
     for l in loras:
