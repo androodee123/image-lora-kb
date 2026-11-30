@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — concept
 
-176 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+216 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -145,22 +145,35 @@
 | `hiroko-takashiro-moss` | not stated | not stated |  |  |  |
 | `kiwinestyle_moss_v1` | not stated | not stated |  |  |  |
 | `mcb-attic-antics` | not stated | not stated |  |  |  |
+| `mcb-beach-moss` | not stated | not stated |  |  |  |
 | `mcb-bedridden` | not stated | not stated |  |  |  |
+| `mcb-behind-the-door-moss` | not stated | not stated |  |  |  |
+| `mcb-black-sheer-moss` | not stated | not stated |  |  |  |
+| `mcb-blue-babydoll-moss` | not stated | not stated |  |  |  |
 | `mcb-bunny-bulma` | not stated | not stated |  |  |  |
 | `mcb-damn-beaver` | not stated | not stated |  |  |  |
 | `mcb-fanart` | not stated | not stated |  |  |  |
+| `mcb-foxtail-moss` | not stated | not stated |  |  |  |
 | `mcb-hello-kitty` | not stated | not stated |  |  |  |
 | `mcb-hotline` | not stated | not stated |  |  |  |
 | `mcb-ice-queen` | not stated | not stated |  |  |  |
 | `mcb-jukebox` | not stated | not stated |  |  |  |
+| `mcb-legacy-shower-moss` | not stated | not stated |  |  |  |
 | `mcb-love-hotel` | not stated | not stated |  |  |  |
 | `mcb-lubed` | not stated | not stated |  |  |  |
 | `mcb-nobara-nailed-it` | not stated | not stated |  |  |  |
 | `mcb-over-the-rainbow` | not stated | not stated |  |  |  |
+| `mcb-pink-underwear-moss` | not stated | not stated |  |  |  |
 | `mcb-purple-gym` | not stated | not stated |  |  |  |
+| `mcb-red-one-piece-moss` | not stated | not stated |  |  |  |
+| `mcb-red-rose-moss` | not stated | not stated |  |  |  |
 | `mcb-reindeer` | not stated | not stated |  |  |  |
+| `mcb-rendez-vous-moss` | not stated | not stated |  |  |  |
+| `mcb-snowday-moss` | not stated | not stated |  |  |  |
 | `mcb-sponty` | not stated | not stated |  |  |  |
 | `mcb-sticky-bunny` | not stated | not stated |  |  |  |
+| `mcb-super-lora-moss` | not stated | not stated |  |  |  |
+| `mcb-super-lora-moss-m` | not stated | not stated |  |  |  |
 | `mcb-tropical` | not stated | not stated |  |  |  |
 | `mcb-warm-me-up` | not stated | not stated |  |  |  |
 | `mcb-wet-yoga` | not stated | not stated |  |  |  |
@@ -169,6 +182,7 @@
 | `medpelvis3d_moss_v1` | not stated | not stated |  |  |  |
 | `memyself` | not stated | not stated |  |  |  |
 | `mimasaka` | not stated | not stated |  |  |  |
+| `nikuringo-moss` | not stated | not stated |  |  |  |
 | `pelvicanatomycross_moss_v1` | not stated | not stated |  |  |  |
 | `pelvicprocedurecross_moss_v1` | not stated | not stated |  |  |  |
 | `prostate-massage` | not stated | not stated |  |  |  |
@@ -180,3 +194,29 @@
 | `urethracross_moss_v1` | not stated | not stated |  |  |  |
 | `wet-clothing-moss` | not stated | not stated |  |  |  |
 | `xeg-moss` | not stated | not stated |  |  |  |
+| `zanierstyle-moss` | not stated | not stated |  |  |  |
+| `flexible-female-anatomy-contortion-k3nk-moss` **[HF only]** | not stated | not stated | 556 | Flexible Female Anatomy Contortion - MOSS Image LoRA - K3NK LoRA trained on 5110 explicit images of nude women | [link](https://civitai.com/models/3047276?modelVersionId=3464519) |
+| `base-grool-play-moss` **[HF only]** | gr00l-pl4y	fingers playing with slick pussy grool | not stated | 552 | try: gr00l-pl4y fingers playing with slick pussy grool in vulva small amount of clear fluid shown between slic | [link](https://civitai.com/models/3056217?modelVersionId=3476630) |
+| `realdownblouse-for-downblouse-moss` **[HF only]** | downblouse | not stated | 413 | This LoRA is intended to facilitate downblouse style images. | [link](https://civitai.com/models/3059623?modelVersionId=3481648) |
+| `base-sticky-clingy-grool-moss` **[HF only]** | cl1ngy-gr00l	sticky slick grool leaking from pussy and clinging to skin | not stated | 330 | generates stringy clingy grool, leaking from vulva and sticking to inner thigh etc, try: cl1ngy-gr00l  A thin, | [link](https://civitai.com/models/3056772?modelVersionId=3477425) |
+| `metal-restraint-frame-for-zib-f1-moss` **[HF only]** | 她被复杂的连为一体的金属环状装置固定，四肢被多条金属环状束缚环套紧紧锁住，双脚高举过头被横向金属环架固定，身体呈前倾状态，乳头和阴部因挤压而突出，双手被银色金属 | not stated | 309 | Please leave a review if you like this lora！ 既不美，又何用？是啊，一定是，想，干！ If beauty it doth lack, what purpose doth it  | [link](https://civitai.com/models/1682345?modelVersionId=3491584) |
+| `shrunk-people-moss` **[HF only]** | not stated | not stated | 286 | Shrunk man: a tiny man on a desk, beside a shoe or a palm, everyday objects turned giant for scale contrast. | [link](https://civitai.com/models/3044870?modelVersionId=3477718) |
+| `f3mb0y-aka-femboy-moss` **[HF only]** | F3mb0y, femboy, androgynous, fit boy, toned body, Gynecomastia, transgender woma | not stated | 278 | Welcome to F3mb0y where you can put tits and dicks on everything! Use as a standalone LoRA or stack with your  | [link](https://civitai.com/models/3061749?modelVersionId=3484736) |
+| `the-bush-moss` **[HF only]** | h@iry | not stated | 277 | For Bushy pubic hair  CFG-1.5 with 8 step lora and kromoss | [link](https://civitai.com/models/3062141?modelVersionId=3485303) |
+| `base-glans-peek-moss` **[HF only]** | gl4n5-p33k	he has an uncircumcised penis with foreskin retracted and partially e | not stated | 252 | try: gl4n5-p33k  he has an uncircumcised penis with foreskin slightly retracted {and stretched-taut around/} { | [link](https://civitai.com/models/3058149?modelVersionId=3479447) |
+| `base-perky-erection-moss` **[HF only]** | p3rky-3r3ct10n	he has a perky erect penis | not stated | 245 | try: p3rky-3r3ct10n  he has a perky erect penis Yes, I know, it's frustrating seeing a lora on early access. J | [link](https://civitai.com/models/3059139?modelVersionId=3480976) |
+| `nosehook-k3nk-moss` **[HF only]** | not stated | not stated | 224 | Nosehook - MOSS Image LoRA - K3NK Specialized LoRA for realistic nose hook imagery on the MOSS-Image base mode | [link](https://civitai.com/models/3047493?modelVersionId=3464863) |
+| `tentacle-pit-for-mi-f1-moss` **[HF only]** | tentacle_pit, 前景背景中无数的触排成放射形从各方向她袭来（动态模糊，构图表现动态）,她被大量触手缠绕,前景和背景中到处都是的触手光滑湿漉漉,其中多 | not stated | 188 | Please leave a review if you like this lora！ 既不美，又何用？ If beauty it doth lack, what purpose doth it serve? This | [link](https://civitai.com/models/1487078?modelVersionId=3482682) |
+| `base-damp-patch-in-crotch-of-underwear-moss` **[HF only]** | w3t-p4nt135	damp patch in crotch of underwear | not stated | 187 | try: w3t-p4nt135 damp patch in crotch of underwear check out samples | [link](https://civitai.com/models/3064705?modelVersionId=3489082) |
+| `base-watching-groin-moss` **[HF only]** | l00k1ng-4t-p3n15	the woman is watching the man's groin | not stated | 168 | try: l00k1ng-4t-p3n15 the woman is watching the man's groin | [link](https://civitai.com/models/3068771?modelVersionId=3494793) |
+| `base-dildo-against-groin-moss` **[HF only]** | d1ld0-1n-gr01n	dildo against groin | not stated | 163 | try: d1ld0-1n-gr01n  dildo against groin | [link](https://civitai.com/models/3064799?modelVersionId=3489215) |
+| `cybercigilism-tattoo-illustious-moss` **[HF only]** | not stated | not stated | 125 | Make tattoos, but in Cybercigilism style. Prompts : Cybercigilism tattoo, Cybercigilism, thin tattoos, intrica | [link](https://civitai.com/models/2239842?modelVersionId=3486613) |
+| `vogne-fashion-magazine-covers-with-real-te-moss` **[HF only]** | VOGNE | not stated | 95 | Update, Nov 24: a comment asked why not use MOSS's own layout boxes. I tested it, and the boxes win. The page  | [link](https://civitai.com/models/3058883?modelVersionId=3480569) |
+| `windows-xp-moss` **[HF only]** | not stated | not stated | 80 | generate closer to accurate screenshots of the retro windows xp operating system | [link](https://civitai.com/models/3063869?modelVersionId=3487851) |
+| `dizzle-s-graphite-pencil-moss` **[HF only]** | dz_graphite | 1.0 | 74 | Pencil lines, crosshatching, and a secret: add a color word and it shows through. Dizzle's Graphite Pencil dra | [link](https://civitai.com/models/3065086?modelVersionId=3489625) |
+| `cockvore-moss` **[HF only]** | cockvore | not stated | 61 | Notes for MOSS users Do NOT use the prompt enhancer. It's not built for cockvore, so you would be getting nigh | [link](https://civitai.com/models/2881795?modelVersionId=3493595) |
+| `dizzle-s-thrown-sand-moss` **[HF only]** | dz_sand | not stated | 57 | Somebody threw a fistful of neon at a black wall and it stayed. Say dz_sand and everything in the picture gets | [link](https://civitai.com/models/3059523?modelVersionId=3481509) |
+| `dizzle-s-sidewalk-chalk-moss` **[HF only]** | dz_sidewalk | 1.0 | 56 | Sidewalk chalk, but make it a gallery piece. Every image comes out looking like someone knelt on the pavement  | [link](https://civitai.com/models/3066944?modelVersionId=3492145) |
+| `emma-moss` **[HF only]** | not stated | not stated |  |  |  |
+| `rockstar-games-grand-theft-auto-vi-concept-moss` **[HF only]** | not stated | not stated |  |  |  |
+| `wild-and-wet-moss` **[HF only]** | not stated | not stated |  |  |  |

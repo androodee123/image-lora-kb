@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — concept
 
-518 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+579 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -454,32 +454,75 @@
 | `louise-easy-attraction-krea2` | not stated | not stated |  |  |  |
 | `lucy-bladerunner-1997-krea2` | not stated | not stated |  |  |  |
 | `marinette-dupain-cheng-miraculous-ladybug-krea2` | not stated | not stated |  |  |  |
+| `mcb-aimsee-krea2` | not stated | not stated |  |  |  |
+| `mcb-assassins-creed-krea2` | not stated | not stated |  |  |  |
+| `mcb-attic-antics-krea2` | not stated | not stated |  |  |  |
 | `mcb-bike-krea2` | not stated | not stated |  |  |  |
+| `mcb-black-sheer-krea2` | not stated | not stated |  |  |  |
+| `mcb-bunny-bulma-krea2` | not stated | not stated |  |  |  |
 | `mcb-candy-cane-krea2` | not stated | not stated |  |  |  |
 | `mcb-card-deck-krea2` | not stated | not stated |  |  |  |
 | `mcb-christmas-magic-krea2` | not stated | not stated |  |  |  |
 | `mcb-core-KREA2-24` | not stated | not stated |  |  |  |
 | `mcb-core-flux-v3-KREA2-1` | not stated | not stated |  |  |  |
+| `mcb-damn-beaver-krea2` | not stated | not stated |  |  |  |
+| `mcb-evil-boner-krea2` | not stated | not stated |  |  |  |
 | `mcb-fairest-krea2` | not stated | not stated |  |  |  |
 | `mcb-fallout-4-krea2` | not stated | not stated |  |  |  |
+| `mcb-flaming-hot-krea2` | not stated | not stated |  |  |  |
+| `mcb-furry-nap-krea2` | not stated | not stated |  |  |  |
 | `mcb-glamour-krea2` | not stated | not stated |  |  |  |
+| `mcb-heartwarming-krea2` | not stated | not stated |  |  |  |
+| `mcb-hello-kitty-krea2` | not stated | not stated |  |  |  |
+| `mcb-hfhelper-krea2` | not stated | not stated |  |  |  |
+| `mcb-hoppy-ending-krea2` | not stated | not stated |  |  |  |
+| `mcb-hotline-krea2` | not stated | not stated |  |  |  |
+| `mcb-ice-queen-krea2` | not stated | not stated |  |  |  |
+| `mcb-influence-krea2` | not stated | not stated |  |  |  |
 | `mcb-judas-priest-krea2` | not stated | not stated |  |  |  |
+| `mcb-jukebox-krea2` | not stated | not stated |  |  |  |
+| `mcb-lightbox-krea2` | not stated | not stated |  |  |  |
+| `mcb-love-hotel-krea2` | not stated | not stated |  |  |  |
+| `mcb-maid-enough-krea2` | not stated | not stated |  |  |  |
+| `mcb-mama-mia-krea2` | not stated | not stated |  |  |  |
+| `mcb-mama-mia-krea2-v2` | not stated | not stated |  |  |  |
 | `mcb-military-beach-krea2` | not stated | not stated |  |  |  |
+| `mcb-mirror-krea2` | not stated | not stated |  |  |  |
 | `mcb-mon-coco-krea2` | not stated | not stated |  |  |  |
 | `mcb-monochrome-doorway-krea2` | not stated | not stated |  |  |  |
 | `mcb-monochrome-mirror-krea2` | not stated | not stated |  |  |  |
+| `mcb-naughty-krea2` | not stated | not stated |  |  |  |
+| `mcb-nobara-nailed-it-krea2` | not stated | not stated |  |  |  |
 | `mcb-nude-krea2` | not stated | not stated |  |  |  |
+| `mcb-over-the-rainbow-krea2` | not stated | not stated |  |  |  |
 | `mcb-pink-mermaid-krea2` | not stated | not stated |  |  |  |
 | `mcb-powergirl-krea2` | not stated | not stated |  |  |  |
 | `mcb-princess-of-darkness-krea2` | not stated | not stated |  |  |  |
+| `mcb-purple-gym-krea2` | not stated | not stated |  |  |  |
 | `mcb-purple-wall-krea2` | not stated | not stated |  |  |  |
 | `mcb-rachnera-krea2` | not stated | not stated |  |  |  |
+| `mcb-ready-to-party-krea2` | not stated | not stated |  |  |  |
 | `mcb-red-stool-krea2` | not stated | not stated |  |  |  |
 | `mcb-redhead-krea2` | not stated | not stated |  |  |  |
+| `mcb-reindeer-krea2` | not stated | not stated |  |  |  |
 | `mcb-sexting-krea2` | not stated | not stated |  |  |  |
+| `mcb-shoot-for-the-stars-krea2` | not stated | not stated |  |  |  |
+| `mcb-shower-krea2` | not stated | not stated |  |  |  |
+| `mcb-sponty-krea2` | not stated | not stated |  |  |  |
+| `mcb-spring-fever-krea2` | not stated | not stated |  |  |  |
+| `mcb-squeaky-clean-krea2` | not stated | not stated |  |  |  |
+| `mcb-st-jean-krea2` | not stated | not stated |  |  |  |
 | `mcb-sticky-bunny-krea2` | not stated | not stated |  |  |  |
+| `mcb-super-lora-krea2` | not stated | not stated |  |  |  |
+| `mcb-tentacle-bento-krea2` | not stated | not stated |  |  |  |
+| `mcb-tropical-krea2` | not stated | not stated |  |  |  |
+| `mcb-valentines-day-krea2` | not stated | not stated |  |  |  |
 | `mcb-vampirella-krea2` | not stated | not stated |  |  |  |
+| `mcb-warm-me-up-krea2` | not stated | not stated |  |  |  |
+| `mcb-wet-paint-krea2` | not stated | not stated |  |  |  |
+| `mcb-wet-yoga-krea2` | not stated | not stated |  |  |  |
 | `mcb-workout-krea2` | not stated | not stated |  |  |  |
+| `mcb-xxx-plasterer-krea2` | not stated | not stated |  |  |  |
 | `mcbrose-krea2` | not stated | not stated |  |  |  |
 | `meadow-krea2` | not stated | not stated |  |  |  |
 | `mn0001md-krea2` | not stated | not stated |  |  |  |
@@ -487,6 +530,7 @@
 | `moomin-for-krea2` | not stated | not stated |  |  |  |
 | `nikki-v1-krea2` | not stated | not stated |  |  |  |
 | `nikola-sfw-krea2` | not stated | not stated |  |  |  |
+| `nikuringo-krea2` | not stated | not stated |  |  |  |
 | `not-real-steffi-v1-krea2` | not stated | not stated |  |  |  |
 | `office-baddies-krea2` | not stated | not stated |  |  |  |
 | `ok3-w-krea2` | not stated | not stated |  |  |  |
@@ -520,5 +564,22 @@
 | `tracil-krea2-v2-000010.TA_trained` | not stated | not stated |  |  |  |
 | `uc-krea2` | not stated | not stated |  |  |  |
 | `urethracross-krea2-v1-e10` | not stated | not stated |  |  |  |
+| `zanierstyle-krea2` | not stated | not stated |  |  |  |
+| `annoyed-nudity-krea2` **[HF only]** | not stated | not stated | 1071 | Trained on nude women being pissed about it | [link](https://civitai.com/models/2904691?modelVersionId=3284813) |
+| `make-em-thicc-bustyfier-krea2` **[HF only]** | chubby, busty, curvy, voluptuous | not stated | 871 | Flux Model is trained on 1000 images of diverse thicc and busty women. about 50/50 mix of amateur and professi | [link](https://civitai.com/models/550708?modelVersionId=3290324) |
+| `plastic-sluts-krea2` **[HF only]** | not stated | not stated | 831 | Trained on 280 images of typical Barbies | [link](https://civitai.com/models/2904641?modelVersionId=3284749) |
+| `bottle-zit-krea2` **[HF only]** | not stated | not stated | 484 | Apologies I accidentally unpublished this model, any one who paid got a refund. It's back up now.  Bottoms up, | [link](https://civitai.com/models/3047037?modelVersionId=3464201) |
+| `classic-vibrator-stand-alone-and-in-use-krea2` **[HF only]** | classic_vibrator | 1.0 | 436 | Classic Vibrator for Krea 2 WHAT IS THIS? I created this LoRA because I wasn't satisfied with the standard "vi | [link](https://civitai.com/models/3065121?modelVersionId=3489672) |
+| `backyard-hot-tub-see-through-water-panel-krea2` **[HF only]** | not stated | not stated | 352 | Realistic photos of a square backyard hot tub from eye level, a high three-quarter angle or straight overhead, | [link](https://civitai.com/models/3059879?modelVersionId=3482067) |
+| `action-figure-krea2` **[HF only]** | actnator | not stated | 281 | A remake of @kftiger Flux Lora, it is not nearly as good but I wanted to give it a try as it was a lot of fun  | [link](https://civitai.com/models/3065312?modelVersionId=3489941) |
+| `cockvore-krea2` **[HF only]** | cockvore | not stated | 218 | Notes for MOSS users Do NOT use the prompt enhancer. It's not built for cockvore, so you would be getting nigh | [link](https://civitai.com/models/2881795?modelVersionId=3257200) |
+| `thicc-bandeau-and-thong-krea2` **[HF only]** | woman, wearing a bandeau covering her breasts, thong, head, face and hair is ent | not stated | 214 | Important Note: Use this lora with Krea2 Prompt Weight from KJNodes, it has a little of difficulty to respond  | [link](https://civitai.com/models/3061852?modelVersionId=3484879) |
+| `minetsoleil-krea2` **[HF only]** | not stated | 0.6 | 203 | This is a twink lora. The goal is to generate high quality images of young men (18-25). Trained mostly on imag | [link](https://civitai.com/models/3060407?modelVersionId=3482843) |
+| `giant-octopus-wrap-an-octopus-bigger-than-krea2` **[HF only]** | not stated | not stated | 199 | A truly enormous octopus: a body bigger than the boat, tentacles as thick as a man's thigh at the base, gliste | [link](https://civitai.com/models/3036614?modelVersionId=3477885) |
+| `xxl-nails-krea2` **[HF only]** | xxl_nails | not stated | 162 | Make the manicure part of the shot. Krea 2 XXL Nails v1 gives acrylic extensions a readable silhouette: plum c | [link](https://civitai.com/models/3064602?modelVersionId=3488924) |
+| `cybercigilism-tattoo-illustious-krea2` **[HF only]** | Cybercigilism tattoo, Cybercigilism | not stated | 152 | Make tattoos, but in Cybercigilism style. Prompts : Cybercigilism tattoo, Cybercigilism, thin tattoos, intrica | [link](https://civitai.com/models/2239842?modelVersionId=3422088) |
+| `billiard-hall-krea2` **[HF only]** | billiardhallconcept | not stated | 142 | An old-school pool hall: green-cloth tables with brown wooden rails, scattered colored balls, deep green metal | [link](https://civitai.com/models/3049608?modelVersionId=3485275) |
+| `male-smoke-krea2` **[HF only]** | malesmoke | not stated | 136 | 顾名思义，抽烟 SMOKING | [link](https://civitai.com/models/3012685?modelVersionId=3485272) |
+| `cheeksgalore-krea2` **[HF only]** | gyat, butt | not stated | 116 | NSFW Lora to craft male butt pics | [link](https://civitai.com/models/3059267?modelVersionId=3481139) |
 | `MCB Lubed krea2 v1-08` **[HF only]** | not stated | not stated |  |  |  |
 | `mcbbedridden-krea2-000010.TA_trained` **[HF only]** | not stated | not stated |  |  |  |

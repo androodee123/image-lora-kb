@@ -1,6 +1,6 @@
 # SDXL — clothing
 
-24 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+29 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -34,3 +34,8 @@
 | `black-latex-male-xl` | not stated | not stated | 27 | ### 🖤 What's new in v1.0: - Full SDXL 1.0 Architecture: Upgraded to 64-dim (Rank 64 / Alpha 32) high-capacity  | [link](https://civitai.com/models/2725020?modelVersionId=3424391) |
 | `miss-information-gameoverse-2-outfits-xl` | Msinfo, blonde hair, long hair, ponytail, purple eyes, purple lips, purple bodys | not stated | 27 | Create the beautiful Miss Information from Gameoverse. Have fun! | [link](https://civitai.com/models/2642509?modelVersionId=2971417) |
 | `scary-masks-xl` | not stated | not stated | 20 | msk | [link](https://civitai.com/models/3016013?modelVersionId=3423617) |
+| `lifting-shirt-with-mouth-olaz-xl` **[HF only]** | lifting shirt with mouth, clothes in mouth, mouth hold | 1.0 | 1549 | Enjoy! Krea 2 Prompt: lifting her shirt with her mouth, her shirt lifted with her mouth, lifting shirt with mo | [link](https://civitai.com/models/800776?modelVersionId=897079) |
+| `crossdresser-selfie-xl` **[HF only]** | not stated | not stated | 319 | Selfie images with crossdresser elements | [link](https://civitai.com/models/846134?modelVersionId=946621) |
+| `seamless-pantyhose-one-leg-up-xl` **[HF only]** | not stated | not stated | 248 |  | [link](https://civitai.com/models/927964?modelVersionId=1038741) |
+| `lounge-seduce-balcony-panties-and-bra-xl` **[HF only]** | Lounge_Seduce_Balcony | not stated | 72 | A sexy panty and bra set trained on a Chocolate_brown set. | [link](https://civitai.com/models/2690843?modelVersionId=3022526) |
+| `porsche-911-targa-1970s-xl-4` **[HF only]** | 911T4rga | not stated | 71 | The Porsche 911 Targa in the 1970s: A Decade of Evolution and Enduring Appeal The Porsche 911 Targa, introduce | [link](https://civitai.com/models/1446901?modelVersionId=2437898) |

@@ -1,6 +1,6 @@
 # Anima — lighting
 
-55 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+58 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -59,3 +59,6 @@
 | `neono-harem-heroes-anima` | hh_neono, white hairband, neono-dress, adventurer outfit, hh_neono,vr-dress, pur | not stated | 44 | Lora for generating images of character Neono, from Harem Heroes game. | [link](https://civitai.com/models/2844006?modelVersionId=3455282) |
 | `mcb-neon-anima` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light-anima` | not stated | not stated |  |  |  |
+| `sonming-gangnam-glow-anima` **[HF only]** | M3L0DY, korean female | not stated | 229 | Contemporary Korean beauty with a luxury editorial edge. Help me creating more models , add a few ractions on  | [link](https://civitai.com/models/2789818?modelVersionId=3292741) |
+| `3-in-1-ye-shunguang-default-touch-of-dawnl-anima` **[HF only]** | ye shunguang,red eyes,leg tattoo,brown tail,fox tail,animal ears,long hair,fox g | not stated | 137 | 本模型为《绝区零》（Zenless Zone Zero）角色叶瞬光的 3-in-1 整合版 LoRA，完整收录了她的三种经典造型： 默认形态（Default）：云岿山弟子常服造型。 「明心境」形态（Enlightened | [link](https://civitai.com/models/3057134?modelVersionId=3477978) |
+| `gayoung-geumbit-golden-light-anima` **[HF only]** | gayoung, korean woman | not stated | 97 | A polished muse for K-fashion and luxury portraits. | [link](https://civitai.com/models/2789365?modelVersionId=3433069) |

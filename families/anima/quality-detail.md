@@ -1,6 +1,6 @@
 # Anima — quality-detail
 
-57 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -67,3 +67,13 @@
 | `enhanced-environment-art-gallery-ee-26-anima` | intricate environment | not stated | 87 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3042215?modelVersionId=3458051) |
 | `enhanced-environment-miniature-island-ee-4-anima` | intricate environment | not stated | 68 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3047132?modelVersionId=3464318) |
 | `andrd_peekaboostring-anima-000012.TA_trained` | not stated | not stated |  |  |  |
+| `enhanced-environment-urban-alley-ee-50-anima` **[HF only]** | intricate environment | not stated | 231 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3050302?modelVersionId=3468747) |
+| `saniya-your-new-obsession-anima` **[HF only]** | Sanyia | not stated | 156 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=3156765) |
+| `enhanced-environment-dental-clinic-ee-65-anima` **[HF only]** | intricate environment | not stated | 146 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3064657?modelVersionId=3488990) |
+| `talia-too-pretty-to-pretend-anima` **[HF only]** | Talia | not stated | 131 | Talia’s got that laid-back confidence that makes her stand out. She’s cute, stylish, and full of quiet energy. | [link](https://civitai.com/models/2028135?modelVersionId=3307426) |
+| `yuto-clean-tomboy-aesthetic-anima` **[HF only]** | YutoSenapi | not stated | 129 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=3309099) |
+| `enhanced-environment-pharmacy-ee-63-anima` **[HF only]** | intricate environment | not stated | 126 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3053821?modelVersionId=3473403) |
+| `liora-quiet-radiance-anima` **[HF only]** | Liora | not stated | 98 | Luminous beauty with a timeless luxury aesthetic. | [link](https://civitai.com/models/2785368?modelVersionId=3245510) |
+| `looking-inside-bones-and-mechanical-parts-anima` **[HF only]** | bones, translucent body | not stated | 98 | Looking inside the body of cyborgs bones and mechanical parts through translucent skin. | [link](https://civitai.com/models/3067385?modelVersionId=3494470) |
+| `enhanced-environment-passenger-port-ee-71-anima` **[HF only]** | intricate environment | not stated | 89 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3066829?modelVersionId=3491964) |
+| `enhanced-environment-auto-repair-shop-ee-7-anima` **[HF only]** | intricate environment | not stated | 78 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3067762?modelVersionId=3493423) |

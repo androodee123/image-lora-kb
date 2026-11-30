@@ -1,6 +1,6 @@
 # SDXL — style
 
-195 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+200 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -205,3 +205,8 @@
 | `raven-mercer-a-gothic-beauty-with-a-danger-xl` | cfRavenWoman | not stated | 24 |  | [link](https://civitai.com/models/3047362?modelVersionId=3464623) |
 | `ghost-style-xl` | Ghost_Style | not stated | 21 | First Version | [link](https://civitai.com/models/3022876?modelVersionId=3432611) |
 | `dizzycartoonstyle-e10-xl` | dizzycartoonstyle | not stated | 19 |  | [link](https://civitai.com/models/2950113?modelVersionId=3341094) |
+| `art-deco-ce-xl-2` **[HF only]** | artdcoCE_style, art deco | not stated | 504 | An art deco style, filled with a linear and curvilinear art deco style. | [link](https://civitai.com/models/998799?modelVersionId=1119294) |
+| `hammer-vampire-film-style-xl` **[HF only]** | h4mm3r, fangs, pale, vampire | 0.6 | 327 | Model trained on various Hammer Studios vampire films. See version info for key word description | [link](https://civitai.com/models/533126?modelVersionId=592560) |
+| `parnia-chubby-and-charming-xl` **[HF only]** | Parnia | not stated | 150 | Chubby but full of style , Realistic yet sexy body type | [link](https://civitai.com/models/2118815?modelVersionId=2477100) |
+| `michael-bastard-manga-style-xl` **[HF only]** | michael, white hair, dark skin, angel | not stated | 141 | The angel Michael from Bastard!! with the ultimate style of Hagiwara. | [link](https://civitai.com/models/1590556?modelVersionId=1799878) |
+| `lamborghini-countach-5000-qv-1986-xl-4` **[HF only]** | LamborghiniCountach5000QTRV | not stated | 64 | The Ultimate Evolution: The 1986 Countach 5000 Quattrovalvole In the ostentatious world of 1980s supercars, on | [link](https://civitai.com/models/1921250?modelVersionId=2448309) |

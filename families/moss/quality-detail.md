@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — quality-detail
 
-45 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+49 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -53,3 +53,7 @@
 | `superb-quality-nsfw-by-sarcastic-tofu-moss` | SQNSFW | not stated | 110 | This LORA aims to help an AI Art prompter to generate quality NSFW images for fine looking women who are eithe | [link](https://civitai.com/models/3024279?modelVersionId=3434436) |
 | `polestar-formula-2030-moss` | not stated | 0.85 – 1.0 | 30 | # Polestar Formula 2030 Concept (2026) A specialized LoRA trained on the 2026 Polestar Formula 2030 Concept, a | [link](https://civitai.com/models/3055063?modelVersionId=3475035) |
 | `face-moss` | not stated | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `raftel-pure-realism-r1-8-moss` **[HF only]** | Raftel | not stated | 665 | A like = free support! The style is purely focused on NSFW content A wide variety of NSFW images, focusing pri | [link](https://civitai.com/models/3058452?modelVersionId=3486138) |
+| `null-moan-moss` **[HF only]** | NullMoan | not stated | 237 | Description NullMoan is a small concept lora to help with the facial expression of character's moaning. Trigge | [link](https://civitai.com/models/3065644?modelVersionId=3490423) |
+| `looking-inside-bones-and-mechanical-parts-moss` **[HF only]** | not stated | not stated | 132 | Looking inside the body of cyborgs bones and mechanical parts through translucent skin. | [link](https://civitai.com/models/3067385?modelVersionId=3492846) |
+| `efes-beer-collection-moss` **[HF only]** | not stated | not stated | 40 | EFES Beer Collection / MOSS-Image Developed by GRTSTUDIO® A specialized product LoRA (LoKR) developed for MOSS | [link](https://civitai.com/models/3066867?modelVersionId=3492024) |

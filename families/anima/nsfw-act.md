@@ -1,6 +1,6 @@
 # Anima — nsfw-act
 
-218 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+236 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -111,7 +111,7 @@
 | `nfin20260615b-anima-000029` | nipple penetration, nipple fingering, nipple fisting | not stated | 638 | lazy tagged with eva02, fully ai trained model. regularized, i think weight is too high. obui and tiger drop f | [link](https://civitai.com/models/2506132?modelVersionId=3040585) |
 | `tentacle-from-anal-anima` | knmp_038_anal_birth, anal birth, tentacles, cum, restrained, tentacle, tentacle  | not stated | 598 | knmp_038_anal_birth, anal birth, tentacles, cum, restrained, tentacle, tentacle pit, seedbed, Thanks for the s | [link](https://civitai.com/models/2687186?modelVersionId=3017217) |
 | `Auto Nipple Penetration` | futanari, huge penis, nipple penetration, penis in own nipple, auto nipple penet | not stated | 597 | Auto Nipple Penetration So Because of dataset i use it tends to do Double Nipple penetration Will fix this lat | [link](https://civitai.com/models/2335383?modelVersionId=2994997) |
-| `Nipple PenetrationGapingBirthPregnancyFistingMore Multi-concept ILLANIMA - v1.0 - multy-concept-skillfi24-000007` | nipple penetration, nipple birth, breast pregnancy, x-ray, nipple plugs, nipple  | 1 | 593 | Multi-concept model based on 375 images of various nipple-related fetishes. See usage below for tags. Usage Wo | [link](https://civitai.com/models/2863157?modelVersionId=3234437) |
+| `nipple-penetration-gaping-birth-pregnancy-anima` | nipple penetration, nipple birth, breast pregnancy, x-ray, nipple plugs, nipple  | 1 | 593 | Multi-concept model based on 375 images of various nipple-related fetishes. See usage below for tags. Usage Wo | [link](https://civitai.com/models/2863157?modelVersionId=3234437) |
 | `the-ultimate-female-masturbation-pov-simul-anima` | female masturbation pov | not stated | 590 | Feel free to post your naughty generations as image post ^^ The Ultimate Female Masturbation POV Simulator :D | [link](https://civitai.com/models/2674361?modelVersionId=3002852) |
 | `69 sixtynine x3 Illustrious - Anima v2.5 - artyclaw-69_anima_v25` | six9 | not stated | 588 | Mutual oral pleasure? Let's go. Front, side, and back 😊 If you ever tried to prompt this pose you probably kno | [link](https://civitai.com/models/2196890?modelVersionId=3263041) |
 | `sex-blowjob-anima` | not stated | not stated | 583 | I set out to create a "Sex LoRA" that doesn't alter the face of your favorite character. After all, a sex LoRA | [link](https://civitai.com/models/3009717?modelVersionId=3415406) |
@@ -224,5 +224,23 @@
 | `doggywith_analfingeringANIMA` | analfingeringV1 | not stated |  | Download doggy with anal fingering / バックでアナル指入れ (ANIMA) v1.0, a LORA for Anima. 1 file: doggywith_analfingerin | [link](https://civitai.com/models/2676899?modelVersionId=3005705) |
 | `golfcourse_sexANIMA` | golfcoursesex | not stated |  | Download golf course sex / ゴルフ場でのセックス (ANIMA) outdoors sex v1.0, a LORA for Anima. 1 file: golfcourse_sexANIMA | [link](https://civitai.com/models/2688629?modelVersionId=3018826) |
 | `mcb-cowgirl-anima` | not stated | not stated |  |  |  |
+| `mcb-greyscale-bondage-anima` | not stated | not stated |  |  |  |
 | `nursing_handjob_anima10` | not stated | not stated |  |  |  |
 | `ヨガ教室でセックス yoga sex ANIMA - v1.0 - yoga_sex` | not stated | not stated |  |  |  |
+| `deep-penetration-anima` **[HF only]** | cervix penetration, vaginal, 1girl, 1boy, penis,pussy, cross-section, x-ray | not stated | 2042 | 1.0 It's difficult except for the penis. | [link](https://civitai.com/models/2216743?modelVersionId=2925669) |
+| `after-sex-creampie-concept-flux-2-klein-9b-anima` **[HF only]** | After sex, Creampie, | not stated | 1184 | Built on pornographic images of thick creampie. This model replicates the image of a girl having thick viscous | [link](https://civitai.com/models/1741619?modelVersionId=3188715) |
+| `cervical-penetration-anima` **[HF only]** | not stated | not stated | 790 | 呼び方がわからないのですが、「はいっちゃだめぇ!」なやつです。 Illustriousには既に何個かあるっぽいけど、アニマにはないようなので。 子宮に入ってきます。 夢のない話をすると、あんなイカリングみたいなところに、 | [link](https://civitai.com/models/2936789?modelVersionId=3324477) |
+| `handjob-anima` **[HF only]** | standing_boy,handjob,girl sandwich,, standing_boy,handjob,reach-around, standing | not stated | 762 | ・ANIMA版 ANIMA自体が、割とどんなポーズでも自在に出せるので、あまり価値はないと思います。ANIMAで作ったこともないので、手元にあるデータセットを使ったテストです。 言語化能力の高い人は、英語で書いたら出せる | [link](https://civitai.com/models/2658184?modelVersionId=3196713) |
+| `head-holding-cunnilingus-anima` **[HF only]** | not stated | not stated | 645 | 1.standing female <lora:Head-Holding_Cunnilingus:0.8> 1girl, 1boy, cunnilingus, pussy, forced cunnilingus,  (g | [link](https://civitai.com/models/3063376?modelVersionId=3487181) |
+| `double-anal-penetration-dap-anima` **[HF only]** | not stated | not stated | 375 | 1,double anal penetration,ass focus, <lora:DAP_ANIMA:0.6> mmf threesome,threesome, multiple boys,2boys,anal se | [link](https://civitai.com/models/3062340?modelVersionId=3485614) |
+| `bondage-pole-anima` **[HF only]** | bondage pole, arms behind back, arms above head, standing, kneeling, sitting | not stated | 363 | Model of a bondage pole. Works with hands above head, and behind back | [link](https://civitai.com/models/849903?modelVersionId=3365899) |
+| `concept-piledriver-with-all-variants-rever-anima` **[HF only]** | piledriver, reverse piledriver, piledriver, leg-cross piledriver, reverse piledr | 0.8 – 1.0 | 361 | I'm focusing on porting LoRAs from the Illustrious and Pony models to Anima.  When NoobAI 2 and Moss Anime are | [link](https://civitai.com/models/3064452?modelVersionId=3488724) |
+| `air-blowjob-fellatio-gesture-anima` **[HF only]** | not stated | not stated | 337 | 一開始上傳的lora檔案有錯誤 ,11/24早上已經修正 請重新下載. The LoRA file initially uploaded was incorrect. It was fixed on the mornin | [link](https://civitai.com/models/3062751?modelVersionId=3486207) |
+| `sex-through-pantyhose-anima` **[HF only]** | sex through pantyhose, penetration through pantyhose | not stated | 260 | Tired of ripped and torn pantyhose in your adult images? Trained to create images of sex through pantyhose! Fo | [link](https://civitai.com/models/1559682?modelVersionId=3268555) |
+| `anal-cum-explosion-anima-2` **[HF only]** | anal cum explosion, cum out asshole, squirting cum from asshole, | not stated | 230 | I created this to make a large amount of semen squirt out of the anus. アナルから大量の精液を噴出させるために生成しました。 | [link](https://civitai.com/models/3067779?modelVersionId=3493446) |
+| `suspension-bondage-anima` **[HF only]** | suspension, bondage, suspension bondage, hanging bondage, rope, chain | not stated | 212 | For those bondage lovers who enjoy aerial suspension. Should be able to generate images of rope/cord/chain/har | [link](https://civitai.com/models/2115172?modelVersionId=3415094) |
+| `2koma-rimjob-concept-commission-anima` **[HF only]** | <lora:2koma-rimjob-anima-lora-nochekaiser:1>, 2koma rimjob, looking at viewer, o | 1.0 | 193 | Order a commission here! https://www.fiverr.com/s/vvE412e Support my work by subscribing to patreon! https://p | [link](https://civitai.com/models/3062310?modelVersionId=3485554) |
+| `pierc-bdsm-p-fanbox-anima` **[HF only]** | not stated | not stated | 164 | A BDSM theme featuring piercings and chains. In the dataset, all the images were censored. | [link](https://civitai.com/models/3067558?modelVersionId=3493122) |
+| `cum-party-concept-v9519-anima` **[HF only]** | cumpartyV2, cum covered, squatting,double v,very squirting,very orgasm,,lactatio | not stated | 74 | Cum party - Concept | [link](https://civitai.com/models/2995417?modelVersionId=3469519) |
+| `extreme-tentacle-sex-version-anima` **[HF only]** | tentacle sex | not stated | 42 | Extremely explicit tentacle sex (NSFW) | [link](https://civitai.com/models/3068115?modelVersionId=3493897) |
+| `sex-pee-leak-peeing-during-sex-concept-anima` **[HF only]** | not stated | not stated |  |  |  |

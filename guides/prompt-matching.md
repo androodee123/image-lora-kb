@@ -1,6 +1,6 @@
 # Prompt → LoRA matching (worked examples)
 
-Generated 2026-11-23 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
+Generated 2026-11-30 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
 
 Read each pick's *why* before adding it: the matcher ranks by shared words and semantic tags, not by looking at images. Triggers are copied from the source; an empty trigger means the LoRA is registered on Graydient by slug only. Weights marked *default* are workflow defaults, not source-stated values.
 
@@ -109,12 +109,12 @@ Prompt reads as: subject: woman; concept: detail enhancement, lighting; clothing
 
 | # | LoRA | role | why it matches | trigger | weight |
 |---:|---|---|---|---|---|
-| 1 | `<ink-noir-graphic-novel-woodcut-style-moss:0.9>` | style | words: black, noir; concept/intent: lighting; style/medium: dark gothic | inknoire | 0.9 (source) |
-| 2 | `<direct-flash-film-point-and-shoot-flash-sn-xl:0.4>` | utility | words: film; concept/intent: detail enhancement, lighting; style/medium: dark gothic | — (slug only) | 0.4 (default) |
-| 3 | `<velvet-sensual-bunny-nikke-moss:0.8>` | identity | words: velvet; name match | Velvet_Bunny | 0.8 (default) |
-| 4 | `<octopuss-style-moss:0.75>` | utility | pose/action/camera: sitting | @octopuss | 0.75 (source) |
-| 5 | `<shoes-socks-realism-sneakers-sports-socks-moss:0.6>` | detail | concept/intent: lighting; clothing/outfit: stockings | — (slug only) | 0.6 (source) |
+| 1 | `<mcb-pink-corset-moss:0.4>` | clothing | words: corset; clothing/outfit: corset; outfit match | — (slug only) | 0.4 (default) |
+| 2 | `<ink-noir-graphic-novel-woodcut-style-moss:0.9>` | style | words: black, noir; concept/intent: lighting; style/medium: dark gothic | inknoire | 0.9 (source) |
+| 3 | `<direct-flash-film-point-and-shoot-flash-sn-xl:0.4>` | utility | words: film; concept/intent: detail enhancement, lighting; style/medium: dark gothic | — (slug only) | 0.4 (default) |
+| 4 | `<velvet-sensual-bunny-nikke-moss:0.8>` | identity | words: velvet; name match | Velvet_Bunny | 0.8 (default) |
+| 5 | `<octopuss-style-moss:0.75>` | utility | pose/action/camera: sitting | @octopuss | 0.75 (source) |
 | 6 | `<mcb-red-stool-moss:0.4>` | concept | object/prop: chair | mcbredstool | 0.4 (default) |
 
-Stacking notes: Realism and anime/comic style LoRAs rarely agree: choose one lane. Speed/slider LoRAs: speed ones only on the matching turbo/few-step workflow; sliders are signed (negative weight reverses). Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
+Stacking notes: Speed/slider LoRAs: speed ones only on the matching turbo/few-step workflow; sliders are signed (negative weight reverses). Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
 

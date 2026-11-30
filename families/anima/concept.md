@@ -1,6 +1,6 @@
 # Anima — concept
 
-401 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+440 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -75,7 +75,7 @@
 | `armbinder-concept-anima` | armbinder, | not stated | 689 | I personally recommend Version 02, as it gave me the best overall results. If you find it a little inconsisten | [link](https://civitai.com/models/2964603?modelVersionId=3358962) |
 | `biosuit-anm-il-noob-anima` | biosuit, living clothes, [color] biosuit, bio [clothing], exobiosuit,, tentacle  | not stated | 689 | Inspired by Cursed Armor (by Wolfqz), this LoRA makes biosuits - clothing made of fleshy tentacles rather than | [link](https://civitai.com/models/1662649?modelVersionId=3050276) |
 | `worm-monster-vore-anm-il-anima` | giant worm, vore, tentacle mouthed worm, tentacles, vore, giant worm, toothed wo | not stated | 679 | LoRA for characters being swallowed by giant worm monsters. Includes giant worms, worm-like monsters, worms wi | [link](https://civitai.com/models/1911293?modelVersionId=3108132) |
-| `KNMP_031_tentacleVore_anima` | knmp_031_before, tentacles,open mouth, speech bubble, heart, tentacles, knmp_031 | not stated | 673 | A woman is swallowed by tentacles and ultimately becomes a breast milk dispenser. Before knmp_031_before, tent | [link](https://civitai.com/models/2686858?modelVersionId=3017577) |
+| `tentacle-vore-anima` | knmp_031_before, tentacles,open mouth, speech bubble, heart, tentacles, knmp_031 | not stated | 673 | A woman is swallowed by tentacles and ultimately becomes a breast milk dispenser. Before knmp_031_before, tent | [link](https://civitai.com/models/2686858?modelVersionId=3017577) |
 | `3H1T anima-000006.TA_trained` | 3h1t, tentacle sex ,oral, vaginal , anal | not stated | 656 | A tentacle that enters through the mouth, gets out from behind and enters the body again, threading its way th | [link](https://civitai.com/models/1201633?modelVersionId=2975277) |
 | `pregnant_progressionAnimaUnet-sv_fro_0.95` | not stated | not stated | 648 | Donate Coffee for Gtonero Prompt ใช้ยังไงโปรดอ่านใน About This Version Dataset ได้คัดกรองเรียบร้อย Fine-Tune T | [link](https://civitai.com/models/2668531?modelVersionId=3061961) |
 | `Onahole_Package` | onahole package, box art, sex toy,, pussy, clitoris, pussy,anus, english text | not stated | 629 | Onahole Package | [link](https://civitai.com/models/2765541?modelVersionId=3112831) |
@@ -318,8 +318,12 @@
 | `mcb-aimsee-anima` | not stated | not stated |  |  |  |
 | `mcb-assassins-creed-anima` | not stated | not stated |  |  |  |
 | `mcb-attic-antics-anima` | not stated | not stated |  |  |  |
+| `mcb-beach-anima` | not stated | not stated |  |  |  |
 | `mcb-bedridden-anima` | not stated | not stated |  |  |  |
+| `mcb-behind-the-door-anima` | not stated | not stated |  |  |  |
 | `mcb-bike-anima` | not stated | not stated |  |  |  |
+| `mcb-black-sheer-anima` | not stated | not stated |  |  |  |
+| `mcb-blue-babydoll-anima` | not stated | not stated |  |  |  |
 | `mcb-bunny-bulma-anima` | not stated | not stated |  |  |  |
 | `mcb-candy-cane-anima` | not stated | not stated |  |  |  |
 | `mcb-card-deck-anima` | not stated | not stated |  |  |  |
@@ -331,6 +335,7 @@
 | `mcb-fallout-4-anima` | not stated | not stated |  |  |  |
 | `mcb-fanart-anima` | not stated | not stated |  |  |  |
 | `mcb-flaming-hot-anima` | not stated | not stated |  |  |  |
+| `mcb-foxtail-anima` | not stated | not stated |  |  |  |
 | `mcb-furry-nap-anima` | not stated | not stated |  |  |  |
 | `mcb-glamour-anima` | not stated | not stated |  |  |  |
 | `mcb-heartwarming-anima` | not stated | not stated |  |  |  |
@@ -342,6 +347,7 @@
 | `mcb-influence-anima` | not stated | not stated |  |  |  |
 | `mcb-judas-priest-anima` | not stated | not stated |  |  |  |
 | `mcb-jukebox-anima` | not stated | not stated |  |  |  |
+| `mcb-legacy-shower-anima` | not stated | not stated |  |  |  |
 | `mcb-lightbox-anima` | not stated | not stated |  |  |  |
 | `mcb-love-hotel-anima` | not stated | not stated |  |  |  |
 | `mcb-lubed-anima` | not stated | not stated |  |  |  |
@@ -357,24 +363,32 @@
 | `mcb-nude-anima` | not stated | not stated |  |  |  |
 | `mcb-over-the-rainbow-anima` | not stated | not stated |  |  |  |
 | `mcb-pink-mermaid-anima` | not stated | not stated |  |  |  |
+| `mcb-pink-underwear-anima` | not stated | not stated |  |  |  |
 | `mcb-powergirl-anima` | not stated | not stated |  |  |  |
 | `mcb-princess-of-darkness-anima` | not stated | not stated |  |  |  |
 | `mcb-purple-gym-anima` | not stated | not stated |  |  |  |
 | `mcb-purple-wall-anima` | not stated | not stated |  |  |  |
 | `mcb-rachnera-anima` | not stated | not stated |  |  |  |
 | `mcb-ready-to-party-anima` | not stated | not stated |  |  |  |
+| `mcb-red-one-piece-anima` | not stated | not stated |  |  |  |
+| `mcb-red-rose-anima` | not stated | not stated |  |  |  |
 | `mcb-red-stool-anima` | not stated | not stated |  |  |  |
 | `mcb-redhead-anima` | not stated | not stated |  |  |  |
 | `mcb-reindeer-anima` | not stated | not stated |  |  |  |
+| `mcb-rendez-vous-anima` | not stated | not stated |  |  |  |
 | `mcb-sexting-anima` | not stated | not stated |  |  |  |
 | `mcb-shoot-for-the-stars-anima` | not stated | not stated |  |  |  |
 | `mcb-shower-anima` | not stated | not stated |  |  |  |
+| `mcb-snowday-anima` | not stated | not stated |  |  |  |
 | `mcb-soda-pop-anima` | not stated | not stated |  |  |  |
 | `mcb-sponty-anima` | not stated | not stated |  |  |  |
 | `mcb-spring-fever-anima` | not stated | not stated |  |  |  |
 | `mcb-squeaky-clean-anima` | not stated | not stated |  |  |  |
 | `mcb-st-jean-anima` | not stated | not stated |  |  |  |
 | `mcb-sticky-bunny-anima` | not stated | not stated |  |  |  |
+| `mcb-super-lora-anima` | not stated | not stated |  |  |  |
+| `mcb-super-lora-anima-m` | not stated | not stated |  |  |  |
+| `mcb-super-lora-anima-s1` | not stated | not stated |  |  |  |
 | `mcb-tentacle-bento-anima` | not stated | not stated |  |  |  |
 | `mcb-tropical-anima` | not stated | not stated |  |  |  |
 | `mcb-valentines-day-anima` | not stated | not stated |  |  |  |
@@ -388,6 +402,7 @@
 | `mcbrose_anima_v1` | not stated | not stated |  |  |  |
 | `medpelvis3d_anima_v1` | not stated | not stated |  |  |  |
 | `missmtf-anima` | not stated | not stated |  |  |  |
+| `nikuringo-anima` | not stated | not stated |  |  |  |
 | `niplstrch-anima-v1e10` | not stated | not stated |  |  |  |
 | `nurse-joy-for-anima` | not stated | not stated |  |  |  |
 | `ongeki-shinonome-tsumugi-anima` | not stated | not stated |  |  |  |
@@ -411,3 +426,27 @@
 | `urumi-kanzaki-from-the-great-teacher-onizu-anima` | not stated | not stated |  |  |  |
 | `vaia-alma-dorada-anima` | not stated | not stated |  |  |  |
 | `wooden-squat-toilet-v2-0-anima` | not stated | not stated |  |  |  |
+| `zanierstyle-anima` | not stated | not stated |  |  |  |
+| `milked-like-a-cow-anima` **[HF only]** | milked like a cow, hand milking | not stated | 723 | I'm sure some of my followers will be hyped to see me posting again! Needless to say, I have plenty of plans a | [link](https://civitai.com/models/3063017?modelVersionId=3486669) |
+| `vignette-anima` **[HF only]** | vignette, | not stated | 683 | Illustriousのトレが失敗したので、先行してANIMAを出します。 画面にヴィネット効果っぽいものを追加します。 特に難しいことではないはず、なんですが、Illustriousの正常化バイアスが私を襲う…! いろ | [link](https://civitai.com/models/2839801?modelVersionId=3205511) |
+| `catfight-v2-anima` **[HF only]** | not stated | not stated | 537 | 1.Standing Rear Choke 802 X1134 <lora:catfight_V2:0.7> catfight_V2, 2girls, catfight, standing, rear chokehold | [link](https://civitai.com/models/3060963?modelVersionId=3483631) |
+| `slime-slime-melting-clothing-slime-monster-anima` **[HF only]** | slm_anima,slime substance,, torn dress,torn armor,, translucent tentacle, | 1 | 449 | lora to describe, slime clothing, armod melting by slime slime tentacle & slime monster strength~1. Note ・When | [link](https://civitai.com/models/3059963?modelVersionId=3482168) |
+| `lowleg-anima` **[HF only]** | extreme lowleg, | not stated | 410 | 全体的に低年齢層のなかであえてお姉さんのパンツは好きですか? いや、別に誰のでもいいんですが。 以前出した、ローライズの別バージョンという感じです。 いわゆる、「アニメ的ローレグの再現を目指したもの」という形になります。 | [link](https://civitai.com/models/2485142?modelVersionId=3307070) |
+| `tentacle-augment-tentacle-milkers-anima` **[HF only]** | tentacle milkers, areola slip, the tentacles have a see-through section that sho | not stated | 389 | This LoRA augments the way the model draws tentacles. Each version strengthens the representation of a specifi | [link](https://civitai.com/models/3065867?modelVersionId=3490743) |
+| `agura-shibari-shrimp-tie-concept-anima` **[HF only]** | agurashibari, a rope connects neck and ankles,, bound legs, upper body folded to | not stated | 260 | This LoRA is designed to generate Agura Shibari more consistently in different poses. I've tested it with my o | [link](https://civitai.com/models/3067129?modelVersionId=3492438) |
+| `net-captured-anima` **[HF only]** | netcap, 1girl, girl capture inside a net, inside a net, girl tangle in a net, en | not stated | 235 | Your character is trap! and find themselves in a compromising position | [link](https://civitai.com/models/2107135?modelVersionId=3481936) |
+| `cybercigilism-tattoo-illustious-anima` **[HF only]** | Cybercigilism tattoo, Cybercigilism,thin tattoos,intricate tattoos | not stated | 233 | Make tattoos, but in Cybercigilism style. Prompts : Cybercigilism tattoo, Cybercigilism, thin tattoos, intrica | [link](https://civitai.com/models/2239842?modelVersionId=3027073) |
+| `couch-sharing-anima` **[HF only]** | couch sharing | not stated | 186 | makes images of sharing a couch with a friend,  theres a good amount of bias for the clothing and it can be ha | [link](https://civitai.com/models/1358362?modelVersionId=3486360) |
+| `fn-p90-anima` **[HF only]** | fnp90,bullpup,submachine gun,holding gun, | not stated | 180 | ヘンリエッタ撃ちの延長で作りましたが、FN P90です。 ★ANIMA版 基本的にIllustriousと同じです。ポーズは柔軟に変更可能なので、好きなように試してみてください。 Prompt: fnp90,bullpu | [link](https://civitai.com/models/2933161?modelVersionId=3319932) |
+| `demon-girls-succubus-anima` **[HF only]** | demon girl, demon, red skin, gray skin, purple skin, black skin, wings, tail, sh | not stated | 168 | Do you like your women horny? As in, they have horns, maybe a tail? Start here! Trained on 200+ images of demo | [link](https://civitai.com/models/2744423?modelVersionId=3342999) |
+| `transformation-sequence-anima` **[HF only]** | transformation sequence, male to female, human to creature, bimbofication | not stated | 146 | Trained on images of a transformation sequence. Everything from bimbofication/sissyfication, to futa and anthr | [link](https://civitai.com/models/2139152?modelVersionId=3408125) |
+| `elimi-escalator-voyeurism-anima` **[HF only]** | escvoyeur, 1igrl, solo, 2views, multiple view, 2angles, upper body from front in | not stated | 138 | Let's check out that girl's panties on the escalator. I recommend using landscape images. Portrait images work | [link](https://civitai.com/models/3068658?modelVersionId=3494625) |
+| `welrod-anima` **[HF only]** | wd \(handgun\),holding gun, | not stated | 128 | はい、また銃です。 ウェルロッドMK1になります。 銃そのものは比較的安定してでますが、ホルスターはチェックポイント依存になるので、たまにナイフのホルスターとかも飛び出します。難物は、こっちかもw また、作り始めて知った | [link](https://civitai.com/models/2686672?modelVersionId=3226177) |
+| `xray-implants-concept-anima` **[HF only]** | xrayimplants, x-ray, ass implants, breast implants | not stated | 117 | A lora trained on xray implants concept. The lora pretty much under development WIP. feedback is welcome to im | [link](https://civitai.com/models/2596261?modelVersionId=2916447) |
+| `zentai-encasement-anima` **[HF only]** | zentai, lycra bodysuit | not stated | 110 | Trained on 100+ images of males and females in lycra zentai bodysuits. | [link](https://civitai.com/models/2829642?modelVersionId=3407955) |
+| `jaw-mouth-anima` **[HF only]** | dislocated jaw, unhinged jaw, | not stated | 100 | I created this to depict a scene where she takes a penis so huge it dislocates her jaw into her mouth. Additio | [link](https://civitai.com/models/3061746?modelVersionId=3484728) |
+| `genie-anima` **[HF only]** | g3n13, genie tail, ghost tail, genie lamp, genie | not stated | 92 | Makes a Genie character / effect Trigger: g3n13 Additional: genie tail, ghost tail, genie lamp, genie | [link](https://civitai.com/models/3068065?modelVersionId=3493830) |
+| `mirror-crotch-presenting-anima` **[HF only]** | not stated | not stated | 70 | 下半身を脱いで自分の手で後ろから股間の下に鏡を当て、性器を相手に見てもらう……というシチュエーションのLoraです。もちろんnsfw XXXですね。 トリガーは「mirror_crotch_presenting」、推奨プ | [link](https://civitai.com/models/3066271?modelVersionId=3491313) |
+| `inpaint-gender-morph-anima` **[HF only]** | gender_morph_phase_3, taut skin public area, the sharp head of the penis | not stated | 53 | A substitute that has proven itself to be excellent works well only in the inpaint version. Lora makes it easi | [link](https://civitai.com/models/3066323?modelVersionId=3491341) |
+| `influential-apothecary-anima` **[HF only]** | not stated | not stated | 43 | Influential Apothecary is a merged model based on Krea 2 Turbo imagery for Illustrious/Anima. It excels at gen | [link](https://civitai.com/models/3061311?modelVersionId=3484128) |
+| `cute-ghost-crowd-anima` **[HF only]** | Dactghstcrwd-cute ghosts crowd focus | not stated |  | Our Ancestors are Cute! GHOST CROWD From THE CONSTRUCT  📌1stversion: ANIMA  📌Only need one trigger word: Dactg | [link](https://civitai.com/models/3029989?modelVersionId=3441910) |

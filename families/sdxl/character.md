@@ -1,6 +1,6 @@
 # SDXL — character
 
-38 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+66 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -30,7 +30,7 @@
 | `luna-vchan-first-v1-01-0-xl` | Luna,, futa,, futanari, yandere, dakimakura (medium), dakimakura_(medium), skirt | not stated | 95 | Made with Pixai's Animagine XL v3.1 as base model (should work with any SDXL or Haruka/Hoshino in theory, leas | [link](https://civitai.com/models/1327599?modelVersionId=1498921) |
 | `anahita-downtown-heat-xl` | Anahita | not stated | 87 | Anahita combines modern hip-hop fashion with editorial refinement, aspirational and authentic. Be supportive p | [link](https://civitai.com/models/2666425?modelVersionId=3000656) |
 | `better-bottom-xl` | not stated | not stated | 80 | Inpainting model for SDXL | [link](https://civitai.com/models/3055526?modelVersionId=3475684) |
-| `yasmine-ai-influencer-girl-xl` | Yasmine | not stated | 80 | This model is trained on stylized Flux generations and comes with its own visual style as well , Altho I haven | [link](https://civitai.com/models/1329929?modelVersionId=2471290) |
+| `yasmine-ai-influencer-girl-xl` | Yasmine | not stated | 80 | She is cute and sexy :3 Illustrious Versions : She is one of my favorites so when I started experimenting and  | [link](https://civitai.com/models/1329929?modelVersionId=2471290) |
 | `latina-milf-thicc-latina-xl` | L4t1na-m1lf | not stated | 76 | Creates a realistic Latic MILF with thick curves you can have fun with. Enjoy! | [link](https://civitai.com/models/1390692?modelVersionId=1571827) |
 | `nurse-joy-jessie-misty-pokemon-waifus-xl-2` | J3ss1e, blue eyes, eyelashes, pink hair, very long hair, hair slicked back, earr | not stated | 73 | Pokemon waifus, Nurse Joy, Jessie, and Misty | [link](https://civitai.com/models/1371251?modelVersionId=1567071) |
 | `quarta-amethyst-pdxl-il-vpred-1-0-ill-2` | quarta amethyst, blue eyes, pointy ears, short hair, blonde hair, large breasts, | 1.0 | 73 | Character LoRA for Quarta Amethyst, the main character of Kurenkisho Quolta Amadeus EG / Quarta Amethyst. It o | [link](https://civitai.com/models/1219457?modelVersionId=1381351) |
@@ -48,3 +48,31 @@
 | `morgana-witchy-apothecary-creator-free-cha-xl` | mmx_free06_morgana_cy | not stated | 27 |  | [link](https://civitai.com/models/3053943?modelVersionId=3473567) |
 | `character-minako-ano-ko-no-kawari-ni-suki-xl` | M1N4K0, colorful digital illustration, 2d anime style, crisp lines, masterpiece, | not stated | 26 | Image sizes and tags are optimized in the tagging process. | [link](https://civitai.com/models/3055898?modelVersionId=3476177) |
 | `elodie-elf-princess-influencer-free-charac-xl` | mmx_free05_elodie_cy | not stated | 23 |  | [link](https://civitai.com/models/3053936?modelVersionId=3473558) |
+| `roxy-the-forbidden-angel-v1381-xl` **[HF only]** | R0XY | not stated | 390 | Built for artists who love alluring, confident women, this model gives you both realism and fantasy charm. Ide | [link](https://civitai.com/models/1939052?modelVersionId=2571381) |
+| `mistress-hana-ultimate-ai-baddie-xl` **[HF only]** | Hana | not stated | 232 | Meet Hana, a seductive AI girl designed for high-impact visual generation. This LoRA model captures both her c | [link](https://civitai.com/models/1560071?modelVersionId=2700365) |
+| `elise-perfect-curves-xl` **[HF only]** | not stated | not stated | 226 | Elise doesn’t pose , she seduces. Every frame feels like a tease ! To Help me Provide more Versions of her Ple | [link](https://civitai.com/models/1407386?modelVersionId=2479613) |
+| `sima-the-irresistible-charm-xl` **[HF only]** | SIMA | not stated | 226 | Introducing Sima, a stunning female character model created for seductive portraits, elegant glamour, and bold | [link](https://civitai.com/models/1951561?modelVersionId=2521037) |
+| `lena-russian-cutie-xl` **[HF only]** | Lena | not stated | 207 | Perfect for cute, cozy, and everyday-inspired visuals. Please support the work by adding a simple reaction to  | [link](https://civitai.com/models/2276255?modelVersionId=2565949) |
+| `samantha-the-curvy-heartbreaker-xl` **[HF only]** | not stated | not stated | 205 | Samantha’s got the kind of curves you can’t ignore and a fun, flirty vibe that makes her impossible to forget. | [link](https://civitai.com/models/2016208?modelVersionId=2527647) |
+| `yasmine-ai-influencer-girl-v1-xl` **[HF only]** | YASI | not stated | 200 | She is cute and sexy :3 Illustrious Versions : She is one of my favorites so when I started experimenting and  | [link](https://civitai.com/models/1329929?modelVersionId=2679790) |
+| `kira-pure-confidence-xl` **[HF only]** | F4KIM4 | not stated | 187 | Bold energy, confident body language, clean angles, and unapologetic visuals . This isn’t just a face LoRA , i | [link](https://civitai.com/models/2265786?modelVersionId=2554689) |
+| `sana-clean-heat-xl` **[HF only]** | not stated | not stated | 164 | relaxed energy, confident posture, and a look that just works. Interacting with the posts by reactions helps m | [link](https://civitai.com/models/2252409?modelVersionId=2539594) |
+| `siena-the-cool-kind-of-beautiful-xl` **[HF only]** | imparia | not stated | 159 | She’s got that rare mix relaxed but intense, soft but strong. Siena owns her look completely. Good for serious | [link](https://civitai.com/models/2055007?modelVersionId=2559630) |
+| `character-concepts-xl-2` **[HF only]** | not stated | not stated | 139 | DoRA Model requires low weights, 0.0, 0.05, 0.07, 0.4 and 1.0 cover most models. This model series is focused  | [link](https://civitai.com/models/1881120?modelVersionId=2785356) |
+| `doris-the-fun-sporty-curly-ai-babe-xl` **[HF only]** | Parmis | not stated | 137 | Doris is all about confidence, curves, and good energy. With her curly hair, sporty style, and outgoing person | [link](https://civitai.com/models/1998725?modelVersionId=2526220) |
+| `sabrina-the-ideal-silhouette-xl` **[HF only]** | not stated | not stated | 136 | A perfectly balanced figure paired with calm, self-assured energy. | [link](https://civitai.com/models/2260085?modelVersionId=2547540) |
+| `zella-understated-desire-xl` **[HF only]** | Zella | not stated | 134 | A model designed for modern aesthetics, strong silhouettes, and subtle attraction. | [link](https://civitai.com/models/2330593?modelVersionId=2695408) |
+| `sarah-velvet-heart-xl` **[HF only]** | S4R4 | not stated | 129 | Sarah is a blend of sensual elegance and soft intimacy Recommended prompting For Illustrious : sharp ached eye | [link](https://civitai.com/models/2195159?modelVersionId=2471663) |
+| `shaya-curls-curves-xl` **[HF only]** | SH4Y4 | not stated | 129 | soft, sultry silhouette with rich voluminous hair and a confident, body-loving attitude | [link](https://civitai.com/models/2166389?modelVersionId=2656909) |
+| `niya-rare-frequency-xl` **[HF only]** | Niya | not stated | 118 | Niya is the perfect face for technical luxury, avant-garde tailoring, and high-fashion minimalism | [link](https://civitai.com/models/2395571?modelVersionId=2693587) |
+| `aimami-rani-ai-influencer-xl` **[HF only]** | rani, 22 year old, slender woman Rani, She has medium-brown skin and long, strai | 0.75–1.0 | 110 | Rani is a stunning 22-year-old Indian (Desi) princess and fashion model living in a lavish golden palace. She  | [link](https://civitai.com/models/2636528?modelVersionId=2960259) |
+| `mediya-fluid-motion-xl` **[HF only]** | M3DIY4 | not stated | 108 | modern but timeless. | [link](https://civitai.com/models/2386770?modelVersionId=2685367) |
+| `isu-warm-ember-xl` **[HF only]** | wusdya | not stated | 103 | ISU is minimal but magnetic. Soft tension, calm confidence, and a sensuality that stays refined. | [link](https://civitai.com/models/2367086?modelVersionId=2665864) |
+| `nadya-precision-beauty-xl` **[HF only]** | not stated | not stated | 102 | Clean styling, confident posture, and a subtle edge that keeps attention locked. | [link](https://civitai.com/models/2254883?modelVersionId=2543154) |
+| `mitra-born-to-seduce-xl` **[HF only]** | Mitool | not stated | 96 | Refined, seductive, and hypnotic Mitra Luxe embodies luxury with attitude. She’s the model who can go from sof | [link](https://civitai.com/models/2203622?modelVersionId=3049374) |
+| `mirana-sweet-heat-xl` **[HF only]** | Mirana | not stated | 80 | Mirana balances cute charm with quiet allure. | [link](https://civitai.com/models/2355376?modelVersionId=2649278) |
+| `character-concepts-xl-4` **[HF only]** | ranni the witch | not stated | 79 | DoRA Model requires low weights, 0.0, 0.05, 0.07, 0.4 and 1.0 cover most models. This model series is focused  | [link](https://civitai.com/models/1881120?modelVersionId=2376050) |
+| `setya-cool-and-high-fashion-xl` **[HF only]** | setya, big lips, bangs | not stated | 75 | Really good for high fashion and modern vibe creations. | [link](https://civitai.com/models/2099341?modelVersionId=3079417) |
+| `naya-the-gorgeous-ai-girl-xl` **[HF only]** | N4Y4 | not stated | 73 | Naya’s the kind of beautiful that feels unreal but somehow still natural. Smooth confidence, soft charm, and e | [link](https://civitai.com/models/2035993?modelVersionId=3084982) |
+| `character-concepts-xl-3` **[HF only]** | Aegon Targaryen person | not stated | 62 | DoRA Model requires low weights, 0.0, 0.05, 0.07, 0.4 and 1.0 cover most models. This model series is focused  | [link](https://civitai.com/models/1881120?modelVersionId=2776357) |
+| `sandra-sandrax-character-xl` **[HF only]** | sandrax | not stated | 60 |  | [link](https://civitai.com/models/3068782?modelVersionId=3494813) |

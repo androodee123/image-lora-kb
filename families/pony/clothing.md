@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — clothing
 
-265 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+293 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -269,7 +269,35 @@
 | `catwoman-costume-1989-pony` | bmcw | not stated | 35 | this will not make any likeness of any celebrities, as only cosplay was used | [link](https://civitai.com/models/3000665?modelVersionId=3403770) |
 | `miss-information-gameoverse-2-outfits-pony` | Msinfo, Msinfo, blonde hair, long hair, ponytail, purple eyes, purple lips, purp | not stated | 32 | Create the beautiful Miss Information from Gameoverse. Have fun! | [link](https://civitai.com/models/2642509?modelVersionId=2967153) |
 | `xxx-mas-lingerie-pony` | xxxlin | not stated | 25 | christmas lingerie | [link](https://civitai.com/models/3040344?modelVersionId=3455698) |
+| `nun-habit-pony` | snun | not stated | 24 | just a more flexible nun model. | [link](https://civitai.com/models/3022123?modelVersionId=3431669) |
 | `pilgrim-pony` | pgrim | not stated | 22 | yar harvest time | [link](https://civitai.com/models/3037327?modelVersionId=3451533) |
 | `red-cockring-pony` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v3-14-pony-xl` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v4-pony-xl` | not stated | not stated |  |  |  |
+| `storm-x-men-evolution-pony` **[HF only]** | storm, dark skin, dark skinned female, white hair | not stated | 331 | I tried including a couple of outfits and not just her hero outfit | [link](https://civitai.com/models/538251?modelVersionId=598372) |
+| `futanari-in-pantyhose-pony` **[HF only]** | Pantyhose, Futanari | not stated | 226 | Expanding my options for Pony. Trained on 100+ images of futanari in pantyhose, with an emphasis on the "sleev | [link](https://civitai.com/models/2258908?modelVersionId=2542804) |
+| `chiana-farscape-comic-pony` **[HF only]** | not stated | not stated | 67 |  | [link](https://civitai.com/models/2419978?modelVersionId=2720748) |
+| `plugsuit-pony` **[HF only]** | plgst | not stated | 59 | just for funsies, make any character into a mecha pilot | [link](https://civitai.com/models/2782539?modelVersionId=3133975) |
+| `lounge-seduce-balcony-panties-and-bra-pony` **[HF only]** | not stated | not stated | 55 | A sexy panty and bra set trained on a Chocolate_brown set. | [link](https://civitai.com/models/2690843?modelVersionId=3024183) |
+| `elvira-cosplay-pony` **[HF only]** | elcos | not stated | 50 | just for the dress and the hair, you'll have to look elsewhere if you want realism | [link](https://civitai.com/models/2980951?modelVersionId=3379147) |
+| `underbust-pinafore-mini-dress-pony` **[HF only]** | ubpfmd | not stated | 49 | cute dress. | [link](https://civitai.com/models/2973919?modelVersionId=3370392) |
+| `maid-uniform-pony` **[HF only]** | mu | not stated | 42 | meant to be more flexible with nsfw | [link](https://civitai.com/models/2957526?modelVersionId=3350237) |
+| `peggy-bundy-costume-pony` **[HF only]** | pbcos | not stated | 42 | nothing resembling famous celebrities was used to create this, so you'll only be able to use the costume | [link](https://civitai.com/models/2986845?modelVersionId=3386401) |
+| `nurse-costume-pony` **[HF only]** | snur | not stated | 37 | now you can have more flexible nurses | [link](https://civitai.com/models/3026832?modelVersionId=3437747) |
+| `pizza-bikini-pony` **[HF only]** | pzzakini | not stated | 34 | pizza bikini | [link](https://civitai.com/models/2849449?modelVersionId=3217558) |
+| `roller-skate-outfit-barbie-pony` **[HF only]** | barska | not stated | 34 | multicolor leotard, pink shorts, and neon elbow pads and knee pads. | [link](https://civitai.com/models/2834687?modelVersionId=3199026) |
+| `sailor-senshi-uniform-pony` **[HF only]** | not stated | not stated | 34 | meant to be more flexible with nsfw | [link](https://civitai.com/models/2957454?modelVersionId=3350152) |
+| `mummy-costume-pony` **[HF only]** | smum | not stated | 32 | who's a sexy little undead freak | [link](https://civitai.com/models/3028757?modelVersionId=3440219) |
+| `skant-uniforms-tos-pony` **[HF only]** | tosskant | not stated | 32 | star trek | [link](https://civitai.com/models/3046056?modelVersionId=3462959) |
+| `bride-of-frankenstein-costume-pony` **[HF only]** | bofra | not stated | 31 | will not produce any likeness of any celebrity | [link](https://civitai.com/models/3000570?modelVersionId=3403656) |
+| `head-drip-pony` **[HF only]** | headdrip | not stated | 31 | oopsie | [link](https://civitai.com/models/2762392?modelVersionId=3108921) |
+| `sikozu-farscape-comic-pony` **[HF only]** | not stated | not stated | 31 |  | [link](https://civitai.com/models/2438369?modelVersionId=2741629) |
+| `cat-costume-pony` **[HF only]** | felco | not stated | 30 |  | [link](https://civitai.com/models/2987412?modelVersionId=3387102) |
+| `hotdog-costume-pony` **[HF only]** | not stated | not stated | 28 | weiner | [link](https://civitai.com/models/2591466?modelVersionId=2911157) |
+| `morgana-princess-gwenevere-and-the-jewel-r-pony` **[HF only]** | mpgjr | not stated | 27 | brown elf | [link](https://civitai.com/models/2947823?modelVersionId=3338253) |
+| `lady-dimitrescu-cosplay-pony` **[HF only]** | dcos | not stated | 25 | now your characters can wear cosplay | [link](https://civitai.com/models/3026863?modelVersionId=3437782) |
+| `discovery-uniform-star-trek-pony` **[HF only]** | discou | not stated | 24 | brrrppppttt | [link](https://civitai.com/models/2924900?modelVersionId=3309656) |
+| `enterprise-uniform-star-trek-ent-pony` **[HF only]** | entu | not stated | 24 | just a uniform for star trek | [link](https://civitai.com/models/3022351?modelVersionId=3431963) |
+| `swirly-glasses-pony` **[HF only]** | swirgla | not stated | 24 | instantly make a nerd | [link](https://civitai.com/models/2884321?modelVersionId=3260304) |
+| `briefs-pony` **[HF only]** | bbri | not stated | 23 | sometimes these briefs are nice on women | [link](https://civitai.com/models/3022180?modelVersionId=3431755) |
+| `discovery-mirror-verse-armor-star-trek-pony` **[HF only]** | mdiscou | not stated | 23 |  | [link](https://civitai.com/models/2924932?modelVersionId=3309691) |

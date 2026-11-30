@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — pose-composition
 
-31 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+36 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -41,3 +41,8 @@
 | `soryu-asuka-langley-neon-genesis-evangelio-xl` | asuka_a_pxl, souryuu asuka langley, long hair, bangs, blue eyes, brown hair, hai | not stated | 36 |  | [link](https://civitai.com/models/3045453?modelVersionId=3462148) |
 | `three-quarters-view-three-quarters-angle-3-pony` | Three quarters view | not stated | 31 | More consistent three-quarters view. Have fun! | [link](https://civitai.com/models/2604399?modelVersionId=2924401) |
 | `facesitting-splits-pony` | not stated | not stated |  |  |  |
+| `gta-6-cover-pose-pony` **[HF only]** | gta6pose | not stated | 118 | a little bit of bewby | [link](https://civitai.com/models/2723670?modelVersionId=3061116) |
+| `kneeling-ponytail-grab-pony` **[HF only]** | kptg | not stated | 88 | take control | [link](https://civitai.com/models/2884913?modelVersionId=3261009) |
+| `come-hither-blanket-pony` **[HF only]** | blahith | not stated | 76 | come to bed sweetie | [link](https://civitai.com/models/2780320?modelVersionId=3131229) |
+| `beer-sipping-remote-meme-pony` **[HF only]** | remem | not stated | 40 | cliking | [link](https://civitai.com/models/2780294?modelVersionId=3131204) |
+| `loser-gesture-pony` **[HF only]** | l0s3r, loser gesture, index finger raised, thumb extended | not stated | 37 | L | [link](https://civitai.com/models/2910393?modelVersionId=3291936) |

@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — nsfw-act
 
-169 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+175 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -153,7 +153,7 @@
 | `trans-girl-giving-facial-pony` | TGCumFacial | not stated | 157 | This one should help you make trans girls cumming on dude's faces and in their mouths. Should work for women,  | [link](https://civitai.com/models/2459284?modelVersionId=2765187) |
 | `trans-girl-fucks-guy-doggy-style-pony` | TGFG_Doggy | not stated | 153 | This is kind of like the other one I made but just focused on trans girls fucking dudes doggystyle. I'll have  | [link](https://civitai.com/models/2449793?modelVersionId=2754598) |
 | `transgirl-fucks-guy-mish-pony` | TGFG_Mish | not stated | 152 | This will help you make trans girls fuckin' dudes in a missionary or more vanilla style. | [link](https://civitai.com/models/2453008?modelVersionId=2758214) |
-| `Femdom Handjob Pony - v1.0 - fmdmhj` | fmdmhj | not stated | 151 | girl makes him squirt | [link](https://civitai.com/models/2780261?modelVersionId=3131159) |
+| `femdom-handjob-v1-pony` | fmdmhj | not stated | 151 | girl makes him squirt | [link](https://civitai.com/models/2780261?modelVersionId=3131159) |
 | `trans-girl-fucked-doggystyle-pony` | TGD0ggyV2 | not stated | 151 | This just focuses on a doggystyle rear shot / from behind pose. Should work fine with other Loras and in reali | [link](https://civitai.com/models/2025160?modelVersionId=2829689) |
 | `cum-from-ass-onto-face-il-sd-pony` | Cum from ass onto face | not stated | 150 | She's got an ass full of cum and it's gotta go somewhere, right? Where better than another bitch's face? Have  | [link](https://civitai.com/models/1911532?modelVersionId=2163545) |
 | `double-barrel-blowjob-double-blowjob-2-dic-pony` | Double_barrel_blowjob, double blowjob | not stated | 146 | One dick isn't enough for her mouth, so feed her two with a double barrel blowjob. Have fun! | [link](https://civitai.com/models/2392768?modelVersionId=2690431) |
@@ -179,3 +179,9 @@
 | `scarlet-skips-pony` | scarlet skips, pink hair, medium hair, wavy hair, hair bow, blue bow, blue eyes, | not stated | 19 | Why just make Scarlet skip rope? Have her do whatever you want. Have fun! | [link](https://civitai.com/models/2909398?modelVersionId=3290667) |
 | `stepped-on-penis-pony` | not stated | not stated | 17 |  | [link](https://civitai.com/models/2730497?modelVersionId=3069621) |
 | `Viper Pose Femdom Cunnilingus Pony - v1.0 - viper` | not stated | not stated |  |  |  |
+| `sex-slave-training-pony` **[HF only]** | sex slave,1girl,solo,chains,black body harness,restrained,shibari,nude, sex slav | 1.0 | 6204 | Suggested weight：1.0 or less Ver.IL also functions on NoobAI model. Ver.IL V2 can generate multiple plays. Ver | [link](https://civitai.com/models/684499?modelVersionId=766116) |
+| `deep-penetration-pony` **[HF only]** | cervix penetration,deep penetration,1girl,1boy,cross-section | not stated | 694 | 1.0 It's difficult except for the penis. | [link](https://civitai.com/models/2216743?modelVersionId=2504923) |
+| `sex-toy-cross-section-x-ray-dildo-under-pa-pony` **[HF only]** | x-ray, cross-section, vaginal dildo, anal dildo, anal beads | not stated | 598 | It just works Prompt Guide: prompting "X-ray" makes the pelvis see-through prompting "Cross-section" should gi | [link](https://civitai.com/models/1475240?modelVersionId=1680303) |
+| `after-sex-creampie-concept-flux-2-klein-9b-pony` **[HF only]** | After sex, Creampie, | not stated | 253 | Built on pornographic images of thick creampie. This model replicates the image of a girl having thick viscous | [link](https://civitai.com/models/1741619?modelVersionId=3122081) |
+| `anal-cross-section-anal-x-ray-concept-ani-pony` **[HF only]** | acs, anal_cross-section, anal, anal sex, 1boy, 1girl, cum, cumshot | 1 | 228 | My Patreon: patreon.com/_yumidreams Check out some NSFW artworks using my LoRas on my X: https://x.com/_yumidr | [link](https://civitai.com/models/2456243?modelVersionId=2907587) |
+| `underwear-blowjob-pony` **[HF only]** | uwbj | not stated | 121 | lick the dick thru the underpants | [link](https://civitai.com/models/2523967?modelVersionId=2836737) |

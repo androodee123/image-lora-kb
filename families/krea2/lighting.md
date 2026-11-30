@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — lighting
 
-110 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+119 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -118,4 +118,13 @@
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-5` | not stated | not stated | 68 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3193578) |
 | `pixxie-retro-neon-edition-krea2` | Pixxi3 | not stated | 48 | Based on a previous design of my character Pixxie. I abandoned the design because I couldn’t reliably prompt f | [link](https://civitai.com/models/3055235?modelVersionId=3475270) |
 | `mcb-neon-krea2` | not stated | not stated |  |  |  |
+| `mcb-ray-of-light-krea2` | not stated | not stated |  |  |  |
 | `shadow-circuit-style-for-krea2` | not stated | not stated |  |  |  |
+| `sonming-gangnam-glow-krea2` **[HF only]** | M3L0DY, Korean female | not stated | 1217 | Contemporary Korean beauty with a luxury editorial edge. Help me creating more models , add a few ractions on  | [link](https://civitai.com/models/2789818?modelVersionId=3154055) |
+| `liminal-complex-krea2` **[HF only]** | l1m1n4l c0mpl3x | not stated | 262 | l1m1n4l c0mpl3x ENGLISH Step into an extradimensional labyrinth of places you almost recognize. Cold fluoresce | [link](https://civitai.com/models/3060967?modelVersionId=3483638) |
+| `saba-linen-and-light-krea2` **[HF only]** | Saba | not stated | 238 | A curvy, athletic build carried with quiet, natural confidence. | [link](https://civitai.com/models/2955337?modelVersionId=3354588) |
+| `neon-wireframe-krea2` **[HF only]** | neonwireframe | 0.8 – 1.0 | 138 | Glowing 80s neon wireframes, on anything If you like my work, feel free to send me a little Buzz tip! 💙 Neon W | [link](https://civitai.com/models/3061810?modelVersionId=3484827) |
+| `rain-neon-reflections-krea2` **[HF only]** | neonrain | 1.1 – 1.3 | 117 | It's always raining in neon city. ⚡ If you like my work, feel free to send me a little Buzz tip! ⚡ Rain & Neon | [link](https://civitai.com/models/3065616?modelVersionId=3490378) |
+| `female-fleet-krea2` **[HF only]** | f3m4l3 fl33t | 0.6–0.9 | 96 | ENGLISH f3m4l3 fl33t — A living ship among the stars I imagined an all-women colony ship as a whole society ca | [link](https://civitai.com/models/3064729?modelVersionId=3489113) |
+| `hero-detox-krea2` **[HF only]** | h3r0 d3t0x | 0.8–1.0 | 95 | ENGLISH h3r0 d3t0x — Glory retired into bureaucracy I wanted to imagine what happens after the colorful suits  | [link](https://civitai.com/models/3065624?modelVersionId=3490389) |
+| `wonder-shops-krea2` **[HF only]** | z1os | 1 | 91 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3064790?modelVersionId=3489202) |

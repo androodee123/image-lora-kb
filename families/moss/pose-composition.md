@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — pose-composition
 
-28 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+29 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -32,3 +32,4 @@
 | `ar-filter-selfie-moss` | not stated | not stated | 115 | AR filter selfie: phone camera UI, stickers and effect filters over a selfie. The UI eats prompt weight, so pu | [link](https://civitai.com/models/3043380?modelVersionId=3463270) |
 | `ag-dantalion-portraiture-midjourney-moss` | @D4NT4L10N | 0.6-0.8 | 108 | Ars Goetia is series of loras made on a whim, on variety of images, made from mix of Midjourney, Tumblr, NijiJ | [link](https://civitai.com/models/2993668?modelVersionId=3435273) |
 | `portrait-flashy-moss` | not stated | not stated | 104 | Portraits, over the top! Trained on QwenAnime images. Moss I uploaded two versions, 5 epochs (v09) and 10 epoc | [link](https://civitai.com/models/2299924?modelVersionId=3427334) |
+| `riding-sex-scene-smf-moss` **[HF only]** | not stated | not stated | 356 | MOSS IMAGE For hyper realistic photo style use this prompt example: A mid-resolution clear photo taken with an | [link](https://civitai.com/models/107576?modelVersionId=3492081) |

@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — nsfw-act
 
-37 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+55 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -41,3 +41,21 @@
 | `mr-piglets-chavettes-and-essex-women-for-moss` | not stated | not stated | 67 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3028633?modelVersionId=3440043) |
 | `better-cum-moss` | not stated | not stated |  |  |  |
 | `huge-anal` | not stated | not stated |  |  |  |
+| `mcb-greyscale-bondage-moss` | not stated | not stated |  |  |  |
+| `cumonface-cumshot-k3nk-moss` **[HF only]** | not stated | not stated | 723 | CumOnFace Cumshot - MOSS Image LoRA - K3NK A highly detailed facial ejaculation LoRA trained on 989 explicit i | [link](https://civitai.com/models/3043811?modelVersionId=3460031) |
+| `base-fingering-masturbation-moss` **[HF only]** | f1ng3r1ng	she is masturbating with fingers in pussy, see notes | not stated | 679 | tired of tame weak masturbation visuals? this lora focuses on showing not just 'fingers in pussy' but realisti | [link](https://civitai.com/models/3057259?modelVersionId=3478152) |
+| `gloryhole-blowjob-k3nk-moss` **[HF only]** | not stated | not stated | 471 | Gloryhole Blowjob - MOSS Image LoRA - K3NK A specialized LoRA trained on 401 explicit images of women performi | [link](https://civitai.com/models/3045381?modelVersionId=3462044) |
+| `device-bondage-moss` **[HF only]** | not stated | 1.0-1.2 | 413 | More complex concept - experimental version. Inspired by kink's device bondage website photoshoots. This LoRA  | [link](https://civitai.com/models/3064946?modelVersionId=3489420) |
+| `c666d-anal-and-vaginal-fisting-couple-moss` **[HF only]** | a pornographic erotica photo of:, anal fisting with a arm inside the ass, and an | not stated | 387 | C666D Anal and Vaginal Fisting, with support for multiple people and poses. This model can do females, males ( | [link](https://civitai.com/models/3054058?modelVersionId=3473752) |
+| `blowjob-face-moss` **[HF only]** | blowjob face, tugging lips, deep blowjob | not stated | 385 | Blowjob face MOSS Recommended strengh : 1.0 to 1.5 | [link](https://civitai.com/models/3065575?modelVersionId=3490320) |
+| `self-anal-fisting-k3nk-moss` **[HF only]** | not stated | not stated | 371 | Self Anal Fisting - MOSS-Image LoRA An explicit LoRA trained on 179 images of women performing self-anal fisti | [link](https://civitai.com/models/3045434?modelVersionId=3462124) |
+| `doggystyle-moss` **[HF only]** | not stated | not stated | 346 | A doggy style close up Lora | [link](https://civitai.com/models/3042459?modelVersionId=3458351) |
+| `base-cum-in-panties-moss` **[HF only]** | cum-5t41n5	she has cum discharge in the crotch of her panties | not stated | 341 | try: cum-5t41n5  she has slight pale-clear cum discharge glimpsed hidden smeared in the damp {white/grey/}-fab | [link](https://civitai.com/models/3061883?modelVersionId=3484915) |
+| `fine-orgasmic-babe-by-sarcastic-tofu-moss` **[HF only]** | Fine_Orgasmic_Babe | not stated | 324 | This LORA exclusively deals with stunningly beautiful erotic photos of fine females who are at the edge of an  | [link](https://civitai.com/models/3061038?modelVersionId=3483734) |
+| `titbondage-moss` **[HF only]** | TitBondage | not stated | 238 | Another Tit Bondage Laura. This one is trained with a completely different set of images and gives a more extr | [link](https://civitai.com/models/3060122?modelVersionId=3482405) |
+| `anal-through-clothes-moss` **[HF only]** | anal sex through clothes, anal penetration though fabric | not stated | 212 | Anal through clothes MOSS | [link](https://civitai.com/models/3064732?modelVersionId=3489116) |
+| `nursing-handjob-anima` **[HF only]** | nursing_handjob | 0.7 – 0.9 | 156 | Nursing Handjob / Breastfeeding Handjob LoRA Trains the concept of a woman giving a handjob while the man is s | [link](https://civitai.com/models/3064470?modelVersionId=3488740) |
+| `mr-piglets-chavettes-and-essex-women-for-v3796-moss` **[HF only]** | not stated | not stated | 124 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3028633?modelVersionId=3443796) |
+| `inbaku-gauken-school-of-bondage-moss` **[HF only]** | 1nb@kuG | not stated | 85 | Lora from the OVA 0r13 is a woman with brown eyes and short black hair K0r1n is a woman in glasses with brown  | [link](https://civitai.com/models/2815153?modelVersionId=3486415) |
+| `blacked-interracial-moss` **[HF only]** | Woman wearing a black bikini set featuring white bands printed with the word "BL | not stated | 76 | Collection of Blacked / Interracial LoRAs Doggystyle Basic Prompt: A nude woman kneels on a white bed, gazing  | [link](https://civitai.com/models/2674806?modelVersionId=3487714) |
+| `kaori-variable-geo-v7869-moss` **[HF only]** | 1990s style,, K@0r1Y | not stated | 58 | K@0r1Y, glasses, striped shirt, pencil skirt, stockings | [link](https://civitai.com/models/3063432?modelVersionId=3487869) |

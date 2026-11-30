@@ -1,6 +1,6 @@
 # SDXL — nsfw-act
 
-44 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+47 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -48,3 +48,6 @@
 | `buchukisu-kissing-viewer-kissing-screen-xl` | buchukisu, kissing viewer, huge lips, saliva, drooling, ahegao | not stated | 64 | Come here and give me a big kiss 😘. Have fun! | [link](https://civitai.com/models/2503831?modelVersionId=2814586) |
 | `toilet-seat-on-head-xl` | Toilet seat on heat, toilet seat (object) | not stated | 51 | Make your character a true human toilet by having them wear a toilet seat on their head. Have fun! | [link](https://civitai.com/models/2690134?modelVersionId=3022300) |
 | `inugami-ke-no-ichizoku-pose-stuck-in-groun-xl` | inugami-ke no ichizoku pose | not stated | 50 | Creates the classic inugami-ke no ichizoku pose, or stuck in ground pose where the character's head or upper h | [link](https://civitai.com/models/2164750?modelVersionId=2437789) |
+| `after-sex-creampie-concept-flux-2-klein-9b-xl` **[HF only]** | creampie, legs spread, thick cum on pussy, viscous cum flowing out of pussy, lot | not stated | 4152 | Built on pornographic images of thick creampie. This model replicates the image of a girl having thick viscous | [link](https://civitai.com/models/1741619?modelVersionId=1971021) |
+| `bondage-pole-xl` **[HF only]** | not stated | not stated | 861 | Model of a bondage pole. Works with hands above head, and behind back | [link](https://civitai.com/models/849903?modelVersionId=950886) |
+| `surprised-orgasm-xl` **[HF only]** | not stated | not stated | 287 |  | [link](https://civitai.com/models/1296634?modelVersionId=1463392) |

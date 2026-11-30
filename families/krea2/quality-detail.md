@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — quality-detail
 
-154 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+166 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -158,3 +158,15 @@
 | `realistic-pregnant-bodies-krea2` | Pregnant | not stated |  | Built on pornographic images of pregnant women. This models replicates a realistic pregnant body. | [link](https://civitai.com/models/2886591?modelVersionId=3263065) |
 | `snakeskin-pumps-krea2` | not stated | not stated |  |  |  |
 | `trans-smartphone-realism-krea2` | not stated | not stated |  |  |  |
+| `casual-candid-ultra-realistic-phone-snap-krea2` **[HF only]** | not stated | not stated | 1242 | Phone photos snapped on the sly by a roommate, a coworker or the person beside you on the train: the subject i | [link](https://civitai.com/models/3056209?modelVersionId=3476618) |
+| `talia-too-pretty-to-pretend-krea2` **[HF only]** | T4LI4 | not stated | 485 | Talia’s got that laid-back confidence that makes her stand out. She’s cute, stylish, and full of quiet energy. | [link](https://civitai.com/models/2028135?modelVersionId=3148217) |
+| `saniya-your-new-obsession-krea2` **[HF only]** | SNLY, Stylized illustration, photorealistic | not stated | 436 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=3115757) |
+| `yuto-clean-tomboy-aesthetic-krea2` **[HF only]** | Yuto | not stated | 358 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=3170235) |
+| `rojina-beauty-with-intent-krea2` **[HF only]** | Rojina | not stated | 267 | Perfect for sensual fashion, body-focused shots, and clean, seductive aesthetics | [link](https://civitai.com/models/2229189?modelVersionId=3256391) |
+| `marissa-pure-aesthetic-energy-krea2` **[HF only]** | Marissa | not stated | 243 | Modern, stylish, and quietly sexy | [link](https://civitai.com/models/2178558?modelVersionId=3140963) |
+| `sasha-rose-zit-krea2` **[HF only]** | not stated | not stated | 230 | my OC. if you use her, post the pictures! i'd love to see what you do with her! | [link](https://civitai.com/models/3066239?modelVersionId=3491343) |
+| `liora-quiet-radiance-krea2` **[HF only]** | Liora | not stated | 227 | Luminous beauty with a timeless luxury aesthetic. | [link](https://civitai.com/models/2785368?modelVersionId=3229274) |
+| `loveseat-position-krea2` **[HF only]** | loveseat position, leaning back, knee bent, foot on pillow, foot on sheet, leg s | not stated | 194 | The Love seat position, it a style that places a female in that state regardless if there is a love seat there | [link](https://civitai.com/models/3065236?modelVersionId=3489846) |
+| `magiccat-toys-v2-krea2` **[HF only]** | mc_toys | 0.6–0.7 | 173 | V2 rebuild of MagicCat Toys. V1 was trained on a single-base, single-style dataset and could pull the host mod | [link](https://civitai.com/models/3062279?modelVersionId=3485497) |
+| `inkbloom-tattoo-aesthetic-krea2` **[HF only]** | not stated | not stated | 157 | **Clean linework. Bold ink. Any style, any placement.** Inkbloom brings realistic, high-quality tattoos to you | [link](https://civitai.com/models/3066875?modelVersionId=3492037) |
+| `experimental-expression-enhancer-krea2` **[HF only]** | mngpose | 1.0 | 127 | Experimental. This is one of my personal experiments with training on Krea 2, made for my own fun. I make no p | [link](https://civitai.com/models/3066968?modelVersionId=3492201) |

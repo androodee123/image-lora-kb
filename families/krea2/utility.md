@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — utility
 
-83 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+84 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -92,3 +92,4 @@
 | `bss-aging-slider-krea2` | not stated | not stated |  |  |  |
 | `reaji-style-turbo-krea2` | not stated | not stated |  |  |  |
 | `yngvis-youth-look-slider-adult-krea2` | not stated | not stated |  |  |  |
+| `lips-size-slider-krea2` **[HF only]** | not stated | 0 to 2 | 437 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2533131?modelVersionId=3467403) |

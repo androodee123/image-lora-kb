@@ -1,6 +1,6 @@
 # SDXL — quality-detail
 
-6 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+10 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -16,3 +16,7 @@
 | `amateur-amateur-professional-photography-xl` | not stated | not stated | 283 |  | [link](https://civitai.com/models/2973823?modelVersionId=3370283) |
 | `drag-queen-il-sd-flux-xl` | dr4g-queen, 1femboy, drag makeup, big hair | not stated | 79 | Creates lovely drag queens, have fun! | [link](https://civitai.com/models/1544954?modelVersionId=1750191) |
 | `masculine-photorealistic-modern-bedroom-in-xl` | ultra masculine photorealistic modern bedroom 1nt3r10r | not stated | 69 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2784084?modelVersionId=3135934) |
+| `xenomorph-xl-sd1-5-f1d-zib-xl` **[HF only]** | Xenomorph | not stated | 853 | Some small minor enhancements | [link](https://civitai.com/models/388478?modelVersionId=436350) |
+| `yuto-clean-tomboy-aesthetic-xl` **[HF only]** | Yutosenpai | not stated | 149 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=2568960) |
+| `talia-too-pretty-to-pretend-xl` **[HF only]** | intherehab, t4li4 | not stated | 137 | Talia’s got that laid-back confidence that makes her stand out. She’s cute, stylish, and full of quiet energy. | [link](https://civitai.com/models/2028135?modelVersionId=2671033) |
+| `saniya-your-new-obsession-xl` **[HF only]** | SNLY | not stated | 91 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=2679625) |

@@ -1,10 +1,9 @@
 # Krea2 (detailed-krea2) — pose-composition
 
-126 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+133 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [Riding Sex Scene [SMF]](https://civitai.com/models/107576) (krea2, 45,242 dl) — trigger not stated · strength not stated — **downloads 45242 >= 2x best available (5912) in same family+category**
 - Suggest ingest: [(Mainly) POV Blowjob](https://civitai.com/models/380283) (krea2, 14,845 dl) — `bjl0r4` · strength not stated — **downloads 14845 >= 2x best available (5912) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
@@ -135,3 +134,10 @@
 | `endoscopicview-krea2-v1-e10` | not stated | not stated |  |  |  |
 | `mcb-photospread-krea2` | not stated | not stated |  |  |  |
 | `toilet-hidden-camera-krea2` | cepai | not stated |  | Download 厕拍-Toilet Hidden camera-Lora v1.0, a LORA for Krea 2. 1 file: krea2_cepai_lora.safetensors (448 MB).  | [link](https://civitai.com/models/2919523?modelVersionId=3303124) |
+| `riding-sex-scene-smf-krea2` **[HF only]** | not stated | not stated | 4165 | MOSS IMAGE For hyper realistic photo style use this prompt example: A mid-resolution clear photo taken with an | [link](https://civitai.com/models/107576?modelVersionId=3220216) |
+| `aroundback-v1-krea2` **[HF only]** | aroundback | not stated | 1396 | A Lora to ensure the consistent generation of a very common pose that I have yet to figure out a useful tag or | [link](https://civitai.com/models/1243111?modelVersionId=3372887) |
+| `selfies-2-v2054-krea2` **[HF only]** | Side Spread | not stated | 550 | About: A collection of universal low-rank adaptation models that add camera angles and shots to Krea 2. Traine | [link](https://civitai.com/models/3044600?modelVersionId=3482054) |
+| `selfies-2-v0498-krea2` **[HF only]** | Foot Reach | not stated | 324 | About: A collection of universal low-rank adaptation models that add camera angles and shots to Krea 2. Traine | [link](https://civitai.com/models/3044600?modelVersionId=3480498) |
+| `churner-pose-sex-krea2` **[HF only]** | Churner_Ps | not stated | 257 | I tried creating a churner sex pose.  Give it a try. pose generation works at 0.9–1.0. | [link](https://civitai.com/models/3066653?modelVersionId=3491750) |
+| `sole-d-out-krea2` **[HF only]** | Soledout, feet up, soles in the air | 1.0 | 226 | influencer and lifestyle shots of closeups of soles of feet . scrunched normal and wrinkle | [link](https://civitai.com/models/3050557?modelVersionId=3469080) |
+| `wedding-engagement-ring-krea2` **[HF only]** | not stated | 0.6 | 196 | Try a strength between 0.6 and 1.0 Her right hand is showing her white long, manicured nails. She has a slim b | [link](https://civitai.com/models/3063141?modelVersionId=3486793) |

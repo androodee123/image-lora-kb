@@ -1,6 +1,6 @@
 # Anima — pose-composition
 
-71 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+84 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -75,3 +75,16 @@
 | `world-is-mine-pose-2-meme-concept-anima` | WIMEP, pink heart background, closed eyes, :o, hand up,, Outfit:, mini crown, cr | not stated | 78 | That song is stuck in my head for hours. Send help! | [link](https://civitai.com/models/2445698?modelVersionId=3466928) |
 | `endoscopicview-anima-v1-e10` | not stated | not stated |  |  |  |
 | `mcb-photospread-anima` | not stated | not stated |  |  |  |
+| `ballbusting-v0-anima` **[HF only]** | @watarase piro @spacezin castration ballbusting crotch punch crotch kick arm pun | not stated | 612 | ballbusting lora trained on watarase piro and spacezin styles. i post training data, plz make better ballbusti | [link](https://civitai.com/models/2627153?modelVersionId=2949607) |
+| `crotch-split-alternate-version-anima` **[HF only]** | not stated | 0.7 | 473 | weight：0.7～1 トリガーワードはありませんが、サンプル画像のタグや、下記の推奨プロンプトを参考にしてください。（There are no trigger words, but please refer to t | [link](https://civitai.com/models/2588984?modelVersionId=3482161) |
+| `spread-em-umbrium-x-pose-anima` **[HF only]** | x-pose, inverted-x-pose | not stated | 318 | X-Pose spreads a character’s arms and legs into a full-body X, with both feet planted and both hands up. Think | [link](https://civitai.com/models/3067322?modelVersionId=3492845) |
+| `wide-shot-sex-every-sex-position-in-a-cine-anima` **[HF only]** | nh_wide, wide shot, full body, scenery, cinematic | 1.0 | 217 | This LoRA pulls the camera back into a cinematic wide shot for explicit scenes on Anima: full bodies and the w | [link](https://civitai.com/models/3065668?modelVersionId=3490458) |
+| `camera-angles-pack-7-angles-in-one-every-s-anima` **[HF only]** | nh_side, from side, profile, side view, nh_below, from below, low angle, nh_back | 1.0 | 191 | All seven of my camera angle LoRAs in one file for explicit scenes on Anima. Pick the angle with its trigger p | [link](https://civitai.com/models/3065669?modelVersionId=3490459) |
+| `side-view-sex-every-sex-position-from-the-anima` **[HF only]** | nh_side, from side, profile, side view | 1.0 | 180 | This LoRA locks the camera into a clean side view (profile) for explicit scenes on Anima. It covers lots of se | [link](https://civitai.com/models/3065648?modelVersionId=3490431) |
+| `spit-roast-pose-anima` **[HF only]** | spit-roasted, breasts, 1 girl, several boys, sex, group sex, heterosexual, oral, | not stated | 179 | LoRa of a sexual break for a contest | [link](https://civitai.com/models/3044197?modelVersionId=3485273) |
+| `close-up-sex-every-sex-act-up-close-vagina-anima` **[HF only]** | nh_closeup, close-up, cropped | 1.0 | 168 | This LoRA locks the camera into a tight close-up crop of the action for explicit scenes on Anima. It covers lo | [link](https://civitai.com/models/3065653?modelVersionId=3490436) |
+| `pov-from-below-sex-every-sex-position-from-anima` **[HF only]** | nh_below, from below, low angle | 1.0 | 167 | This LoRA locks the camera into a POV shot from below: the man lies under her and the camera looks up at her f | [link](https://civitai.com/models/3065649?modelVersionId=3490432) |
+| `back-view-sex-every-sex-position-from-behi-anima` **[HF only]** | nh_backview, from behind, back view, ass, back | 1.0 | 152 | This LoRA locks the camera into a back view, camera behind her for explicit scenes on Anima. It covers lots of | [link](https://civitai.com/models/3065650?modelVersionId=3490433) |
+| `overhead-sex-every-sex-position-from-above-anima` **[HF only]** | nh_overhead, from above, overhead view, top-down view | 1.0 | 138 | This LoRA locks the camera into a high camera looking down from above for explicit scenes on Anima. It covers  | [link](https://civitai.com/models/3065651?modelVersionId=3490434) |
+| `front-view-man-behind-her-every-rear-entry-anima` **[HF only]** | nh_frontbehind, from front, facing viewer, looking at viewer, man behind her | 1.0 | 132 | This LoRA locks the camera into a front view of her face and body while the man takes her from behind for expl | [link](https://civitai.com/models/3065652?modelVersionId=3490435) |
+| `kinniku-buster-pose-anima` **[HF only]** | kinniku buster, (kinniku buster), standing, upside-down, head rest, lifted, hold | 0.6-1.0 | 102 | Just a random fella doing random things in his spare time. Feel free to use the model or download it. Any feed | [link](https://civitai.com/models/2719397?modelVersionId=3488868) |

@@ -1,6 +1,6 @@
 # SDXL — anatomy
 
-43 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+44 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -53,3 +53,4 @@
 | `covering-breasts-with-one-arm-armbra-il-sd-xl` | Covering breasts with one arm, armbra | not stated | 68 | This is a sexy and common pose, yet there was no good tag for it. After lots of searching I found "armbra" was | [link](https://civitai.com/models/2203024?modelVersionId=2480449) |
 | `beauty-hair-style-xl` | not stated | not stated | 59 |  | [link](https://civitai.com/models/2308718?modelVersionId=2597561) |
 | `solarum-lattice-touched-xl-glowing-teal-la-xl` | jlattice_touched | not stated | 19 | Retrained from scratch on a new dataset (147 DreamUp images, my own prompts). UNet-only training, epoch 4. Rec | [link](https://civitai.com/models/2855521?modelVersionId=3421397) |
+| `mass-effect-omni-tool-xl` **[HF only]** | not stated | not stated | 57 |  | [link](https://civitai.com/models/1372442?modelVersionId=1550644) |

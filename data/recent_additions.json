@@ -1,6 +1,699 @@
 {
  "available": [
   {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "twitching-pussy-anima",
+   "category": "anatomy",
+   "triggers": [
+    "twitching_pussy",
+    "x-ray",
+    "cross-section"
+   ],
+   "url": "https://civitai.com/models/2708912?modelVersionId=3042888"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "stained-glass-umbrium-anima",
+   "category": "anatomy",
+   "triggers": [
+    "stglsbody"
+   ],
+   "url": "https://civitai.com/models/3059749?modelVersionId=3481918"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "red-sonja-l-vpred-ponyxl-anima-2",
+   "category": "character",
+   "triggers": [
+    "rsonjadg,",
+    "long hair, red hair, green eyes,",
+    "fur trim, long cape, fur cape,",
+    "scale-mail bikini, tarnished metal,fingerless gloves, pauldrons, chainmail loincloth,"
+   ],
+   "url": "https://civitai.com/models/946543?modelVersionId=3073032"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "elise-perfect-curves-anima",
+   "category": "character",
+   "triggers": [
+    "Elise"
+   ],
+   "url": "https://civitai.com/models/1407386?modelVersionId=3081346"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "chun-li-street-fighter-sf6-anima-2",
+   "category": "character",
+   "triggers": [
+    "chnlsfxl,"
+   ],
+   "url": "https://civitai.com/models/180969?modelVersionId=3439559"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "mai-shiranui-vpred-ponyxl-anima",
+   "category": "character",
+   "triggers": [
+    "maishirandg",
+    "brown hair, brown eyes, high ponytail, long hair,",
+    "sash, pelvic curtain, japanese clothes,"
+   ],
+   "url": "https://civitai.com/models/540718?modelVersionId=3490376"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "yena-gorgeous-korean-girl-anima",
+   "category": "character",
+   "triggers": [
+    "Yena",
+    "korean female"
+   ],
+   "url": "https://civitai.com/models/2091305?modelVersionId=3298482"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "aika-sumeragi-agent-aika-anima",
+   "category": "character",
+   "triggers": [
+    "AA_SumeragiAika",
+    "sumeragi_aika",
+    "blonde hair, short hair, folded ponytail, green eyes,",
+    "red suit, red jacket, cleavage, yellow bow, collar, brooch, green gem, red miniskirt, white panties, red high heels,"
+   ],
+   "url": "https://civitai.com/models/3061627?modelVersionId=3484572"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "kunoichi-enrai-last-origin-2-costumes-anima",
+   "category": "character",
+   "triggers": [
+    "ls0enrai, black hair, hime cut, red eyes, barrel earrings, huge breasts, gigantic breasts, bursting breasts, plump, wide hips,",
+    "single hair bun, updo, nail polish, pink nails, purple nails, hair beads, hair ornament, hair ribbon, hair flower, hair stick, tsumami kanzashi, shimenawa, white ribbon, hagoromo, pink kimono, collarbone, cleavage, floral print, multicolored kimono, print kimono, long sleeves, wide sleeves, red ribbon, neck ribbon, red choker, obi, obijime, obiage, tassel, charm (object), white socks, sandals, loose belt, jewelry, mitsudomoe (shape), magatama, prayer beads, taiko drum, gold, pink flower, blue flower, purple flower, white flower, red flower, yellow flower, holding sword, katana, sheathed,",
+    "magical girl, very long hair, twintails, rope hair ornament, hair ornament, hair ribbon, hair flower, flower hairband, earrings, cleavage, microdress, pink kimono, short kimono, print kimono, cleavage, clothing cutout, frilled sleeves, frills, floral print, multicolored kimono, shimenawa, chest rope, bare shoulders, halterneck, heart o-ring, jewelry, back bow, detached sleeves, wide sleeves, white gloves, panties, skindentation, thigh strap, black thighlet, pink thigh band, socks, shoes, red footwear, holding wand,"
+   ],
+   "url": "https://civitai.com/models/3061572?modelVersionId=3484544"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "shaya-curls-curves-anima",
+   "category": "character",
+   "triggers": [
+    "SH4Y4"
+   ],
+   "url": "https://civitai.com/models/2166389?modelVersionId=3109604"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "tron-bonne-capcom-anima",
+   "category": "character",
+   "triggers": [
+    "@CapTronB, brown hair, large angular outward-pointing side hair, pink headband, green eyes, silver earrings, cropped navy jacket, pink tunic, silver chest emblem, pink gloves, black leotard bottom, brown tights, silver crotch plate over leotard, pink heeled shoes, white ankle cuffs"
+   ],
+   "url": "https://civitai.com/models/3057095?modelVersionId=3477923"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "rie-petoriyacowa-golden-delmo-agent-aika-anima",
+   "category": "character",
+   "triggers": [
+    "AA_RiePetoriyacowa",
+    "blue hair, long hair, pink hair ribbon, brown eyes,",
+    "yellow short dress, juliet sleeves, cleavage cutout, white collar, white cuffs, white panties, white socks, yellow high heels,"
+   ],
+   "url": "https://civitai.com/models/3061631?modelVersionId=3484580"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "alcyone-last-origin-3-costumes-anima",
+   "category": "character",
+   "triggers": [
+    "ls0alcy, long hair, blunt bangs, black hair, white hair, multicolored hair, two-tone hair, streaked hair, blue eyes, cetacean tail, nail polish, huge breasts, gigantic breasts, thick thighs, curvy,",
+    "single braid, necktie between breasts, sunglasses, black coat, coat on shoulders, two-tone coat, leather coat, print coat, camouflage, open shirt, partially unbuttoned, white shirt, collared shirt, chest harness, long sleeves, bare shoulders, off shoulder, collarbone, cleavage, sideboob, blue necktie, aqua necktie, black belt, bikini under clothes, black bikini, micro bikini, latex bikini, o-ring, belt pouch, multiple belts, blue belt, skindentation, black pants, tight pants, high-waist pants, shiny clothes, latex pants, black thigh belt, jewelry, buckle, black footwear, high heels,",
+    "tutu, high ponytail, braided ponytail, snowflake hair ornament, snowflake earrings, blue cross, white dress, short dress, frilled dress, sleeveless dress, layered dress, backless dress, bare shoulders, halterneck, clothing cutout, sideboob, cleavage cutout, frills, skindentation, o-ring harness, o-ring thigh strap, wrist scrunchie, see-through skirt, blue ribbon, jewelry, thigh strap, thighs, leg ribbon, footwear ribbon, white footwear,",
+    "straw hat, pink ribbon, tail ornament, flower ornament, sundress, ribbed dress, white dress, strapless dress, bare shoulders, criss-cross halter, collarbone, frilled choker, ribbon-trimmed choker, cleavage, underboob, frills, covered navel, lace trim, skindentation, bracelet, white ribbon, necklace, jewelry, earrings, thigh strap, anklet, high heels, white footwear, see-through dress, see-through swimsuit,"
+   ],
+   "url": "https://civitai.com/models/3061574?modelVersionId=3484545"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "chun-li-street-fighter-sf6-anima",
+   "category": "character",
+   "triggers": [
+    "chnlsfxl,"
+   ],
+   "url": "https://civitai.com/models/180969?modelVersionId=3480623"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "renee-taimanin-asagi-l-ponyxl-anima",
+   "category": "character",
+   "triggers": [
+    "reneedg",
+    "pink hair, yellow eyes, short hair,",
+    "black gloves, goggles on head,  thong, thighhighs,"
+   ],
+   "url": "https://civitai.com/models/453071?modelVersionId=3484701"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "doctor-last-origin-2-costumes-anima",
+   "category": "character",
+   "triggers": [
+    "lsod0c, very long hair, twin braids, brown hair, brown eyes, hair rings, pliers hair ornament, small breasts,",
+    "deflod0c, safety glasses, collared shirt, neck ribbon, orange shirt, long sleeves, black vest, vertical-striped vest, pinstripe pattern, off shoulder, white coat, lab coat, open coat, pocket, mechanical tail, backpack, sandals,",
+    "aglod0c, low-tied long hair, absurdly long hair, low twin braids, parted bangs, brown hair, brown eyes, pliers hair ornament, large breasts, huge breasts,",
+    "torn clothes, orange shirt, short sleeves, choker, neck ribbon, cleavage, two-sided fabric, coat around waist, white coat, black skirt, white panties, pencil skirt, microskirt, covered navel, skindentation, thighs, sandals, mechanical tail, cable tail,"
+   ],
+   "url": "https://civitai.com/models/3061576?modelVersionId=3484548"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "setya-cool-and-high-fashion-anima",
+   "category": "character",
+   "triggers": [
+    "Setya"
+   ],
+   "url": "https://civitai.com/models/2099341?modelVersionId=3449929"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "red-sonja-l-vpred-ponyxl-anima",
+   "category": "character",
+   "triggers": [
+    "rsonjadg,",
+    "long hair, red hair, green eyes,",
+    "bikini armor, fingerless gloves, pauldrons, chainmail loincloth,",
+    "fur trim, long cape, fur cape,"
+   ],
+   "url": "https://civitai.com/models/946543?modelVersionId=3479328"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "sekai-de-ichiban-kimi-ga-suki-koharu-hayas-anima",
+   "category": "character",
+   "triggers": [
+    "1girl, retro artstyle, pink hair, twintails, hair bow, blue eyes, large breasts, glasses, yellow tank top, yellow shorts, no socks, white sneakers"
+   ],
+   "url": "https://civitai.com/models/3061585?modelVersionId=3484502"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "nekrotika-hellina-l-sd-1-5-anima",
+   "category": "character",
+   "triggers": [
+    "nekrotikadg",
+    "red eyes, red hair, long hair,",
+    "leg armor, shin guards, bone slingshot bikini,"
+   ],
+   "url": "https://civitai.com/models/383137?modelVersionId=3485385"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "jade-mortal-kombat-mk11-anima",
+   "category": "character",
+   "triggers": [
+    "jdemkxl,"
+   ],
+   "url": "https://civitai.com/models/127970?modelVersionId=3480687"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "yajikita-doutyuuki-akane-anima",
+   "category": "character",
+   "triggers": [],
+   "url": "https://civitai.com/models/3062010?modelVersionId=3485127"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "sharp-teeth-corset-anima",
+   "category": "clothing",
+   "triggers": [
+    "leather bra, mouth print corset, teeth, extra mouth"
+   ],
+   "url": "https://civitai.com/models/2575454?modelVersionId=3485219"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "inflatable-latex-ball-hood-anima",
+   "category": "clothing",
+   "triggers": [
+    "faceless, inflatable ball hood, latex ball hood,"
+   ],
+   "url": "https://civitai.com/models/3057065?modelVersionId=3477887"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "elegant-fleurl-poplinks-ssr-ssr-knmp-019-2-anima",
+   "category": "clothing",
+   "triggers": [
+    "knmp019popmasssr"
+   ],
+   "url": "https://civitai.com/models/3035044?modelVersionId=3455194"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "jaw-mouth-anima",
+   "category": "concept",
+   "triggers": [
+    "dislocated jaw, unhinged jaw,"
+   ],
+   "url": "https://civitai.com/models/3061746?modelVersionId=3484728"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "sonming-gangnam-glow-anima",
+   "category": "lighting",
+   "triggers": [
+    "M3L0DY",
+    "korean female"
+   ],
+   "url": "https://civitai.com/models/2789818?modelVersionId=3292741"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "3-in-1-ye-shunguang-default-touch-of-dawnl-anima",
+   "category": "lighting",
+   "triggers": [
+    "ye shunguang,red eyes,leg tattoo,brown tail,fox tail,animal ears,long hair,fox girl,very long hair,droopy ears,animal ear fluff,fox ears,tail,large breasts,brown hair,hair ornament,dress,jewelry,ribbon,bare shoulders,hair ribbon,hairband,white dress,bracelet,red ribbon,hair intakes,tattoo,chinese clothes,china dress,pelvic curtain,armlet,white hairband,clover,clover hair ornament,fluffy tail,silver armlet,",
+    "ye shunguang (enlightened state),long hair,red eyes,animal ears,very long hair,medium breasts,tail,grey hair,fluffy tail,streaked hair,leg tattoo,droopy ears,white hair,tattoo,gradient hair,red hair,large breasts,multicolored hair,black hair,animal ear fluff,hair ornament,dress,jewelry,bare shoulders,hairband,detached sleeves,white dress,hair intakes,chinese clothes,china dress,pelvic curtain,armlet,white hairband,clover,silver bracelet,silver armlet,",
+    "ye shunguang (touch of dawnlight),long hair,shirt,large breasts,skirt,brown hair,hair ornament,red eyes,animal ears,jewelry,very long hair,bare shoulders,white shirt,medium breasts,tail,frills,hairband,official alternate costume,bag,animal ear fluff,bracelet,fox ears,hair intakes,red skirt,fox girl,armband,armlet,white hairband,shirt tucked in,high-waist skirt,long skirt,frilled shirt,brown tail,red bag,multicolored hairband,droopy ears,frilled armband,"
+   ],
+   "url": "https://civitai.com/models/3057134?modelVersionId=3477978"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "deep-penetration-anima",
+   "category": "nsfw-act",
+   "triggers": [
+    "cervix penetration, vaginal, 1girl, 1boy, penis,pussy",
+    "cross-section",
+    "x-ray"
+   ],
+   "url": "https://civitai.com/models/2216743?modelVersionId=2925669"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "spit-roast-pose-anima",
+   "category": "pose-composition",
+   "triggers": [
+    "spit-roasted, breasts, 1 girl, several boys, sex, group sex, heterosexual, oral, mmf threesome, anal sex, spit-roasted, fellatio, threesome, blushing, 2 boys, penis, solo focus, side view, naked, sweat, Woman's body hanging, Body hanging, Girl's body hanging horizontally,"
+   ],
+   "url": "https://civitai.com/models/3044197?modelVersionId=3485273"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "style-fumihiko-s-defeat-after-sex-nai-vpre-anima",
+   "category": "style",
+   "triggers": [
+    "after sex"
+   ],
+   "url": "https://civitai.com/models/836617?modelVersionId=3483597"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "bible-black-style-anima",
+   "category": "style",
+   "triggers": [
+    "bible_black_style, retro, shiny skin"
+   ],
+   "url": "https://civitai.com/models/3056703?modelVersionId=3477337"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "ecgg-tsuji418477-style-il-anima",
+   "category": "style",
+   "triggers": [
+    "ec99style,"
+   ],
+   "url": "https://civitai.com/models/2656919?modelVersionId=3477043"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "nice-day-kr2-anima",
+   "category": "style",
+   "triggers": [],
+   "url": "https://civitai.com/models/2842181?modelVersionId=3268692"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "kayanogura-style-anima",
+   "category": "style",
+   "triggers": [],
+   "url": "https://civitai.com/models/3059682?modelVersionId=3481758"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "ritoxiaying-passionregent-rito-style-anima",
+   "category": "style",
+   "triggers": [
+    "@ritoani"
+   ],
+   "url": "https://civitai.com/models/1362474?modelVersionId=3484415"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "kittew-style-anima",
+   "category": "style",
+   "triggers": [],
+   "url": "https://civitai.com/models/3041742?modelVersionId=3478133"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "lambslewds-style-anima",
+   "category": "style",
+   "triggers": [
+    "L4mbsl3wd5"
+   ],
+   "url": "https://civitai.com/models/3052132?modelVersionId=3471066"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "ai-style-anima",
+   "category": "style",
+   "triggers": [
+    "@ggxmysl"
+   ],
+   "url": "https://civitai.com/models/3040276?modelVersionId=3455623"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "yingulite-style-anima",
+   "category": "style",
+   "triggers": [
+    "@Ingrid"
+   ],
+   "url": "https://civitai.com/models/3040247?modelVersionId=3455566"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "anima",
+   "slug": "oval-face-slider-anima",
+   "category": "utility",
+   "triggers": [],
+   "url": "https://civitai.com/models/2306335?modelVersionId=3478574"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "ball-scrotum-sucking-concept-ill",
+   "category": "anatomy",
+   "triggers": [
+    "b4llsux"
+   ],
+   "url": "https://civitai.com/models/3062013?modelVersionId=3485128"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "boob-grab-ill",
+   "category": "anatomy",
+   "triggers": [
+    "bgrb, 1boy, wet clothes, breasts, wet, shirt,  navel, black necktie, hetero,blush, white shirt, wet shirt, black pants, see-through, skirt,  grabbing, pants,  collared shirt,, breast grab,midriff, smile, half-closed eyes, collarbone, breath, hug, sleeves rolled up, parted lips, || 1girl, breasts, nipples, 1boy, hetero, nude, tongue,  grabbing, breast grab, selfie, tongue out, navel, blush, one eye closed, kiss, looking at viewer, , completely nude, french kiss, bed, pussy, saliva, on bed, indoors, ahoge, open mouth, v, bed sheet,pillow, groin, stomach, grabbing from behind || 1girl,, 1boy, breasts, hetero, v, blush, cleavage, faceless, double v, grabbing, smile, breast grab, faceless male, grabbing from behind, collarbone,  looking at viewer || 1girl, male underwear, 1boy, hetero, breasts,nipples, v, bulge, nude, female pubic hair, underwear, breast grab, erection, smile, boxers, erection under clothes, grabbing, pubic hair, boxer briefs, sweat, , blush, navel, open mouth, heart,  looking at viewer, pussy, faceless, faceless male, :d, briefs, || 1girl, multiple boys, breasts, hetero, nude, nipples, completely nude, 2boys, collar, penis,open mouth, grabbing, smile, blush, group sex, breast grab, tongue, threesome, grabbing from behind, uncensored, multiple penises, mmf threesome, testicles, looking at viewer, trembling, red collar, scrunchie, fingering, tongue out, standing, old man, old"
+   ],
+   "url": "https://civitai.com/models/2842075?modelVersionId=3477455"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "cbt-testicles-grab-crush-pull-il-ill",
+   "category": "anatomy",
+   "triggers": [
+    "squeezing testicles",
+    "crushing testicles",
+    "pulling testicles",
+    "stretching testicles"
+   ],
+   "url": "https://civitai.com/models/3062123?modelVersionId=3485283"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "presenting-anus-spreading-ass-concept-ill",
+   "category": "anatomy",
+   "triggers": [
+    "pr3s3nt4nus"
+   ],
+   "url": "https://civitai.com/models/3061929?modelVersionId=3484999"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "butt-heart-meme-ill",
+   "category": "anatomy",
+   "triggers": [],
+   "url": "https://civitai.com/models/2526607?modelVersionId=3477492"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "stained-glass-umbrium-ill",
+   "category": "anatomy",
+   "triggers": [
+    "stglsbody"
+   ],
+   "url": "https://civitai.com/models/3059749?modelVersionId=3481869"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "pussycat-sfw-ill",
+   "category": "anatomy",
+   "triggers": [],
+   "url": "https://civitai.com/models/2419757?modelVersionId=3481696"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "glossy-lips-ill",
+   "category": "anatomy",
+   "triggers": [
+    "glips"
+   ],
+   "url": "https://civitai.com/models/2641118?modelVersionId=3469022"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "breast-shadow-trend-meme-ill",
+   "category": "anatomy",
+   "triggers": [],
+   "url": "https://civitai.com/models/2565805?modelVersionId=3477556"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "red-sonja-l-vpred-ponyxl-ill",
+   "category": "character",
+   "triggers": [
+    "rsonjadg,",
+    "long hair, red hair, green eyes,",
+    "fur trim, long cape, fur cape,",
+    "armor, bikini armor, fingerless gloves, pauldrons, chainmail loincloth, boots,"
+   ],
+   "url": "https://civitai.com/models/946543?modelVersionId=1697442"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "chun-li-street-fighter-sf6-ill-2",
+   "category": "character",
+   "triggers": [
+    "chnlsfxl,"
+   ],
+   "url": "https://civitai.com/models/180969?modelVersionId=2432013"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "red-sonja-l-vpred-ponyxl-ill-2",
+   "category": "character",
+   "triggers": [
+    "rsonjadg,",
+    "long hair, red hair, green eyes,",
+    "fur trim, long cape, fur cape,",
+    "armor, bikini armor, fingerless gloves, pauldrons, chainmail loincloth, boots,"
+   ],
+   "url": "https://civitai.com/models/946543?modelVersionId=1345427"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "chun-li-street-fighter-sf6-ill-3",
+   "category": "character",
+   "triggers": [
+    "chnlsfxl,"
+   ],
+   "url": "https://civitai.com/models/180969?modelVersionId=2115297"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "red-sonja-l-vpred-ponyxl-ill-3",
+   "category": "character",
+   "triggers": [
+    "rsonjadg,",
+    "long hair, red hair, green eyes,",
+    "armor, bikini armor, fingerless gloves, boots, pauldrons, pelvic curtain,",
+    "fur trim, long cape, fur cape, "
+   ],
+   "url": "https://civitai.com/models/946543?modelVersionId=1314221"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "nekrotika-hellina-l-sd-1-5-ill",
+   "category": "character",
+   "triggers": [
+    "nekrotika,",
+    "red hair, long hair, red eyes, no pupils,",
+    "leg armor, shin guards,"
+   ],
+   "url": "https://civitai.com/models/383137?modelVersionId=1355893"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "elise-perfect-curves-ill",
+   "category": "character",
+   "triggers": [
+    "Hliaw"
+   ],
+   "url": "https://civitai.com/models/1407386?modelVersionId=2650860"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "renee-taimanin-asagi-l-ponyxl-ill",
+   "category": "character",
+   "triggers": [
+    "ReneDG,",
+    "Short hair, pink hair, yellow eyes,",
+    "goggles on head, elbow gloves, black gloves, corset,"
+   ],
+   "url": "https://civitai.com/models/453071?modelVersionId=2736028"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "chun-li-street-fighter-sf6-ill",
+   "category": "character",
+   "triggers": [
+    "chnlsfxl,"
+   ],
+   "url": "https://civitai.com/models/180969?modelVersionId=3198605"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "available",
+   "family": "illustrious",
+   "slug": "shaya-curls-curves-ill",
+   "category": "character",
+   "triggers": [
+    "SH4Y4"
+   ],
+   "url": "https://civitai.com/models/2166389?modelVersionId=2657088"
+  },
+  {
    "date": "2026-11-23",
    "event": "available",
    "family": "anima",
@@ -1079,730 +1772,182 @@
     "school uniform, white shirt, youtou high school uniform, dress, long sleeves, blue jacket, collared shirt, bowtie"
    ],
    "url": "https://civitai.com/models/2874911?modelVersionId=3248586"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "mio-kofune-4outfits-summertime-rendering-anima",
-   "category": "character",
-   "triggers": [
-    "mio kofune, 1girl, solo, short hair, blue eyes, shirt, skirt, black hair, school uniform, collarbone, white shirt, short sleeves, pleated skirt, serafuku, dark skin, sailor collar, dark-skinned female, blue skirt, neckerchief, white sailor collar, blue neckerchief",
-    "mio kofune, 1girl, solo, short hair, blue eyes, black hair, long sleeves, hair ornament, japanese clothes, dark skin, hair flower, wide sleeves, kimono, dark-skinned female, sash, floral print, obi, yukata, blue kimono, print kimono",
-    "mio kofune, 1girl, solo, breasts, short hair, blue eyes, black hair, bare shoulders, collarbone, shorts, short shorts, bare arms, black shorts, polka dot, tan, camisole, tanlines, dolphin shorts",
-    "mio kofune, 1girl, solo, breasts, short hair, blue eyes, shirt, black hair, medium breasts, collarbone, white shirt, short sleeves, shorts, socks, dark skin, striped clothes, dark-skinned female, white socks, tan, striped shirt, brown shorts"
-   ],
-   "url": "https://civitai.com/models/3010988?modelVersionId=3417092"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "ino-yamanaka-boruto-naruto-next-generation-anima",
-   "category": "character",
-   "triggers": [
-    "1girl, yamanaka ino, blonde hair, hair over one eye, long hair, high ponytail, hairclip, blue eyes",
-    "purple sleeveless shirt, bare shoulders, collared shirt, crop top, navel, midriff, purple long skirt, high heels sandals",
-    "anime coloring, mature female"
-   ],
-   "url": "https://civitai.com/models/3023607?modelVersionId=3433553"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "miyagishi-yuuki-hentai-discipline-record-o-anima",
-   "category": "character",
-   "triggers": [
-    "Miyagishi Yuuki, 1girl, blue hair, short hair, yellow eyes",
-    "purple school uniform, two-tone jacket, necktie, pleated skirt, purple thighhighs, yellow trim",
-    "Gym uniform, white shirt, name tag, black buruma",
-    "camisole, yellow shirt, miniskirt, pencil skirt, denim skirt"
-   ],
-   "url": "https://civitai.com/models/1791264?modelVersionId=3383108"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "tinkerbell-from-disney-anima",
-   "category": "character",
-   "triggers": [
-    "tinker bell, blonde hair, single hair bun, blue eyes, fairy wings, pointy ears, red lips, lipstick, makeup,"
-   ],
-   "url": "https://civitai.com/models/2889056?modelVersionId=3301421"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "kaya-izumi-kon-kit-anima",
-   "category": "character",
-   "triggers": [
-    "kaya_izumi"
-   ],
-   "url": "https://civitai.com/models/1627510?modelVersionId=3330568"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "meiko-shiraki-prison-school-anima",
-   "category": "character",
-   "triggers": [
-    "Meiko Shiraki \\(Prison School\\)"
-   ],
-   "url": "https://civitai.com/models/2897241?modelVersionId=3275585"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "character-fledglings-class-blue-archive-anima",
-   "category": "character",
-   "triggers": [
-    "1girl, youko \\(blue_archive\\), blue eyes, brown hair, short hair, sidelocks, hair bobbles, short one side up, green halo, gradient halo, multicolored halo, ahoge, \"Youko\" name tag, white shirt, yellow dress, suspenders, strap slip, fingerless black gloves, suspender skirt, uwabaki, no socks, brown belt, ribbon, sleeves rolled up, eyewear on head,  tinted eyewear, bandaid on leg, gauze on leg,",
-    "1girl, suiko \\(blue archive\\), red eyes, short eyebrows, grey hair, braid, multicolored hair, short hair, twin braids, hair ornament, gradient halo, multicolored halo, yellow halo, kindergarten uniform, suspenders, dress, shirt, white shirt, yellow dress, black gloves, gloves, white pantyhose, shoes, uwabaki, white shoes, brown bag, brown belt, \"Suiko\" name tag, red ribbon, ribbon,",
-    "1girl, nagomi \\(blue archive\\), red eyes, purple hair, long hair, hair bun, bun with braided base, braid,  pink halo, gradient halo, multicolored halo, shirt, long sleeves, puffy long sleeves, puffy sleeves, white shirt, yellow dress, suspenders, suspender skirt, black gloves, white socks, uwabaki, brown belt, \"Nagomi\" name tag, closed eyes, half-closed eyes, unusually open eyes, closed mouth, :<,"
-   ],
-   "url": "https://civitai.com/models/3005853?modelVersionId=3410415"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "darling-in-the-franxx-zero-two-anima",
-   "category": "character",
-   "triggers": [
-    "<lora:ZeroTwo-Anima-v1-08:0.9>, looking at viewer, very long hair, pink hair, straight hair, blunt bangs, sidelocks, red horns, white hairband, aqua eyes, red eyeshadow,",
-    "outfit_1, military uniform, red dress, white collar, orange necktie, short necktie, buttons, long sleeves, black leggings, ankle boots, white footwear,",
-    "outfit_2, bodysuit, pilot suit, hood, skin tight, gold armlet,",
-    "high ponytail, outfit_3, two-tone swimsuit, one-piece swimsuit, back cutout, asymmetrical swimsuit,"
-   ],
-   "url": "https://civitai.com/models/2936269?modelVersionId=3323818"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "kuroe-kimi-omou-koi-ova-chapter-2-anima",
-   "category": "character",
-   "triggers": [
-    "kuroe, 1girl, solo, long hair, grey hair, twintails, grey eyes, large breasts, swimsuit, one-piece swimsuit, highleg, competition swimsuit, blue one-piece swimsuit, highleg swimsuit, barefoot",
-    "kuroe, 1girl, solo, long hair, grey hair, twintails, hair between eyes, grey eyes, large breasts, shirt, brown shirt, sailor collar, white sailor collar, bow, red bow, bowtie, school uniform, serafuku, skirt, brown skirt, pleated skirt, miniskirt, socks, black socks, kneehighs, shoes, brown footwear, loafers"
-   ],
-   "url": "https://civitai.com/models/3001616?modelVersionId=3404965"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "sailor-mars-black-dog-kuroinu-juu-diver-do-anima",
-   "category": "character",
-   "triggers": [
-    "kuroinujuusailormars, long hair, black hair, purple eyes, breasts,",
-    "skirt, gloves, jewelry, earrings, choker, elbow gloves, sailor collar, leotard, red skirt, magical girl, tiara, sailor senshi uniform, red sailor collar,"
-   ],
-   "url": "https://civitai.com/models/3016641?modelVersionId=3424478"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "precure-cure-curepeach-anima",
-   "category": "character",
-   "triggers": [
-    "curepeach,blonde hair,long hair,twintails,pink eyes,pink hair accessory,heart hair accessory,pink hair ribbon,pink earrings,heart earrings,",
-    "pink choker,white sleeves,puffy sleeves,white shirt,pink dress,pink bodice,corset,pink bow,bow,flower brooch,pink skirt,white trim,pink boots,"
-   ],
-   "url": "https://civitai.com/models/2994882?modelVersionId=3396529"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "ann-takamaki-persona-5-anima",
-   "category": "character",
-   "triggers": [
-    "1girl,blue eyes,long hair,blonde hair,twintails,bangs,swept bangs",
-    "hairclip,hair ornament,pantyhose,boots,jacket,skirt,hood,red pantyhose,black jacket,brown footwear,miniskirt,school uniform,white sweater,hood down,hooded cardigan,open jacket,open clothes,lace-up boots,cross-laced footwear,sweater,white cardigan,pleated skirt,hooded jacket,hoodie,breasts,cardigan,hooded sweater,zipper,earrings,jewelry,shuujin academy school uniform,plaid skirt,plaid,high heel boots,long sleeves",
-    "hairclip,hair ornament,school uniform,skirt,socks,jewelry,necklace,kneehighs,clothes around waist,sweater,shoes,plaid,pleated skirt,sweater around waist,earrings,alternate costume,plaid skirt,shuujin academy school uniform,loafers,shirt,black socks",
-    "hairclip,hair ornament,eyewear hang,sunglasses,shorts,shoes,clothes around waist,sneakers,tank top,denim,jacket around waist,denim shorts,jacket,red footwear,short shorts,bare shoulders,shirt,plaid,sleeveless,alternate costume,midriff,breasts,bare legs"
-   ],
-   "url": "https://civitai.com/models/2136404?modelVersionId=3391474"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "ai-hoshino-oshi-no-ko-anima",
-   "category": "character",
-   "triggers": [
-    "Hoshino_Ai_Anima"
-   ],
-   "url": "https://civitai.com/models/1873465?modelVersionId=3438580"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "nonomiya-ruri-hentai-discipline-record-of-anima",
-   "category": "character",
-   "triggers": [
-    "Nonomiya Ruri, 1girl, green hair, purple eyes, yellow ribbon, hair ribbon",
-    "purple school uniform, two-tone jacket, necktie, pleated skirt, purple thighhighs, yellow trim",
-    "black school uniform, black thighhighs",
-    "Gym uniform, white shirt, name tag, black buruma"
-   ],
-   "url": "https://civitai.com/models/1809363?modelVersionId=3383569"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "precure-cure-melody-anima",
-   "category": "character",
-   "triggers": [
-    "curemelody,pink hair,long hair,twin tails,hair bows,pink bows,blue eyes,",
-    "pink top,frills,white frills,pink skirt,blue skirt,white skirt,layered skirt,pink wristbands,pink boots,white socks,"
-   ],
-   "url": "https://civitai.com/models/2994877?modelVersionId=3396484"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "aino-minako-2outfits-sailor-moon-anima",
-   "category": "character",
-   "triggers": [
-    "aino minako, 1girl, solo, long hair, breasts, blue eyes, skirt, blonde hair, gloves, bow, jewelry, heart, hair bow, earrings, pleated skirt, choker, elbow gloves, white gloves, bowtie, sailor collar, miniskirt, star (symbol), red bow, leotard",
-    "aino minako, 1girl, solo, long hair, blue eyes, shirt, skirt, blonde hair, long sleeves, bow, jewelry, very long hair, school uniform, collarbone, white shirt, hair bow, earrings, pleated skirt, serafuku, sailor collar, red bow, blue skirt, neckerchief"
-   ],
-   "url": "https://civitai.com/models/3014629?modelVersionId=3421805"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "Anima Meiko Shiraki - Prison School - Anima v1.0 - Meiko Shiraki - Prison School 02",
-   "category": "character",
-   "triggers": [
-    "1girl, breasts, nipples, thighhighs, breast sucking, glasses, crossed legs, skirt, solo, grey hair, sitting, huge breasts, hair bun, choker, thighs, single hair bun, breasts out, looking at viewer, jacket, shirt, pleated skirt, grabbing own breast, jewelry, indoors, black thighhighs, earrings, night"
-   ],
-   "url": "https://civitai.com/models/2842124?modelVersionId=3208457"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "April ONeil TMNT 1987 Classic - v1.0 - April_O_Neil_TMNT_1987_Classic_Anima",
-   "category": "character",
-   "triggers": [
-    "April-87"
-   ],
-   "url": "https://civitai.com/models/2655101?modelVersionId=3229569"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "april-o-neil-tmnt-1987-classic-anima",
-   "category": "character",
-   "triggers": [
-    "April-87"
-   ],
-   "url": "https://civitai.com/models/2655101?modelVersionId=3229569"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "nejire-hado-my-hero-academia-anima",
-   "category": "character",
-   "triggers": [
-    "Nejire_Anima, 1girl, blue hair, light blue hair, twin drills, drill hair, blue eyes",
-    "very long hair, long hair, low-tied long hair, hair horns, horns, breasts, medium breasts, large breasts, multicolored bodysuit, blue bodysuit, green bodysuit, bodysuit, skin tight, multicolored clothes, yellow gloves, gloves, thigh strap, thigh boots, boots, white footwear",
-    "See model info for More Outfit"
-   ],
-   "url": "https://civitai.com/models/2987222?modelVersionId=3386874"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "power-chainsaw-man-anima",
-   "category": "character",
-   "triggers": [
-    "1girl,horns,long hair,demon horns,bangs,pink hair,red horns,cross-shaped pupils, orange eyes,symbol-shaped pupils,blonde hair,red eyes,sharp teeth,hair between eyes",
-    "medium breasts,necktie,shirt,black necktie,pants rolled up,blue jacket,pants,breasts,collared shirt,jacket,white shirt,black pants,shoes,jacket partially removed,demon girl,off shoulder,black footwear,sneakers,open clothes",
-    "pink shirt,shorts,shirt,black shorts,shirt tucked in,fangs,high-waist shorts,breasts,long sleeves,medium breasts,pink sweater,demon girl"
-   ],
-   "url": "https://civitai.com/models/1810792?modelVersionId=3355933"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "yuna-deco-x-deco-anima",
-   "category": "character",
-   "triggers": [
-    "Yuna_DecoDeco, purple eyes, purple hair, blunt bangs, long hair, twintails, hair ribbons,",
-    "School uniform, sweater vest, blue necktie, red plaid skirt, black thighhighs,",
-    "Casual clothes, black choker, light pink shirt, bare shoulders, bow, frills, skirt, belt, medium length sleeves,",
-    "Cat maid, maid, cat girl, cat ears, maid headdress, cat tail, apron, fills, detached collar, neckbow, sleeveless, lace gloves, fishnet pantyhose, skirt, cleavage, dark blue fur, Large breasts,"
-   ],
-   "url": "https://civitai.com/models/2872979?modelVersionId=3246191"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "sailor-mars-sailor-moon-anima",
-   "category": "character",
-   "triggers": [
-    "sailormars_pb82,",
-    "black hair, long hair, bangs, blue eyes,  star earrings,  choker, red choker,  makeup, medium breasts,",
-    "sailor senshi uniform, white leotard, golden tiara, heart brooch, jewelry, red sailor collar, covered navel, red skirt, miniskirt, pleated skirt, blue bow, ribbon, back bow, bow, elbow gloves, white gloves, red shoes, high heels,"
-   ],
-   "url": "https://civitai.com/models/2278546?modelVersionId=3421580"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "skyla-pokemon-black-white-anima",
-   "category": "character",
-   "triggers": [
-    "blue eyes, red hair, medium breast, sidelocks, dark skinned female",
-    "navel, hair ornament, blue shorts, blue gloves, cropped jacket, short shorts, thigh pouch, turtle neck, thigh  strap, blue footwear"
-   ],
-   "url": "https://civitai.com/models/2976078?modelVersionId=3373068"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "tatsumaki-one-punch-man-anima",
-   "category": "character",
-   "triggers": [
-    "Tatsumaki_Anima",
-    "See Model Info for outfits"
-   ],
-   "url": "https://civitai.com/models/2036896?modelVersionId=3474351"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "kuroda-anima",
-   "category": "character",
-   "triggers": [],
-   "url": "https://civitai.com/models/3000303?modelVersionId=3403303"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "kotobuki-mayuki-even-the-student-council-h-anima",
-   "category": "character",
-   "triggers": [
-    "kotobuki_mayuki, fang, blush, brown eyes, brown hair, medium hair, brown sweater, sweater dress, ribbed sweater, off shoulder, cleavage, long sleeves,"
-   ],
-   "url": "https://civitai.com/models/3010597?modelVersionId=3416588"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "shiratori-yui-kanojo-saimin-2026-2026-anima",
-   "category": "character",
-   "triggers": [
-    "shiratori-yui-kanojosaimin, 1girl, pink hair, long hair, medium hair, pink eyes, large breasts, bangs,",
-    "baseoutfit, school uniform, pink jacket, jacket, long sleeves, white shirt, collared shirt, shirt, pink skirt, pleated skirt, skirt, pink bowtie, pink bow, bowtie, bow, hair ribbon, ribbon, black thighhighs, thighhighs, zettai ryouiki, thigh strap, brown footwear, loafers, shoes, two side up, drill hair, swept bangs,",
-    "dateoutfit, black dress, sleeveless dress, dress, sleeveless, bare shoulders, sideboob, miniskirt, white thighhighs, thighhighs, zettai ryouiki, strappy white heels, two side up, drill hair,",
-    "bloomeroutfit, gym uniform, white shirt, shirt, short sleeves, blue buruma, buruma, loose socks, brown shoes, choker, cat eared costume, white eared costume, two side up,"
-   ],
-   "url": "https://civitai.com/models/2963401?modelVersionId=3414049"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "kuroba-irregular-at-magic-high-school-anima",
-   "category": "character",
-   "triggers": [
-    "kuroba ayako, black hair, blunt bangs, drill hair, long hair, red eyes, hand on own hip, hand on own thigh",
-    "long sleeves, dress, hair ribbon, pleated skirt, black thighhighs"
-   ],
-   "url": "https://civitai.com/models/2874843?modelVersionId=3248496"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "sarah-velvet-heart-anima",
-   "category": "character",
-   "triggers": [
-    "S4R4"
-   ],
-   "url": "https://civitai.com/models/2195159?modelVersionId=3071350"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "badge-maker-anime-civitai-badge-generator-v3011-anima",
-   "category": "style",
-   "triggers": [
-    "badge, CivitaiBadge, hexagon,   black background, simple background,",
-    "gem, pearl (gemstone), gemstones, hexagon chest, crystal, hexagon cube,",
-    "glowing eyes, robot, science fiction, gradient, crack, screen, machine, mecha,",
-    "Flowers, jewels, leaves, portraits, wooden frames, crafts, paintings, picture frames,"
-   ],
-   "url": "https://civitai.com/models/2056293?modelVersionId=3263011"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "illustrious",
-   "slug": "jav-dvd-cover-female-investigator-brave-un-ill",
-   "category": "concept",
-   "triggers": [],
-   "url": ""
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "illustrious",
-   "slug": "badge-maker-anime-civitai-badge-generator-ill",
-   "category": "style",
-   "triggers": [
-    "badge, civitaibadge, hexagon,"
-   ],
-   "url": "https://civitai.com/models/2056293?modelVersionId=2327005"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "pony",
-   "slug": "lo-chan-type-lo-mmd-model-xl-lo-pony",
-   "category": "character",
-   "triggers": [],
-   "url": ""
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "pony",
-   "slug": "tsurumaki-maki-mmd-model-mmd-voiceroid-voc-pony",
-   "category": "character",
-   "triggers": [],
-   "url": ""
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "pony",
-   "slug": "yuzuki-yukari-iwara-mmd-base-model-iwaramm-pony",
-   "category": "character",
-   "triggers": [],
-   "url": ""
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "pony",
-   "slug": "queen-s-blade-gamebook-titlecover-concept-pony",
-   "category": "concept",
-   "triggers": [],
-   "url": ""
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "c-c-code-geass-lelouch-of-the-rebellion-anima",
-   "category": "anatomy",
-   "triggers": [
-    "C.C_Anima",
-    "See Model Info for outfit"
-   ],
-   "url": "https://civitai.com/models/1834731?modelVersionId=3474299"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "tatsumaki-one-punch-man-anima",
-   "category": "character",
-   "triggers": [
-    "Tatsumaki_Anima",
-    "See Model Info for outfits"
-   ],
-   "url": "https://civitai.com/models/2036896?modelVersionId=3474351"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "aphrodite-record-of-ragnarok-shuumatsu-no-anima",
-   "category": "character",
-   "triggers": [
-    "Aphrod1te, 1girl, blue eyes, blonde hair, blue eyes, hair flower, hair ornament, huge breasts | greco-roman clothes, ancient greek clothes, dress, sideboob"
-   ],
-   "url": "https://civitai.com/models/1210660?modelVersionId=3473363"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "zella-understated-desire-anima",
-   "category": "character",
-   "triggers": [
-    "zella"
-   ],
-   "url": "https://civitai.com/models/2330593?modelVersionId=3088422"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "yor-forger-spy-family-anima",
-   "category": "character",
-   "triggers": [
-    "YorDM",
-    "1girl, solo, black hair, long hair, red eyes, white hairband, earrings, large breasts"
-   ],
-   "url": "https://civitai.com/models/3053592?modelVersionId=3473068"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "yuri-sakazaki-king-of-fighters-maximum-imp-anima",
-   "category": "character",
-   "triggers": [
-    "yuri_cosa,",
-    "yuri sakazaki, long hair, single braid, brown hair, headband, brown eyes,",
-    "dougi, fingerless gloves, spandex,",
-    "yuri_cosb,"
-   ],
-   "url": "https://civitai.com/models/3053952?modelVersionId=3473606"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "lilith-the-maid-i-hired-recently-is-myster-anima",
-   "category": "character",
-   "triggers": [
-    "MIHRIM Lilith",
-    "Main Outfit"
-   ],
-   "url": "https://civitai.com/models/2032721?modelVersionId=3474069"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "blue-mary-king-of-fighters-maximum-impact-anima",
-   "category": "character",
-   "triggers": [
-    "bmary_cosa,",
-    "short hair, blonde hair, bob cut, blue eyes, lips,",
-    "jewelry, green jacket, cropped jacket, necklace, pendant, tube top, crop top, cleavage, fingerless gloves, abs, midriff, belt, loose belt, baggy pants,",
-    "bmary_cosb,"
-   ],
-   "url": "https://civitai.com/models/3053965?modelVersionId=3473609"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "ailish-sudeki-l-ponyxl-anima",
-   "category": "character",
-   "triggers": [
-    "AilishDG,",
-    "blue hair, ponytail, pink eyes,",
-    "thighhighs, white gloves, jewelry, earrings,detached sleeves, revealing clothes,"
-   ],
-   "url": "https://civitai.com/models/467490?modelVersionId=3473725"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "seiko-ayase-dandadan-xl-eps-v1-1-v1-0-anima",
-   "category": "character",
-   "triggers": [
-    "seikdan",
-    "mature female, brown eyes, long hair, white hair, updo, parted bangs, red glasses, semi-rimless eyewear, under-rim eyewear, large breasts",
-    "white tank top, collarbone, cleavage, bare shoulders, grey gloves, elbow gloves, fingerless gloves, yellow haramaki, purple shorts, short shorts, dolphin shorts, grey thighhighs, stirrup legwear",
-    "yellow cardigan, off-shoulder cardigan, long sleeves, collarbone, cleavage, criss-cross halter, bare legs"
-   ],
-   "url": "https://civitai.com/models/1944761?modelVersionId=3473343"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "nicole-demara-zenless-zone-zero-character-anima",
-   "category": "character",
-   "triggers": [
-    "nicolezzz",
-    "nicolezzz, bright pink hair, green eyes, long twintails, black hair bows"
-   ],
-   "url": "https://civitai.com/models/3054124?modelVersionId=3473810"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "claire-harvey-jab-comix-anima",
-   "category": "character",
-   "triggers": [
-    "1girl, Claire_papi, brown hair, brown eyes, big breasts, mature breasts, petite body, wide hips, slender thighs, bimbo ass, pubic hair, trimmed pubic hair,",
-    "hair bun, messy hair bun, single hair bun,",
-    "long hair,",
-    "high ponytail,"
-   ],
-   "url": "https://civitai.com/models/2717854?modelVersionId=3474000"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "webtoon-cha-hyeyoon-intern-diver-anima",
-   "category": "character",
-   "triggers": [],
-   "url": "https://civitai.com/models/3053833?modelVersionId=3473419"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "claire-harvey-jab-comix-v3972-anima",
-   "category": "character",
-   "triggers": [
-    "1girl, Claire_papi, brown hair, brown eyes, big breasts, mature breasts, petite body, wide hips, slender thighs, bimbo ass, pubic hair, trimmed pubic hair,",
-    "hair bun, messy hair bun, single hair bun,",
-    "long hair,",
-    "high ponytail,"
-   ],
-   "url": "https://civitai.com/models/2717854?modelVersionId=3473972"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "upskirt-pantyshot-multiple-views-2koma-con-anima",
-   "category": "clothing",
-   "triggers": [
-    "upskirt",
-    "from below",
-    "multiple views",
-    "close-up"
-   ],
-   "url": "https://civitai.com/models/1961912?modelVersionId=2988963"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "upskirt-voyeurism-concept-version-anima",
-   "category": "clothing",
-   "triggers": [
-    "upskirt",
-    "from below",
-    "recording",
-    "peephole"
-   ],
-   "url": "https://civitai.com/models/2947964?modelVersionId=3338465"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "spicy-lingerie-1-anima",
-   "category": "clothing",
-   "triggers": [
-    "MRLingerie1"
-   ],
-   "url": "https://civitai.com/models/2371103?modelVersionId=3316755"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "satin-string-bikini-panties-anima",
-   "category": "clothing",
-   "triggers": [
-    "satin_string_bikini_panties"
-   ],
-   "url": "https://civitai.com/models/3054067?modelVersionId=3473734"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "cheating-netorare-prostitution-concept-ver-anima",
-   "category": "concept",
-   "triggers": [
-    "netorare",
-    "prostitution",
-    "imminet sex",
-    "groping"
-   ],
-   "url": "https://civitai.com/models/1310495?modelVersionId=2988964"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "moodlit-dramatic-lighting-and-shadows-for-anima",
-   "category": "lighting",
-   "triggers": [],
-   "url": "https://civitai.com/models/2829780?modelVersionId=3197853"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "jav-hard-irrumatio-deepthroat-generator-anima",
-   "category": "nsfw-act",
-   "triggers": [
-    "JAV_MISS572,  1girl, solo focus, tears, crying, saliva, snot, drooling,   1boy, hetero,  irrumatio, deepthroat , male pubic hair, Fat man, nude male, Grab head, Grab hair,",
-    "bukkake, facial, excessive cum ,  close-up mouth , vomiting,"
-   ],
-   "url": "https://civitai.com/models/728512?modelVersionId=3230323"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "extreme-deepthroat-irrumatio-anima",
-   "category": "nsfw-act",
-   "triggers": [
-    "extremedeepthroat, extreme deep throat, :>=,  Tears, runny nose, drool,  1girl, hetero, 1boy, dark skin boy, Huge penis, Huge testicles, veins penis, dark penis, male pubic hair,",
-    "extremedeepthroat, extreme deep throat, :>=,  Tears, runny nose, drool,  1girl, hetero, 1boy, dark skin boy, Huge penis, Huge testicles, veins penis, dark penis, male pubic hair,  mouth bulge, throat bulge, esophagus bulge,  bukkake, facial, excessive cum, cum in mouth,"
-   ],
-   "url": "https://civitai.com/models/1873285?modelVersionId=3243016"
-  },
-  {
-   "date": "2026-11-18",
-   "event": "available",
-   "family": "anima",
-   "slug": "x-ray-fellatio-anima",
-   "category": "nsfw-act",
-   "triggers": [
-    "1girl, 1boy, x-ray, fellatio, penis",
-    "deepthroat",
-    "from side"
-   ],
-   "url": "https://civitai.com/models/2096225?modelVersionId=2948584"
   }
  ],
  "candidates": [
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "sdxl",
+   "slug": "Sugar Lights (umamusume)",
+   "category": "lighting",
+   "triggers": [
+    "sugar lights \\(umamusume\\),"
+   ],
+   "url": "https://civitai.com/models/901903"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "krea2",
+   "slug": "Cowgirl - POV",
+   "category": "nsfw-act",
+   "triggers": [
+    "straddling a man in a cowgirl sex position"
+   ],
+   "url": "https://civitai.com/models/1776467"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "krea2",
+   "slug": "Wet T-Shirt and Wet Clothes",
+   "category": "clothing",
+   "triggers": [
+    "Wet clothes"
+   ],
+   "url": "https://civitai.com/models/724562"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "sdxl",
+   "slug": "Ningguang  凝光 3in1",
+   "category": "character",
+   "triggers": [
+    "ningguang \\(genshin impact\\)",
+    "hair stick, red tassel hair ornament, fur collar, gold-leaf-pearly-jade china dress, black arm garter, black elbow gloves, claw ring, red leg tattoo, gold calflet, black slingback heels",
+    "feather hair ornament, blue tassel hair ornament, orchid's evening gown,  fur-trimmed arm garter, hand chains, gold leg tattoo, blue high heel sandals",
+    "hair up, bow-shaped hair,  orange tassel hair ornament, white mandarin collar blouse, pearl necklace, wide sleeves, black under-elbow gloves, black high-waist hobble skirt, t-bar heels"
+   ],
+   "url": "https://civitai.com/models/8546"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "sdxl",
+   "slug": "Nostalgic Cinema",
+   "category": "style",
+   "triggers": [],
+   "url": "https://civitai.com/models/2143490"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "illustrious",
+   "slug": "Breast implants",
+   "category": "anatomy",
+   "triggers": [
+    "DST5",
+    "cleavage",
+    "underboob",
+    "sideboob"
+   ],
+   "url": "https://civitai.com/models/434751"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "sdxl",
+   "slug": "Vivlos (umamusume)",
+   "category": "character",
+   "triggers": [
+    "viblos \\(umamusume\\)"
+   ],
+   "url": "https://civitai.com/models/717943"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "pony",
+   "slug": "[Modifier] Female Gaze| Intimate couple scenes - Illustrious | Pony",
+   "category": "concept",
+   "triggers": [
+    "FemaleGaze"
+   ],
+   "url": "https://civitai.com/models/872643"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "pony",
+   "slug": "Sagging Breasts with Low Nipples",
+   "category": "anatomy",
+   "triggers": [
+    "lownips",
+    "sagging_breasts"
+   ],
+   "url": "https://civitai.com/models/1050174"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "sdxl",
+   "slug": "Curren Chan (umamusume)",
+   "category": "character",
+   "triggers": [
+    "curren chan \\(umamusume\\)"
+   ],
+   "url": "https://civitai.com/models/886562"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "pony",
+   "slug": "Io - Paladins (default)",
+   "category": "character",
+   "triggers": [
+    "iopldxl,"
+   ],
+   "url": "https://civitai.com/models/86234"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "illustrious",
+   "slug": "[IL v0.1 + Anima] Saren - Princess Connect | サレン プリンセスコネクト!Re:Dive (7.5+3 costumes) [Request]",
+   "category": "clothing",
+   "triggers": [
+    "pcrsrn, blonde hair, wavy hair, long hair, elf, pointy ears, blue eyes, medium breasts,",
+    "psrndef, black bow, hair bow, wing hair ornament, puffy sleeves, short sleeves, black sleeves, frilled ascot, purple ascot, black ascot, white shirt, aqua dress, blue dress, layered dress, underbust, white skirt, layered skirt, white hip armor, white gloves, wrist cuffs, white cape, white thighhighs,",
+    "psrnsum, black bow, hair bow, hair flower, ponytail, criss-cross halter, halterneck, aqua bikini, black bikini, layered bikini, multi-strapped bikini, o-ring, swimsuit cover-up, see-through jacket, shoulder cutout,",
+    "psrnmas, hair bow, striped bow, two-tone bow, print dress, bead necklace, rose, red dress, layered dress, see-through dress layer, frills, dress bow, yellow bow, beige bow, strapless dress, red shawl, rose print, black dress, green dress, medium breasts,"
+   ],
+   "url": "https://civitai.com/models/1674895"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "illustrious",
+   "slug": "Nico Robin | One Piece | Pre-Timeskip | illustrious + Anima",
+   "category": "style",
+   "triggers": [
+    "n1c0 r0b1n pr3, blue eyes,"
+   ],
+   "url": "https://civitai.com/models/1273299"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "pony",
+   "slug": "Big Mushroom Head Penis - Huge Glans - Cock - Dick",
+   "category": "anatomy",
+   "triggers": [
+    "big mushroom head penis"
+   ],
+   "url": "https://civitai.com/models/730573"
+  },
+  {
+   "date": "2026-11-30",
+   "event": "candidate",
+   "family": "pony",
+   "slug": "Floral Leotard Lingerie",
+   "category": "clothing",
+   "triggers": [
+    "fl0r4ll30, leotard, floral"
+   ],
+   "url": "https://civitai.com/models/433199"
+  },
   {
    "date": "2026-11-23",
    "event": "candidate",
@@ -2313,187 +2458,6 @@
     "kiyochan, long mint-green hair, yellow ribbon bow, golden-amber eyes, white horns, red hibiscus flowers, navy-blue one-piece swimsuit with white frilled trim, detached navy collar with red bow, white waist sash with large white bow, long white opera gloves, white knee-high boots with red bows"
    ],
    "url": "https://civitai.com/models/873481"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "Beautiful darkness style Krea2/Anima/illustriousXL/ZImageTurbo/Flux",
-   "category": "style",
-   "triggers": [
-    "beautiful_darkness_style"
-   ],
-   "url": "https://civitai.com/models/1335689"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "Kaede Hozuki (ONIMAI: I'm Now Your Sister!/Oniichan Wa Oshimai)",
-   "category": "character",
-   "triggers": [
-    "K&3d3H0zuk1,1girl, solo, pink eyes, pink hair, blue hair, multicolored hair, two-tone hair, large breasts",
-    "K&3d3un1f0rm, blue skirt, shirt, necklace, bow, bracelet, untucked shirt, red bowtie, side ponytail",
-    "K&3d3sw1msu1t, large breasts, eyewear on head, swimsuit, pink nails, heart-shaped pink-tinted eyewear, green bikini, sandals, navel, hair flower, side ponytail",
-    "K&3d3succu, horns, tail, demon tail, earrings, pink high heels, bridal gauntlets, wings, ponytail"
-   ],
-   "url": "https://civitai.com/models/1039717"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "Aphrodite (Record of Ragnarok/Shuumatsu no Valkyrie)",
-   "category": "character",
-   "triggers": [
-    "Aphrod1te, 1girl, blue eyes, blonde hair, blue eyes, hair flower, hair ornament, huge breasts | greco-roman clothes, ancient greek clothes, dress, sideboob"
-   ],
-   "url": "https://civitai.com/models/1210660"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "krea2",
-   "slug": "Pokémon retro anime style (1997)",
-   "category": "style",
-   "triggers": [
-    "pokemon_retro style"
-   ],
-   "url": "https://civitai.com/models/863109"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "pony",
-   "slug": "Laz aka MadeFromLazers Style",
-   "category": "style",
-   "triggers": [
-    "Lazstyle"
-   ],
-   "url": "https://civitai.com/models/367799"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "Galko (Please Tell Me! Galko-chan)",
-   "category": "character",
-   "triggers": [
-    "G&lk0, 1girl, solo, blonde hair, long hair, blue eyes, large breasts, earrings, pink nail polish, lips, asymmetrical hair, one side up, single side bun, blue scrunchie",
-    "G&lk0sch00lun1f0rm, school uniform, kogal, plaid skirt, pleated skirt, red bow",
-    "G&lk0blu3sw1msu1t, black eyewear on head, bracelet, hair bun, single side bun, bikini top, blue bikini bottom skirt, frills, choker, blue scrunchie"
-   ],
-   "url": "https://civitai.com/models/1077938"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "Yuna from Final Fantasy [IllustriousXL]",
-   "category": "style",
-   "triggers": [
-    "FFYuna, brown hair"
-   ],
-   "url": "https://civitai.com/models/1563818"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "JagoDibuja Style (Anima/Illust/Pony)",
-   "category": "style",
-   "triggers": [
-    "JagoStyle, JagoStylePinup, JagoStyleFlat,",
-    "JagoSophie, JagoErika, JagoArtur, JagoMegan, JagoElly, JagoClara, JagoJenny, JagoMila, JagoCarmen, JagoSolenne, JagoSonia, JagoJulia, JagoHiroko,"
-   ],
-   "url": "https://civitai.com/models/600648"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "Wyvern rider / ドラゴンナイト (Fire Emblem) Pony/Flux/IL/NAI/ZIT/ANI",
-   "category": "concept",
-   "triggers": [
-    "wyvern rider,wyvern,dragon riding",
-    "holding polearm",
-    "holding axe"
-   ],
-   "url": "https://civitai.com/models/586690"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "NINJA SCROLL ☆ STYLE",
-   "category": "style",
-   "triggers": [
-    "N1njaScroll"
-   ],
-   "url": "https://civitai.com/models/56829"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "High Profile Breast Implants 2.0 [Illustrious/Pony]",
-   "category": "anatomy",
-   "triggers": [
-    "fake tits"
-   ],
-   "url": "https://civitai.com/models/1932906"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "pony",
-   "slug": "LOONA (HELLUVA WAIFU)",
-   "category": "character",
-   "triggers": [
-    "LOONA, FURRY,",
-    "GREY HAIR, SILVER EYES, RED SCLERA,",
-    "SPIKED COLLAR, PIERCED EYEBROW,",
-    "CROP TOP, MICRO SHORTS,"
-   ],
-   "url": "https://civitai.com/models/1108569"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "illustrious",
-   "slug": "C.C. (シーツー) - Code Geass: Lelouch of the Rebellion",
-   "category": "anatomy",
-   "triggers": [
-    "1girl,green hair,yellow eyes,bangs,sidelocks,long hair,very long hair",
-    "medium breasts,shiny hair,straitjacket,white bodysuit,bodysuit,breasts,high heels,wide sleeves,long sleeves,belt,boots,high heel boots,skin tight",
-    "hair between eyes, medium breasts,ashford academy school uniform,skirt,green necktie,school uniform,black footwear,socks,black skirt,necktie,jacket,miniskirt,shirt,collared shirt,loafers,long sleeves,shoes,white shirt,yellow jacket,kneehighs,ribbon,hair bow,white ribbon,breasts,bow,wing collar,white bow,hair ribbon,pleated skirt,blazer,blue socks,shiny hair,sleeves past wrists,brown jacket",
-    "boots,thigh boots,detached sleeves,thighhighs,white footwear,high heels,high heel boots,shorts,breasts,white shorts,belt,medium breasts,bare shoulders,short shorts,straight hair,black sleeves,dress,black dress,knee boots,white thighhighs,long sleeves,shiny hair,sleeveless"
-   ],
-   "url": "https://civitai.com/models/1834731"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "pony",
-   "slug": "Sheena Fujibayashi (Tales of Symphonia)  - 3 Outfits - Anima/Illustrious/Pony",
-   "category": "clothing",
-   "triggers": [
-    "ogSheena, ponytail, black hair, japanese clothes, hair ribbon, fingerless gloves, cleavage, pink obi, black pants, brown eyes, hair between eyes,",
-    "swimSheena, ponytail, black hair, hair ribbon, red one-piece swimsuit, highleg, cross-laced clothes, brown eyes, hair between eyes,",
-    "ylgSheena, black hair, hair bun,hair clip,armlet,dark purple clothes,halterneck,criss-cross halter crop top,underboob,midriff,short skirt,pelvic curtain,side slit, choker, straps across stomach, bracelet, brown eyes, black thighhighs,"
-   ],
-   "url": "https://civitai.com/models/336590"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "krea2",
-   "slug": "Cartoon Val, Clo, Jo and Stephanie- imaginary petite mature women",
-   "category": "character",
-   "triggers": [
-    "Joyce"
-   ],
-   "url": "https://civitai.com/models/2326573"
   }
  ]
 }

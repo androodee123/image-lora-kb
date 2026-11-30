@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — lighting
 
-47 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+51 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -57,3 +57,7 @@
 | `space-age-farming-background-ad-ill` | SpAgFa, agriculture | 0.6 to 1.15 | 27 | This is a NoobAI lora for Space Age style farming backgrounds.  A weight of 0.6 to 1.15 works well with this w | [link](https://civitai.com/models/2952642?modelVersionId=3344248) |
 | `mcb-neon-ill` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light-ill` | not stated | not stated |  |  |  |
+| `sonming-gangnam-glow-ill` **[HF only]** | M3L0DY, Korean female | not stated | 216 | Contemporary Korean beauty with a luxury editorial edge. Help me creating more models , add a few ractions on  | [link](https://civitai.com/models/2789818?modelVersionId=3143763) |
+| `il-houjou-chikara-shadow-and-shadow-ill` **[HF only]** | w-sdw,, houjou chikara,, green eyes,long hair,brown hair,, penis,, ponytail,blue | not stated | 203 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1629624?modelVersionId=1844472) |
+| `liminal-complex-ill` **[HF only]** | l1m1n4l c0mpl3x | not stated | 48 | l1m1n4l c0mpl3x ENGLISH Step into an extradimensional labyrinth of places you almost recognize. Cold fluoresce | [link](https://civitai.com/models/3060967?modelVersionId=3489174) |
+| `female-fleet-ill` **[HF only]** | f3m4l3 fl33t | 0.6–0.9 | 39 | ENGLISH f3m4l3 fl33t — A living ship among the stars I imagined an all-women colony ship as a whole society ca | [link](https://civitai.com/models/3064729?modelVersionId=3489167) |

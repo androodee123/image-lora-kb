@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — pose-composition
 
-138 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+155 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -148,3 +148,20 @@
 | `mcb-photospread-ill` | not stated | not stated |  |  |  |
 | `pose-dodging-from-behind-ill` | not stated | not stated |  |  |  |
 | `pov-kiss-multiple-views-2koma-concept-vers-ill` | not stated | not stated |  |  |  |
+| `spread-legs-ill` **[HF only]** | kk_jm,low angle, from below,dynamic pose, falling, mid-air, legs extended,legs a | not stated | 1318 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2315567?modelVersionId=2605128) |
+| `crotch-split-alternate-version-ill` **[HF only]** | not stated | 0.7 | 1198 | weight：0.7～1 トリガーワードはありませんが、サンプル画像のタグや、下記の推奨プロンプトを参考にしてください。（There are no trigger words, but please refer to t | [link](https://civitai.com/models/2588984?modelVersionId=2908392) |
+| `il-gal-v-v-sign-ill` **[HF only]** | gal_v, double v, v | not stated | 1108 | Dear Non-Japanese speakers, Please right click to translate. すいません、パンティではないです。 ちょっとやりたいことがあって、テストに作ってみたものです。 も | [link](https://civitai.com/models/1377376?modelVersionId=1556271) |
+| `upside-down-ill` **[HF only]** | (upside-down:1.2),lying,on back,, pussy,, cleft of venus,, panties, | not stated | 832 | PixAI産なので、ファイルクソデカいです。本当に必要と思った方だけ、ご利用ください。 まんぐり返し、好きですか? (何や唐突に) 画像投稿サイトでよくみるあれって、まんぐり返しなんですか?　足広げて、くぱーってしてるだ | [link](https://civitai.com/models/2871575?modelVersionId=3244478) |
+| `accidental-exposure-ill` **[HF only]** | accidental exposure,skirt caught on object,backpack,panties,, accidental exposur | not stated | 647 | PixAI産なので、ファイルクソデカいです。本当に必要と思った方だけ、ご利用ください。 デート中、嫁がこうなったら、ギンギンになるけど周りには見せたくないよなあ、というシチュエーション。 accidental expos | [link](https://civitai.com/models/2861932?modelVersionId=3232972) |
+| `bent-over-ill` **[HF only]** | bent over,touching the ground with both hands,, spread legs, | not stated | 529 | 足首パンティの過剰フィットで、片足パンティがでにくく成ってるので、やりたいときは足首パンティを禁止してください。 トリガー単体でも、絶対にでないというわけではないので、価値を感じる方だけ使ってください。ファイルサイズでか | [link](https://civitai.com/models/2951020?modelVersionId=3342197) |
+| `the-pose-illus-ill` **[HF only]** | not stated | not stated | 401 | Trained on images of "The pose". Intended to be more compatible with my other models Recommended prompt: The p | [link](https://civitai.com/models/1938515?modelVersionId=2194007) |
+| `multiple-views-ill` **[HF only]** | 1girl,1boy,diptych,(multiple views:1.2),split screen,folded,motion lines,motion  | not stated | 393 | サイズデカいですが、一旦それは置いといて。 必ず横長で出してください。 正方形でもでますが、非常に確率は低くなります。これはAIの特性によるものです。 「いつも縦長で出してる」 しらんがな。 文句はNVIDIAにいってく | [link](https://civitai.com/models/3059152?modelVersionId=3480998) |
+| `semi-reclined-lying-on-side-ill` **[HF only]** | lying on side, semi reclined, arm support | not stated | 345 | This LoRA is for semi-reclined and lying on one's side. | [link](https://civitai.com/models/3061938?modelVersionId=3485027) |
+| `il-suletta-pose-ill` **[HF only]** | su_ps,1girl, upper body, crossed arms, hands up, | not stated | 307 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2272992?modelVersionId=2558433) |
+| `spread-em-umbrium-x-pose-ill` **[HF only]** | x-pose, inverted-x-pose | 1.0 | 295 | X-Pose spreads a character’s arms and legs into a full-body X, with both feet planted and both hands up. Think | [link](https://civitai.com/models/3067322?modelVersionId=3492717) |
+| `il-it-is-the-second-in-japan-ill` **[HF only]** | 2ndInJP,upper body,looking at viewer,red shirt,cowboy hat,white gloves,vest,one  | not stated | 291 | Dear Non-Japanese speakers, Please right click to translate. 「日本じゃあ二番目だ」 あの、日本一の探偵が帰ってきた! 日本一探偵のミームです。 トレーニングが | [link](https://civitai.com/models/1380616?modelVersionId=1560032) |
+| `kinniku-buster-pose-ill` **[HF only]** | kinniku buster | 0.6-1.0 | 241 | Just a random fella doing random things in his spare time. Feel free to use the model or download it. Any feed | [link](https://civitai.com/models/2719397?modelVersionId=3055867) |
+| `side-grip-ill` **[HF only]** | side_grip_stance,holding_handgun_sideways,handgun,, side_grip_stance,holding_smg | not stated | 222 | ネタです。あまり本気で使わないでくださいw CARで、銃を傾けるのがしんどかったので、横に寝かせたらどうだろう、と思ったら、案外さっくりうまくいきました。 サイドグリップ、いわゆる"ギャング撃ち"です。 銃を完全に横たえ | [link](https://civitai.com/models/2705142?modelVersionId=3038030) |
+| `spit-roast-pose-ill` **[HF only]** | spit-roasted, breasts, 1 girl, several boys, sex, group sex, heterosexual, oral, | not stated | 145 | LoRa of a sexual break for a contest | [link](https://civitai.com/models/3044197?modelVersionId=3460516) |
+| `kneeling-ponytail-grab-ill` **[HF only]** | not stated | 0.8 | 99 | take control | [link](https://civitai.com/models/2884913?modelVersionId=3477507) |
+| `loser-gesture-ill` **[HF only]** | not stated | 0.8 | 36 | L | [link](https://civitai.com/models/2910393?modelVersionId=3477520) |

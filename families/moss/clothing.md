@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — clothing
 
-91 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+112 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -80,6 +80,11 @@
 | `cockring-urethral-sound` | not stated | not stated |  |  |  |
 | `condom` | not stated | not stated |  |  |  |
 | `condom-moss` | not stated | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `mcb-black-dress-moss` | not stated | not stated |  |  |  |
+| `mcb-black-fishnet-moss` | not stated | not stated |  |  |  |
+| `mcb-blue-bikini-moss` | not stated | not stated |  |  |  |
+| `mcb-dressed-to-kill-moss` | not stated | not stated |  |  |  |
+| `mcb-gasmask-moss` | not stated | not stated |  |  |  |
 | `mcb-kaos-bikini-1000-moss` | not stated | not stated |  |  |  |
 | `mcb-kaos-bikini-1250-moss` | not stated | not stated |  |  |  |
 | `mcb-kaos-bikini-1500-moss` | not stated | not stated |  |  |  |
@@ -93,5 +98,21 @@
 | `mcb-kaos-bikini-750-moss` | not stated | not stated |  |  |  |
 | `mcb-kaos-bikini-moss` | not stated | not stated |  |  |  |
 | `mcb-kissing-booth` | not stated | not stated |  |  |  |
+| `mcb-latex-bar-moss` | not stated | not stated |  |  |  |
+| `mcb-latex-dress-moss` | not stated | not stated |  |  |  |
+| `mcb-pink-corset-moss` | not stated | not stated |  |  |  |
+| `mcb-pink-fishnet-moss` | not stated | not stated |  |  |  |
+| `mcb-red-black-lingerie-moss` | not stated | not stated |  |  |  |
+| `mcb-white-dress-moss` | not stated | not stated |  |  |  |
+| `mcb-white-skintight-dress-moss` | not stated | not stated |  |  |  |
 | `red-plug` | not stated | not stated |  |  |  |
 | `slave-leia-costume-moss` | not stated | not stated |  |  |  |
+| `micro-slingshot-bikini-moss` **[HF only]** | not stated | not stated | 257 | Triggers; M1cr0Sl1ng, COLOR slingshot swimsuit, | [link](https://civitai.com/models/2692563?modelVersionId=3493346) |
+| `wedding-dress-for-zib-zit-f1-moss` **[HF only]** | revealing bridal outfit, 她身穿白色婚纱套装,镂空T内裤，短裙，钻石头饰，腹部有对称蕾丝花样，腰部镂空， | not stated | 191 | Please leave a review if you like this lora！ 既不美，又何用？不行肯定不行必须行。 If beauty it doth lack, what purpose doth it s | [link](https://civitai.com/models/1003482?modelVersionId=3488771) |
+| `that-mesh-bodycon-moss` **[HF only]** | meshbodycon,sheer see-through black mesh bodycon dress with horizontal stripes | not stated | 166 | the dress that one busty chinese model wore 💅🏻 You can apply for commission on fiverr you could support my wor | [link](https://civitai.com/models/3062635?modelVersionId=3486155) |
+| `mint-green-thigh-high-stockings-moss` **[HF only]** | not stated | not stated | 140 | trigger：gilgil04, mint green thigh-high stockings | [link](https://civitai.com/models/3061560?modelVersionId=3484480) |
+| `only-towel-by-sarcastic-tofu-moss` **[HF only]** | Only_Towel | not stated | 120 | This LORA aims to provide a quality source for excellent image outputs. This is trained in some high quality i | [link](https://civitai.com/models/3064494?modelVersionId=3488776) |
+| `base-loose-condom-on-penis-moss` **[HF only]** | l3353-c0nd0m	loose condom on penis | not stated | 119 | try: l3353-c0nd0m loose condom on tiny penis. condom sagging down from tip | [link](https://civitai.com/models/3065234?modelVersionId=3489844) |
+| `cute-cut-cut-one-piece-swimsuit-by-sarcast-moss` **[HF only]** | CuteCutcut_1_Piece | not stated | 101 | This LORA aims to provide a quality resource for Krea 2 trained in some high quality images of beautiful babes | [link](https://civitai.com/models/3064556?modelVersionId=3488856) |
+| `porsche-911-targa-1970s-moss` **[HF only]** | not stated | not stated | 63 | The Porsche 911 Targa in the 1970s: A Decade of Evolution and Enduring Appeal The Porsche 911 Targa, introduce | [link](https://civitai.com/models/1446901?modelVersionId=3438882) |
+| `toyota-supra-mk4-car-moss` **[HF only]** | not stated | not stated | 57 | A Toyota Supra MK4 (A80) vehicle LoRA for MOSS Image, trained on 385 individually captioned images covering cl | [link](https://civitai.com/models/3064845?modelVersionId=3489297) |

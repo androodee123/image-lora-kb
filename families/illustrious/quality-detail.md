@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — quality-detail
 
-46 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+52 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -56,3 +56,9 @@
 | `improves-details-lacike-ill` | not stated | not stated |  |  |  |
 | `smooth-detail-booster-xl` | smooth-detail-booster-xl | not stated |  | SMOOTH ANIMA BOOSTER Update! So no matter how hard I tried I could not make a lora that could work propely on  | [link](https://civitai.com/models/1145743?modelVersionId=1288620) |
 | `tentacles-under-skin-anm-il-noob-ill-2` | not stated | not stated |  |  |  |
+| `influencer-ca-ill` **[HF only]** | influencer-ca, black hair, pale skin | not stated | 264 | Realistic LORA created by combining numerous beautiful brunette women, with an emphasis on dark eyes and makeu | [link](https://civitai.com/models/607271?modelVersionId=1496623) |
+| `saniya-your-new-obsession-ill` **[HF only]** | SNLY | not stated | 166 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=2682531) |
+| `yuto-clean-tomboy-aesthetic-ill` **[HF only]** | Yutosenpai | not stated | 153 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=3065218) |
+| `talia-too-pretty-to-pretend-ill` **[HF only]** | intherehab, T4LI4 | not stated | 130 | Talia’s got that laid-back confidence that makes her stand out. She’s cute, stylish, and full of quiet energy. | [link](https://civitai.com/models/2028135?modelVersionId=2697690) |
+| `iloraw-editorial-vision-ill` **[HF only]** | iloraw | not stated | 100 | Ethereal beauty with a fantasy luxury aesthetic. | [link](https://civitai.com/models/2724961?modelVersionId=3120217) |
+| `bimbocore-aesthetic-fashion-style-ill` **[HF only]** | bimbocore, (pink theme), blushing, full face blushing, heavy makeup, eye makeup, | not stated | 70 | Generates images and outfits in the bimbocore aesthetic/style. | [link](https://civitai.com/models/1676822?modelVersionId=3482243) |

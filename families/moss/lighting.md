@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — lighting
 
-14 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+15 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -22,3 +22,4 @@
 | `fleshlight` | not stated | not stated |  |  |  |
 | `golden-hour-moss` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light` | not stated | not stated |  |  |  |
+| `living-cocksleeve-living-fleshlight-moss` **[HF only]** | not stated | not stated |  |  |  |

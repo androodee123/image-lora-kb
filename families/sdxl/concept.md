@@ -1,6 +1,6 @@
 # SDXL — concept
 
-130 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+136 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -140,3 +140,9 @@
 | `julius-zimmerman-violet-parr-xl` | not stated | not stated | 11 |  | [link](https://civitai.com/models/3008933?modelVersionId=3414413) |
 | `purple-panda-starry-tail-red-panda-xl` | purple panda. starry tail, red panda, | not stated | 11 |  | [link](https://civitai.com/models/3047727?modelVersionId=3465311) |
 | `flaccid-sdxl` | not stated | not stated |  |  |  |
+| `cortana-xl-sd-1-5-f1d-zib-xl` **[HF only]** | Cortana | not stated | 630 | xl v1.0 | [link](https://civitai.com/models/200282?modelVersionId=225378) |
+| `make-em-thicc-bustyfier-xl` **[HF only]** | bustylora | not stated | 422 | Flux Model is trained on 1000 images of diverse thicc and busty women. about 50/50 mix of amateur and professi | [link](https://civitai.com/models/550708?modelVersionId=612863) |
+| `il-osteospermum-xl` **[HF only]** | Osteospermum,, flower,leaf, | not stated | 111 | 気づいたら、めっちゃ使ってもらってる、嬉しい!　ありがとうございます! オステオスペルマムです。 なんやそれ、と言われそうですが、オステオスペルマム(花)のLoRAです。 ガーデニングが趣味なので、熱に浮かされたついでに | [link](https://civitai.com/models/1516221?modelVersionId=1715870) |
+| `piper-wright-fallout-4-xl` **[HF only]** | not stated | not stated | 74 |  | [link](https://civitai.com/models/1470187?modelVersionId=1662895) |
+| `thicccurvystyle-minimax-zit-sd-xl` **[HF only]** | ThiccCurvyStyle | not stated | 45 |  | [link](https://civitai.com/models/3007589?modelVersionId=3421431) |
+| `sora-otokonoko-xl` **[HF only]** | sora_otokonoko | not stated | 24 |  | [link](https://civitai.com/models/3065865?modelVersionId=3490740) |

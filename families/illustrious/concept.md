@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — concept
 
-424 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+588 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -346,8 +346,12 @@
 | `marica1-xl` | not stated | not stated |  |  |  |
 | `mariehotline-xl-3` | not stated | not stated |  |  |  |
 | `mcb-assassins-creed-ill` | not stated | not stated |  |  |  |
+| `mcb-beach-ill` | not stated | not stated |  |  |  |
 | `mcb-bedridden-ill` | not stated | not stated |  |  |  |
+| `mcb-behind-the-door-ill` | not stated | not stated |  |  |  |
 | `mcb-bike-ill` | not stated | not stated |  |  |  |
+| `mcb-black-sheer-ill` | not stated | not stated |  |  |  |
+| `mcb-blue-babydoll-ill` | not stated | not stated |  |  |  |
 | `mcb-candy-cane-ill` | not stated | not stated |  |  |  |
 | `mcb-card-deck-ill` | not stated | not stated |  |  |  |
 | `mcb-christmas-magic-ill` | not stated | not stated |  |  |  |
@@ -356,6 +360,7 @@
 | `mcb-fairest-ill` | not stated | not stated |  |  |  |
 | `mcb-fallout-4-ill` | not stated | not stated |  |  |  |
 | `mcb-fanart-ill` | not stated | not stated |  |  |  |
+| `mcb-foxtail-ill` | not stated | not stated |  |  |  |
 | `mcb-furry-nap-ill` | not stated | not stated |  |  |  |
 | `mcb-glamour-ill` | not stated | not stated |  |  |  |
 | `mcb-heartwarming-ill` | not stated | not stated |  |  |  |
@@ -365,6 +370,7 @@
 | `mcb-influence-ill` | not stated | not stated |  |  |  |
 | `mcb-judas-priest-ill` | not stated | not stated |  |  |  |
 | `mcb-jukebox-ill` | not stated | not stated |  |  |  |
+| `mcb-legacy-shower-ill` | not stated | not stated |  |  |  |
 | `mcb-lightbox-ill` | not stated | not stated |  |  |  |
 | `mcb-maid-enough-ill` | not stated | not stated |  |  |  |
 | `mcb-mama-mia-ill` | not stated | not stated |  |  |  |
@@ -378,21 +384,30 @@
 | `mcb-nude-ill` | not stated | not stated |  |  |  |
 | `mcb-over-the-rainbow-ill` | not stated | not stated |  |  |  |
 | `mcb-pink-mermaid-ill` | not stated | not stated |  |  |  |
+| `mcb-pink-underwear-ill` | not stated | not stated |  |  |  |
 | `mcb-powergirl-ill` | not stated | not stated |  |  |  |
 | `mcb-princess-of-darkness-ill` | not stated | not stated |  |  |  |
 | `mcb-purple-wall-ill` | not stated | not stated |  |  |  |
 | `mcb-rachnera-ill` | not stated | not stated |  |  |  |
 | `mcb-ready-to-party-ill` | not stated | not stated |  |  |  |
+| `mcb-red-one-piece-ill` | not stated | not stated |  |  |  |
+| `mcb-red-rose-ill` | not stated | not stated |  |  |  |
 | `mcb-red-stool-ill` | not stated | not stated |  |  |  |
 | `mcb-redhead-ill` | not stated | not stated |  |  |  |
 | `mcb-reindeer-ill` | not stated | not stated |  |  |  |
+| `mcb-rendez-vous-ill` | not stated | not stated |  |  |  |
 | `mcb-sexting-ill` | not stated | not stated |  |  |  |
 | `mcb-shoot-for-the-stars-ill` | not stated | not stated |  |  |  |
 | `mcb-shower-ill` | not stated | not stated |  |  |  |
+| `mcb-snowday-ill` | not stated | not stated |  |  |  |
 | `mcb-soda-pop-ill` | not stated | not stated |  |  |  |
 | `mcb-spring-fever-ill` | not stated | not stated |  |  |  |
 | `mcb-squeaky-clean-ill` | not stated | not stated |  |  |  |
 | `mcb-st-jean-ill` | not stated | not stated |  |  |  |
+| `mcb-super-lora-ill` | not stated | not stated |  |  |  |
+| `mcb-super-lora-ill-08` | not stated | not stated |  |  |  |
+| `mcb-super-lora-ill-m` | not stated | not stated |  |  |  |
+| `mcb-super-lora-ill-x4` | not stated | not stated |  |  |  |
 | `mcb-tentacle-bento-ill` | not stated | not stated |  |  |  |
 | `mcb-tropical-ill` | not stated | not stated |  |  |  |
 | `mcb-valentines-day-ill` | not stated | not stated |  |  |  |
@@ -409,6 +424,7 @@
 | `mine-xl-19` | not stated | not stated |  |  |  |
 | `minfa-the-nameless-third-son-s-labyrinth-w-ill` | not stated | not stated |  |  |  |
 | `nicholas-d-wolfwood-trigun-1998-ill` | not stated | not stated |  |  |  |
+| `nikuringo-ill` | not stated | not stated |  |  |  |
 | `opearlbath_1-05-ill` | not stated | not stated |  |  |  |
 | `pixai-xl-5` | not stated | not stated |  |  |  |
 | `play-pet-play-concept-version-ill` | not stated | not stated |  |  |  |
@@ -424,13 +440,161 @@
 | `trent-1-ill` | not stated | not stated |  |  |  |
 | `ugly-man-ill` | not stated | not stated |  |  |  |
 | `worm-monster-vore-anm-il-ill-2` | not stated | not stated |  |  |  |
+| `zanierstyle-ill` | not stated | not stated |  |  |  |
+| `il-hymen-ill` **[HF only]** | vgn_p,hymen,spread pussy,, urethra,, clitoral hood, | not stated | 7958 | Dear Non-Japanese speakers Please right click to translate. 運営さんからの自動メールに従い、再公開しました。 近々、何枚かサンプルを追加しての再トレーニングを行 | [link](https://civitai.com/models/1632252?modelVersionId=1847517) |
+| `il-saliva-trail-ill` **[HF only]** | ah_sl,, ahegao,, torogao,, saliva, | not stated | 3470 | 警告が来たので、画像を削除しました Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する | [link](https://civitai.com/models/1679846?modelVersionId=1901304) |
+| `part1-il-public-indecency-ill` **[HF only]** | tl_lov, train interior, public indecency, exhibitionism, arm up, multiple boys,m | not stated | 3198 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1552172?modelVersionId=1756371) |
+| `il-showing-off-hymen-ill` **[HF only]** | vgn_psn,, reverse suspended congress,anal,sex,spread pussy,, bandaid,, tape,, ho | not stated | 3057 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1635116?modelVersionId=1850796) |
+| `tentacle-ovary-invasion-ill` **[HF only]** | uterus, pussy, tentacle sex, ovary | 1.0-1.2 | 2784 | The tentacles will invade the ovary. This depends on the style, so if it doesn't work, try changing the trigge | [link](https://civitai.com/models/1957080?modelVersionId=2547288) |
+| `il-mons-pubis-ill` **[HF only]** | bulging mons pubis, | not stated | 2728 | ★★★ご注意★★★ V2は、再現性を高めるため、痩せ型で多く学習しています。なので、おちち(breast)を盛ってください!　でないと高確率で貧乳になります! 貧乳でモリモリは、再現しやすいですけど、投稿はやめてね?　通 | [link](https://civitai.com/models/2072165?modelVersionId=2362099) |
+| `il-pillow-humping-ill` **[HF only]** | p_ms, object humping,crotch rub, pillow, stuffed animal, wooden horse | not stated | 2463 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1590276?modelVersionId=1799541) |
+| `anilingus-x-ray-ill` **[HF only]** | <lora:rimjobxray_il_v2:1>, rimjobxray, anilingus, rimjob, from side, x-ray, tong | 0.7 to 1.0 | 2392 | Normally, when you enter the prompt “x-ray,” the interior of the female genitals, penis, and uterus are genera | [link](https://civitai.com/models/1854412?modelVersionId=2366008) |
+| `perfect-uterus-il-ill` **[HF only]** | uterus, fallopian tubes, ovaries, x-ray, uterus, fallopian tubes, ovaries, uteru | not stated | 2320 | Perfect_Uterus_V0_IL A specialized LoRA designed to replicate anatomically perfect reproductive organs, includ | [link](https://civitai.com/models/2319002?modelVersionId=2608931) |
+| `il-transparent-tentacles-ill` **[HF only]** | tr_hoku,, transparent tentacles,tentacles sex,, slime \(substance\),, tentacle p | not stated | 2178 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1613914?modelVersionId=1826457) |
+| `part2-il-exhibitionism-ill` **[HF only]** | tl_lov2, train interior, public indecency, exhibitionism, molestation | not stated | 2175 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1572458?modelVersionId=1779384) |
+| `il-yuri-ill` **[HF only]** | 2girls,yuri,yr_pl,fingering,breast sucking,, 2girls,yuri,yr_pl,hand in panties,l | not stated | 2045 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1876502?modelVersionId=2123933) |
+| `meatus-ill` **[HF only]** | penis_meatus,meatus_gap,frenulum,glans, | not stated | 1971 | ★★★ご注意★★★ 男性同士の行為、男性のみの行為の投稿は御遠慮ください。ローカルでお楽しみを。 シンプルに私が苦手で、製作に支障が出るレベルなので、見つけた時はブロックさせていただきます。 Please read th | [link](https://civitai.com/models/2341618?modelVersionId=2633885) |
+| `il-femdom-ill` **[HF only]** | kin_si,, pussy juice bridge,, from below,, grinding,, imminent penetration,, str | not stated | 1904 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1639846?modelVersionId=1856144) |
+| `il-facepalm-ill` **[HF only]** | fc_fc,1girl,solo,standing,double_facepalm,upper body,, fc_fc,1girl,1boy,lying,on | not stated | 1902 | 投稿に際しては、規約を熟読し、誠実な履行を。小柄な女の子については、性行為の有無を問わず、セクシャルな画像はすべて禁止されています。 Please read the terms and conditions carefu | [link](https://civitai.com/models/2031883?modelVersionId=2299591) |
+| `tentacle-ovary-invasion-ill-2` **[HF only]** | ovary-invasion, x-ray, ovary, infected ovary | 1.0-1.2 | 1753 | The tentacles will invade the ovary. This depends on the style, so if it doesn't work, try changing the trigge | [link](https://civitai.com/models/1957080?modelVersionId=2215100) |
+| `il-after-oral-ill` **[HF only]** | 1girl,1boy,mk_cn,showing hand,v,cum on hands,penis,flaccid,foreskin,after fellat | not stated | 1699 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1982369?modelVersionId=2243983) |
+| `il-peeping-tom-voyeurism-ill` **[HF only]** | th_wn,from outside,, window | not stated | 1689 | Dear Non-Japanese speakers Please right click to translate. ※noobaiの参照用画像追加しました "HE'S OUT THERE…" "ヤツはそこにいる…"  | [link](https://civitai.com/models/1435717?modelVersionId=1622897) |
+| `il-mons-pubis-ill-2` **[HF only]** | bulging mons pubis,prominent mons pubis, | not stated | 1607 | ★★★ご注意★★★ V2は、再現性を高めるため、痩せ型で多く学習しています。なので、おちち(breast)を盛ってください!　でないと高確率で貧乳になります! 貧乳でモリモリは、再現しやすいですけど、投稿はやめてね?　通 | [link](https://civitai.com/models/2072165?modelVersionId=2344728) |
+| `anilingus-from-side-concept-ill` **[HF only]** | anilingus from side, female anilingus,, from side, profile, squatting, licking,  | 1 | 1561 | ↑ You want to make a Commission or a Request? Join my Discord! Click the Banner! ↑ 📸 Recommended Settings Used | [link](https://civitai.com/models/2345574?modelVersionId=2638299) |
+| `pretty-vacant-il-gaping-ill` **[HF only]** | gaping,cum overflow,, after sex ,, after vaginal,, after ejaculation,, after ana | not stated | 1525 | Please read the terms and conditions carefully and adhere to them when posting. All sexual images of petite gi | [link](https://civitai.com/models/2107789?modelVersionId=2384540) |
+| `anilingus-x-ray-ill-2` **[HF only]** | <lora:rimjobxray_il_v1-000036:0.8>, rimjobxray, anilingus, from side, x-ray, ton | 0.7 to 1.0 | 1506 | Normally, when you enter the prompt “x-ray,” the interior of the female genitals, penis, and uterus are genera | [link](https://civitai.com/models/1854412?modelVersionId=2098696) |
+| `hell-bent-for-leather-il-arched-back-ill` **[HF only]** | arched back,, lying,on back,backbend,floating,(elevated hips),pin-up pose,, stan | not stated | 1479 | CIVITAIが余計なことをしてくれているので、ファイル名を変更した場合、サムネイルクリックでPromptに登録すると、LoRA名とPromptの間で不整合が起き、生成ができません。 おそらくダウンロード時のリネーム処理 | [link](https://civitai.com/models/2251021?modelVersionId=2534024) |
+| `couch-sharing-ill` **[HF only]** | Couch Sharing | not stated | 1434 | makes images of sharing a couch with a friend,  theres a good amount of bias for the clothing and it can be ha | [link](https://civitai.com/models/1358362?modelVersionId=1534457) |
+| `rubbing-glans-ill` **[HF only]** | two-handed_handjob,rub_with_palm,rubbing glans, | not stated | 1321 | 透かしてみても、なにもみえないが。 えーと、投稿はしてますが、一切のリアクションがまだできません。詳しくは、詳しくはもクソもないですが、個人ページのトップをご覧いただき、察してください。 現実が受け止めれず、ヘラッてる状 | [link](https://civitai.com/models/2439302?modelVersionId=2742659) |
+| `stomped-ill` **[HF only]** | pov_stomped,presenting foot,stomping,solo,, stepping_on_frame,, 2girls,symmetric | not stated | 1283 | 夢と魔法の空間へようこそ! (いっぺん怒られろ) ※ひとつわすれてました。ポーズが安定しないときは、standing on one legを入れてみてください。モデルの方にも追加しておきます。特にダブルストンプの時。 こ | [link](https://civitai.com/models/2559354?modelVersionId=2876107) |
+| `il-wet-clothes-ill` **[HF only]** | wd_clh,, wet clothes,wet hair,, see-through,, partially submerge,skirt floating, | not stated | 1268 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1704783?modelVersionId=1929252) |
+| `lowleg-ill` **[HF only]** | extreme_lowleg | not stated | 1249 | 全体的に低年齢層のなかであえてお姉さんのパンツは好きですか? いや、別に誰のでもいいんですが。 以前出した、ローライズの別バージョンという感じです。 いわゆる、「アニメ的ローレグの再現を目指したもの」という形になります。 | [link](https://civitai.com/models/2485142?modelVersionId=2794032) |
+| `legs-on-shoulders-ill` **[HF only]** | legs_on_shoulders,missionary,legs_up_higher,straight-legs,floating,(elevated hip | not stated | 1215 | 薬が効いてるときにしかPC触らないようにしてるので、反応はものすごく遅いです。 正直言って、出来はよく有りません。 深山本手という体位です。 です、とかいってるけど、私がよくわかってません。 だって、物によって違うんやも | [link](https://civitai.com/models/2453091?modelVersionId=2758307) |
+| `smelly-ill` **[HF only]** | smelly_crotch, | not stated | 1147 | ちんこ…　お前をひとりで行かせはしない… タグはあるけど、出ないか出づらいシリーズ～ 「ほかぁ❤」となります。 smelly_pussyや、pussy_steamの代用を想定しています。 ・何故そのタグを使わないのか?  | [link](https://civitai.com/models/2516956?modelVersionId=2829019) |
+| `il-stealth-oral-ill` **[HF only]** | st_f,private lessons,, outdoors,, handjob,, paizuri,, fellatio, | not stated | 1092 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1845217?modelVersionId=2088151) |
+| `minigirl-ill` **[HF only]** | mini_person,, holding another's body,, in container, | not stated | 1016 | サンプル出るまで、何日かかるかな? 小さい人間です。 ちびでもロリでもありません。成人女性のスタイルのまま、小さくなります。 サイズは数センチから数十センチまで。あえて厳密にしてません。 手といっしょに出すと、手のひらサ | [link](https://civitai.com/models/2415671?modelVersionId=2715972) |
+| `il-f-position-ill` **[HF only]** | fetal position, | not stated | 1009 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2305610?modelVersionId=2594136) |
+| `vore-x-ray-swallowing-ill` **[HF only]** | vore_half_swallow | not stated | 975 | Vore / X-Ray (Swallowing) This LoRA consists of the concept of a character 'prey' being swallowed by a charact | [link](https://civitai.com/models/2129971?modelVersionId=2409339) |
+| `maybe-i-m-amazed-il-glansjob-ill` **[HF only]** | chu_f,, reverse meatus licking, meatus licking, glans sucking | not stated | 873 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1696079?modelVersionId=1919548) |
+| `il-japanese-underwear-ill` **[HF only]** | jp_uw,, see-through silhouette,, japanese clothes,hadagi,, japanese clothes,suso | not stated | 851 | https://tensor.art/ja-JP/models/935700453314808234 こちらのモデルは、Tensorartのオンライン生成で出力したいから使わせてほしい、というお申出により、転載許可を出し | [link](https://civitai.com/models/1927808?modelVersionId=2181942) |
+| `il-symmetry-ill` **[HF only]** | dual_symmetry_position,central_composition,, clothes, | not stated | 842 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2278777?modelVersionId=2564775) |
+| `crawling-ill` **[HF only]** | crawling,(alternating hands), (alternating arms),stomach on ground,one arm exten | not stated | 812 | チェンジ!　リィオパドゥン! ちょい、ばたついてるので、色々抜けがあるかもしれません。後で加筆するかも。 女の子の四つん這い、好きですか? 両手を揃えて、猫のように楚々としている姿、好きですか? うん、それはたしかにいい | [link](https://civitai.com/models/2563489?modelVersionId=2880557) |
+| `net-captured-ill` **[HF only]** | NetCap, captured in net, caught in a net, trapped, entangled, thick net, (net ov | not stated | 812 | Your character is trap! and find themselves in a compromising position | [link](https://civitai.com/models/2107135?modelVersionId=2383815) |
+| `hard-erection-ill` **[HF only]** | penis_straight_up, | not stated | 783 | 簡単な内容です。 うちのフォロワーさんは、性器好きですよね? (言い方) というわけで、おちんちんがギンギンになるLoRAです。 ようするに、10代の角度を意図的に出します。 おちんちんの角度は基本的にランダムだし、なん | [link](https://civitai.com/models/2731752?modelVersionId=3071223) |
+| `bulky-tights-ill` **[HF only]** | bulky_tights, | not stated | 760 | ※暫定でファイルをアップロードし直しました。先に上がっているものとの違いは、ファイル名だけです。いらん手間ばかり増やす… 新ツール第1弾。 正直、納得行ってない…が、トレーニングは一応成功している… バルキータイツです。 | [link](https://civitai.com/models/2643948?modelVersionId=2968748) |
+| `il-p-peek-ill` **[HF only]** | panty_peek,, panties crotch, | not stated | 707 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2307384?modelVersionId=2596108) |
+| `il-yuri-taijitu-ill` **[HF only]** | dsposeanchor,rotational_symmetry,mirrored_pair,nude,underwear only, | not stated | 689 | Dear Non-Japanese speakers Please right click to translate. ※一番簡単に出す方法 1.成功している画像から、Promptを抜き出す 2.その画像からimiする  | [link](https://civitai.com/models/1744000?modelVersionId=2589123) |
+| `il-yuri-taijitu-ill-2` **[HF only]** | yu_yy,, yuri_taijitu,, rotational symmetry,, upside-down, | not stated | 687 | Dear Non-Japanese speakers Please right click to translate. ※一番簡単に出す方法 1.成功している画像から、Promptを抜き出す 2.その画像からimiする  | [link](https://civitai.com/models/1744000?modelVersionId=1973782) |
+| `dual-nature-ill` **[HF only]** | dual_nature,on the left smartphone screen,on the right standing girl,clothed gir | not stated | 654 | ネタです。 デカい上に重いです。 いわゆる透視ではなく、謎の力で女の子のセックスシーンをスマホに映し出します。 原理はしらんw 強さ:～1.0 構造的に変なことをさせてるので、1で出したほうが良いと思います。 他LoRA | [link](https://civitai.com/models/2947937?modelVersionId=3338394) |
+| `x-ray-ill` **[HF only]** | x-ray | not stated | 625 | A LoRA trained on images of x-rays on sexual scenes. The only needed trigger is x-ray. I do recommend promptin | [link](https://civitai.com/models/1716535?modelVersionId=2762618) |
+| `from-outside-ill` **[HF only]** | looking through window,view from outside,seen through glass,window between viewe | not stated | 603 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2355163?modelVersionId=2648839) |
+| `transformation-sequence-ill` **[HF only]** | transformation | not stated | 585 | Trained on images of a transformation sequence. Everything from bimbofication/sissyfication, to futa and anthr | [link](https://civitai.com/models/2139152?modelVersionId=2419642) |
+| `egg-vibrator-ill` **[HF only]** | egg vibrator,cross-section, | not stated | 565 | あんまり興味も知識もないことをはじめて、痛い目を観るやつ。 はい、今の私です。 こっちの意図しない要因でトレ失敗すると、黄色BUZZだとイラッとくるんだよなあ。 丁寧にタグ付けした画像何枚も弾きやがって。しかも問題ある画 | [link](https://civitai.com/models/3011646?modelVersionId=3417978) |
+| `il-golf-ill` **[HF only]** | 1girl,solo,white panties,pantyshot,gf_pl,standing,swinging,golf club, holding go | not stated | 544 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1936243?modelVersionId=2191429) |
+| `il-silly-walks-ill` **[HF only]** | si_wk,1girl,solo,slouching,arm at side,standing on one leg,leg up,bowlegged pose | not stated | 542 | まさかの時の　エロにも使えるバカ歩き! This LoRA is designed to perform tasks that AI cannot do or finds difficult. If you lack t | [link](https://civitai.com/models/2054557?modelVersionId=2340942) |
+| `buruma-ill` **[HF only]** | buruma,, cum,after sex,, panty peek, | not stated | 528 | サイズもデカいし、一旦サンプル見て、価値を感じたらどうぞ。なんでもダウンロードするのはよくないぞ、私みたいになるぞ!w わりとオーバーサイズ気味のブルマを出します。 ハミパンをデフォで学習してるので、簡単に出ます。 ぶっ | [link](https://civitai.com/models/2942104?modelVersionId=3331071) |
+| `femboy-brides-ill` **[HF only]** | wedding dress, wedding lingerie | not stated | 523 | Femboys. boywives. whatever you prefer to call the idea- start here! | [link](https://civitai.com/models/1698412?modelVersionId=1922140) |
+| `v-killer-ill` **[HF only]** | 1girl,seated,off-balance sitting,legs spread,one knee bent,one leg extended,lean | not stated | 506 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2336569?modelVersionId=2628304) |
+| `100-il-bowtie-ill` **[HF only]** | hame_hajime,, bowtie,nude,, neck ribbon,nude, | not stated | 479 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2267184?modelVersionId=2551909) |
+| `lamia-vore-xray-ill` **[HF only]** | lmiavre, lamia, xray, vore | not stated | 475 | This Lora has the concept of a prey in the long tail/stomach of a lamia or other snake-like predator. The acti | [link](https://civitai.com/models/2007744?modelVersionId=2272447) |
+| `vignette-ill` **[HF only]** | not stated | not stated | 454 | Illustriousのトレが失敗したので、先行してANIMAを出します。 画面にヴィネット効果っぽいものを追加します。 特に難しいことではないはず、なんですが、Illustriousの正常化バイアスが私を襲う…! いろ | [link](https://civitai.com/models/2839801?modelVersionId=3205472) |
+| `il-spider-lily-ill` **[HF only]** | lycoris/(flower/),, 1girl,solo,holding flower,lycoris/(flower/),, flower field,, | not stated | 444 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1975795?modelVersionId=2236397) |
+| `neutral-expression-ill` **[HF only]** | neutral expression, | not stated | 402 | ファイルサイズデカいので、特に使いこなせてる人は、本文読んでからDLするか、判断してください。 女の子がマグロになります。 日本語的表現を避けるなら、「性的に無反応になります」 これもPromptでだせるので、無理に使う | [link](https://civitai.com/models/2957980?modelVersionId=3350812) |
+| `glansjob-ill` **[HF only]** | glansjob,oral,lips, | not stated | 399 | 今度は見ため、わかりやすいです! でも、サイズでかいです!　ごめんなさい! おちんぽを、ちゅーちゅーします。 なにができるのか。 ・亀頭を飲み込みません。 ・咥えてる感じじゃなく、被せてる感じに見えるよう、唇を描写してま | [link](https://civitai.com/models/2982983?modelVersionId=3381707) |
+| `tentacle-vore-knmp-031-ill` **[HF only]** | knmp_031_before, 1girl, breasts, tentacles, long hair, braid, blonde hair, solo, | not stated | 389 | A woman is swallowed by tentacles and ultimately becomes a breast milk dispenser. Before knmp_031_before, tent | [link](https://civitai.com/models/2686858?modelVersionId=3016846) |
+| `il-aisatsu-meme-salutation-ill` **[HF only]** | nin_sly,, aisatsu,own hands together,, elbows up,, leaning forward,arched back,, | not stated | 387 | Dear Non-Japanese speakers Please right click to translate. 子供の頃から、挨拶が苦手だった。 いい大人になって、どれほど苦労したことか。 お礼を言うのも苦手だっ | [link](https://civitai.com/models/1711248?modelVersionId=1936489) |
+| `nevermind-ill` **[HF only]** | I_D_care,reaching,money on fishing hook,underwater,swimming,bubbles,sunlight fro | not stated | 380 | Please read the terms and conditions carefully and adhere to them when posting. All sexual images of petite gi | [link](https://civitai.com/models/2343650?modelVersionId=2636185) |
+| `il-hug-ill` **[HF only]** | hugging object,pillow,pillow hug,, hugging object,big stuffed toy,, hugging obje | not stated | 364 | 抱きます。 普通にタグで出るので、使う必要はありません。 かわりにギターを弾かせません。ギターを弾かせずに、だっこしたり、手に持ったり、グラビアっぽいポーズを取ります。 くそでかぬいぐるみや、枕も抱きます。 可愛い女の子 | [link](https://civitai.com/models/2390463?modelVersionId=2687820) |
+| `il-osteospermum-ill` **[HF only]** | osteospermum, flower,leaf | not stated | 353 | 気づいたら、めっちゃ使ってもらってる、嬉しい!　ありがとうございます! オステオスペルマムです。 なんやそれ、と言われそうですが、オステオスペルマム(花)のLoRAです。 ガーデニングが趣味なので、熱に浮かされたついでに | [link](https://civitai.com/models/1516221?modelVersionId=1715318) |
+| `il-nun-ill` **[HF only]** | catholic nun,tunic,wimple,white coif,rope tie belt,cross necklace,, bible \(obje | not stated | 341 | Please read the terms and conditions carefully and adhere to them when posting. All sexual images of petite gi | [link](https://civitai.com/models/2170586?modelVersionId=2444321) |
+| `hasso-stance-ill` **[HF only]** | hasso_stance,holding sword,katana,(raise right elbow), | not stated | 338 | なんとなく作りたく成った、ネタというか、ジョークLoRAです。 日本刀を、八双に構えます。 ただそれだけですw いわゆる八双は、流派によって多少の差はありますが、大上段には構えないけれど、切先を天に向けて高く掲げる、攻防 | [link](https://civitai.com/models/2553606?modelVersionId=2869841) |
+| `x-ray-ill-2` **[HF only]** | x-ray | not stated | 329 | A LoRA trained on images of x-rays on sexual scenes. The only needed trigger is x-ray. I do recommend promptin | [link](https://civitai.com/models/1716535?modelVersionId=1942487) |
+| `male-on-femboy-ill-2` **[HF only]** | male_on_femboy | not stated | 322 | I needed something to assist in creating pictures for erotica. Compatible with my other Illus models. Can gene | [link](https://civitai.com/models/2036658?modelVersionId=2305053) |
+| `male-on-femboy-ill` **[HF only]** | male_on_femboy | not stated | 315 | I needed something to assist in creating pictures for erotica. Compatible with my other Illus models. Can gene | [link](https://civitai.com/models/2036658?modelVersionId=2897285) |
+| `firing-ill` **[HF only]** | s_in_s_stance,crouching,aiming,holding anti-materiel_rifle,resting_on_top,restin | not stated | 313 | あなたの話す夢が好きだから　まだ遠い明日も きっと迷わず　そうよ　迷わず越えてゆけるの そうさ!　ボクはキミの死だって乗り越えていけるさ!　待っててくれ猫! なんでこれを作ろうと思ったのか、きっかけを覚えてない。 輝き撃 | [link](https://civitai.com/models/2524460?modelVersionId=2837270) |
+| `camisole-ill` **[HF only]** | tulle_room_top,layered ruffles,, tulle_room_skirt,layered ruffles,, flare_room_s | not stated | 301 | どこかの有名Vさんたち御用達っぽい、可愛い系のキャミソールを、ふわっと再現します。 一応、トップスとボトムスを学習してます。 すぐにほかのキャミソールやら、ベビードールからの汚染で、丈の長さやリボンの汚染が始まります。こ | [link](https://civitai.com/models/2748064?modelVersionId=3091266) |
+| `energy-ribbon-ill` **[HF only]** | flame-like,glowing,fiery texture,dynamic lighting,energy ribbon,, dynamic_pose,, | not stated | 298 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2333852?modelVersionId=2625288) |
+| `yngwie-ill` **[HF only]** | low_stance_raiseR,1girl, full body,dynamic pose, wide stance, low stance, one kn | not stated | 289 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2331031?modelVersionId=2622128) |
+| `il-holster-ill` **[HF only]** | 1girl,solo,dd_hg,thigh holster,garter ring, | not stated | 268 | はい。失敗しました。 もうね、保険かけといたけど、その保険すらダメっていうね。 イラストリアス、拳銃苦手すぎやろ! あと、ダブルバレルが苦手なのはよくわかった。ガバメントとかなら…　いや、やめとこうw ロボコップのR-9 | [link](https://civitai.com/models/1890248?modelVersionId=2139564) |
+| `cybercigilism-tattoo-illustious-ill` **[HF only]** | Cybercigilism tattoo, Cybercigilism, thin tattoo, intricate tattoo | not stated | 267 | Make tattoos, but in Cybercigilism style. Prompts : Cybercigilism tattoo, Cybercigilism, thin tattoos, intrica | [link](https://civitai.com/models/2239842?modelVersionId=2521451) |
+| `m202-ill` **[HF only]** | m202f,m202f_firing,weapon_deployed,aiming,shoulder_fired,left-side scope,trigger | not stated | 266 | 「来いよベネット、怖いのか？」 修正予定です。 動作の関連付けが甘いので、強化する予定。まさかライフルのように構えるとは、おもわんもんよ…　いらんことすな、チェックポイントw m202を生成します。 Tagsはあるけど、 | [link](https://civitai.com/models/2586373?modelVersionId=2905518) |
+| `ntr-ill` **[HF only]** | photo with semen,framed,covering photo,(semen:1.2),white border,spilled semen po | not stated | 262 | 私は、恋愛過激派です。 NTR嫌い!　大嫌い!　嫌いな男に抱かれる女の気持がわかるか! という感じで、NTR感の漂う写真です。 (なんやお前) 「お前の彼女なら、オレの下にいるぜ」 「なんてことだ…　うっ!」 最低だなお | [link](https://civitai.com/models/3051379?modelVersionId=3470092) |
+| `c-a-r-shooting-system-ill` **[HF only]** | weaver_stance,two-handed_grip,extended_arms,straight_arms,holding_pistol,canted_ | not stated | 261 | C.A.R.システムと、ウィーバースタンスを、なんとなくそれっぽく再現する試みです。 いつものことですが、既存の概念打破がしんどすぎる… あんまり細かいことを考えず、「なんとなく、映画とかアニメで見るスタイルが出る」くら | [link](https://civitai.com/models/2694559?modelVersionId=3025671) |
+| `il-hell-shirt-ill` **[HF only]** | MSM-shirt,helloween-logo,, clothes writing, | not stated | 261 | リアル系での生成を禁ず! Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので | [link](https://civitai.com/models/2238448?modelVersionId=2519869) |
+| `meme-il-kilroy-was-here-ill` **[HF only]** | kl_h, kilroy was here,meme,, wall,, brick wall,, peeking out,hiding, | not stated | 258 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1610151?modelVersionId=1822155) |
+| `i-was-ordered-ill` **[HF only]** | forced_perspective,two_people,I_was_ordered,character name,pointing at another,c | not stated | 253 | ネタです。 あいつに!!!あいつに言われてやったんです!!! くろなさんの同人誌「阿求と小鈴のどきどき体験」由来のミームです。 オンラインでは、パースも上手くいってるんですが、AMDでは数回に一度しかパースが効きません… | [link](https://civitai.com/models/2638996?modelVersionId=2963026) |
+| `gsg-stance-ill` **[HF only]** | gsg stance,, three quarter view, | not stated | 242 | すいません、私は見たこと無いので適当な知識で作ってます。 ガンスリ撃ちとか、ヘンリエッタ撃ちとか言われてる射撃姿勢です。 Fn p90素材が多いので、特に指定しないと似たようなシルエットになると思います。 強さ:～1.0 | [link](https://civitai.com/models/2917049?modelVersionId=3300139) |
+| `kasumi-stance-ill` **[HF only]** | kasumi_stance,katana,1girl, holding_katana, horizontal_katana, blade_facing_up,  | not stated | 242 | ママーッ! いや、そっちじゃない。 霞です。 フォーリナーの方々が大好きな、刀の型です。ヤッチマイナー! 正式にはこうだ、何流はこうですね、とかいううんちくは、自分のSNSででもやってください。そんなことは、わかってやっ | [link](https://civitai.com/models/2625334?modelVersionId=2947557) |
+| `chainsaw-ill` **[HF only]** | chainsaw \(weapon\),holding chainsaw, | not stated | 233 | 火の海　激しく狂う　唸るチェーンソー　那珂ちゃん! なんで那珂ちゃんやねん。語呂が良かったから。 チェーンソー(武器)です。 武器のように振り回せます。 ポーズもモノも、タグで出せます。違いは、一応チェーンソー単体を20 | [link](https://civitai.com/models/2661546?modelVersionId=2988616) |
+| `underneath-ill` **[HF only]** | a_world_underneath,inner_lining,inside_skirt,portal, window_to_another_world,ski | not stated | 226 | はよLoRA名を元に戻せや。長いんだよCIVITAI。 量子力学においては、観測するまで、あらゆる状態が等しく共存している。 スカートの下には、宇宙が広がっている。 そんなわけで、a_world_underneathの再 | [link](https://civitai.com/models/2669682?modelVersionId=2997690) |
+| `il-zep-shirt-ill` **[HF only]** | white shirt,zep-shirt,led zeppelin logo,hindenburg disaster below the text,, clo | not stated | 222 | リアル系での生成を禁ず! Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので | [link](https://civitai.com/models/2240979?modelVersionId=2522745) |
+| `stationary-restraints-silicone-saw-anima` **[HF only]** | staressilsaw,, outstretched arms, outstretched legs, trembling,stationary restra | 0.8 | 206 | weight：0.8～1.2 trigger：staressilsaw, サンプル画像のタグや、下記の推奨プロンプトを参考にしてください。（please refer to the tags in the sample i | [link](https://civitai.com/models/3063974?modelVersionId=3490039) |
+| `hot-dog-ill` **[HF only]** | put penis in bread, | not stated | 205 | PixAI産なので、ファイルデカいです。 ホットドックを食べます。 馬鹿LoRAです。 それだけです。 強さ:～1.0 0.8で出してます。 Trigger: put penis in bread あとはお好きに。 食事 | [link](https://civitai.com/models/2882693?modelVersionId=3258312) |
+| `diphalia-ill` **[HF only]** | diphalia, two penises | not stated | 203 | If you're looking for something more exotic/alien, or simply want more penises per image, this one is for you! | [link](https://civitai.com/models/2259006?modelVersionId=2542919) |
+| `naughty-aliens-ill` **[HF only]** | alien | not stated | 189 | Looking to get out of this world for your sexy images? Trained on 150+ images of alien beings of all types! | [link](https://civitai.com/models/1623239?modelVersionId=1837163) |
+| `iii-soresu-stance-ill` **[HF only]** | soresu_stance,outstretched_arm,two_fingers,sword_raised_behind_head,sword_pointe | not stated | 185 | そろそろエロやろなあ、とおもったあなた。 すまんなガハハ、またポーズだ。 また剣だ。 フォームIII　ソレスの型です。 世界的には、こっちのが知名度たかかろうw ポーズ自体は、ゆるっとそれらしいポーズは出ます。見方によっ | [link](https://civitai.com/models/2630067?modelVersionId=2952905) |
+| `strapon-dildo-ill` **[HF only]** | strapon dildo | not stated | 182 | Do you enjoy a woman with something between her legs, but a futanari is too much for you? How about something  | [link](https://civitai.com/models/2720974?modelVersionId=3057803) |
+| `meme-il-hey-ken-meme-ill` **[HF only]** | 1girl,solo,hs_kn,dutch angle,jumping,falling from the sky,arms raised in the air | not stated | 179 | 本作品は、日本人向けとなっております。 人種的偏見に基づく理由ではなく、「日本人以外には理解しがたい狂気に包まれている」為です。 あえて日本人の心の深淵、狂気を覗きたいという方は、「チャージマン研!」を、検索してみてくだ | [link](https://civitai.com/models/2010750?modelVersionId=2275785) |
+| `il-mustang-ill-2` **[HF only]** | bl_ms,ford mustang \(bullitt\),car,city,Los Angeles,, tweed blazer,turtleneck sw | not stated | 178 | これはね、どうしても作りたかったんですよ。でもね、チェックポイントが学習済みの概念を上書きするのは、なかなか大変だ…w どっかで見たようなマスタングを生成するLoRAです。 どっかでみた、黒のタートルネックを身に着けた人 | [link](https://civitai.com/models/2021055?modelVersionId=2287414) |
+| `welrod-ill` **[HF only]** | welrod \(handgun\),holding_gun, | not stated | 171 | はい、また銃です。 ウェルロッドMK1になります。 銃そのものは比較的安定してでますが、ホルスターはチェックポイント依存になるので、たまにナイフのホルスターとかも飛び出します。難物は、こっちかもw また、作り始めて知った | [link](https://civitai.com/models/2686672?modelVersionId=3016640) |
+| `vault-suit-vault-dweller-ill` **[HF only]** | vault suit | not stated | 169 | Taking a break on my usual models to focus on something more specifc - create your own take on a vault dweller | [link](https://civitai.com/models/2451998?modelVersionId=2757103) |
+| `ueno-meme-ill` **[HF only]** | Hitotsuueno,pulling turtleneck,turtleneck over mouth,turtleneck over nose,holdin | not stated | 168 | 日本人専用のネタです。 差別的な意味ではありませんよ、画像を見ても意味がわからないからです。 日本人なら、何万回も観たはずです。 ひとつウエノ男になれます。 頑張れば普通にPromptで出せるので、全く使う必要はありませ | [link](https://civitai.com/models/2817900?modelVersionId=3178372) |
+| `il-jimi-ill` **[HF only]** | behind-the-back_guitar_style, from front, face, looking at viewer, carrying guit | not stated | 167 | もう、パズルの世界です。 またAIの限界に挑戦し、克服はしたけど、現状での限界に突き当たりました。不本意ですが、これで完成といたします。Fluxならいけるんかなあ。 ギターの背面弾きです。 もう、ポーズを出すので精一杯で | [link](https://civitai.com/models/2379939?modelVersionId=2676335) |
+| `cybernetics-ill` **[HF only]** | Cyborg, Cybernetics, Prosthetic arm, Prosthetic leg | not stated | 164 | Able to add cybernetic elements to your images. Includes both prosthetic limbs, as well as skin tattoos and im | [link](https://civitai.com/models/1623466?modelVersionId=1837426) |
+| `sword-salute-ill` **[HF only]** | present_arms_pose,holding weapon,sword,, present_arms_pose,holding sword vertica | not stated | 164 | 価値があるかと言われると、ありそうななさそうな、剣を掲げるLoRAです。 よく、騎士なんかがやってるあれです。 ネタなので、気軽に遊んでください。 剣が顔を横切る関係上、多少のガチャが必要です。 (ポーズ自体は出るけど、 | [link](https://civitai.com/models/2951416?modelVersionId=3342696) |
+| `m1873-saa-ill` **[HF only]** | M1873 \(handgun\),revolver, | not stated | 160 | 新ツール試験第5弾 今度はアイテムです。 まあ、実用範囲じゃないんでしょうか。うちの環境下だと、再現性低いけどw M1873です。 M1873は、同じ型式が大量にありますが、Colt Single Action Army | [link](https://civitai.com/models/2651233?modelVersionId=2976984) |
+| `il-silly-walks-ill-2` **[HF only]** | 1girl,solo, full body, side view, leg raised forward, holding briefcase, black s | not stated | 159 | まさかの時の　エロにも使えるバカ歩き! This LoRA is designed to perform tasks that AI cannot do or finds difficult. If you lack t | [link](https://civitai.com/models/2054557?modelVersionId=2325087) |
+| `succubusuzuya-ill` **[HF only]** | Succubusuzuya \(clothes\), Succubusuzuya \(clothes\),hairclip,black leotard,whit | not stated | 159 | 乗るしかない、このビッグウェーブに! でも、ただ作るのは面白くねぇ! ってことで、サキュバスハロウィン鈴谷コスチュームです。 強さ:～0.8 0.8から0.6くらい。0.8ならおおよそトリガーだけで衣装がでますが、0.7 | [link](https://civitai.com/models/3007920?modelVersionId=3413088) |
+| `d-derringer-ill` **[HF only]** | palm_derringer, | not stated | 158 | でけました! これも、タグはあるけど出ないシリーズ~ 数多の失敗を乗り越え、ソロモンよ、私は帰ってきた! レミントン・ダブルデリンジャーです。 やっと二重バレルが再現できたので、満足だ… 強さ:～1.0 サンプルは0.8 | [link](https://civitai.com/models/2606052?modelVersionId=2926225) |
+| `xray-uterineauth-base-ill` **[HF only]** | xray_uterine_auth | not stated | 158 | Xray_UterineAuth_Base Pre test. Plans to rebuild. :::::::::@@@::::::::::: Pre-test deployment. Internal biomet | [link](https://civitai.com/models/2234291?modelVersionId=2515209) |
+| `father-forgive-them-il-falling-ill` **[HF only]** | 1girl,solo,vl_sy,volga-falling,Skyrod\(spacecraft\),pink sky,, full body,1girl,s | not stated | 153 | 本作品は、日本人向けとなっております。 人種的偏見に基づく理由ではなく、「日本人以外には理解しがたい狂気に包まれている」為です。 あえて日本人の心の深淵、狂気を覗きたいという方は、「チャージマン研!」を、検索してみてくだ | [link](https://civitai.com/models/2026549?modelVersionId=2293570) |
+| `il-bonaparte-tank-test-version-ill` **[HF only]** | d_bn, bonaparte /(tank/), turret,cannon,minigun,smoke projector,left-air intake, | not stated | 153 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1607849?modelVersionId=1819521) |
+| `demon-girls-succubus-ill` **[HF only]** | red skin, purple skin, gray skin, black skin, horns, tail, wings | not stated | 143 | Do you like your women horny? As in, they have horns, maybe a tail? Start here! Trained on 200+ images of demo | [link](https://civitai.com/models/2744423?modelVersionId=3086811) |
+| `np-np-hanger-ill` **[HF only]** | character_a,chocola \(nekopara\),panty_hanger_face_girl,flat_object,printed_boar | not stated | 143 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2362072?modelVersionId=2656520) |
+| `il-die-admiral-graf-spee-failure-work-ill` **[HF only]** | Die Admiral Graf Spee, battleship,warship,afloat,splashing,no humans, | not stated | 137 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/1555280?modelVersionId=1759940) |
+| `spike-dildo-xray-scene-ill` **[HF only]** | not stated | not stated | 132 | test | [link](https://civitai.com/models/2540434?modelVersionId=2855061) |
+| `trilogy-prototype-ill` **[HF only]** | TrilogyGuitarBattle,kneeling_one_leg_out,looking_up,holding electric_guitar,poin | not stated | 123 | 試作品です。 完成品ですが、試作品です。 完全再現を目指した結果、人物が小さくて、細部が潰れるためです。 でも、もともとそういう絵なので、これはこれで完成なのです。 おいおい、AI絵として実用レベルのクローズアップ版を作 | [link](https://civitai.com/models/2526960?modelVersionId=2840005) |
+| `manko-shirt-ill` **[HF only]** | manko_t-shirt, | not stated | 121 | ギュスターヴ・クールベに捧ぐ (怒られろ) こんなもんのために、3回もトレしなおしたんですよ。馬鹿ですねえ。 たぶん、日本人専用です。日本語圏以外の方は、このマークが何を意味するのかピンとこないでしょうから。海外嫁に着せ | [link](https://civitai.com/models/2953763?modelVersionId=3345655) |
 | `shaved-female_epoch_10-ill` **[HF only]** | FEMALE_HEADSHAVE, HEAD_SHAVING, BALD, PARTIALLY_SHAVED, HALF_SHAVED, SHORT_HAIR, | not stated | 121 | I find it exceedingly difficult to generate completely bald females, so I created this lora to help | [link](https://civitai.com/models/2685839?modelVersionId=3015734) |
+| `echinacea-ill` **[HF only]** | echinacea \(flower\), | not stated | 117 | エキナセア。和名はムラサキバレンギク。 園芸名もエキナセアです。 日本ではあまり広く利用されてませんが、欧州では古くからハーブとして親しまれてます。 香りはほぼ無臭、根っこを煎じて、風邪に効果がある、などとされてきました | [link](https://civitai.com/models/2794321?modelVersionId=3149395) |
+| `il-gumbys-monty-python-ill` **[HF only]** | Gumbys,head wrap, knot on head,white fabric,mustache,glasses,striped vest,suspen | not stated | 113 | Please read the terms and conditions carefully and adhere to them when posting. All sexual images of petite gi | [link](https://civitai.com/models/2123779?modelVersionId=2402339) |
+| `roller-girls-ill` **[HF only]** | Roller skates, Helmet | not stated | 112 | Girls wearing old school "quad" skates! | [link](https://civitai.com/models/1704747?modelVersionId=1929207) |
+| `fn-p90-ill` **[HF only]** | fnp90,bullpup,submachine gun,holding gun, | not stated | 110 | ヘンリエッタ撃ちの延長で作りましたが、FN P90です。 ★ANIMA版 基本的にIllustriousと同じです。ポーズは柔軟に変更可能なので、好きなように試してみてください。 Prompt: fnp90,bullpu | [link](https://civitai.com/models/2933161?modelVersionId=3319905) |
+| `painkiller-ill` **[HF only]** | dragon \(motorcycle\),motorcycle,circular_saw ,tail ,fangs,dragon,red eyes,open  | not stated | 102 | わかる人だけわかれ… いろいろ、細かいところは何卒お目溢しを… 今まで身につけたスキルをすべてぶち込みました。 それがこれ? それがこれです。 奴の名は　ペインキラー! ヤツこそが　ペインキラー! ペインキラー(の、乗っ | [link](https://civitai.com/models/2674334?modelVersionId=3002822) |
+| `captured-alien-meme-ill` **[HF only]** | captured alien \(meme\), cat,tree,2men, | not stated | 101 | 説明はいらないと思う。 捕まった宇宙人ミームです。 諸般の事情により、私は猫しか出せません。 人間も出せます。 LoRAとの相性は見てませんが、ミームの性質上、中央の人物が小さいので、はっきり描画しようと思うと、画像サイ | [link](https://civitai.com/models/2927491?modelVersionId=3312866) |
+| `il-usagi-ill` **[HF only]** | usagi,kigurumi head,rabbit head,large ears,furry,pink fur,orange eyes,face hidde | not stated | 101 | Please read the terms and conditions carefully and adhere to them when posting. All sexual images of petite gi | [link](https://civitai.com/models/2179447?modelVersionId=2454185) |
+| `otamatone-ill` **[HF only]** | otamatone \(instrument\),holding_instrument,playing_instrument, | not stated | 93 | CIVITAIオンライントレーニング新ツールテスト、第3弾 ・タグ減らしたほうがいんじゃね ・ステップ少なくていんじゃね ・警告されるけど、サイズは無視しました 結果 オタマトーンです。 できてるじゃねえか! (一応はな | [link](https://civitai.com/models/2647183?modelVersionId=2972395) |
+| `il-mustang-ill` **[HF only]** | bullitt (car\),Los Angeles,city,vehicle focus,, brown tweed blazer,dark blue tur | not stated | 90 | これはね、どうしても作りたかったんですよ。でもね、チェックポイントが学習済みの概念を上書きするのは、なかなか大変だ…w どっかで見たようなマスタングを生成するLoRAです。 どっかでみた、黒のタートルネックを身に着けた人 | [link](https://civitai.com/models/2021055?modelVersionId=3054829) |
+| `mirror-crotch-presenting-ill` **[HF only]** | mirror_crotch_presenting | not stated | 87 | 下半身を脱いで自分の手で後ろから股間の下に鏡を当て、性器を相手に見てもらう……というシチュエーションのLoraです。もちろんnsfw XXXですね。 トリガーは「mirror_crotch_presenting」、推奨プ | [link](https://civitai.com/models/3066271?modelVersionId=3491240) |
+| `type-1-phaser-ill` **[HF only]** | not stated | not stated | 87 | あえてBUZZ増量期間に、需要のないこいつをぶつける。あえてね。 無駄にIllustriousの限界に挑戦した結果… タイプ１・フェイザーです。 すごく厳密には、銃の上に乗っかってる黒いやつがそうです。それを「銃」に装着 | [link](https://civitai.com/models/2880337?modelVersionId=3255394) |
+| `ggn-tattoos-ill` **[HF only]** | gt4t001, gt4t002, tattoos,tattoo,tribal tattoo,full-body tattoo,arm tattoo,leg t | not stated | 85 |  | [link](https://civitai.com/models/3067498?modelVersionId=3493048) |
+| `psychogun-ill` **[HF only]** | not stated | not stated | 81 | それは　まぎれもなくヤツさ まず、お詫びさせてください。 ポーズまでは厳しかった–– 再学習するか、別途ポーズを出すかもしれません。すいません。 装備するのがやっとで、エフェクト関連は別途作ったほうがいいかもしれない、と | [link](https://civitai.com/models/2710619?modelVersionId=3045018) |
+| `podbyrin-9-2mm-ill` **[HF only]** | podbyrin \(handgun\),long barrel,heavy pistol, | not stated | 72 | やはり銃はソ連製に限る。 久しぶりに出すのがこれかい、といわれそうですが ソ連製ハイパワーハンドガン、ポドヴィリン9.2mmです。 映画「レッドブル(原題:Red Heat)」)に登場する架空の銃。 監督曰く「ワルサーを | [link](https://civitai.com/models/3034959?modelVersionId=3448423) |
+| `saw-cleaver-ill-2` **[HF only]** | saw cleaver \(weapon\),holding weapon,, holding one hand,, clothed, | not stated | 68 | 未完成品です。武器は難しいなあ。 過度な期待はしないでください。 友達に「なんかかっこいい武器無い?」と無茶振りして (いつものこと) 「ブラッドボーン」(即答) と、私の無茶振りに慣れている友人、流石である。 「ググっ | [link](https://civitai.com/models/2995747?modelVersionId=3397569) |
+| `gerudo-ill` **[HF only]** | not stated | not stated | 58 | make your gerudo oc | [link](https://civitai.com/models/1704126?modelVersionId=3477469) |
+| `many-armed-women-ill` **[HF only]** | 4 arms | not stated | 57 | Do you like your women with extra upper-body strength? Start here! Force extra limbs with this model. Forearms | [link](https://civitai.com/models/1629339?modelVersionId=3220854) |
+| `hylian-ootr-ill` **[HF only]** | not stated | not stated | 52 | hylian | [link](https://civitai.com/models/3056878?modelVersionId=3477632) |
+| `xx-everything-v1-ill` **[HF only]** | xx | not stated | 36 | i got fed up with with having to use different Loras for every thing so ive trained this lora on 250 img just  | [link](https://civitai.com/models/3066342?modelVersionId=3491330) |
+| `desi-ill` **[HF only]** | not stated | 0.8 | 26 | a style | [link](https://civitai.com/models/2454343?modelVersionId=3477586) |
+| `trill-star-trek-ill` **[HF only]** | not stated | 0.8 | 26 | good for making spots, not good for celebrities | [link](https://civitai.com/models/2656509?modelVersionId=3477603) |
 | `Aimsee_Ill_epoch_10-ill` **[HF only]** | not stated | not stated |  |  |  |
 | `AndyDee_456_illustrious` **[HF only]** | not stated | not stated |  |  |  |
 | `MCB Lubed ill v2-15` **[HF only]** | not stated | not stated |  |  |  |
 | `andypandy-illustrious` **[HF only]** | not stated | not stated |  |  |  |
+| `groza-girls-frontline-2-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `hikari-imasara-desu-ga-osananajimi-wo-suki-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `kinuka-hizashi-no-naka-no-real-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `lena-tapsonic-top-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `many-armed-women-ill-2` **[HF only]** | not stated | not stated |  |  |  |
 | `marie-purplegym-ill_epoch_15` **[HF only]** | not stated | not stated |  |  |  |
 | `mariestickybunny-ill_epoch_15` **[HF only]** | not stated | not stated |  |  |  |
 | `mcb-core-1_epoch_11-CAI-ill` **[HF only]** | not stated | not stated |  |  |  |
 | `mcb_lovehotel-ill_epoch_15` **[HF only]** | not stated | not stated |  |  |  |
+| `papasha-girls-frontline-2-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `remiel-zenless-zone-zero-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `seed-orphie-zenless-zone-zero-v0466-ill` **[HF only]** | not stated | not stated |  |  |  |
 | `suze-group_epoch_10-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `sweet-lip-v3-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `vivian-zenless-zone-zero-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `yoohee-girls-frontline-2-ill` **[HF only]** | not stated | not stated |  |  |  |
+| `yuzuha-zenless-zone-zero-ill` **[HF only]** | not stated | not stated |  |  |  |

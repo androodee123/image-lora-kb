@@ -1,6 +1,6 @@
 # Anima — clothing
 
-752 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+794 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -502,7 +502,7 @@
 | `venera-mini-dress-anima` | V3n4r4M1ni,, short dress, long sleeves,, plunging neckline, center opening, | not stated | 175 | Triggers; V3n4r4M1ni, short dress, long sleeves, Additional Reinforcement at lower rankings: plunging neckline | [link](https://civitai.com/models/2933491?modelVersionId=3320304) |
 | `costumepink-bikini-and-cardigan-pink-shoes-anima` | pinkbikinicardigan, pink bikini, white cardigan, frilled choker, belly chain, pi | not stated | 174 | TAGS: BIKINI: pinkbikinicardigan, pink bikini, white cardigan, frilled choker, belly chain SHOES: pinkshoes, l | [link](https://civitai.com/models/3017951?modelVersionId=3426235) |
 | `holding-heels-anima` | holding heels, holding high heels, high heels, holdign stiletto, hands around he | not stated | 174 | concept | [link](https://civitai.com/models/3022068?modelVersionId=3431600) |
-| `Ladies in Latex - v1.0 anima - Ladies_in_Latex_Anima_epoch_4` | latex, bodysuit, mask | not stated | 173 | Trained on a selection of latex clothing, for women and futa. | [link](https://civitai.com/models/1613815?modelVersionId=3257989) |
+| `ladies-in-latex-v1-anima` | latex, bodysuit, mask | not stated | 173 | Trained on a selection of latex clothing, for women and futa. | [link](https://civitai.com/models/1613815?modelVersionId=3257989) |
 | `stateside-glitter-croptop-miniskirt-set-anima` | glitter croptop, tassel trimmed top, glitter miniskirt, flower croptop | not stated | 173 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/2980261?modelVersionId=3378310) |
 | `tube-top-anima` | class37_tubetop_anima | not stated | 173 | Tube top for anima | [link](https://civitai.com/models/2792768?modelVersionId=3147452) |
 | `costumeruched-mesh-dress-anima` | see-through dress, short dress, collared dress, puffy long sleeves, (color) dres | not stated | 172 | TAGS: see-through dress, short dress, collared dress, puffy long sleeves, (color) dress commissions https://ko | [link](https://civitai.com/models/2938489?modelVersionId=3326593) |
@@ -587,8 +587,8 @@
 | `paradis-military-uniform-clothing-anima` | paradis military uniform, belt, cloack, cropped jacket, emblem, green cloak, jac | 1.0 | 139 | Order a commission here! https://www.fiverr.com/s/vvE412e Support my work by subscribing to patreon! https://p | [link](https://civitai.com/models/3034534?modelVersionId=3447900) |
 | `pikachu-cosplay-clothing-anima` | pikachu (cosplay), pikachu \(pikachu\), character print, hood, hoodie, yellow ho | 1.0 | 139 | Order a commission here! https://www.fiverr.com/s/vvE412e Support my work by subscribing to patreon! https://p | [link](https://civitai.com/models/3034564?modelVersionId=3447934) |
 | `stateside-polka-dot-bloomers-plaid-top-anima` | frills, belt, polka dot bloomers, blue plaid shirt, fur collar, white pantyhose | not stated | 139 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/2495029?modelVersionId=3379511) |
-| `Males and Femboys in Pantyhose - v1.0 Anima - Femboy_pantyhose_Anima_epoch_10` | femboy, pantyhose | not stated | 137 | Trained to create images of males and femboys wearing pantyhose. Add your favorite twist and go! | [link](https://civitai.com/models/1541278?modelVersionId=3238569) |
 | `five-star-wars-outfits-deathtrooper-stormt-anima` | sith robe | not stated | 137 | Illustrious/Anima Look at version for suggested weight, this is split up for accuracy. Happy May 4th! SDXL Wor | [link](https://civitai.com/models/955568?modelVersionId=3249524) |
+| `males-and-femboys-in-pantyhose-v1-anima` | femboy, pantyhose | not stated | 137 | Trained to create images of males and femboys wearing pantyhose. Add your favorite twist and go! | [link](https://civitai.com/models/1541278?modelVersionId=3238569) |
 | `athletic-wear-anima` | Class37_ath_leasure | not stated | 136 | Athletic clothing | [link](https://civitai.com/models/2840285?modelVersionId=3206076) |
 | `chequered-pj-s-anima` | Class37_buffalo_pajama_pants | not stated | 136 | Black and red chequered lounge pants. | [link](https://civitai.com/models/2766881?modelVersionId=3114518) |
 | `dizzy-villains-queen-of-hearts-ver-2-anima` | Qu33nOfH34r7s2,, red and black crop top, black panties, red skirt, elbow gloves, | not stated | 136 | Qu33nOfH34r7s2, red and black crop top, black panties, red skirt, elbow gloves, checkered clothes, garter stra | [link](https://civitai.com/models/2996647?modelVersionId=3398722) |
@@ -753,10 +753,52 @@
 | `backless-panties-anima` | not stated | not stated |  |  |  |
 | `chastity-anima` | not stated | not stated |  |  |  |
 | `condom-anima-v1-000010.TA_trained` | not stated | not stated |  |  |  |
+| `mcb-black-dress-anima` | not stated | not stated |  |  |  |
+| `mcb-black-fishnet-anima` | not stated | not stated |  |  |  |
+| `mcb-blue-bikini-anima` | not stated | not stated |  |  |  |
 | `mcb-cosplay-anima` | not stated | not stated |  |  |  |
+| `mcb-dressed-to-kill-anima` | not stated | not stated |  |  |  |
+| `mcb-gasmask-anima` | not stated | not stated |  |  |  |
 | `mcb-kissing-booth-anima` | not stated | not stated |  |  |  |
+| `mcb-latex-bar-anima` | not stated | not stated |  |  |  |
+| `mcb-latex-dress-anima` | not stated | not stated |  |  |  |
 | `mcb-mirror-and-bikini-anima` | not stated | not stated |  |  |  |
+| `mcb-pink-corset-anima` | not stated | not stated |  |  |  |
+| `mcb-pink-fishnet-anima` | not stated | not stated |  |  |  |
 | `mcb-qe-bikini-anima` | not stated | not stated |  |  |  |
+| `mcb-red-black-lingerie-anima` | not stated | not stated |  |  |  |
 | `mcb-teal-bikini-anima` | not stated | not stated |  |  |  |
+| `mcb-white-dress-anima` | not stated | not stated |  |  |  |
+| `mcb-white-skintight-dress-anima` | not stated | not stated |  |  |  |
 | `pantyjob パンツコキ パンコキ V2 ANIMA - v1.0 - pantyjob_V2` | not stated | not stated |  |  |  |
 | `peekaboobikini-anima-000012.TA_trained` | not stated | not stated |  |  |  |
+| `extended-upskirt-anima` **[HF only]** | extended upskirt,(Inside the clothes:1.3),foreshortening,crotch focus,panties cr | not stated | 954 | ★Illustrious版 超ローアングルからパンティを見ます。 それだけです。 タグも一応あるので、無理に使う必要もありません。 強さ:～1.0 サンプルは0.8 Trigger: extended upskirt 普 | [link](https://civitai.com/models/2407345?modelVersionId=3230120) |
+| `lowleg-panties-anima` **[HF only]** | lowleg panties, | not stated | 496 | 一体あのブルマの下に何を履いてるのか、と聞かれたので そらぁ履いてないよ もしくは こんなやつだ そんなパンティです。 ローライズは結構LoRA出したし、Illustriousは学習が進んだので、割と簡単に出るようにはな | [link](https://civitai.com/models/2944151?modelVersionId=3335465) |
+| `lowleg-buruma-anima` **[HF only]** | lowleg buruma, | not stated | 430 | えぐいブルマです。 最高レベルだと「履く必要ないのでは?」くらいのローライズです。 ブルマの既存概念が強すぎるので、そこまで下げるには強度上げたりする必要はありますが、普通のローライズよりももう1レベル低いくらいまでは、 | [link](https://civitai.com/models/2939415?modelVersionId=3384704) |
+| `trench-coat-exhibitionist-anima` **[HF only]** | not stated | not stated | 402 | 1.adult video store, 750 x1000 <lora:trench_coat:0.8>, 1girl, trench coat, open trench coat, exhibitionist, ad | [link](https://civitai.com/models/3064948?modelVersionId=3489422) |
+| `lace-trimmed-slingshot-swimsuit-for-zit-il-anima` **[HF only]** | Lace-trimmed_slingshot_swimsuit_Z, She is wearing a revealing, purple lace and w | not stated | 378 | Please leave a review if you like this lora！ 既不美，又何用？蕾了个蕾。 If beauty it doth lack, what purpose doth it serve? | [link](https://civitai.com/models/1827223?modelVersionId=3007900) |
+| `malebolgia-custom-goober-65-custom-my-actu-anima` **[HF only]** | outrhvn, malebolgia, fishnet gloves, underwear, pleated skirt, white panties, pl | not stated | 313 | The model I think is fairly self explanatory. Full title got truncated at the top, it's "[Malebolgia] Custom G | [link](https://civitai.com/models/2677385?modelVersionId=3006256) |
+| `bailey-s-elastic-body-harness-anima` **[HF only]** | body harness, bondage outfit, o-ring, areola slip, | not stated | 259 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/3063151?modelVersionId=3486804) |
+| `joan-bra-panties-set-anima` **[HF only]** | black panties, black bra, underboob, bikini, underboob strap | not stated | 213 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/3064222?modelVersionId=3488399) |
+| `maia-hanson-1997-ss-naked-dress-anima` **[HF only]** | halterneck, see-through dress, see-through, covered nipples, panties visible thr | not stated | 213 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/3064300?modelVersionId=3488551) |
+| `clothing-t-back-spats-t-anima` **[HF only]** | t-back spats, (color) spats,  (color) underwear, | not stated | 181 | COMMISSIONS OPEN ON >>KO-FI<< Recommended Checkpoint: ILLUSTRIOUS:  25-30stps 5-6cfg WAI-illustrious-SDXL - v1 | [link](https://civitai.com/models/3067939?modelVersionId=3493664) |
+| `red-sonja-conan-exiles-legacy-anima-2` **[HF only]** | 1girl, solo, r3ds0nj4, diadem, silver scale bra, large breasts, silver scale loi | not stated | 154 | Information "Wait, this isn't Red Sonja" - You, probably. CORRECT. It's an outfit called Red Sonja and it's fr | [link](https://civitai.com/models/2950763?modelVersionId=3341867) |
+| `luna-snow-cool-summer-outfit-variant-marve-anima` **[HF only]** | Luna-sn0w, luna-sn0w, 1girl, solo, heterochromia, breasts, right eye is brown, l | 1.00 – 1.20 | 152 | Luna Snow (Cool Summer) LoRA — Marvel Rivals Style A high-quality LoRA of Luna Snow (Seol Hee), the K-pop idol | [link](https://civitai.com/models/2715430?modelVersionId=3050947) |
+| `pentagram-chest-cutout-dress-anima` **[HF only]** | pentagram breast cutout, black dress, clothing cutout, short sleeves | not stated | 151 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/448365?modelVersionId=3490506) |
+| `animal-print-skirt-mesh-top-anima` **[HF only]** | thighhighs, boots, animal print skirt, black top, animal print hat, leopard prin | not stated | 144 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/2571603?modelVersionId=3483934) |
+| `pantyhose-encasement-anima` **[HF only]** | pantyhose encasement, pantyhose mask | not stated | 128 | Created to have a pantyhose encasement model that is more compatible with my other models. Use 'pantyhose enca | [link](https://civitai.com/models/1834837?modelVersionId=3257977) |
+| `battle-bikini-skyrim-armor-anima` **[HF only]** | masterpiece, best quality, absurdres, score_9, score_8, b4ttl3b1k, 1girl, solo,  | not stated | 125 | Information This is a Clothing LoRA from Skyrim, sourced from various armor mods. This is the Anima version. T | [link](https://civitai.com/models/3059407?modelVersionId=3481351) |
+| `cleopatra-stars-and-roses-from-azur-lane-c-anima` **[HF only]** | Prompts for this LoRA:  Character/Anime*, cosplay, alternate costume,, Face/head | not stated | 106 | My telegram chanel: (https://t.me/+-OTXaB0G5F8yNDJi) My discord server: (https://discord.gg/NWpyuzsHqn) server | [link](https://civitai.com/models/3068757?modelVersionId=3494771) |
+| `leopard-frilled-bikini-anima` **[HF only]** | bikini, red frilled trim, leopard print | not stated | 100 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/239380?modelVersionId=3490513) |
+| `ballet-heels-anima` **[HF only]** | ballet boots, ballet heels | not stated | 93 | If normal high heels aren't tall enough, try these to keep your images looking restrictive. Trained on images  | [link](https://civitai.com/models/2721192?modelVersionId=3407975) |
+| `bdo-reborn-rosa-cassius-skyrim-armor-anima` **[HF only]** | masterpiece, best quality, absurdres, score_9, score_8, r0s4c4ss1us, 1girl, solo | not stated | 85 | Information This is a Clothing LoRA from Skyrim, sourced from various armor mods. This is the Anima version. T | [link](https://civitai.com/models/3059412?modelVersionId=3481356) |
+| `pantyhose-office-girls-anima` **[HF only]** | office girl, office lady, pantyhose | not stated | 80 | Trained to create images of office girls wearing pantyhose. | [link](https://civitai.com/models/1552386?modelVersionId=3412965) |
+| `panties-with-a-hole-and-garter-belts-anima` **[HF only]** | lacecutpant1, panties, satin panties, lace, garter belts, garter straps, crotch  | not stated | 79 | Recommended for use on weights IL 1-1.4 Triggered words: lacecutpant1, panties, satin panties, lace, garter be | [link](https://civitai.com/models/1801924?modelVersionId=3480874) |
+| `roger-crossdressing-american-dad-anima` **[HF only]** | Roger-Crossdress, roger-crossdress, 1girl, black wavy long hair, solo, | 1.00 – 1.20 | 77 | Roger Anima LoRA — American Dad Anime Style A high-quality anime-style LoRA of Roger, the outrageous, flamboya | [link](https://civitai.com/models/2676539?modelVersionId=3005307) |
+| `red-heart-print-swimsuit-anima` **[HF only]** | red heart print outfit (sunhat, sunglasses, slingshot swimsuit) | not stated | 75 | . | [link](https://civitai.com/models/3059772?modelVersionId=3481898) |
+| `sharp-teeth-corset-anima` **[HF only]** | leather bra, mouth print corset, teeth, extra mouth | not stated | 72 | Hey guys! Hope you love using this new LoRA as much as I loved making it. Just a quick word of advice: try not | [link](https://civitai.com/models/2575454?modelVersionId=3485219) |
+| `thong-platform-heels-wedges-backless-slip-anima` **[HF only]** | th0ng backless slip-on platform wedge,, th0ng backless slip-on platform heels,,  | not stated | 68 | 🪄 Try this 𝗞𝗿𝗲𝗮𝟮 LoRA online 🪄 Try this 𝗔𝗻𝗶𝗺𝗮 LoRA online 🗂️ Browse this LoRA's dataset and captions online 🖼️ | [link](https://civitai.com/models/3059038?modelVersionId=3480906) |
+| `inflatable-latex-ball-hood-anima` **[HF only]** | faceless, inflatable ball hood, latex ball hood, | not stated | 60 | After a silly idea I had, I found a lack of this type of hood on Civitai, so I made one! | [link](https://civitai.com/models/3057065?modelVersionId=3477887) |
+| `elegant-fleurl-poplinks-ssr-ssr-knmp-019-2-anima` **[HF only]** | knmp019popmasssr | not stated | 55 | THE IDOLM@STER MILLION LIVE -アイドルマスターポップリンクス　このみ姉さん　SSR衣装　エレガントフルール knmp019popmasssr, If you like my work, ple | [link](https://civitai.com/models/3035044?modelVersionId=3455194) |
+| `red-sonja-conan-exiles-legacy-anima` **[HF only]** | masterpiece, best quality, absurdres, score_8, r3ds0nj4, 1girl, solo, diadem, si | not stated | 54 | Information "Wait, this isn't Red Sonja" - You, probably. CORRECT. It's an outfit called Red Sonja and it's fr | [link](https://civitai.com/models/2950763?modelVersionId=3492173) |
+| `green-floral-lingerie-set-anima` **[HF only]** | gr3sh3rl1ngx, green see-through floral bra, green see-through floral panties, gr | not stated | 43 | It's a Floral Lingerie set, seems to behave well. Trained on 9 images with Anima-base V1 used for training. | [link](https://civitai.com/models/3064495?modelVersionId=3488795) |

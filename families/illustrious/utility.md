@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — utility
 
-59 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -69,3 +69,11 @@
 | `penis-size-slider-ill` | not stated | not stated | 146 | This is HUGE….and also tiny…depending on if you slide up (Big Cock) or down (little cock). By purposely (😂) no | [link](https://civitai.com/models/3018960?modelVersionId=3427586) |
 | `line-weight-slider-bridge-tools-v1-0-ill` | not stated | not stated | 137 | lineweight | [link](https://civitai.com/models/2946010?modelVersionId=3335899) |
 | `chub-ass-hyperpigmentation-dark-crack-ill` | hyperpigmentation, ass, ass focus, solo, from behind, spread ass, dark skin | not stated | 67 | For the enjoyers of chub/fat bodies out in the RL: you ever get behind that big ol' thang.. spread them volupt | [link](https://civitai.com/models/2853677?modelVersionId=3290931) |
+| `il-womanizer-vibrator-ill` **[HF only]** | W_vibrator, clit suction, object insertion, holding, clitoral stimulation | not stated | 2535 | ※今回テストしてわかりましたが、Check Pointの学習で、かなり再現性に差があるようです。バイブレーターやディルドーを過剰学習していると、理解に偏りが出ているっぽい? 出ない方は、他のCheck Pointの利用を | [link](https://civitai.com/models/1444457?modelVersionId=1632902) |
+| `oval-face-slider-ill` **[HF only]** | not stated | not stated | 2386 | Try size: 768 x 1024 or 768 x 1280 Weights: -2.0~2.0 (Recommendation: -1.0~1.0) Clip skip: 2 Note: The effect  | [link](https://civitai.com/models/2306335?modelVersionId=2594946) |
+| `submerged-ill` **[HF only]** | foaming_cum,underwater,submerged, | not stated | 374 | 苦しそうで可哀想なのがいい、と、とある方が仰ってたので、私的に考えました。 水中でイラマチオ、です。 リアルではやるなよ!　噛みちぎられても知らんぞ!　意思とは関係なく噛んでしまうんだ、専門家の指導のもとやるようにな!  | [link](https://civitai.com/models/2845616?modelVersionId=3212853) |
+| `sex-on-slime-hands-or-feet-submerge-into-s-ill` **[HF only]** | onslime,, partially submerged,slime sex,slime \(creature\), slime \(substance\), | 0.8 | 348 | weight：0.8～1.2 trigger：onslime, 他に公開されているモデルや、ベースモデルだけでは再現できないため作成しました。具体的には、手や足がスライムに沈んでいる様子を再現するものです。 I crea | [link](https://civitai.com/models/3058938?modelVersionId=3480650) |
+| `partially-submerged-sex-ill` **[HF only]** | partially submerged | not stated | 233 | For those of you that enjoy a bit more aquatic images! Recommend prompts: partially submerged water | [link](https://civitai.com/models/2115191?modelVersionId=2392823) |
+| `hyper-cumfilled-balls-v1-v2-ill` **[HF only]** | not stated | not stated | 41 | im still working on this lora. if your able too get a better out put for a image plz share with me so i can po | [link](https://civitai.com/models/3065263?modelVersionId=3490319) |
+| `hyper-cumfilled-balls-v1-ill` **[HF only]** | hyper_cumfilled_balls, | not stated | 23 | im still working on this lora. if your able too get a better out put for a image plz share with me so i can po | [link](https://civitai.com/models/3065263?modelVersionId=3489883) |
+| `hyper-balls-and-penis-testlora-ill` **[HF only]** | not stated | not stated | 22 | mainly for gigantic hyper balls and penis | [link](https://civitai.com/models/3068664?modelVersionId=3494632) |

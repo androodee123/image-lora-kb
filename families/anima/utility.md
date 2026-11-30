@@ -1,10 +1,9 @@
 # Anima — utility
 
-72 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+76 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [Anima Turbo LoRA](https://civitai.com/models/2560840) (anima, 82,342 dl) — trigger not stated · strength `1` (stated) — **downloads 82342 >= 2x best available (13445) in same family+category**
 - Suggest ingest: [Cosmos-Predict2.5-2B base distilled extracted DMD2 LoRA](https://civitai.com/models/2466415) (anima, 8,110 dl) — trigger not stated · strength not stated — **utility (distill) with no available equivalent**
 
 | slug | triggers | strength | dl | what | source |
@@ -81,3 +80,7 @@
 | `male-ladypot-hyper-experimental-anima` | Pottedboy | not stated | 78 | It is an attempt to bring male Lady pots to Anima. It's quite bad and trained on poor material, like 8 images. | [link](https://civitai.com/models/2768428?modelVersionId=3116444) |
 | `sakurae-petalbreeze-pure-pure-hyper-genki-anima` | sakurae, sakurae_outfit, short, petite, small breasts, Optional: sakirae_fans | 0.8 – 1.0 | 77 | This is an original character Character & Archetype Kyaaaa~!! You're here!! You're REALLY here!! 🌸✨ Meet Sakur | [link](https://civitai.com/models/3031544?modelVersionId=3443986) |
 | `hyper-muscle-thick-busty-men-and-women-anima` | large muscles,, big muscles,, huge muscles,, gigantic muscles,, hyper muscles.,  | not stated | 22 | v3 of hyper muscle lora now made with more stuff so you can have control over hte output wether its a lad or a | [link](https://civitai.com/models/2143872?modelVersionId=3463205) |
+| `oval-face-slider-anima` **[HF only]** | not stated | not stated | 587 | Try size: 768 x 1024 or 768 x 1280 Weights: -2.0~2.0 (Recommendation: -1.0~1.0) Clip skip: 2 Note: The effect  | [link](https://civitai.com/models/2306335?modelVersionId=3478574) |
+| `submerged-anima` **[HF only]** | foaming_cum,underwater,submerged,1girl,1boy,penis,blowing bubbles, | not stated | 448 | 苦しそうで可哀想なのがいい、と、とある方が仰ってたので、私的に考えました。 水中でイラマチオ、です。 リアルではやるなよ!　噛みちぎられても知らんぞ!　意思とは関係なく噛んでしまうんだ、専門家の指導のもとやるようにな!  | [link](https://civitai.com/models/2845616?modelVersionId=3212871) |
+| `skin-tone-slider-anti-pale-anima` **[HF only]** | not stated | not stated | 133 | between -1[anti-pale] and +1[pale]. | [link](https://civitai.com/models/3065646?modelVersionId=3490428) |
+| `breast-size-slider-anima-2` **[HF only]** | not stated | not stated |  |  |  |

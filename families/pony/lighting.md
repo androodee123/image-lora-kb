@@ -1,0 +1,14 @@
+# Pony (Pony Diffusion XL) — lighting
+
+2 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+
+**Suggest ingest (max 3, nothing auto-downloads):**
+
+- Suggest ingest: [Backgrounds For Pony](https://civitai.com/models/454079) (pony, 25,159 dl) — `l4undrym4t, washing machine, scenery, indoors, tiles` · strength not stated — **no Graydient LoRA in this family+category**
+- Suggest ingest: [Strip Club (PonyXL & Illustrious)](https://civitai.com/models/765247) (pony, 7,788 dl) — `stripclubpony1`, `indoors,night,carpet,stage,stripper pole,curtains,table,lamp,stripclub`, `blue theme,blue light,blue neon stage`, `pink theme,pink light,pink neon stage` · strength `0.3 - 0.7` (stated) — **no Graydient LoRA in this family+category**
+- Suggest ingest: [Low Light for Pony](https://civitai.com/models/432511) (pony, 6,787 dl) — trigger not stated · strength not stated — **no Graydient LoRA in this family+category**
+
+| slug | triggers | strength | dl | what | source |
+|---|---|---|---:|---|---|
+| `starlight-the-boys-comic-pony` **[HF only]** | not stated | not stated | 95 |  | [link](https://civitai.com/models/1153196?modelVersionId=1297098) |
+| `shania-shadow-hearts-pony` **[HF only]** | shsha | not stated | 45 | shania - I didn't do any of her transformation stuff | [link](https://civitai.com/models/2528960?modelVersionId=2842282) |

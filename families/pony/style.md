@@ -1,12 +1,12 @@
 # Pony (Pony Diffusion XL) — style
 
-126 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+172 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
 - Suggest ingest: [Not Artists Styles for Pony Diffusion V6 XL](https://civitai.com/models/264290) (pony, 667,740 dl) — `abstractionism, brush stroke, traditional media,` · strength `0.8-1` (stated) — **downloads 667740 >= 2x best available (27500) in same family+category**
-- Suggest ingest: [ExpressiveH (Hentai LoRa Style) エロアニメ](https://civitai.com/models/341353) (pony, 326,094 dl) — `Expressiveh` · strength not stated — **downloads 326094 >= 2x best available (27500) in same family+category**
 - Suggest ingest: [Incase Style [PonyXL]](https://civitai.com/models/300005) (pony, 155,281 dl) — trigger not stated · strength not stated — **downloads 155281 >= 2x best available (27500) in same family+category**
+- Suggest ingest: [Osorubeshi Pony style LORAs](https://civitai.com/models/350716) (pony, 119,790 dl) — trigger not stated · strength not stated — **downloads 119790 >= 2x best available (27500) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -136,3 +136,49 @@
 | `milfs-of-anime-pony` | not stated | not stated | 24 | this is a milf model | [link](https://civitai.com/models/2955661?modelVersionId=3347965) |
 | `hash sketch - v 8.26 noobai - Desenho_de_Rachurado` | not stated | not stated | 17 |  | [link](https://civitai.com/models/2242730?modelVersionId=2524719) |
 | `lacf-by-eepol-pony` | not stated | not stated | 17 |  | [link](https://civitai.com/models/3048036?modelVersionId=3465757) |
+| `expressiveh-hentai-style-pony` **[HF only]** | Expressiveh | not stated | 327711 |  | [link](https://civitai.com/models/341353?modelVersionId=382152) |
+| `style-fumihiko-s-defeat-after-sex-nai-vpre-pony` **[HF only]** | Defeat | not stated | 3356 | VPRED model has now been added, use it with noobAi VPred, VPRED needs special settings go check noobais page f | [link](https://civitai.com/models/836617?modelVersionId=936014) |
+| `rogue-savage-land-marvel-comics-x-men-pony` **[HF only]** | Marvel_Rogue_Savage_Land | not stated | 811 | Rogue's time in the Savage Land represents a pivotal and iconic chapter in her history as an X-Men member, beg | [link](https://civitai.com/models/563637?modelVersionId=628129) |
+| `panam-palmer-cyberpunk-2077-pony-2` **[HF only]** | not stated | not stated | 794 | panam palmer, brown skin, dark skin, panam_jacket, panam_straps, panam_leotard, diamond_tattoo, | [link](https://civitai.com/models/482226?modelVersionId=536302) |
+| `mary-jane-watson-marvel-comics-spider-vers-pony` **[HF only]** | Marvel_Mary_Jane_Watson | not stated | 716 | Mary Jane Watson, commonly known as MJ, is a central supporting character in Marvel Comics, renowned as Peter  | [link](https://civitai.com/models/636980?modelVersionId=712224) |
+| `kyoko-toaru-daikazoku-no-okazu-jijou-kemur-pony` **[HF only]** | Kyoko, black hair, black eyes, short hair, hair between eyes, medium breasts, sh | not stated | 582 | If you want to support my work and get access to all my 🔞 models, you can send me a DM on Discord. Every contr | [link](https://civitai.com/models/870784?modelVersionId=974652) |
+| `emma-frost-marvel-comics-x-men-pony` **[HF only]** | Marvel_Emma_Frost | not stated | 395 | Emma Grace Frost, known as the White Queen and later simply Emma Frost, first appeared in The Uncanny X-Men #1 | [link](https://civitai.com/models/505718?modelVersionId=656955) |
+| `child-flame-style-for-ponyxl-pony` **[HF only]** | not stated | not stated | 365 |  | [link](https://civitai.com/models/582991?modelVersionId=650387) |
+| `raichiyo33-style-v6-xl-pony` **[HF only]** | not stated | not stated | 310 | raichiyo33 style https://danbooru.donmai.us/posts?tags=raichiyo33+&z=5 https://x.com/Raichiyo33 | [link](https://civitai.com/models/619703?modelVersionId=692737) |
+| `zzo0-uma-musume-pretty-derby-artist-style-pony` **[HF only]** | not stated | not stated | 268 |  | [link](https://civitai.com/models/721245?modelVersionId=806474) |
+| `rachel-casich-cyberpunk-2077-pony` **[HF only]** | not stated | not stated | 234 |  | [link](https://civitai.com/models/510192?modelVersionId=567037) |
+| `kakugari-kyoudai-style-pony` **[HF only]** | Kakkyo | not stated | 201 |  | [link](https://civitai.com/models/1078662?modelVersionId=1211134) |
+| `mia-koji-ronin-warriors-yoroiden-samurai-t-pony` **[HF only]** | miakoji | not stated | 92 | Mia Koji from Ronin Warriors -- a bit of retro anime eye candy. I run on that free life and would GLADLY take  | [link](https://civitai.com/models/2032174?modelVersionId=2299925) |
+| `lady-kayura-ronin-warriors-yoroiden-samura-pony` **[HF only]** | ladykayura | not stated | 80 | One of the best baddies, she's from the Ronin Warriors cartoon. I run on that free life and would GLADLY take  | [link](https://civitai.com/models/2032105?modelVersionId=2299843) |
+| `70s-bob-pony` **[HF only]** | 70sbob | not stated | 59 | 70s bob | [link](https://civitai.com/models/2636492?modelVersionId=2960183) |
+| `ruby-dark-cloud-pony` **[HF only]** | not stated | not stated | 56 |  | [link](https://civitai.com/models/1498833?modelVersionId=1695518) |
+| `anime-baddie-pony` **[HF only]** | anime baddie,, wispy curled eyelashes, separated lashes, upward curling lashes,  | not stated | 50 | wanted to try making a lora for anime baddies, including dark skin anime girls, | [link](https://civitai.com/models/2694367?modelVersionId=3073603) |
+| `pixelart-minimax-zit-sd-pony` **[HF only]** | PixelArt_TeraWatt | not stated | 50 | What is this Pixel Art LoRA useful for? Retro Video Games: Create characters, enemies, objects, and environmen | [link](https://civitai.com/models/3050907?modelVersionId=3469506) |
+| `panam-palmer-cyberpunk-2077-pony` **[HF only]** | ppalm | not stated | 48 | brand new dataset | [link](https://civitai.com/models/482226?modelVersionId=3186903) |
+| `my-adventures-with-superman-style-pony` **[HF only]** | maws_style | not stated | 46 | make the characters look like whatever | [link](https://civitai.com/models/2821451?modelVersionId=3182675) |
+| `xev-zev-bellringer-lexxx-comic-pony` **[HF only]** | lexxc, xev_seeberg, zev_habermann | not stated | 46 | comic and illustration version - do not expect realism results | [link](https://civitai.com/models/2427659?modelVersionId=2729510) |
+| `cara-dune-mandalorian-comic-pony` **[HF only]** | not stated | not stated | 44 |  | [link](https://civitai.com/models/2588646?modelVersionId=2908010) |
+| `judy-alvarez-cyberpunk-2077-pony` **[HF only]** | jalvarez2 | not stated | 38 | I forgot some photos and stuff that I meant to put in the first one. | [link](https://civitai.com/models/2831677?modelVersionId=3199056) |
+| `dorio-cyberpunk-edgerunners-pony` **[HF only]** | not stated | not stated | 37 |  | [link](https://civitai.com/models/2644180?modelVersionId=2969021) |
+| `evil-lyn-masters-of-the-universe-pony` **[HF only]** | evl2 | not stated | 35 | better data set, cleaner, and more based on the cartoon. you can try using them together even. | [link](https://civitai.com/models/2723883?modelVersionId=3326946) |
+| `scifi-tomboy-pony` **[HF only]** | not stated | not stated | 35 | science fiction tomboy babe | [link](https://civitai.com/models/2552512?modelVersionId=2868618) |
+| `kuja-final-fantasy-9-pony` **[HF only]** | kuja | not stated | 31 |  | [link](https://civitai.com/models/2669245?modelVersionId=2997208) |
+| `duo-style-pony` **[HF only]** | duostyle, flat | not stated | 30 | brap | [link](https://civitai.com/models/3040292?modelVersionId=3455634) |
+| `judy-alvarez-cyberpunk-2077-pony-2` **[HF only]** | jalvarez | not stated | 30 |  | [link](https://civitai.com/models/2831677?modelVersionId=3195319) |
+| `incase-style-pony` **[HF only]** | incase style | not stated | 26 | Incase Art Style | [link](https://civitai.com/models/2605512?modelVersionId=3487540) |
+| `tamil-style-pony` **[HF only]** | tamil | not stated | 26 | an older style | [link](https://civitai.com/models/2900024?modelVersionId=3279045) |
+| `dr-grace-orca-balin-dc-comics-pony` **[HF only]** | gborca | not stated | 24 | big orca | [link](https://civitai.com/models/2886792?modelVersionId=3263325) |
+| `ishu-benikawa-xam-d-lost-memories-pony` **[HF only]** | IshuBenikawa, inverted half-rim glasses | not stated | 21 | Xam'd was a wild anime, I always thought this lady was hella hot though. | [link](https://civitai.com/models/2170414?modelVersionId=2444121) |
+| `angel-dynamite-scooby-doo-pony` **[HF only]** | andyn | not stated | 18 | bad ass | [link](https://civitai.com/models/3028741?modelVersionId=3440197) |
+| `style-aile-leviathan-ashe-ciel-prairie-buz-pony` **[HF only]** | buzzlyears, aile, leviathan, ashe, ciel, prairie, | not stated |  |  | [link](https://civitai.com/models/1124128?modelVersionId=1263477) |
+| `style-aqua-arisa-aya-eve-himari-hina-kanon-pony` **[HF only]** | lambda,, check description for character triggers | not stated |  |  | [link](https://civitai.com/models/883335?modelVersionId=988780) |
+| `style-davinchi-stheno-kuro-illya-kama-miyu-pony` **[HF only]** | mdastarou | not stated |  |  | [link](https://civitai.com/models/922424?modelVersionId=1032518) |
+| `style-gardevoir-kirlia-lopunny-meowscarada-pony` **[HF only]** | drunkoak | not stated |  |  | [link](https://civitai.com/models/898397?modelVersionId=1005267) |
+| `style-lydie-suelle-atelier-lydie-suelle-no-pony` **[HF only]** | noco, yuugen, lydie, suelle, | not stated |  |  | [link](https://civitai.com/models/1120444?modelVersionId=1259249) |
+| `style-original-motsuaki-pony` **[HF only]** | motsuaki, | not stated |  |  | [link](https://civitai.com/models/1075604?modelVersionId=1207472) |
+| `style-rosa-gloria-akari-iono-liko-lillie-c-pony` **[HF only]** | tottotonero, , rosa, gloria, akari, iono, liko, lillie, coral, hilda, sora, kiri | not stated |  |  | [link](https://civitai.com/models/1057738?modelVersionId=1186926) |
+| `style-satou-kuuki-pony` **[HF only]** | satoukuuki | not stated |  |  | [link](https://civitai.com/models/886281?modelVersionId=992092) |
+| `style-sophie-suelle-plachta-ramizel-kurumi-pony` **[HF only]** | noco, sophie, suelle, plachta, ramizel, kurumi, monika, corneria | not stated |  |  | [link](https://civitai.com/models/1116504?modelVersionId=2820741) |
+| `style-takagi-urushi-tsubaki-iori-sazanka-m-pony` **[HF only]** | yamamoto | not stated |  |  | [link](https://civitai.com/models/1091325?modelVersionId=1225681) |
+| `style-totori-rorona-cuderia-meruru-mimi-lu-pony` **[HF only]** | kishida, totori, rorona, cuderia, meruru, mimi, lulua | not stated |  |  | [link](https://civitai.com/models/1109422?modelVersionId=1246508) |
+| `style-yayoi-hibiki-iori-haruka-ritsuko-tak-pony` **[HF only]** | tsurui | not stated |  |  | [link](https://civitai.com/models/976973?modelVersionId=1094124) |

@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — utility
 
-29 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+36 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -33,3 +33,10 @@
 | `3d-skingrad-slider-moss` | not stated | not stated | 92 | This Slider LoRA is designed to control the skin shading (3D rendering) of anime-style characters. caution For | [link](https://civitai.com/models/3049827?modelVersionId=3468108) |
 | `realistic-hyper-muscular-arms-flux-moss` | not stated | not stated | 90 | Oversized/Hyper muscular arms. Use trigger words: "hyper muscular arms" The model will create massively oversi | [link](https://civitai.com/models/1101505?modelVersionId=3455054) |
 | `skin-highlight-boost-slider-moss` | not stated | not stated | 83 | This Slider LoRA is designed to control the skin highlights on anime-style characters. caution For this Slider | [link](https://civitai.com/models/3049849?modelVersionId=3468136) |
+| `penis-size-slider-moss` **[HF only]** | not stated | not stated | 925 | A simple small Lora, casting minimal effect on character, composition or style. Effective range -4/+4. Can be  | [link](https://civitai.com/models/3063479?modelVersionId=3487329) |
+| `oval-face-slider-moss` **[HF only]** | not stated | not stated | 741 | Try size: 768 x 1024 or 768 x 1280 Weights: -2.0~2.0 (Recommendation: -1.0~1.0) Clip skip: 2 Note: The effect  | [link](https://civitai.com/models/2306335?modelVersionId=3481228) |
+| `breasts-size-slider-moss` **[HF only]** | not stated | not stated | 461 | A simple small Lora, casting minimal effect on character, composition or style. For naked shots effective rang | [link](https://civitai.com/models/3063392?modelVersionId=3487204) |
+| `labia-color-slider-moss` **[HF only]** | not stated | not stated | 363 | 略略略 | [link](https://civitai.com/models/3059298?modelVersionId=3481186) |
+| `cock-size-slider-moss` **[HF only]** | not stated | not stated | 252 | This Slider LoRA is designed to control Cock Size with anime-style illustrations. ~Ramblings from the creator  | [link](https://civitai.com/models/3065358?modelVersionId=3489994) |
+| `pubic-hair-removal-for-women-only-slider-moss` **[HF only]** | not stated | not stated | 207 | This Slider LoRA is designed to control Pubic Hair Removal (for women only) with anime-style illustrations. ca | [link](https://civitai.com/models/3065429?modelVersionId=3490099) |
+| `nipple-areola-size-slider-moss` **[HF only]** | not stated | not stated |  |  |  |

@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — nsfw-act
 
-303 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+313 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -307,3 +307,13 @@
 | `strapon-dildo-krea2` | strapon dildo | not stated |  | Trigger: She is wearing a strapon dildo. | [link](https://civitai.com/models/2738206?modelVersionId=3079143) |
 | `wet-pussyplay-gotd-how-to-squirt-while-krea2` | not stated | not stated |  |  |  |
 | `wide-anal-speculum-krea2` | not stated | not stated |  |  |  |
+| `bondage-gags-megapack-aio-krea2-2` **[HF only]** | not stated | 1.0 | 11216 | V2 NOTES:  All prompting instructions remain the same as V1. Fixed a few things that were bugging me.  Notable | [link](https://civitai.com/models/2767605?modelVersionId=3115420) |
+| `legs-up-reverse-cowgirl-anal-krea2` **[HF only]** | r3vers3, legs together to the side reverse cowgirl, woman on man, anal sex, anal | 0.7-0.9 | 977 | Join my Discord:https://discord.gg/tMbPUdkP27 It is a part of the data from my reverse cowgirl lora.  Strength | [link](https://civitai.com/models/3054753?modelVersionId=3474619) |
+| `bondage-gags-megapack-aio-krea2` **[HF only]** | not stated | 1.0 | 712 | V2 NOTES:  All prompting instructions remain the same as V1. Fixed a few things that were bugging me.  Notable | [link](https://civitai.com/models/2767605?modelVersionId=3493885) |
+| `doggy-style-krea2` **[HF only]** | Doggystyle | not stated | 541 | Doggy style close up lora | [link](https://civitai.com/models/3041950?modelVersionId=3457707) |
+| `cum-bubbles-krea2` **[HF only]** | not stated | not stated | 424 | Makes Cum Bubbles Bubble types: >Frothy Cum Bubbles >Cum Bubbles >Blowing a Large Cum Bubble Optional: >Cum ar | [link](https://civitai.com/models/3066291?modelVersionId=3491269) |
+| `upside-down-face-fuck-zit-krea2` **[HF only]** | Upside-down | not stated | 342 | Upside down face fuck LoRA | [link](https://civitai.com/models/3050335?modelVersionId=3468795) |
+| `penis-cum-shot-zit-krea2` **[HF only]** | not stated | not stated | 340 | I took one for the team and trained a penis LoRA, This one is a close up of an ejaculating penis. Enjoy! | [link](https://civitai.com/models/3050099?modelVersionId=3468468) |
+| `double-paizuri-krea2` **[HF only]** | dblp4izuri, double paizuri | 0.8 - 0.9 | 278 | The first double-paizuri LoRA for Krea 2: two women press their breasts together around one shaft, POV. Krea a | [link](https://civitai.com/models/3060011?modelVersionId=3482228) |
+| `class37-cfnm-handjob-krea2` **[HF only]** | Class37_cfnm_handjob | not stated | 261 | Hamdjob | [link](https://civitai.com/models/3063294?modelVersionId=3487054) |
+| `chair-bondage-on-the-side-krea2` **[HF only]** | fallen chair, Photograph of a young woman with light skin and brown hair, bound  | not stated | 187 | Model for a woman tied to a chair that has fallen over onto its side, like in the classic bondage videos. | [link](https://civitai.com/models/3062830?modelVersionId=3486357) |

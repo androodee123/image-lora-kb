@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — clothing
 
-548 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+576 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -538,9 +538,13 @@
 | `condom-krea2` | andrd_condomfit | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `crotchless-g-string-panties-krea2` | crotchless g string panties krea2 | not stated |  | She is wearing crotchless g-string panties. | [link](https://civitai.com/models/2790471?modelVersionId=3144572) |
 | `latex-v02-krea2` | latex v02 krea2 | not stated |  | Лора похожа на предыдущуюб но обучена на большем количестве изображений и разнообразии поз. Шаги- 8 cfg- 1 шум | [link](https://civitai.com/models/2911608?modelVersionId=3293484) |
+| `mcb-cosplay-krea2` | not stated | not stated |  |  |  |
+| `mcb-kissing-booth-krea2` | not stated | not stated |  |  |  |
+| `mcb-latex-dress-krea2` | not stated | not stated |  |  |  |
 | `mcb-mirror-and-bikini-krea2` | not stated | not stated |  |  |  |
 | `mcb-qe-bikini-krea2` | not stated | not stated |  |  |  |
 | `mcb-teal-bikini-krea2` | not stated | not stated |  |  |  |
+| `mcb-white-skintight-dress-krea2` | not stated | not stated |  |  |  |
 | `pink-cutout-ankle-heels-krea2` | not stated | not stated |  |  |  |
 | `red-laced-high-heels-krea2` | not stated | not stated |  |  |  |
 | `red-suede-platform-heels-krea2` | not stated | not stated |  |  |  |
@@ -557,3 +561,27 @@
 | `suze-fetish-latex-krea2-v1` | not stated | not stated |  |  |  |
 | `upskirt-exposed-front-krea2` | not stated | not stated |  |  |  |
 | `wilma-deering-inspired-space-costume-krea2` | not stated | not stated |  |  |  |
+| `stand-alone-and-inserted-buttplugs-krea2` **[HF only]** | buttplug | 1.0 | 881 | Object LoRA for Krea 2 WHAT IS THIS? I trained this LoRA because I needed egg-shaped buttplugs as interactable | [link](https://civitai.com/models/3061404?modelVersionId=3484245) |
+| `women-in-pantyhose-krea2` **[HF only]** | pantyhose | not stated | 744 | My first Flux experiement!  Trained on 500+ images of women wearing pantyhose, in various poses. | [link](https://civitai.com/models/1882483?modelVersionId=3158202) |
+| `ai-x-love-pvc-outfit-by-aimami-s-krea2` **[HF only]** | AxL-Outfit, glossy (color) and (color) vinyl harness-style bikini top "AxL", str | 0.75 – 1.15 | 669 | Ai x Love Outfit LoRA  A clean, detailed clothing LoRA that adds the signature Ai x Love (AXL) latex outfit. F | [link](https://civitai.com/models/2819534?modelVersionId=3180453) |
+| `shirt-dress-by-aimami-s-krea2` **[HF only]** | Shirt-Dress, ribbed dress, collar | 0.75 – 1.15 | 560 | Shirt Dress LoRA  A clean, detailed clothing LoRA that adds a form-fitting ribbed shirt dress with a collar an | [link](https://civitai.com/models/2890100?modelVersionId=3267379) |
+| `halter-sequin-dress-by-aimami-s-krea2` **[HF only]** | Sequin-Dress, Halter Sequin-dress | 0.75 – 1.15 | 556 | Halter Sequin Dress LoRA  A clean, detailed clothing LoRA that adds a sexy halter sequin mini dress. Features  | [link](https://civitai.com/models/2902634?modelVersionId=3282272) |
+| `leopard-print-micro-outfit-by-aimami-s-krea2` **[HF only]** | not stated | 0.75 – 1.15 | 485 | Leopard Print Micro Outfit LoRA  A clean, detailed clothing LoRA that adds a sexy leopard-print micro outfit w | [link](https://civitai.com/models/2839354?modelVersionId=3204902) |
+| `pink-leopard-outfit-by-aimami-s-krea2` **[HF only]** | leopard-print pastel-pink-oufit, with white headband and cropped cardigan | 0.75 – 1.15 | 485 | Pink Leopard Outfit LoRA  A clean, detailed clothing LoRA that adds a cute pink leopard-print outfit. Features | [link](https://civitai.com/models/2834669?modelVersionId=3198997) |
+| `lifting-shirt-with-mouth-olaz-krea2` **[HF only]** | her shirt lifted with her mouth, lifitng her shirt with her mouth, lifting shirt | 1.0 | 447 | Enjoy! Krea 2 Prompt: lifting her shirt with her mouth, her shirt lifted with her mouth, lifting shirt with mo | [link](https://civitai.com/models/800776?modelVersionId=3481324) |
+| `condom-penis-mania-krea2` **[HF only]** | Condom on penis | not stated | 443 | Model for creating images with condom on penis. Tips are appreciated to support the creation of new models → h | [link](https://civitai.com/models/584964?modelVersionId=3490303) |
+| `mandy-s-bikini-gta-vi-krea2` **[HF only]** | mndybkni | not stated | 387 | This wasn't trained on any images/screenshots of the game, and wasn't trained on the character's likeness. Hop | [link](https://civitai.com/models/3064763?modelVersionId=3489158) |
+| `psychedelic-mesh-mini-dress-by-aimami-s-krea2` **[HF only]** | Psychedelic-Mesh-Mini-Dress, with mushroom and eye designs | 0.75 – 1.15 | 385 | Psychedelic Mesh Mini Dress LoRA  A clean, detailed clothing LoRA that adds a sheer psychedelic mesh mini dres | [link](https://civitai.com/models/2824777?modelVersionId=3186740) |
+| `cherry-print-outfit-by-aimami-s-krea2` **[HF only]** | Cherry-Print-Outfit, with red bows crop top and shorts | 0.75 – 1.15 | 362 | Cherry Print Outfit LoRA  A clean, detailed clothing LoRA that adds a cute cherry-print crop top and matching  | [link](https://civitai.com/models/2824892?modelVersionId=3186897) |
+| `nuka-girl-outfit-fallout-by-aimami-s-krea2` **[HF only]** | Nuka-outfit, small red jetpack with no wings, clear round astronaut helmet, blac | 0.75 – 1.15 | 337 | Nuka Girl Outfit LoRA  A clean, detailed clothing LoRA that recreates the iconic Nuka Girl outfit from Fallout | [link](https://civitai.com/models/2866255?modelVersionId=3238090) |
+| `chest-cloth-krea2` **[HF only]** | not stated | not stated | 289 | A chest cloth provides minimal coverage, ideal for those people who only likes to stand up. It has a strap aro | [link](https://civitai.com/models/3062744?modelVersionId=3486192) |
+| `strap-harness-corset-krea2` **[HF only]** | strphrns, attached high collar with silver throat ring, hip suspenders connected | not stated | 288 | A sexy corset with straps and buckles. Use additional trigger phrases if it struggles on odd poses | [link](https://civitai.com/models/3063420?modelVersionId=3487250) |
+| `sephira-lingerie-krea2` **[HF only]** | S4ph1r4, black bra, panties, o-ring, harness, bondage outfit, lingerie, chain, t | not stated | 272 | Triggers; S4ph1r4, black bra, panties, o-ring, harness, bondage outfit, lingerie, chain, thigh strap, garter b | [link](https://civitai.com/models/3058707?modelVersionId=3480308) |
+| `mandy-s-bikini-gta-6-zairasass-krea2` **[HF only]** | bikini outfit, leopard print bikini, red thong straps, red bikini straps, underb | not stated | 238 | "Don't worry, I'm not going to jump you. Unless you want me to." - Mandy PLEASE NOTE: This model's dataset was | [link](https://civitai.com/models/3064901?modelVersionId=3489368) |
+| `bdsm-bodysuit-krea2` **[HF only]** | rdlxbds | not stated | 200 | A sexy bodysuit and boot pairing, trained on generated images.  Describe color and accessories to change the l | [link](https://civitai.com/models/3067168?modelVersionId=3492487) |
+| `lace-trimmed-slingshot-swimsuit-for-zit-il-krea2` **[HF only]** | woman wearing a revealing, 紫色闪亮 lace and {白色丝绸/银色丝绸/透明白纱} monokini-style slingsh | not stated | 187 | Please leave a review if you like this lora！ 既不美，又何用？蕾了个蕾。 If beauty it doth lack, what purpose doth it serve? | [link](https://civitai.com/models/1827223?modelVersionId=3493522) |
+| `loose-plug-thong-krea2` **[HF only]** | not stated | not stated | 181 | Okay, so here's what happened: This was supposed to be an insertion thong LoRA but SOMEONE forgot the insertio | [link](https://civitai.com/models/3060028?modelVersionId=3482262) |
+| `pussy-chastity-piercings-krea2` **[HF only]** | vaginal_piercing_chastity, His vulva in the image, with three metallic pericings | not stated | 116 | a commission for someone who wanted vaginal chastity. you can use this for women too i belive. I trained it on | [link](https://civitai.com/models/3067254?modelVersionId=3492603) |
+| `succubus-queen-clothes-vindictus-krea2` **[HF only]** | Succubus_Torned_Clothes | not stated | 89 | Succubus_Queen_Clothes - Vindictus | [link](https://civitai.com/models/3043049?modelVersionId=3491052) |
+| `latex-stockings-krea2` **[HF only]** | not stated | not stated |  |  |  |
+| `syrn-s-the-fantasy-lace-halter-bodysuit-krea2` **[HF only]** | not stated | not stated |  |  |  |

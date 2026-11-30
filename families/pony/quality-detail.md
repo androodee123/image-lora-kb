@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — quality-detail
 
-24 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+26 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -34,3 +34,5 @@
 | `legalporno-vibes-analvids-aesthetic-pony` | legalpvibes, dildo decor | not stated | 291 |  | [link](https://civitai.com/models/2004399?modelVersionId=2268725) |
 | `drag-queen-il-sd-flux-pony` | dr4g-queen, 1femboy, drag makeup, big hair | not stated | 104 | Creates lovely drag queens, have fun! | [link](https://civitai.com/models/1544954?modelVersionId=1748109) |
 | `egirlcore-style-aesthetic-pony` | egirlcore | not stated | 85 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) V 1. | [link](https://civitai.com/models/1441771?modelVersionId=3160328) |
+| `influencer-ca-pony` **[HF only]** | not stated | not stated | 430 | Realistic LORA created by combining numerous beautiful brunette women, with an emphasis on dark eyes and makeu | [link](https://civitai.com/models/607271?modelVersionId=678863) |
+| `saniya-your-new-obsession-pony` **[HF only]** | Snly | not stated | 77 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=3151789) |

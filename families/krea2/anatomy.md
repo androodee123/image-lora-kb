@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — anatomy
 
-369 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+404 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -368,6 +368,10 @@
 | `gotd-yummy-anus-krea2` | not stated | not stated |  |  |  |
 | `marie-pussyassist-krea2` | MCBPHK2 | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `mcb-bodypainting-krea2` | not stated | not stated |  |  |  |
+| `mcb-boobs-in-a-box-krea2` | not stated | not stated |  |  |  |
+| `mcb-breast-krea2` | not stated | not stated |  |  |  |
+| `mcb-face-krea2` | not stated | not stated |  |  |  |
+| `mcb-pussy-playground-krea2` | not stated | not stated |  |  |  |
 | `mcb-snowballs-krea2` | not stated | not stated |  |  |  |
 | `mypeniserect-krea2` | andrewpns | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `penis-male-female-erect-flaccid-krea2` | penis male female erect flaccid krea2 | not stated |  | Triggers His/Her penis is erect. His/Her penis is flaccid. ***Flaccid penis is still hit or miss with v2... I  | [link](https://civitai.com/models/2754935?modelVersionId=3099753) |
@@ -377,4 +381,35 @@
 | `spread-ass-gotd-detailed-version-krea2` | not stated | not stated |  |  |  |
 | `tiny-breasts-flat-chest-krea2` | she is flat chested., she has a flat chest. | 1.0 |  | New LTX-2.3 Sulphur version... It isn't perfect yet, but it is a good start! Trigger She is flat chested. She  | [link](https://civitai.com/models/2761774?modelVersionId=3110596) |
 | `tiny-breasts-flat-chest-krea2-2` | tiny breasts flat chest krea2 2 | 1.0 |  | New LTX-2.3 Sulphur version... It isn't perfect yet, but it is a good start! Trigger She is flat chested. She  | [link](https://civitai.com/models/2761774?modelVersionId=3108181) |
+| `anatomy-bot-5000-advanced-pussy-breasts-an-krea2` **[HF only]** | not stated | not stated | 1404 | Background I've been working on creating what I hope is the most flexible anatomy lora for Krea2 , and it's go | [link](https://civitai.com/models/3061638?modelVersionId=3484600) |
+| `perfect-curvy-body-v2-krea2` **[HF only]** | bubbleXzX | not stated | 1169 | ‎I’m releasing a new LoRa similar to my previous "ZIT curvy body" model. It places extra emphasis on large, ro | [link](https://civitai.com/models/2976594?modelVersionId=3390534) |
+| `inniepussy-krea2` **[HF only]** | not stated | not stated | 930 | Trigger: Inniepussy | [link](https://civitai.com/models/3065686?modelVersionId=3490493) |
+| `puffy-pussy-krea2` **[HF only]** | puffypussy | not stated | 534 | Puffy pussy lora | [link](https://civitai.com/models/3041973?modelVersionId=3457731) |
+| `better-hand-control-krea2` **[HF only]** | not stated | not stated | 500 | Built for hands: what the right and left hand each hold and how (how many fingers wrap around, where the thumb | [link](https://civitai.com/models/3062338?modelVersionId=3485613) |
+| `gnarly-labia-krea2` **[HF only]** | B-labia | not stated | 478 | Don't do many images including this part of the female anatomy, but don't like the rubbery results from Moss.  | [link](https://civitai.com/models/3056929?modelVersionId=3482935) |
+| `tubies-tuberous-breast-for-krea2` **[HF only]** | not stated | not stated | 437 | First attempt at a concept LORA. Tuberous breasts - Always loved these weird titties havent seen a Lora for th | [link](https://civitai.com/models/3059608?modelVersionId=3483315) |
+| `police-lineup-behind-the-one-way-glass-hei-krea2` **[HF only]** | not stated | not stated | 422 | A police identification room seen from behind the one-way glass: a row of men holding number cards against a w | [link](https://civitai.com/models/3037651?modelVersionId=3483607) |
+| `erect-penis-zit-krea2` **[HF only]** | Erect | not stated | 376 | A LoRA for erect penises, hopefully this will help with adding detail to your generations | [link](https://civitai.com/models/3050203?modelVersionId=3468607) |
+| `flaccid-penis-zit-krea2` **[HF only]** | Flaccid | not stated | 362 | floppy cocks for everyone! | [link](https://civitai.com/models/3050607?modelVersionId=3469139) |
+| `puffy-nipples-krea2` **[HF only]** | not stated | not stated | 315 | Puffy Nipples | [link](https://civitai.com/models/3035492?modelVersionId=3493702) |
+| `foot-insertion-ponyxl-krea2` **[HF only]** | not stated | not stated | 302 | This LoRA adds foot insertion to PonyXL. I'm still working on it, this is like v5 already but, I really want t | [link](https://civitai.com/models/643069?modelVersionId=3484659) |
+| `c666d-full-hand-mouth-pull-krea2` **[HF only]** | she pulls her mouth and lips wide open using both of her hands, showing her teet | not stated | 300 | This is a lora that creates a pose in which the mouth is opened wide, and the lips are pulled open using all f | [link](https://civitai.com/models/3057449?modelVersionId=3478419) |
+| `face-of-fake-bliss-krea2` **[HF only]** | bliss, mouth open | not stated | 296 | Face of fake bliss moment, that's it. Good start point is: bliss, mouth open or more complex bliss, facial exp | [link](https://civitai.com/models/3067522?modelVersionId=3493077) |
+| `floral-butterfly-jumpsuit-by-aimami-s-krea2` **[HF only]** | halter-neck jumpsuit, in (color) with flower and butterflie designs and lace | 0.75 – 1.15 | 280 | Floral Butterfly Jumpsuit LoRA  A clean, detailed clothing LoRA that adds a sexy halter-neck jumpsuit with bel | [link](https://civitai.com/models/2820199?modelVersionId=3181226) |
+| `bimbos-huge-fake-lips-breasts-krea2` **[HF only]** | not stated | not stated | 267 | make real looking, ridiculously big lips/bimbos with lip filler, fake breasts, makeup, accessories and aesthet | [link](https://civitai.com/models/2117714?modelVersionId=3492035) |
+| `pussyburster-krea2` **[HF only]** | pussyburster, chestburster | not stated | 264 | Sequel to the asshugger model, now your waifu gives birth to aliens Hi-ResFix and Adetailer recommended Unstab | [link](https://civitai.com/models/477556?modelVersionId=3486839) |
+| `restraining-operating-chair-krea2` **[HF only]** | Str4p. | not stated | 245 | This lora is made specifically for a medical restraining chair. It was originally trained on anime style image | [link](https://civitai.com/models/3060870?modelVersionId=3483473) |
+| `fisheye-depth-krea2-3` **[HF only]** | fisheyedepth | not stated | 209 | V1: USE fisheyedepth trigger for this, absolutely. It almost doesnt work without it. It works well with loras, | [link](https://civitai.com/models/3047600?modelVersionId=3465129) |
+| `fisheye-depth-krea2-2` **[HF only]** | not stated | not stated | 207 | V1: USE fisheyedepth trigger for this, absolutely. It almost doesnt work without it. It works well with loras, | [link](https://civitai.com/models/3047600?modelVersionId=3470827) |
+| `reina-the-sexy-muscle-mommy-krea2` **[HF only]** | Reina | not stated | 206 | Strong, confident, and stunning. the perfect mix of muscle, curves, and attitude. | [link](https://civitai.com/models/2067199?modelVersionId=3339942) |
+| `inverted-nipples-large-breasts-krea2` **[HF only]** | not stated | not stated | 198 | . | [link](https://civitai.com/models/3064775?modelVersionId=3492056) |
+| `f0t4-futanari-no-balls-v0-krea2` **[HF only]** | f0t4n4r1 | not stated | 150 | F0T4 - Futanari no balls たまなしふたなり　 Features: No balls/testicles , no scrotum Trained base on photorealistic AI | [link](https://civitai.com/models/3036679?modelVersionId=3491568) |
+| `fisheye-depth-v2-krea2` **[HF only]** | not stated | not stated | 149 | V1: USE fisheyedepth trigger for this, absolutely. It almost doesnt work without it. It works well with loras, | [link](https://civitai.com/models/3047600?modelVersionId=3487700) |
+| `face-of-fake-bliss-krea2-2` **[HF only]** | bliss, mouth open | not stated | 142 | Face of fake bliss moment, that's it. Good start point is: bliss, mouth open or more complex bliss, facial exp | [link](https://civitai.com/models/3067522?modelVersionId=3493147) |
+| `stained-glass-umbrium-krea2` **[HF only]** | stglsbody | 0.7 | 121 | Stained Glass gives your characters the appearance of figures made from coloured glass. Jewel-toned panels fol | [link](https://civitai.com/models/3059749?modelVersionId=3481914) |
+| `fisheye-depth-v3-krea2` **[HF only]** | not stated | not stated | 117 | V1: USE fisheyedepth trigger for this, absolutely. It almost doesnt work without it. It works well with loras, | [link](https://civitai.com/models/3047600?modelVersionId=3488867) |
+| `tamara-nobody-nowhere-krea2` **[HF only]** | T4m4r4 | not stated | 113 | Tamara is a Nobody from Nowhere. And a character from my Visual Novels. Recommended prompt: "T4m4r4 is a 19-ye | [link](https://civitai.com/models/2712614?modelVersionId=3494064) |
+| `fisheye-depth-v4-krea2` **[HF only]** | not stated | not stated | 100 | V1: USE fisheyedepth trigger for this, absolutely. It almost doesnt work without it. It works well with loras, | [link](https://civitai.com/models/3047600?modelVersionId=3490362) |
+| `mouth-nipples-krea2` **[HF only]** | mouth nipples, mouths on chest, puffy lips, sharp teeth, visible tongue, her bre | 0.8 | 93 | Prompts: mouth nipples, Optional Prompts: puffy lips, sharp teeth, tongue out,  Strength: 0.8 I love making th | [link](https://civitai.com/models/2655487?modelVersionId=3465439) |
+| `man-pussy-il-v2586-krea2` **[HF only]** | not stated | not stated | 57 | this rly helps me a lot in making muscular cuntboys. it should work with any models as far as i know and it wo | [link](https://civitai.com/models/2820112?modelVersionId=3492586) |
 | `marie-pussyassist-krea2-v1e12` **[HF only]** | not stated | not stated |  |  |  |
