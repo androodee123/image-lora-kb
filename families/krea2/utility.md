@@ -56,6 +56,7 @@
 | `chin-protrusion-slider-krea2` | not stated | not stated | 522 | V1 Beta - Chud to Gigachad:  This is an early release, published because it already does the job, but it is no | [link](https://civitai.com/models/2962153?modelVersionId=3355925) |
 | `uncesored-filter-krea2` | not stated | not stated | 495 | changes 3 vector values to bypass | [link](https://civitai.com/models/3009884?modelVersionId=3415625) |
 | `ms-perfekt-breasts-slider-kr2-krea2` | not stated | not stated | 481 | Uodate V2: I've revised this slider again, adjusting the boundaries without altering the aesthetics. The minim | [link](https://civitai.com/models/3031217?modelVersionId=3443586) |
+| `lips-size-slider-krea2` | not stated | 0 to 2 | 437 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2533131?modelVersionId=3467403) |
 | `dildo-fun-kadi-krea2` | not stated | 1.2 | 435 | dildo concept weight:1.2 | [link](https://civitai.com/models/3012274?modelVersionId=3418770) |
 | `big-fake-tits-z-image-turbo-flux-ill-krea2` | BigFakeTits | 0.5 to 1.0 | 376 | Z-image Turbo: Tolerates strengths up to around 1.0 Illustrious: For some reason, depending on the scene/promp | [link](https://civitai.com/models/1173318?modelVersionId=3433824) |
 | `peter-paul-rubens-the-thunder-of-the-baroq-krea2` | peter paul rubens the thunder of the baroq krea2 | not stated | 373 | Peter Paul Rubens — The Thunder of the Baroque / Voluptuous Flesh & Dynamic Light / LoRA (Krea2 Turbo) LoRA tr | [link](https://civitai.com/models/2873853?modelVersionId=3247266) |
@@ -92,4 +93,3 @@
 | `bss-aging-slider-krea2` | not stated | not stated |  |  |  |
 | `reaji-style-turbo-krea2` | not stated | not stated |  |  |  |
 | `yngvis-youth-look-slider-adult-krea2` | not stated | not stated |  |  |  |
-| `lips-size-slider-krea2` **[HF only]** | not stated | 0 to 2 | 437 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2533131?modelVersionId=3467403) |

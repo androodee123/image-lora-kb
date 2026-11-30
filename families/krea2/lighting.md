@@ -4,11 +4,12 @@
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [[KREA 2] Afterlight](https://civitai.com/models/2776767) (krea2, 7,700 dl) — trigger not stated · strength not stated — **downloads 7700 >= 2x best available (1189) in same family+category**
-- Suggest ingest: [V0id](https://civitai.com/models/2559636) (krea2, 4,465 dl) — trigger not stated · strength `1` (stated) — **downloads 4465 >= 2x best available (1189) in same family+category**
+- Suggest ingest: [[KREA 2] Afterlight](https://civitai.com/models/2776767) (krea2, 7,700 dl) — trigger not stated · strength not stated — **downloads 7700 >= 2x best available (1217) in same family+category**
+- Suggest ingest: [V0id](https://civitai.com/models/2559636) (krea2, 4,465 dl) — trigger not stated · strength `1` (stated) — **downloads 4465 >= 2x best available (1217) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `sonming-gangnam-glow-krea2` | M3L0DY, Korean female | not stated | 1217 | Contemporary Korean beauty with a luxury editorial edge. Help me creating more models , add a few ractions on  | [link](https://civitai.com/models/2789818?modelVersionId=3154055) |
 | `neon-vhs-dreams-krea2` | not stated | 0.8–1.0 | 1189 | ☕ Like my work? Feel free to support me on Ko-fi: https://ko-fi.com/granddyser Thanks! 🙏 Neon VHS Dreams 1980s | [link](https://civitai.com/models/2987989?modelVersionId=3387832) |
 | `fleshlight_000006750` | fleshlight | not stated | 992 | Man masturbating with a fleshlight. Training captions include the following (but does not always work): mastur | [link](https://civitai.com/models/2766256?modelVersionId=3113736) |
 | `better-light-shadow-krea2` | not stated | not stated | 721 | Lived-in home interiors with bookshelves, plants and worn wood, lit through window lattices, shutters, skyligh | [link](https://civitai.com/models/3039481?modelVersionId=3459297) |
@@ -53,6 +54,7 @@
 | `rooms-background-creator-02-krea2` | z1os | 1 | 269 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2976969?modelVersionId=3374180) |
 | `home-r-02-krea2` | z1os | 0.8 to 1 | 263 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2963508?modelVersionId=3357592) |
 | `sisterhood-krea2` | s1st3rh00d | 0.8-1.0 | 263 | ENGLISH I created s1st3rh00d as a photorealistic far-future convent background LoRA: an ancient monastery wher | [link](https://civitai.com/models/2977724?modelVersionId=3375155) |
+| `liminal-complex-krea2` | l1m1n4l c0mpl3x | not stated | 262 | l1m1n4l c0mpl3x ENGLISH Step into an extradimensional labyrinth of places you almost recognize. Cold fluoresce | [link](https://civitai.com/models/3060967?modelVersionId=3483638) |
 | `realistic-night-outdoor-photo-real-streetl-krea2` | not stated | not stated | 262 | Photos taken outdoors at night: bus stops, street food stalls, canal railings, parking lots, rooftops and alle | [link](https://civitai.com/models/3048122?modelVersionId=3476058) |
 | `city-worlds-lost-city-krea2` | not stated | 1 | 259 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2947779?modelVersionId=3338195) |
 | `rooms-junkyard-life-krea2` | z1os | 0.8 to1.2 | 258 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2966728?modelVersionId=3361529) |
@@ -63,6 +65,7 @@
 | `rococo-manor-krea2` | r0c0c0 m4n0r | 0.7 | 245 | ENGLISH r0c0c0 m4n0r - Rococo Mansion Backgrounds I designed this background LoRA concept to recreate the inte | [link](https://civitai.com/models/2984598?modelVersionId=3383702) |
 | `twilight-sparkle-my-little-krea2` | ktwi, long wavy purple hair with bright pink streaks, purple eyes, light blue sh | 1.2 | 243 | ⚙️ Recommended Settings 🎨 Krea 2 Tested with: CyberRealistic Krea 2/DaSiWa Krea2 Steps: 10 CFG Scale: 1.2 Samp | [link](https://civitai.com/models/1032544?modelVersionId=3368589) |
 | `city-worlds-00-lost-krea2` | z1os | 0.8 to 1.2 | 242 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2985411?modelVersionId=3384682) |
+| `saba-linen-and-light-krea2` | Saba | not stated | 238 | A curvy, athletic build carried with quiet, natural confidence. | [link](https://civitai.com/models/2955337?modelVersionId=3354588) |
 | `evil-lair-krea2` | 3v1l l41r | 0.6-0.9 | 234 | ENGLISH I designed 3v1l l41r as a background LoRA concept for a generic 1960s-70s retro spy-fi supervillain ba | [link](https://civitai.com/models/2992431?modelVersionId=3393430) |
 | `convent-0f-torment-krea2` | c0nv3nt 0f t0rm3nt | not stated | 223 | Convent of Torment English I created Convent of Torment because it fits naturally into one of the themes I kee | [link](https://civitai.com/models/2957824?modelVersionId=3350593) |
 | `dusk-glow-krea2` | not stated | 1.5-2 | 221 | The Lora greatly improves lighting and character aesthetics ,use example pictures of my own workflow to train. | [link](https://civitai.com/models/2436611?modelVersionId=3360135) |
@@ -94,6 +97,7 @@
 | `american-motels-outdoors-part2-krea2` | z1os | 1 | 143 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3042688?modelVersionId=3462549) |
 | `hearthlight-haze-krea2` | not stated | not stated | 141 | Hearthlight Haze — a versatile painterly illustration style LoRA with rich halftone/paper grain, moody atmosph | [link](https://civitai.com/models/2968746?modelVersionId=3363943) |
 | `ranger-base-krea2` | r4ng3r b4s3 | 0.7 | 139 | ENGLISH I designed r4ng3r b4s3 as a background LoRA concept recreating the secret headquarters of a generic 19 | [link](https://civitai.com/models/3001828?modelVersionId=3405233) |
+| `neon-wireframe-krea2` | neonwireframe | 0.8 – 1.0 | 138 | Glowing 80s neon wireframes, on anything If you like my work, feel free to send me a little Buzz tip! 💙 Neon W | [link](https://civitai.com/models/3061810?modelVersionId=3484827) |
 | `city-worlds-districkt-93-krea2` | z1os | 0.8 | 137 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3019039?modelVersionId=3427615) |
 | `fairy-hollow-krea2` | f41ry h0ll0w | 0.5-0.8 | 137 | ENGLISH I created f41ry h0ll0w as a background concept for a handcrafted, fairy-scale boudoir world on the for | [link](https://civitai.com/models/3020265?modelVersionId=3429193) |
 | `rooms-onsen-v5593-krea2` | z1os | 0.8 to 1 | 137 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2798756?modelVersionId=3475593) |
@@ -102,15 +106,19 @@
 | `city-worlds-minis-krea2` | z1os, toy | 1 | 124 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3008977?modelVersionId=3414477) |
 | `cyber-gangs-krea2` | z1os | 0.8 to 1 | 122 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2958706?modelVersionId=3351688) |
 | `american-motels-outdoors-part3-krea2` | z1os | 1 | 117 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3042688?modelVersionId=3471389) |
+| `rain-neon-reflections-krea2` | neonrain | 1.1 – 1.3 | 117 | It's always raining in neon city. ⚡ If you like my work, feel free to send me a little Buzz tip! ⚡ Rain & Neon | [link](https://civitai.com/models/3065616?modelVersionId=3490378) |
 | `y2k-neon-krea2` | not stated | not stated | 108 | A dreamy millennium neon palette: purple and pink skies, glowing city skylines and reflections on the water, o | [link](https://civitai.com/models/3049556?modelVersionId=3471745) |
 | `gantz-krea2` | G4ntz | not stated | 107 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2945811?modelVersionId=3335651) |
 | `rooms-onsen-v3294-krea2` | z1os | 0.8 to 1 | 106 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2798756?modelVersionId=3453294) |
+| `female-fleet-krea2` | f3m4l3 fl33t | 0.6–0.9 | 96 | ENGLISH f3m4l3 fl33t — A living ship among the stars I imagined an all-women colony ship as a whole society ca | [link](https://civitai.com/models/3064729?modelVersionId=3489113) |
+| `hero-detox-krea2` | h3r0 d3t0x | 0.8–1.0 | 95 | ENGLISH h3r0 d3t0x — Glory retired into bureaucracy I wanted to imagine what happens after the colorful suits  | [link](https://civitai.com/models/3065624?modelVersionId=3490389) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-4` | not stated | not stated | 94 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3193582) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-6` | not stated | not stated | 94 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3192974) |
 | `vespera-cyan-twilight-palette-krea2` | not stated | 1.0 | 93 | Vespera pulls a scene toward dark, cinematic light: a cyan/teal cast in the shadows and a soft pink-magenta tw | [link](https://civitai.com/models/2952194?modelVersionId=3343711) |
 | `anime-sunset-background-ad-krea2` | AnimeSunset, sunset | 0.8 to 1.25 | 92 | This is a Krea2 background lora for anime style sunsets. A weight of 0.8 to 1.25 works well with this with mos | [link](https://civitai.com/models/3038807?modelVersionId=3453464) |
 | `neon-punk-ronin-krea2` | NeonRoninRK | 1 | 92 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3034809?modelVersionId=3448230) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-2` | not stated | not stated | 91 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3195801) |
+| `wonder-shops-krea2` | z1os | 1 | 91 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3064790?modelVersionId=3489202) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-v0-2-sm18` | not stated | not stated | 89 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3195808) |
 | `rei-ayanami-neon-genesis-evangelion-krea2` | rei | 0.8 – 1.0 | 87 | Rei Ayanami — Neon Genesis Evangelion · Krea 2 LoRA 触发词 / Trigger word： rei 真人写实向的绫波丽角色 LoRA，基于 Krea 2 (Krea 2 | [link](https://civitai.com/models/3028203?modelVersionId=3439480) |
 | `rooms-apartments-04-aircraft-garage-krea2` | z1os | 1 | 87 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3035696?modelVersionId=3449430) |
@@ -120,11 +128,3 @@
 | `mcb-neon-krea2` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light-krea2` | not stated | not stated |  |  |  |
 | `shadow-circuit-style-for-krea2` | not stated | not stated |  |  |  |
-| `sonming-gangnam-glow-krea2` **[HF only]** | M3L0DY, Korean female | not stated | 1217 | Contemporary Korean beauty with a luxury editorial edge. Help me creating more models , add a few ractions on  | [link](https://civitai.com/models/2789818?modelVersionId=3154055) |
-| `liminal-complex-krea2` **[HF only]** | l1m1n4l c0mpl3x | not stated | 262 | l1m1n4l c0mpl3x ENGLISH Step into an extradimensional labyrinth of places you almost recognize. Cold fluoresce | [link](https://civitai.com/models/3060967?modelVersionId=3483638) |
-| `saba-linen-and-light-krea2` **[HF only]** | Saba | not stated | 238 | A curvy, athletic build carried with quiet, natural confidence. | [link](https://civitai.com/models/2955337?modelVersionId=3354588) |
-| `neon-wireframe-krea2` **[HF only]** | neonwireframe | 0.8 – 1.0 | 138 | Glowing 80s neon wireframes, on anything If you like my work, feel free to send me a little Buzz tip! 💙 Neon W | [link](https://civitai.com/models/3061810?modelVersionId=3484827) |
-| `rain-neon-reflections-krea2` **[HF only]** | neonrain | 1.1 – 1.3 | 117 | It's always raining in neon city. ⚡ If you like my work, feel free to send me a little Buzz tip! ⚡ Rain & Neon | [link](https://civitai.com/models/3065616?modelVersionId=3490378) |
-| `female-fleet-krea2` **[HF only]** | f3m4l3 fl33t | 0.6–0.9 | 96 | ENGLISH f3m4l3 fl33t — A living ship among the stars I imagined an all-women colony ship as a whole society ca | [link](https://civitai.com/models/3064729?modelVersionId=3489113) |
-| `hero-detox-krea2` **[HF only]** | h3r0 d3t0x | 0.8–1.0 | 95 | ENGLISH h3r0 d3t0x — Glory retired into bureaucracy I wanted to imagine what happens after the colorful suits  | [link](https://civitai.com/models/3065624?modelVersionId=3490389) |
-| `wonder-shops-krea2` **[HF only]** | z1os | 1 | 91 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3064790?modelVersionId=3489202) |

@@ -35,14 +35,14 @@
 | `trans-girl-facesitting-v0413-pony` | TGFaceSit | not stated | 166 | The idea here is to produce trans girls facesitting. You can use "from front" or "from behind" or "from side"  | [link](https://civitai.com/models/2446126?modelVersionId=2750413) |
 | `wide-shot-long-shot-zoom-out-pony` | Wide shot | not stated | 131 | Don't like how all your images are so close to the character? The wide shot view is zoomed out so you see more | [link](https://civitai.com/models/2623769?modelVersionId=2946007) |
 | `bathroom-booty-selfie-pose-sink-butt-influ-pony` | Bo0ty_s3lfie_p0se | not stated | 122 | Improve your AI influencer with a classic fan-favorite pose of the booty selfie (also called "sink butt" as so | [link](https://civitai.com/models/2406389?modelVersionId=2705669) |
+| `gta-6-cover-pose-pony` | gta6pose | not stated | 118 | a little bit of bewby | [link](https://civitai.com/models/2723670?modelVersionId=3061116) |
 | `heart-pose-amen-pose-taka-taka-pose-ai-inf-pony` | amen_pose, from behind, bent over, own hands together | not stated | 98 | All the pretty influencers are doing it, now you characters can too! Have fun! | [link](https://civitai.com/models/2530904?modelVersionId=2844420) |
+| `kneeling-ponytail-grab-pony` | kptg | not stated | 88 | take control | [link](https://civitai.com/models/2884913?modelVersionId=3261009) |
+| `come-hither-blanket-pony` | blahith | not stated | 76 | come to bed sweetie | [link](https://civitai.com/models/2780320?modelVersionId=3131229) |
 | `multiple-shibari-poses-pony` | shibari_pose, suspension bondage , rope bondage | not stated | 42 | Basic version | [link](https://civitai.com/models/3053942?modelVersionId=3473566) |
+| `beer-sipping-remote-meme-pony` | remem | not stated | 40 | cliking | [link](https://civitai.com/models/2780294?modelVersionId=3131204) |
+| `loser-gesture-pony` | l0s3r, loser gesture, index finger raised, thumb extended | not stated | 37 | L | [link](https://civitai.com/models/2910393?modelVersionId=3291936) |
 | `nicki-minaj-challenge-nicki-minaj-leg-pose-pony` | Nminaj_pose, crossed legs, balanced on object, balance on one foot | not stated | 36 | Recreates the Nicki Minaj pose challenge (not based on her or any one specific person, just the pose itself).  | [link](https://civitai.com/models/2053008?modelVersionId=2323480) |
 | `soryu-asuka-langley-neon-genesis-evangelio-xl` | asuka_a_pxl, souryuu asuka langley, long hair, bangs, blue eyes, brown hair, hai | not stated | 36 |  | [link](https://civitai.com/models/3045453?modelVersionId=3462148) |
 | `three-quarters-view-three-quarters-angle-3-pony` | Three quarters view | not stated | 31 | More consistent three-quarters view. Have fun! | [link](https://civitai.com/models/2604399?modelVersionId=2924401) |
 | `facesitting-splits-pony` | not stated | not stated |  |  |  |
-| `gta-6-cover-pose-pony` **[HF only]** | gta6pose | not stated | 118 | a little bit of bewby | [link](https://civitai.com/models/2723670?modelVersionId=3061116) |
-| `kneeling-ponytail-grab-pony` **[HF only]** | kptg | not stated | 88 | take control | [link](https://civitai.com/models/2884913?modelVersionId=3261009) |
-| `come-hither-blanket-pony` **[HF only]** | blahith | not stated | 76 | come to bed sweetie | [link](https://civitai.com/models/2780320?modelVersionId=3131229) |
-| `beer-sipping-remote-meme-pony` **[HF only]** | remem | not stated | 40 | cliking | [link](https://civitai.com/models/2780294?modelVersionId=3131204) |
-| `loser-gesture-pony` **[HF only]** | l0s3r, loser gesture, index finger raised, thumb extended | not stated | 37 | L | [link](https://civitai.com/models/2910393?modelVersionId=3291936) |

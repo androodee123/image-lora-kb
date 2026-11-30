@@ -15,7 +15,7 @@ Prompt reads as: subject: woman; concept: beach, realism enhancement, lighting; 
 | # | LoRA | role | why it matches | trigger | weight |
 |---:|---|---|---|---|---|
 | 1 | `<Jewel Bikini - Krea 2 v1.0 - MisterMR_Jewel_Bikini_Krea2:0.7>` | clothing | words: bikini; concept/intent: beach, lighting; clothing/outfit: swimwear | Jewel bikini | 0.7 (default) |
-| 2 | `<bikini-extremly-highcut-krea2:0.7>` | clothing | words: bikini; clothing/outfit: swimwear; outfit match | bik80s, Bikini, thong | 0.7 (default) |
+| 2 | `<mandy-s-bikini-gta-6-zairasass-krea2:0.85>` | clothing | words: bikini, red; clothing/outfit: swimwear; outfit match | bikini outfit, leopard print bikini, red thong straps | 0.85 (source) |
 | 3 | `<nude-private-leaked-selfie-aesthetic-krea2:1.0>` | style | words: amateur, phone, selfie; concept/intent: realism enhancement, lighting; object/prop: phone | — (slug only) | 1.0 (source) |
 | 4 | `<real-skin-pores-freckles-uneven-tone-by-se-krea2:1.0>` | identity | words: freckles, phone, selfie; concept/intent: realism enhancement; object/prop: phone | r3alsk1n | 1.0 (source) |
 | 5 | `<freckles-face-krea2:0.4>` | style | words: freckles; anatomy: face, skin | — (slug only) | 0.4 (source) |
@@ -52,12 +52,12 @@ Prompt reads as: subject: woman, elf; concept: fantasy, outdoors; clothing: swim
 
 | # | LoRA | role | why it matches | trigger | weight |
 |---:|---|---|---|---|---|
-| 1 | `<gold-saint-armor-pony:0.7>` | clothing | words: armor; clothing/outfit: armor; outfit match | wearing gold saint armor | 0.7 (default) |
-| 2 | `<elf-drow-xl:0.7>` | concept | words: elf, fantasy; subject/character: elf; concept/intent: fantasy | — (slug only) | 0.7 (default) |
-| 3 | `<bousou-rampage-xl:0.7>` | concept | words: angry; expression: angry | bousou, angry, rampage | 0.7 (default) |
+| 1 | `<d-erica-tendi-lower-decks-pony:0.7>` | concept | words: armor, hair, sword; clothing/outfit: armor; object/prop: weapon | dericatendi, green skin, green hair | 0.7 (default) |
+| 2 | `<bousou-rampage-xl:0.7>` | concept | words: angry; expression: angry | bousou, angry, rampage | 0.7 (default) |
+| 3 | `<elf-drow-xl:0.7>` | concept | words: elf, fantasy; subject/character: elf; concept/intent: fantasy | — (slug only) | 0.7 (default) |
 | 4 | `<under-lighting-xl:0.7>` | concept | words: below; pose/action/camera: from below | Light_from_below | 0.7 (default) |
-| 5 | `<airgenasi-fantasy-xl:0.7>` | concept | words: fantasy; concept/intent: fantasy | AirGenasi | 0.7 (default) |
-| 6 | `<changeling-xl:0.7>` | concept | words: dark, hair; style/medium: dark gothic; anatomy: hair | Changeling, gray skin, white eyes | 0.7 (default) |
+| 5 | `<deshira-the-lust-city-pony:0.7>` | concept | words: dark, hair; concept/intent: outdoors; style/medium: dark gothic | deshira, dark skin, very dark skin | 0.7 (default) |
+| 6 | `<airgenasi-fantasy-xl:0.7>` | concept | words: fantasy; concept/intent: fantasy | AirGenasi | 0.7 (default) |
 
 Stacking notes: Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
 
@@ -75,8 +75,8 @@ Prompt reads as: subject: woman; concept: outdoors, lighting; clothing: latex, h
 | 2 | `<kubrick-stare-ill:0.7>` | style | words: looking, smirk, viewer; expression: seductive, eye contact | kubrikstare, head tilt, eyes looking up | 0.7 (default) |
 | 3 | `<city-worlds15-xl:0.7>` | concept | words: city; concept/intent: outdoors; style/medium: neon cyberpunk | citybkg | 0.7 (default) |
 | 4 | `<bss-styles-pony-xl:0.7>` | concept | words: lights, neon; subject/character: woman; concept/intent: lighting | NEOST, neon lights | 0.7 (default) |
-| 5 | `<Soviet Gothic Architecture Buildings NoobAI AD - v1.0 - Soviet_Gothic_Architecture_Buildings_NoobAI_AD:0.75>` | style | words: city; concept/intent: outdoors | Soviet_Gothic, city, building | 0.75 (source) |
-| 6 | `<kneeling-upright-xl:0.7>` | concept | words: kneeling; pose/action/camera: kneeling; adds: sex | kneeling upright sex from behind | 0.7 (default) |
+| 5 | `<kneeling-ponytail-grab-ill:0.8>` | pose | words: kneeling; pose/action/camera: kneeling | — (slug only) | 0.8 (source) |
+| 6 | `<Soviet Gothic Architecture Buildings NoobAI AD - v1.0 - Soviet_Gothic_Architecture_Buildings_NoobAI_AD:0.75>` | style | words: city; concept/intent: outdoors | Soviet_Gothic, city, building | 0.75 (source) |
 
 Stacking notes: Two or more style LoRAs fight each other: keep one, or halve both weights. Mixed families in one stack: keep every LoRA in the checkpoint's family (illustrious, pony). Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
 

@@ -4,6 +4,28 @@ Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates
 
 ## 2026-11-30
 
+Moved candidate→available 0, added 0, became on Graydient 2328, removed 0, new candidates 0; HF files +0/-0.
+
+HF-only LoRAs that are now on Graydient:
+- `twitching-pussy-anima` (anima/anatomy) — twitching_pussy, x-ray, cross-section — https://civitai.com/models/2708912?modelVersionId=3042888
+- `tentacle-infested-breasts-womb-il-anima` (anima/anatomy) — breast infested with tentacles, breast-x-ray, womb infested with tentacles, x-ray — https://civitai.com/models/3014736?modelVersionId=3425499
+- `head-insertion-in-pussy-anima` (anima/anatomy) — hip01, head insertion, head in pussy, large insertion, bulging pussy — https://civitai.com/models/1699704?modelVersionId=3070911
+- `tentacle-breast-coiling-concept-for-anima` (anima/anatomy) — tentacle breasts coiling — https://civitai.com/models/3061233?modelVersionId=3484014
+- `cure-white-futari-wa-pretty-cure-anima` (anima/anatomy) — (cure_white), (blue eyes, black hair, long hair, swept bangs, topknot, blue heart brooch, white hair bow, heart earrings, large breasts), (cure white costume, light blue frills, white chest bow, white capelet, white dress, white arm warmers, blue waist straps, pink belt pouch), (white leg warmers, white boots, large feet) — https://civitai.com/models/3058743?modelVersionId=3480379
+- `licking-testicles-v2-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/3066972?modelVersionId=3492211
+- `cure-black-futari-wa-pretty-cure-anima` (anima/anatomy) — (cure_black), (brown eyes, blonde hair, short hair, long swept bangs, silver heart earrings, large breasts), (cure black costume, pink frills, pink trim, pink chest bow, black high neck, purple see-through neckline, black capelet, black crop top, black elbow gloves, sleeveless, midriff, navel, dark pink heart brooch, dark pink belt, belt pouch, miniskirt, black bike shorts, bike shorts under skirt), (black leg warmers), (red boots, large feet) — https://civitai.com/models/3056335?modelVersionId=3476815
+- `tentacle-breast-sucking-concept-for-anima` (anima/anatomy) — tentacle breast sucking, milking tentacles — https://civitai.com/models/3062726?modelVersionId=3486158
+- `breast-press-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/3064942?modelVersionId=3489413
+- `spurting-pussy-juice-anima` (anima/anatomy) — massive genital fluids, spurting pussy juice, gushing pussy juice,, excessive pussy juice, — https://civitai.com/models/3067736?modelVersionId=3493389
+- `concept-double-breast-sucking-double-nippl-anima` (anima/anatomy) — double breast sucking, breasts squeezed together — https://civitai.com/models/3059381?modelVersionId=3481321
+- `tentacle-horizontal-breast-wrap-anima` (anima/anatomy) — tentacle_horizontal_breast_wrap — https://civitai.com/models/3060232?modelVersionId=3482584
+- `nonhuman-penises-anima` (anima/anatomy) — canine penis, dolphin penis, dragon penis, equine penis, feline penis — https://civitai.com/models/3052565?modelVersionId=3471739
+- `detailed-nipples-and-areolas-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/2684875?modelVersionId=3457586
+- `all-the-way-through-penis-v2-anima` (anima/anatomy) — all the way through,penis out mouth,impaled by penis,, neck through bulge, extreme penetration, all bulge, — https://civitai.com/models/3040715?modelVersionId=3484678
+- … and 2313 more
+
+## 2026-11-30
+
 Moved candidate→available 448, added 2062, became on Graydient 0, removed 0, new candidates 1229; HF files +2903/-0.
 
 Candidates now on Graydient (moved to available):

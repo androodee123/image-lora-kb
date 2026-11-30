@@ -13,7 +13,9 @@
 | `pvc-figure-xl` | PVC figure | not stated | 2431 |  | [link](https://civitai.com/models/133558?modelVersionId=147033) |
 | `gstr-g-string-sd1-5-xl` | gstr, ystr | not stated | 1514 | Now with SDXL! | [link](https://civitai.com/models/325158?modelVersionId=388651) |
 | `cumgalora-xl` | CumgaLoRa | not stated | 880 |  | [link](https://civitai.com/models/1933788?modelVersionId=2188713) |
+| `cortana-xl-sd-1-5-f1d-zib-xl` | Cortana | not stated | 630 | xl v1.0 | [link](https://civitai.com/models/200282?modelVersionId=225378) |
 | `takagi-and-chii-xl` | 2girls, mother and daughter, age difference, takagi-san, nishikata chii, | not stated | 568 |  | [link](https://civitai.com/models/976658?modelVersionId=1093774) |
+| `make-em-thicc-bustyfier-xl` | bustylora | not stated | 422 | Flux Model is trained on 1000 images of diverse thicc and busty women. about 50/50 mix of amateur and professi | [link](https://civitai.com/models/550708?modelVersionId=612863) |
 | `bagged-xl` | not stated | not stated | 414 | Plastic bag for consensual BDSM fun! | [link](https://civitai.com/models/853194?modelVersionId=954596) |
 | `toilet-slave-il-sd-xl` | T0ilet-sl4ve, toilet, bound, bdsm | not stated | 374 |  | [link](https://civitai.com/models/1561517?modelVersionId=1767032) |
 | `indian-scout-bobber-motorcycle-xl` | Scout Bobber, motorcycle | not stated | 261 |  | [link](https://civitai.com/models/610941?modelVersionId=682931) |
@@ -35,6 +37,7 @@
 | `olga-v1-xl` | not stated | not stated | 124 |  | [link](https://civitai.com/models/3024098?modelVersionId=3434204) |
 | `human-motorcycle-living-bike-il-sd-xl` | hum4n_m0t0rcycle, motorcycle, object transformation | not stated | 116 |  | [link](https://civitai.com/models/1484425?modelVersionId=1679470) |
 | `civchan-sd-flux-xl` | Civchan, pink hair, purple eyes, maid outfit | not stated | 115 |  | [link](https://civitai.com/models/1444802?modelVersionId=1633388) |
+| `il-osteospermum-xl` | Osteospermum,, flower,leaf, | not stated | 111 | 気づいたら、めっちゃ使ってもらってる、嬉しい!　ありがとうございます! オステオスペルマムです。 なんやそれ、と言われそうですが、オステオスペルマム(花)のLoRAです。 ガーデニングが趣味なので、熱に浮かされたついでに | [link](https://civitai.com/models/1516221?modelVersionId=1715870) |
 | `throat-sit-2-xl` | _throat_sit_V2_ | not stated | 108 |  | [link](https://civitai.com/models/1927379?modelVersionId=2181411) |
 | `toilet-symbol-il-sd-xl` | Toilet symbol on back, Toilet symbol on breast, Toilet symbol on shoulder, Toile | not stated | 106 | Puts a toilet symbol on your favorite character. Have fun! | [link](https://civitai.com/models/1714027?modelVersionId=1939682) |
 | `black-dames-xl` | BW3, 1girl, solo, dark-skinned female, black hair, jewelry, large breasts, looki | not stated | 97 |  | [link](https://civitai.com/models/2725597?modelVersionId=3063502) |
@@ -51,6 +54,7 @@
 | `miss-pasternak-xl` | GrannyG, 1girl, solo, white hair, old, high heels,, thighhighs,, breasts, female | not stated | 76 |  | [link](https://civitai.com/models/2711732?modelVersionId=3046402) |
 | `perverted-passenger-xl` | not stated | not stated | 75 |  | [link](https://civitai.com/models/2321584?modelVersionId=2611728) |
 | `torso-onahole-il-z-sd-xl` | Torso_onahole | not stated | 75 | Why have a normal onahole when you can have a torso onahole? Way more fun and exciting. Have fun! | [link](https://civitai.com/models/2341734?modelVersionId=2634038) |
+| `piper-wright-fallout-4-xl` | not stated | not stated | 74 |  | [link](https://civitai.com/models/1470187?modelVersionId=1662895) |
 | `hot-milf-kelli-w-xl` | HMKW | not stated | 71 | V1.0=Orginal | [link](https://civitai.com/models/2901956?modelVersionId=3281469) |
 | `hinano-xl-2` | not stated | not stated | 68 |  | [link](https://civitai.com/models/2354996?modelVersionId=2648652) |
 | `nanako-xl-2` | not stated | not stated | 67 |  | [link](https://civitai.com/models/2351735?modelVersionId=2645033) |
@@ -98,6 +102,7 @@
 | `yamashina-ryouko-xl` | not stated | not stated | 46 |  | [link](https://civitai.com/models/2400520?modelVersionId=2699064) |
 | `russelior-von-diamante-xl` | not stated | not stated | 45 |  | [link](https://civitai.com/models/2305570?modelVersionId=2594097) |
 | `senior-ohkami-xl` | not stated | not stated | 45 |  | [link](https://civitai.com/models/2305717?modelVersionId=2594263) |
+| `thicccurvystyle-minimax-zit-sd-xl` | ThiccCurvyStyle | not stated | 45 |  | [link](https://civitai.com/models/3007589?modelVersionId=3421431) |
 | `hiromi-xl` | not stated | not stated | 44 |  | [link](https://civitai.com/models/2375395?modelVersionId=2671362) |
 | `asaka-xl` | not stated | not stated | 43 |  | [link](https://civitai.com/models/2324297?modelVersionId=2614680) |
 | `hairy-female-concept-xl` | not stated | not stated | 43 |  | [link](https://civitai.com/models/2532645?modelVersionId=3223978) |
@@ -129,6 +134,7 @@
 | `tika-xl` | not stated | not stated | 26 |  | [link](https://civitai.com/models/2994955?modelVersionId=3396585) |
 | `Private Jet Cabin Interior Lifestyle Scene Backdrop SDXL LoRA - v1.0 - scene_private_jet_cabin_interior_v1` | not stated | not stated | 25 |  | [link](https://civitai.com/models/2871730?modelVersionId=3244666) |
 | `iceteastyle-xl` | not stated | not stated | 24 |  | [link](https://civitai.com/models/3022653?modelVersionId=3432333) |
+| `sora-otokonoko-xl` | sora_otokonoko | not stated | 24 |  | [link](https://civitai.com/models/3065865?modelVersionId=3490740) |
 | `bedroom-environment-01-xl` | mdl_evlocbedroom01_cy | not stated | 23 |  | [link](https://civitai.com/models/3048038?modelVersionId=3465758) |
 | `bedroom-environment-08-xl` | mdl_evlocbedroom08_cy | not stated | 22 |  | [link](https://civitai.com/models/3048040?modelVersionId=3465762) |
 | `sakura-uzuki-xl` | Sakura Uzuki | not stated | 21 |  | [link](https://civitai.com/models/3049248?modelVersionId=3467376) |
@@ -140,9 +146,3 @@
 | `julius-zimmerman-violet-parr-xl` | not stated | not stated | 11 |  | [link](https://civitai.com/models/3008933?modelVersionId=3414413) |
 | `purple-panda-starry-tail-red-panda-xl` | purple panda. starry tail, red panda, | not stated | 11 |  | [link](https://civitai.com/models/3047727?modelVersionId=3465311) |
 | `flaccid-sdxl` | not stated | not stated |  |  |  |
-| `cortana-xl-sd-1-5-f1d-zib-xl` **[HF only]** | Cortana | not stated | 630 | xl v1.0 | [link](https://civitai.com/models/200282?modelVersionId=225378) |
-| `make-em-thicc-bustyfier-xl` **[HF only]** | bustylora | not stated | 422 | Flux Model is trained on 1000 images of diverse thicc and busty women. about 50/50 mix of amateur and professi | [link](https://civitai.com/models/550708?modelVersionId=612863) |
-| `il-osteospermum-xl` **[HF only]** | Osteospermum,, flower,leaf, | not stated | 111 | 気づいたら、めっちゃ使ってもらってる、嬉しい!　ありがとうございます! オステオスペルマムです。 なんやそれ、と言われそうですが、オステオスペルマム(花)のLoRAです。 ガーデニングが趣味なので、熱に浮かされたついでに | [link](https://civitai.com/models/1516221?modelVersionId=1715870) |
-| `piper-wright-fallout-4-xl` **[HF only]** | not stated | not stated | 74 |  | [link](https://civitai.com/models/1470187?modelVersionId=1662895) |
-| `thicccurvystyle-minimax-zit-sd-xl` **[HF only]** | ThiccCurvyStyle | not stated | 45 |  | [link](https://civitai.com/models/3007589?modelVersionId=3421431) |
-| `sora-otokonoko-xl` **[HF only]** | sora_otokonoko | not stated | 24 |  | [link](https://civitai.com/models/3065865?modelVersionId=3490740) |

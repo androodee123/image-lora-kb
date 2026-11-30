@@ -61,9 +61,11 @@
 | `futa-on-futa-pony` | futa on futa, 2futanari, *see notes* | not stated | 1089 | Refined training data, refined training prompt for improved accuracy and precision in various futa-on-futa pos | [link](https://civitai.com/models/1664121?modelVersionId=1938512) |
 | `testicle-grab-grabbing-balls-cbt-ballbusti-pony` | grabbing testicles,, crush,,  pulling, | not stated | 1051 | Commissioned LoRA. Comment or message me to let me know what to create next. I make whatever is most requested | [link](https://civitai.com/models/1207602?modelVersionId=1392785) |
 | `sitting-cross-legged-with-one-foot-out-pony` | sitting cross legged,, 1girl, feet, crossed legs, sitting,,  barefoot, soles, na | not stated | 1048 | As requested, here's the LoRA. Comment or message me to let me know what to create next. I make whatever is mo | [link](https://civitai.com/models/1138337?modelVersionId=1443892) |
+| `foot-insertion-ponyxl-pony` | footinsertion | not stated | 1044 | This LoRA adds foot insertion to PonyXL. I'm still working on it, this is like v5 already but, I really want t | [link](https://civitai.com/models/643069?modelVersionId=719301) |
 | `futa-hanging-balls-from-behind-pony` | not stated | not stated | 1037 |  | [link](https://civitai.com/models/520905?modelVersionId=705844) |
 | `pov-buttjob-assjob-small-penis-sph-spa-pony` | small penis, buttjob, pov, assjob, ass, cum,, 1girl, | not stated | 1036 | As requested, here's the LoRA. Comment or message me to let me know what to create next. I make whatever is mo | [link](https://civitai.com/models/816672?modelVersionId=1157132) |
 | `futa-is-bigger-pony` | not stated | not stated | 1020 |  | [link](https://civitai.com/models/701966?modelVersionId=785404) |
+| `pussyburster-pony` | pussyburster, birthing monster, monster, alien, vaginal insertion | not stated | 1019 | Sequel to the asshugger model, now your waifu gives birth to aliens Hi-ResFix and Adetailer recommended Unstab | [link](https://civitai.com/models/477556?modelVersionId=531137) |
 | `Putting You in Your Place Femdom Foot to Chest Pose PONY - v1.0 - hud_f3mdom_k1ck_XLP` | 1girl, hud_f3mdom_k1ck, femdom, leg up, high heels, kicking, 1boy, nude, penis,, | not stated | 1006 |  | [link](https://civitai.com/models/704816?modelVersionId=788374) |
 | `pov-penis-trample-stepping-on-balls-comm-pony-3` | crotch pov, stepping on penis, stomp, cbt, femdom, stomp | not stated | 984 | hopefully less cooked | [link](https://civitai.com/models/783332?modelVersionId=877165) |
 | `pov-sucking-on-balls-2girls-both-balls-in-pony` | both balls in mouth, pov crotch, ,  1girl, 1boy, pov,, duo, oral, fellatio, :>=, | not stated | 931 | As requested, here's the LoRA. Comment or message me to let me know what to create next. I make whatever is mo | [link](https://civitai.com/models/1361482?modelVersionId=1538085) |
@@ -101,12 +103,15 @@
 | `high-profile-breasts-xl` | not stated | not stated | 496 | Krea 2: I am finally on krea 2 and with it this new version of my fake tits lora. So far it works well. You ju | [link](https://civitai.com/models/1932906?modelVersionId=2255339) |
 | `crack_anus` | crack anus | not stated | 486 | crack anus Illustrious | [link](https://civitai.com/models/1324037?modelVersionId=1494834) |
 | `forearm-cock-forearm-penis-il-sd-pony` | For4rm_c0ck | not stated | 481 | Creates a forearm cock pose, have fun! | [link](https://civitai.com/models/1250951?modelVersionId=1410187) |
+| `belly-inside-view-pony` | X-ray | not stated | 473 | Belly inside x-ray | [link](https://civitai.com/models/1331717?modelVersionId=1503813) |
 | `testiclesucking-pony` | 1girl, 1boy, ball suck, penis | not stated | 468 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2084442?modelVersionId=2358468) |
 | `nipple-cutout-pony` | Pony, nipple cutout | not stated | 455 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2076871?modelVersionId=2362515) |
 | `face-pushed-into-wall-il-sd-pony` | face pushed into wall, against wall, face into wall, pushing head | not stated | 454 |  | [link](https://civitai.com/models/1691628?modelVersionId=1914452) |
 | `pov-penis-trample-stepping-on-balls-comm-pony-2` | male pov, pov, crotch trample, , stepping on penis,, stepping on balls, , from s | not stated | 448 |  | [link](https://civitai.com/models/783332?modelVersionId=1178352) |
+| `bimbos-huge-fake-lips-breasts-pony` | lip filler, fake lips, big lips, huge lips, gigantic lips, bimbo, makeup, fake b | not stated | 444 | make real looking, ridiculously big lips/bimbos with lip filler, fake breasts, makeup, accessories and aesthet | [link](https://civitai.com/models/2117714?modelVersionId=2395641) |
 | `flt-futa-pony` | flt futa | not stated | 411 | What I aimed for and achieved: Improved facial details, along with a matte finish and gentle gradients. What m | [link](https://civitai.com/models/1641762?modelVersionId=1986490) |
 | `braceface-pony` | braceface | not stated | 393 | Applies orthodontic braces that don't look like torture devices or janky teeth. | [link](https://civitai.com/models/1505664?modelVersionId=1812011) |
+| `detailed-nipples-and-areolas-pony` | not stated | 0.7 to 1.1 | 393 | The goal of this LoRA is to enhance the detail of nipples and areolas. Additionally, it can slightly improve t | [link](https://civitai.com/models/2684875?modelVersionId=3166861) |
 | `hairbeehive-hairdo-commission-pony` | beehive hairdo | not stated | 391 | TAGS: beehive hairdo all bangs should work with it | [link](https://civitai.com/models/855704?modelVersionId=957423) |
 | `ohogao-o-face-ahegao-il-sd-pony` | ohogao,  puckered lips, trembling, tearing up,  v-shaped eyebrows, rolling eyes, | not stated | 390 | Ohogao is a type of ahegao orgasm face where the mouth is in an ovular O shape with puckered lips, sometimes w | [link](https://civitai.com/models/1896670?modelVersionId=2147008) |
 | `hairy-trans-women-pony` | TGHairy | not stated | 385 | It's so hard to get a good hairy trans woman on this site -- this should help with that. | [link](https://civitai.com/models/1921593?modelVersionId=2174906) |
@@ -144,25 +149,31 @@
 | `doll-face-retro-pony` | DollfaceRetro | not stated | 183 | Do you find that your gens of retro trans women don't have the same glamorous doll look that the ladies in old | [link](https://civitai.com/models/2486388?modelVersionId=2795401) |
 | `dragged-away-by-hair-dragging-away-il-sd-pony` | Dragged away by hair | not stated | 176 | Drag her away by her hair. Have fun! | [link](https://civitai.com/models/2146503?modelVersionId=2427851) |
 | `trans-girl-ass-eat-pony` | TGAssEat | not stated | 175 | This will help you make trans girls getting their ass eaten. It also does ball licking pretty well, turns out. | [link](https://civitai.com/models/2446111?modelVersionId=2750395) |
+| `underbutt-pony` | not stated | not stated | 175 | cheeks | [link](https://civitai.com/models/2346513?modelVersionId=2639323) |
 | `giantess-foot-crush-under-foot-poll-winner-pony` | giantess, underfoot, size difference,,  ass, soles,, 2girls,, 1girl, 1boy, , fro | not stated | 174 | This won the poll, here's the LoRA.  Comment or message me to let me know what to create next. I make whatever | [link](https://civitai.com/models/1360671?modelVersionId=1537135) |
 | `above-futa-pony` | not stated | not stated | 172 | V1 | [link](https://civitai.com/models/970167?modelVersionId=1086299) |
 | `teefs-diastema-big-teeth-pony` | teefs44 | not stated | 170 |  | [link](https://civitai.com/models/2009614?modelVersionId=2274520) |
+| `butt-heart-meme-pony` | beart, from behind, ass focus | not stated | 169 | the biggest symbol of love, ass | [link](https://civitai.com/models/2526607?modelVersionId=2839618) |
 | `chiro-ahegao-face-il-commission-pony` | Ch1r0, flatout_tongue, swirly_tongue, ahegao | not stated | 169 | Improved Chiro ahegao faces, "flatout_tongue" should be more flat while "swirly_tongue" should be more erotic, | [link](https://civitai.com/models/1766303?modelVersionId=1998945) |
 | `face-against-glass-pony` | squashed face, huge lips, face on glass, pressed face, pressed mouth, pressed li | not stated | 169 | Pushes your character's face right against the glass. Perfect for cute scenes, BDSM, rough sex, and many sampl | [link](https://civitai.com/models/1681120?modelVersionId=1902815) |
 | `penis-chokehold-cock-choking-choking-with-pony` | big penis, choking with cock, cock choking, penis chokehold | not stated | 168 | I love in porn (BBC more often) when the guy wraps his huge dick around a girl's neck and it's big enough to c | [link](https://civitai.com/models/1887972?modelVersionId=2136992) |
 | `futa-world-cleo-pony` | Face: Cleo, thick eyebrows, brown eyebrows, delicate nose, soft lips., Hair: Sho | not stated | 167 |  | [link](https://civitai.com/models/2914677?modelVersionId=3297347) |
+| `fingering-bj-pony` | finbj | not stated | 166 | pop a finger in that boys ass - also really good at doing self-suck? | [link](https://civitai.com/models/2656137?modelVersionId=2982548) |
 | `goth-alt-futa-pony` | not stated | not stated | 166 |  | [link](https://civitai.com/models/1155320?modelVersionId=1299363) |
 | `butt-slam-ass-slam-ass-stomp-butt-stomp-gr-pony` | butt_slam | not stated | 161 | Slam that huge ass down with this butt slam LoRA, have fun! | [link](https://civitai.com/models/1785431?modelVersionId=2020660) |
 | `clayface-monster-form-anm-il-nb-pdxl-pony` | clayface, mud, mud creature, absorption | not stated | 161 | Oh no! The Muddy Monstrous Menace Clayface has come for your waifu! What will you do? ... Anm_v1: Perhaps a bi | [link](https://civitai.com/models/1208754?modelVersionId=1510373) |
 | `high-profile-breast-implants-2-0-pony-2` | not stated | not stated | 157 | Krea 2: I am finally on krea 2 and with it this new version of my fake tits lora. So far it works well. You ju | [link](https://civitai.com/models/1932906?modelVersionId=2187705) |
 | `crazy-expression-crazy-face-creepy-express-pony` | gesugao, crazy smile, crazy eyes glowing eyes parted lips | not stated | 156 | Gives your favorite character a crazy expression. Have fun! | [link](https://civitai.com/models/1970991?modelVersionId=2230908) |
 | `double-buttjob-double-assjob-il-sd-pony` | double_buttjob | not stated | 155 | Makes characters do a double buttjob, squeezing their asses together to make a cock pop with jizz. Have fun! | [link](https://civitai.com/models/1655622?modelVersionId=1873947) |
+| `flared-cock-pony` | not stated | not stated | 150 |  | [link](https://civitai.com/models/1818880?modelVersionId=2058332) |
 | `futa-wide-dick-pony` | not stated | not stated | 148 |  | [link](https://civitai.com/models/1011773?modelVersionId=1134186) |
 | `futa-on-futa-pov-pony` | not stated | not stated | 144 | new trial of futa on futa | [link](https://civitai.com/models/952638?modelVersionId=1757721) |
 | `high-profile-breast-implants-2-0-pony` | not stated | not stated | 137 | Krea 2: I am finally on krea 2 and with it this new version of my fake tits lora. So far it works well. You ju | [link](https://civitai.com/models/1932906?modelVersionId=2255326) |
 | `penis-under-another-s-clothes-il-sd-pony` | penis under another's clothes | not stated | 136 |  | [link](https://civitai.com/models/2035369?modelVersionId=2303621) |
+| `boob-grab-pony` | bgrb | not stated | 134 | get your hands on those perky things | [link](https://civitai.com/models/2842075?modelVersionId=3208394) |
 | `ass-storage-holding-object-with-ass-object-pony` | Ass storage, holding object between buttocks, object between ass | not stated | 127 | Lets your favorite character hold an object between their ass cheeks (like a wand, soda can, water bottle, pho | [link](https://civitai.com/models/1890769?modelVersionId=2140151) |
 | `80-inch-ass-biggest-ass-il-sd-flux-pony` | 80-inch-ass, hyper ass | not stated | 121 | Makes a woman with a massive 80 inch ass. Have fun! | [link](https://civitai.com/models/1509570?modelVersionId=1707572) |
+| `70s-flipped-hair-pony` | not stated | not stated | 119 | thought it was a cute hairstyle | [link](https://civitai.com/models/2325263?modelVersionId=2615770) |
 | `balls-on-head-testicles-on-head-il-sd-pony` | Balls-on-head | not stated | 119 | Put balls on your favorite character's head. Have fun! | [link](https://civitai.com/models/2279340?modelVersionId=2565399) |
 | `spit-on-face-spitting-on-face-il-sd-pony` | Spitting on face | not stated | 116 | Spit in your favorite character's face (or mouth). Have fun! | [link](https://civitai.com/models/2066221?modelVersionId=2338059) |
 | `futa-world-nox-pony` | Face: Nox, 18yo, pale skin, thin eyebrows, straight eyebrows, defined eyelashes, | not stated | 115 |  | [link](https://civitai.com/models/2991242?modelVersionId=3391974) |
@@ -176,51 +187,40 @@
 | `futa-world-victoria-pony` | Victoria, dusky rose pink hair, medium length, layered wavy, center part, large  | not stated | 99 |  | [link](https://civitai.com/models/2588123?modelVersionId=2907434) |
 | `blacked-eye-censor-il-z-sd-pony` | Black censor eye bar, text BLACKED, eye bar writing | not stated | 98 | Combines the eye censor fetish with some nice IR text. Now your favorite waifu can be blacked. Works well depe | [link](https://civitai.com/models/2330811?modelVersionId=2621890) |
 | `futa-world-hazel-pony` | Face: Hazel, pale fair skin, soft oval face, slim jawline, delicate pointed chin | not stated | 97 |  | [link](https://civitai.com/models/2797819?modelVersionId=3153717) |
+| `butt-pillow-v1-pony` | bupi | not stated | 92 | rest your head somewhere soft | [link](https://civitai.com/models/2656176?modelVersionId=2982586) |
 | `oc-max-smith-futa-femboy-pony` | 1boy, femboy, Max-S, light skinned femboy, dark red hair, short hair, ponytail,  | not stated | 92 |  | [link](https://civitai.com/models/1697637?modelVersionId=2822629) |
 | `smacking-balls-with-object-cbt-ball-bustin-pony-4` | smacking testicles, object, , futanari, ,  squish, , testicles, penis,, holding, | not stated | 92 |  | [link](https://civitai.com/models/1310834?modelVersionId=1491846) |
 | `covering-breasts-with-one-arm-armbra-il-sd-pony` | Covering breasts with one arm, armbra | not stated | 89 | This is a sexy and common pose, yet there was no good tag for it. After lots of searching I found "armbra" was | [link](https://civitai.com/models/2203024?modelVersionId=2480420) |
 | `foot-on-breasts-step-on-breasts-trampling-pony` | St3pping_on_breast, foot on breast, breast trample, stepping, foot, stepping on  | not stated | 84 | Steps on her breasts, have fun! | [link](https://civitai.com/models/2486225?modelVersionId=2795254) |
 | `exaggerated-hourglass-figure-thicc-bimbo-pony` | Exaggerated_Hourglass_Figure, giant breasts, thin waist, wide hips, huge ass | not stated | 82 | Creates a thicc, exaggerated hourglass figure consistently. Have fun! | [link](https://civitai.com/models/2718921?modelVersionId=3055369) |
 | `futa-world-jade-pony` | Face: Jade, pale skin, oval face, high cheekbones, straight nose, dark eyeliner, | not stated | 80 |  | [link](https://civitai.com/models/2970324?modelVersionId=3365936) |
+| `duck-lips-pony` | not stated | not stated | 79 | lipsss | [link](https://civitai.com/models/2398333?modelVersionId=2696607) |
 | `futa-world-vesper-pony` | Face: Vesper, pale skin, thin eyebrows, angry eyebrows, long eyelashes, black ma | not stated | 77 |  | [link](https://civitai.com/models/2975687?modelVersionId=3372598) |
 | `high-kick-cameltoe-pony` | hkct | not stated | 70 | lucky you | [link](https://civitai.com/models/2929236?modelVersionId=3315063) |
+| `pussycat-sfw-pony-2-2` | pcat1girl | not stated | 69 | not actually sfw, it's just a meme. | [link](https://civitai.com/models/2419757?modelVersionId=2720502) |
 | `large-areolas-02-concept-pony` | not stated | not stated | 68 |  | [link](https://civitai.com/models/3040100?modelVersionId=3455325) |
 | `breeding-mount-futa-breeding-horse-onahole-pony` | breeding mount, futanari,penis,testicle,standing, trembling, motion lines | not stated | 64 | She's training on a breeding mount and ready to turn your asshole inside out. Have fun! | [link](https://civitai.com/models/2743769?modelVersionId=3086019) |
+| `pussycat-sfw-pony` | pcat, pussy | not stated | 63 | not actually sfw, it's just a meme. | [link](https://civitai.com/models/2419757?modelVersionId=2739462) |
 | `shizuna-yuuki-nihon-futa-reibaishi-oni-yok-pony` | sh1zun4nr | not stated | 63 |  | [link](https://civitai.com/models/1418332?modelVersionId=1603127) |
+| `breast-shadow-trend-meme-pony` | bsh4d0w | not stated | 61 | make it look like the shadow has grabberd her breast | [link](https://civitai.com/models/2565805?modelVersionId=2883048) |
+| `glossy-lips-pony` | glips | not stated | 60 | for your lips to be shiny. try using it with adetailer for best results | [link](https://civitai.com/models/2641118?modelVersionId=2965531) |
+| `tubies-tuberous-breast-for-pony` | tubies | not stated | 55 | First attempt at a concept LORA. Tuberous breasts - Always loved these weird titties havent seen a Lora for th | [link](https://civitai.com/models/3059608?modelVersionId=3481625) |
+| `butt-pillow-v3-pony` | bupi | not stated | 46 | rest your head somewhere soft | [link](https://civitai.com/models/2656176?modelVersionId=3410203) |
 | `big-dom-small-sub-futanari-pony` | big dom small sub, futanari, size difference, breast size difference, cock size  | not stated | 44 |  | [link](https://civitai.com/models/3037319?modelVersionId=3451523) |
+| `sneer-teeth-pony` | sneteef | not stated | 44 | need them to be licking a certain way | [link](https://civitai.com/models/2884373?modelVersionId=3260360) |
 | `brunette-futa-fighter-amy-pony` | futa_fighter | not stated | 40 |  | [link](https://civitai.com/models/1608202?modelVersionId=1819931) |
+| `futa-world-morrigan-ill` | Face: Morrigan, 18yo, solo, pale skin, goth, heart-shaped face, small chin, heav | not stated | 39 |  | [link](https://civitai.com/models/3066362?modelVersionId=3491358) |
 | `mouth-full-of-cock-impossible-fit-oral-unh-pony` | Mouth Full of Cock, Impossible Fit, Oral sex, Unhinged Jaw, thick penis, huge pe | not stated | 37 | When regular oral sex won't do and you need her mouth really stuffed with cock. Have fun! | [link](https://civitai.com/models/3001756?modelVersionId=3405152) |
 | `futanari-worldine-pony` | not stated | not stated | 36 | THIS IS MY FUTANARI WORLIDLINE ENJOY MAKING FUTANARI WOMAN IN THIS MODEL ALL GIRLS WITH HUGE ASSES AND COCKS E | [link](https://civitai.com/models/2980375?modelVersionId=3378442) |
 | `butt-pillow-pony` | bupi | not stated | 35 | rest your head somewhere soft | [link](https://civitai.com/models/2656176?modelVersionId=3373719) |
 | `gothic-futa-world-pony` | not stated | not stated | 27 | FUTA MODEL | [link](https://civitai.com/models/2955382?modelVersionId=3347607) |
 | `small-sub-big-dom-futanari-pony` | small sub big dom, size difference | not stated | 26 |  | [link](https://civitai.com/models/3054091?modelVersionId=3473767) |
 | `hair-slicked-backwards-pony` | not stated | not stated | 25 |  | [link](https://civitai.com/models/3017203?modelVersionId=3425259) |
+| `sea-hag-popeye-pony` | pshag | not stated | 19 | use the provided prompts in the images | [link](https://civitai.com/models/2914725?modelVersionId=3297414) |
 | `Prominent-clitoris_epoch_10-pony` | not stated | not stated |  |  |  |
 | `clrscantchair-pony` | not stated | not stated |  |  |  |
 | `futa-taker-pov-concept-pony` | not stated | not stated |  |  |  |
 | `nipple_extender2-pony` | not stated | not stated |  |  |  |
-| `foot-insertion-ponyxl-pony` **[HF only]** | footinsertion | not stated | 1044 | This LoRA adds foot insertion to PonyXL. I'm still working on it, this is like v5 already but, I really want t | [link](https://civitai.com/models/643069?modelVersionId=719301) |
-| `pussyburster-pony` **[HF only]** | pussyburster, birthing monster, monster, alien, vaginal insertion | not stated | 1019 | Sequel to the asshugger model, now your waifu gives birth to aliens Hi-ResFix and Adetailer recommended Unstab | [link](https://civitai.com/models/477556?modelVersionId=531137) |
-| `belly-inside-view-pony` **[HF only]** | X-ray | not stated | 473 | Belly inside x-ray | [link](https://civitai.com/models/1331717?modelVersionId=1503813) |
-| `bimbos-huge-fake-lips-breasts-pony` **[HF only]** | lip filler, fake lips, big lips, huge lips, gigantic lips, bimbo, makeup, fake b | not stated | 444 | make real looking, ridiculously big lips/bimbos with lip filler, fake breasts, makeup, accessories and aesthet | [link](https://civitai.com/models/2117714?modelVersionId=2395641) |
-| `detailed-nipples-and-areolas-pony` **[HF only]** | not stated | 0.7 to 1.1 | 393 | The goal of this LoRA is to enhance the detail of nipples and areolas. Additionally, it can slightly improve t | [link](https://civitai.com/models/2684875?modelVersionId=3166861) |
-| `underbutt-pony` **[HF only]** | not stated | not stated | 175 | cheeks | [link](https://civitai.com/models/2346513?modelVersionId=2639323) |
-| `butt-heart-meme-pony` **[HF only]** | beart, from behind, ass focus | not stated | 169 | the biggest symbol of love, ass | [link](https://civitai.com/models/2526607?modelVersionId=2839618) |
-| `fingering-bj-pony` **[HF only]** | finbj | not stated | 166 | pop a finger in that boys ass - also really good at doing self-suck? | [link](https://civitai.com/models/2656137?modelVersionId=2982548) |
-| `flared-cock-pony` **[HF only]** | not stated | not stated | 150 |  | [link](https://civitai.com/models/1818880?modelVersionId=2058332) |
-| `boob-grab-pony` **[HF only]** | bgrb | not stated | 134 | get your hands on those perky things | [link](https://civitai.com/models/2842075?modelVersionId=3208394) |
-| `70s-flipped-hair-pony` **[HF only]** | not stated | not stated | 119 | thought it was a cute hairstyle | [link](https://civitai.com/models/2325263?modelVersionId=2615770) |
-| `butt-pillow-v1-pony` **[HF only]** | bupi | not stated | 92 | rest your head somewhere soft | [link](https://civitai.com/models/2656176?modelVersionId=2982586) |
-| `duck-lips-pony` **[HF only]** | not stated | not stated | 79 | lipsss | [link](https://civitai.com/models/2398333?modelVersionId=2696607) |
-| `pussycat-sfw-pony-2-2` **[HF only]** | pcat1girl | not stated | 69 | not actually sfw, it's just a meme. | [link](https://civitai.com/models/2419757?modelVersionId=2720502) |
-| `pussycat-sfw-pony` **[HF only]** | pcat, pussy | not stated | 63 | not actually sfw, it's just a meme. | [link](https://civitai.com/models/2419757?modelVersionId=2739462) |
-| `breast-shadow-trend-meme-pony` **[HF only]** | bsh4d0w | not stated | 61 | make it look like the shadow has grabberd her breast | [link](https://civitai.com/models/2565805?modelVersionId=2883048) |
-| `glossy-lips-pony` **[HF only]** | glips | not stated | 60 | for your lips to be shiny. try using it with adetailer for best results | [link](https://civitai.com/models/2641118?modelVersionId=2965531) |
-| `tubies-tuberous-breast-for-pony` **[HF only]** | tubies | not stated | 55 | First attempt at a concept LORA. Tuberous breasts - Always loved these weird titties havent seen a Lora for th | [link](https://civitai.com/models/3059608?modelVersionId=3481625) |
-| `butt-pillow-v3-pony` **[HF only]** | bupi | not stated | 46 | rest your head somewhere soft | [link](https://civitai.com/models/2656176?modelVersionId=3410203) |
-| `sneer-teeth-pony` **[HF only]** | sneteef | not stated | 44 | need them to be licking a certain way | [link](https://civitai.com/models/2884373?modelVersionId=3260360) |
-| `futa-world-morrigan-ill` **[HF only]** | Face: Morrigan, 18yo, solo, pale skin, goth, heart-shaped face, small chin, heav | not stated | 39 |  | [link](https://civitai.com/models/3066362?modelVersionId=3491358) |
-| `sea-hag-popeye-pony` **[HF only]** | pshag | not stated | 19 | use the provided prompts in the images | [link](https://civitai.com/models/2914725?modelVersionId=3297414) |
 | `MCB_hands_pony_epoch_10` **[HF only]** | not stated | not stated |  |  |  |
 | `Marie-pussyplayground_v3_epoch_12-pony` **[HF only]** | not stated | not stated |  |  |  |
 | `mcb-pussy-helper_epoch_10-pony` **[HF only]** | not stated | not stated |  |  |  |

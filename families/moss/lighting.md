@@ -21,5 +21,5 @@
 | `neon-retro-pixxie-moss` | Pixxi3 | not stated | 43 | Based on a previous design of my character Pixxie. I abandoned the design because I couldn’t reliably prompt f | [link](https://civitai.com/models/3055329?modelVersionId=3475386) |
 | `fleshlight` | not stated | not stated |  |  |  |
 | `golden-hour-moss` | not stated | not stated |  |  |  |
+| `living-cocksleeve-living-fleshlight-moss` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light` | not stated | not stated |  |  |  |
-| `living-cocksleeve-living-fleshlight-moss` **[HF only]** | not stated | not stated |  |  |  |

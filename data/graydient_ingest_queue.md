@@ -4,7 +4,7 @@ Top candidates that meet the suggest-ingest rule, by `ingest_priority`. Andrew d
 
 | prio | family | category | name | downloads | trigger | reason | link |
 |---:|---|---|---|---:|---|---|---|
-| 66.2 | pony | style | Not Artists Styles for Pony Diffusion V6 XL | 667740 | abstractionism, brush stroke, traditional media,  | downloads 667740 >= 2x best available (27500) in same family+category | https://civitai.com/models/264290 |
+| 66.2 | pony | style | Not Artists Styles for Pony Diffusion V6 XL | 667740 | abstractionism, brush stroke, traditional media,  | downloads 667740 >= 2x best available (327711) in same family+category | https://civitai.com/models/264290 |
 | 64.7 | sdxl | quality-detail | Detail Tweaker XL | 465671 | unknown | downloads 465671 >= 2x best available (1779) in same family+category | https://civitai.com/models/122359 |
 | 63.7 | sdxl | quality-detail | Nudify XL: Better Bodies | 369670 | large breasts, nude | downloads 369670 >= 2x best available (1779) in same family+category | https://civitai.com/models/9025 |
 | 63.0 | illustrious | anatomy | Hands XL + SD 1.5 + F1D + Pony + Illustrious + zit + ZIB | 314114 | detailed | downloads 314114 >= 2x best available (10931) in same family+category | https://civitai.com/models/200255 |
@@ -13,14 +13,13 @@ Top candidates that meet the suggest-ingest rule, by `ingest_priority`. Andrew d
 | 61.5 | anima | quality-detail | Lenovo UltraReal | 222982 | unknown | downloads 222982 >= 2x best available (8276) in same family+category | https://civitai.com/models/1662740 |
 | 61.5 | sdxl | quality-detail | NSFW POV All In One SDXL (Realistic/Anime/WD14 - 74MB Versio | 222847 | blowjob, butterfly sex, cumshot, doggy style, fivesome, food | downloads 222847 >= 2x best available (1779) in same family+category | https://civitai.com/models/144203 |
 | 61.2 | illustrious | character | All Disney Princess XL LoRA Model from Ralph Breaks the Inte | 209305 | unknown | downloads 209305 >= 2x best available (13616) in same family+category | https://civitai.com/models/212532 |
-| 60.9 | illustrious | style | Aesthetic Quality Modifiers - Masterpiece | 195309 | masterpiece, best quality, very aesthetic | downloads 195309 >= 2x best available (24024) in same family+category | https://civitai.com/models/929497 |
+| 60.9 | illustrious | style | Aesthetic Quality Modifiers - Masterpiece | 195311 | masterpiece, best quality, very aesthetic | downloads 195311 >= 2x best available (24024) in same family+category | https://civitai.com/models/929497 |
 | 60.9 | illustrious | quality-detail | Realistic Skin Texture style (Detailed Skin) XL + SD1.5 + F1 | 195529 | sharp, detailed, cinematic style, cinematic photography styl | downloads 195529 >= 2x best available (17180) in same family+category | https://civitai.com/models/580857 |
 | 60.5 | krea2 | anatomy | Labiaplasty Innie Pussy Adjuster [KR2 K9B ZImage SDXL Qwen C | 176773 | unknown | downloads 176773 >= 2x best available (32481) in same family+category | https://civitai.com/models/112299 |
 | 60.5 | sdxl | style | 3D rendering style | 177723 | 3DMM | downloads 177723 >= 2x best available (3670) in same family+category | https://civitai.com/models/73756 |
 | 60.2 | pony | quality-detail | Pony Amateur ✨ | 167639 | photo, grainy, amateur, lowres, 2000s nostalgia, webcam phot | downloads 167639 >= 2x best available (6585) in same family+category | https://civitai.com/models/480835 |
 | 60.1 | illustrious | quality-detail | Stabilizer IL/NAI/CK | 161491 | unknown | downloads 161491 >= 2x best available (17180) in same family+category | https://civitai.com/models/971952 |
 | 60.1 | anima | character | NiceGirls UltraReal | 161022 | unknown | downloads 161022 >= 2x best available (3480) in same family+category | https://civitai.com/models/1862761 |
-| 59.9 | pony | style | Incase Style [PonyXL] | 155281 | unknown | downloads 155281 >= 2x best available (27500) in same family+category | https://civitai.com/models/300005 |
 | 59.6 | pony | anatomy | [Flux/Pony] Perfect Full Round Breasts & Slim Waist | 143865 | busty breasts | downloads 143865 >= 2x best available (11319) in same family+category | https://civitai.com/models/61099 |
 | 59.4 | illustrious | quality-detail | Detailed Perfection style (Hands + Feet + Face + Body + All  | 139148 | detailed | downloads 139148 >= 2x best available (17180) in same family+category | https://civitai.com/models/411088 |
 | 59.3 | illustrious | clothing | Slingshot swimsuit [SD1.5/Pony/Illustrious/Anima] | 133438 | slingshot swimsuit | downloads 133438 >= 2x best available (6777) in same family+category | https://civitai.com/models/7957 |
@@ -29,7 +28,6 @@ Top candidates that meet the suggest-ingest rule, by `ingest_priority`. Andrew d
 | 58.9 | illustrious | style | Illustrious Style Pack | 121760 | unknown | downloads 121760 >= 2x best available (24024) in same family+category | https://civitai.com/models/1060551 |
 | 58.9 | illustrious | utility | Penis Size Slider - Pony/Illustrious | 123867 | Futanari | downloads 123867 >= 2x best available (12347) in same family+category | https://civitai.com/models/465379 |
 | 58.8 | sdxl | style | Pixel Art XL | 120889 | unknown | downloads 120889 >= 2x best available (3670) in same family+category | https://civitai.com/models/120096 |
-| 58.8 | pony | style | Osorubeshi Pony style LORAs | 119790 | unknown | downloads 119790 >= 2x best available (27500) in same family+category | https://civitai.com/models/350716 |
 | 58.4 | illustrious | style | CAT - Citron Styles | 108788 | c1tr0nCh0s,, spot color, greyscale, monochrome,, foreshorten | downloads 108788 >= 2x best available (24024) in same family+category | https://civitai.com/models/362745 |
 | 58.4 | krea2 | anatomy | BFS - Best Face Swap | 110251 | body_swap: replace the person with the reference person. | downloads 110251 >= 2x best available (32481) in same family+category | https://civitai.com/models/2027766 |
 | 58.2 | illustrious | utility | Breast Size Slider - Pony / Illustrious | 104242 | unknown | downloads 104242 >= 2x best available (12347) in same family+category | https://civitai.com/models/481016 |
@@ -96,7 +94,7 @@ Top candidates that meet the suggest-ingest rule, by `ingest_priority`. Andrew d
 | 55.5 | illustrious | style | Illustrious  Pixel Art XL & 1.5 By creativehotia | 55968 | pixel | downloads 55968 >= 2x best available (24024) in same family+category | https://civitai.com/models/43820 |
 | 55.5 | illustrious | style | FLUX [pro] 1.1 Style Lora - Extreme Detailer for [FLUX + ILL | 56815 | aidmafluxpro1.1 | downloads 56815 >= 2x best available (24024) in same family+category | https://civitai.com/models/832683 |
 | 55.5 | sdxl | style | Popyay's Epic Fantasy Style / Pony & SDXL | 55842 | unknown | downloads 55842 >= 2x best available (3670) in same family+category | https://civitai.com/models/470073 |
-| 55.5 | sdxl | clothing | Undressing SD1/XL/PONY/FLUX | 55860 | undressing | downloads 55860 >= 2x best available (1359) in same family+category | https://civitai.com/models/505266 |
+| 55.5 | sdxl | clothing | Undressing SD1/XL/PONY/FLUX | 55860 | undressing | downloads 55860 >= 2x best available (1549) in same family+category | https://civitai.com/models/505266 |
 | 55.4 | illustrious | concept | Ohogao SDXL LoRA [illustrious, Pony] | 54336 | ohogao,  puckered lips, trembling, tearing up,  v-shaped eye | downloads 54336 >= 2x best available (9653) in same family+category | https://civitai.com/models/322121 |
 | 55.4 | illustrious | style | Takeda Hiromitsu style (illustrious/Pony/1.5) / Goofy Ai | 54410 | unknown | downloads 54410 >= 2x best available (24024) in same family+category | https://civitai.com/models/12542 |
 | 55.4 | illustrious | utility | Thicc (slider) | 54507 | unknown | downloads 54507 >= 2x best available (12347) in same family+category | https://civitai.com/models/217340 |
@@ -104,7 +102,7 @@ Top candidates that meet the suggest-ingest rule, by `ingest_priority`. Andrew d
 | 55.4 | pony | nsfw-act | Doggystyle face down | 55360 | top-down bottom-up, from behind, ass, doggystyle | downloads 55360 >= 2x best available (14402) in same family+category | https://civitai.com/models/124027 |
 | 55.3 | illustrious | quality-detail | Hyperrealistic [Pony / Illustrious / Anima] | 53555 | Hype4realistic | downloads 53555 >= 2x best available (17180) in same family+category | https://civitai.com/models/626603 |
 | 55.3 | illustrious | utility | Ass Size Slider - Pony / Illustrious | 53714 | unknown | downloads 53714 >= 2x best available (12347) in same family+category | https://civitai.com/models/477074 |
-| 55.3 | sdxl | clothing | Sexy clothing collection | 54162 | unknown | downloads 54162 >= 2x best available (1359) in same family+category | https://civitai.com/models/174870 |
+| 55.3 | sdxl | clothing | Sexy clothing collection | 54162 | unknown | downloads 54162 >= 2x best available (1549) in same family+category | https://civitai.com/models/174870 |
 | 55.2 | illustrious | style | AIイラストおじさん | 52097 | unknown | downloads 52097 >= 2x best available (24024) in same family+category | https://civitai.com/models/481765 |
 | 55.2 | illustrious | anatomy | Pussy sandwich | 52954 | lying, ass, tribadism | downloads 52954 >= 2x best available (10931) in same family+category | https://civitai.com/models/57836 |
 | 55.1 | illustrious | utility | Lighting / darkness slider | 51542 | dark, late night, blue hour | downloads 51542 >= 2x best available (12347) in same family+category | https://civitai.com/models/1280702 |
@@ -124,3 +122,5 @@ Top candidates that meet the suggest-ingest rule, by `ingest_priority`. Andrew d
 | 54.8 | sdxl | pose-composition | Cowgirl Position Sex Non-POV / Third Person | 47903 | 1boy, sex, cowgirl position, girl on top, straddling | downloads 47903 >= 2x best available (7022) in same family+category | https://civitai.com/models/145887 |
 | 54.8 | pony | character | Honkai: Star Rail Girls [Pony] | 47713 | the herta \(honkai: star rail\) | downloads 47713 >= 2x best available (7066) in same family+category | https://civitai.com/models/348561 |
 | 54.7 | illustrious | utility | Dynamic Poses slider PONYXL | 47216 | dynamic pose, foreshortening, extreme perspective | downloads 47216 >= 2x best available (12347) in same family+category | https://civitai.com/models/438059 |
+| 54.7 | illustrious | anatomy | Ass worship | 46315 | worship | downloads 46315 >= 2x best available (10931) in same family+category | https://civitai.com/models/82926 |
+| 54.7 | sdxl | quality-detail | Hand Detail FLUX & XL | 46771 | hand | downloads 46771 >= 2x best available (1779) in same family+category | https://civitai.com/models/260852 |

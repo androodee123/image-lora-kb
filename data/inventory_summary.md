@@ -2,17 +2,17 @@
 
 Source: read-only Hugging Face listings of every repo under `Octavian123` (22 repos; weight files seen: **24146**), matched to CivitAI by file SHA256.
 
-Availability: **on Graydient** = file in `Octavian123/civit`, `civit2` or `private` (or identical sha to such a file). **HF repo only** = file only in another Octavian123 repo (flag: needs adding to Graydient).
+Availability: **on Graydient** = file in `Octavian123/civit`, `civit2`, `civit3` or `private` (or identical sha to such a file). **HF repo only** = file only in another Octavian123 repo (flag: needs adding to Graydient).
 
 | family | on Graydient (slugs) | on Graydient, distinct files (excl. duplicate shas) | of which verified by CivitAI hash | other HF repo only | candidates (not available) |
 |---|---:|---:|---:|---:|---:|
-| illustrious | 5713 | 5609 | 5356 | 923 | 5547 |
-| sdxl | 503 | 502 | 501 | 55 | 1843 |
-| pony | 1216 | 1200 | 1174 | 428 | 1667 |
-| anima | 4937 | 4843 | 4604 | 419 | 2358 |
-| krea2 | 4711 | 4646 | 4286 | 308 | 2606 |
-| moss | 992 | 987 | 866 | 219 | 1215 |
-| **total** | **18072** | **17787** | **16787** | **2352** | **15236** |
+| illustrious | 6622 | 6517 | 6215 | 14 | 5547 |
+| sdxl | 558 | 556 | 555 | 0 | 1843 |
+| pony | 1637 | 1620 | 1593 | 7 | 1667 |
+| anima | 5356 | 5262 | 5021 | 0 | 2358 |
+| krea2 | 5016 | 4950 | 4588 | 3 | 2606 |
+| moss | 1211 | 1206 | 1078 | 0 | 1215 |
+| **total** | **20400** | **20111** | **19050** | **24** | **15236** |
 
 ## Row reliability (all families)
 
@@ -47,7 +47,7 @@ Unclassifiable files (no family determinable): **194** (see `data/unclassified.j
 |---|---:|---|
 | Octavian123/civit2 | 10504 | yes |
 | Octavian123/civit | 10169 | yes |
-| Octavian123/civit3 | 2668 | no |
+| Octavian123/civit3 | 2668 | yes |
 | Octavian123/private | 530 | yes |
 | Octavian123/mcb | 116 | no |
 | Octavian123/base | 96 | no |

@@ -14,11 +14,15 @@
 | `action-figure-style-xl` | not stated | not stated | 2570 | This update mainly focuses on increasing stability and enhancing flexibility. I removed some low-resolution ma | [link](https://civitai.com/models/222736?modelVersionId=252532) |
 | `anime-figure-xl` | anifigurestyle | 0.5 to 0.7 | 792 | Trained with SDXL base model, using this lora with other XL models will produce uncontrolled results. Using st | [link](https://civitai.com/models/429926?modelVersionId=508307) |
 | `christmas-style-sdxl1-0-xl` | ChristmasQuiron style | not stated | 578 | 👑 Christmas style LORA SDXL1.0👑 📝🔧Version : V1 ⚙️🔧Model base: SdXL1.0 - SdXL1.0 VisionOfAi 📷 ❤️ Modelspec reso | [link](https://civitai.com/models/229046?modelVersionId=258501) |
+| `art-deco-ce-xl-2` | artdcoCE_style, art deco | not stated | 504 | An art deco style, filled with a linear and curvilinear art deco style. | [link](https://civitai.com/models/998799?modelVersionId=1119294) |
 | `hmd-style-xl` | not stated | not stated | 448 | my first Lora for HMD(汁っけの多い柘榴, 一億万軒茶屋, ミミズサウザンド, 川中島工房, ビックフットの森)(pixiv: https://www.pixiv.net/users/73799355 | [link](https://civitai.com/models/2755777?modelVersionId=3100814) |
 | `pvc-figure-illustrated-by-asanagi-for-anim-xl` | asanagi-figure | not stated | 379 |  | [link](https://civitai.com/models/362689?modelVersionId=405273) |
+| `hammer-vampire-film-style-xl` | h4mm3r, fangs, pale, vampire | 0.6 | 327 | Model trained on various Hammer Studios vampire films. See version info for key word description | [link](https://civitai.com/models/533126?modelVersionId=592560) |
 | `thicknesslord-style-xl` | not stated | not stated | 229 |  | [link](https://civitai.com/models/921472?modelVersionId=1031432) |
 | `murakami-style-xl` | Mur4kam1-f4ce | not stated | 185 | Recreates Murakami's art style, have fun! | [link](https://civitai.com/models/1236500?modelVersionId=1474310) |
 | `fellatrix-style-il-xl` | f3llatr1x | not stated | 163 | Recreates Felltrix art style, have fun! | [link](https://civitai.com/models/1298395?modelVersionId=1549415) |
+| `parnia-chubby-and-charming-xl` | Parnia | not stated | 150 | Chubby but full of style , Realistic yet sexy body type | [link](https://civitai.com/models/2118815?modelVersionId=2477100) |
+| `michael-bastard-manga-style-xl` | michael, white hair, dark skin, angel | not stated | 141 | The angel Michael from Bastard!! with the ultimate style of Hagiwara. | [link](https://civitai.com/models/1590556?modelVersionId=1799878) |
 | `tomiyama-akiji-style-xl` | not stated | not stated | 136 |  | [link](https://civitai.com/models/2342276?modelVersionId=2634644) |
 | `GermanGooGirls SDXL - v1.0 - GGG-Style-v3-SDXL` | not stated | not stated | 135 |  | [link](https://civitai.com/models/2890063?modelVersionId=3267334) |
 | `amadume-ryuuta-style-xl` | not stated | not stated | 134 |  | [link](https://civitai.com/models/2300092?modelVersionId=2588128) |
@@ -105,6 +109,7 @@
 | `onsen-nakaya-style-xl` | not stated | not stated | 65 |  | [link](https://civitai.com/models/2351784?modelVersionId=2645083) |
 | `yd-style-xl` | not stated | not stated | 65 |  | [link](https://civitai.com/models/2342247?modelVersionId=2634613) |
 | `asai-ichiko-style-xl` | not stated | not stated | 64 |  | [link](https://civitai.com/models/2372676?modelVersionId=2668334) |
+| `lamborghini-countach-5000-qv-1986-xl-4` | LamborghiniCountach5000QTRV | not stated | 64 | The Ultimate Evolution: The 1986 Countach 5000 Quattrovalvole In the ostentatious world of 1980s supercars, on | [link](https://civitai.com/models/1921250?modelVersionId=2448309) |
 | `miharu-style-xl` | not stated | not stated | 64 |  | [link](https://civitai.com/models/2301638?modelVersionId=2589820) |
 | `nishi-style-xl` | not stated | not stated | 64 |  | [link](https://civitai.com/models/2304788?modelVersionId=2593280) |
 | `pikupikun-style-xl` | not stated | not stated | 64 |  | [link](https://civitai.com/models/2331843?modelVersionId=2623039) |
@@ -205,8 +210,3 @@
 | `raven-mercer-a-gothic-beauty-with-a-danger-xl` | cfRavenWoman | not stated | 24 |  | [link](https://civitai.com/models/3047362?modelVersionId=3464623) |
 | `ghost-style-xl` | Ghost_Style | not stated | 21 | First Version | [link](https://civitai.com/models/3022876?modelVersionId=3432611) |
 | `dizzycartoonstyle-e10-xl` | dizzycartoonstyle | not stated | 19 |  | [link](https://civitai.com/models/2950113?modelVersionId=3341094) |
-| `art-deco-ce-xl-2` **[HF only]** | artdcoCE_style, art deco | not stated | 504 | An art deco style, filled with a linear and curvilinear art deco style. | [link](https://civitai.com/models/998799?modelVersionId=1119294) |
-| `hammer-vampire-film-style-xl` **[HF only]** | h4mm3r, fangs, pale, vampire | 0.6 | 327 | Model trained on various Hammer Studios vampire films. See version info for key word description | [link](https://civitai.com/models/533126?modelVersionId=592560) |
-| `parnia-chubby-and-charming-xl` **[HF only]** | Parnia | not stated | 150 | Chubby but full of style , Realistic yet sexy body type | [link](https://civitai.com/models/2118815?modelVersionId=2477100) |
-| `michael-bastard-manga-style-xl` **[HF only]** | michael, white hair, dark skin, angel | not stated | 141 | The angel Michael from Bastard!! with the ultimate style of Hagiwara. | [link](https://civitai.com/models/1590556?modelVersionId=1799878) |
-| `lamborghini-countach-5000-qv-1986-xl-4` **[HF only]** | LamborghiniCountach5000QTRV | not stated | 64 | The Ultimate Evolution: The 1986 Countach 5000 Quattrovalvole In the ostentatious world of 1980s supercars, on | [link](https://civitai.com/models/1921250?modelVersionId=2448309) |
