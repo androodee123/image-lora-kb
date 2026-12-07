@@ -1,30 +1,34 @@
 # Pony (Pony Diffusion XL) — concept
 
-433 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+457 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [【Concept】Tentacle pit/【概念】苗床](https://civitai.com/models/86613) (pony, 35,784 dl) — `tentacle-pit` · strength not stated — **downloads 35784 >= 2x best available (7814) in same family+category**
-- Suggest ingest: [Underwear less](https://civitai.com/models/12195) (pony, 34,583 dl) — `nippleless bra`, `cupless bra`, `pearl thong`, `crotchless panties` · strength not stated — **downloads 34583 >= 2x best available (7814) in same family+category**
-- Suggest ingest: [Real Beauty](https://civitai.com/models/536170) (pony, 29,549 dl) — `real_beauty` · strength not stated — **downloads 29549 >= 2x best available (7814) in same family+category**
+- Suggest ingest: [【Concept】Tentacle pit/【概念】苗床](https://civitai.com/models/86613) (pony, 35,784 dl) — `tentacle-pit` · strength not stated — **downloads 35784 >= 2x best available (8756) in same family+category**
+- Suggest ingest: [Underwear less](https://civitai.com/models/12195) (pony, 34,583 dl) — `nippleless bra`, `cupless bra`, `pearl thong`, `crotchless panties` · strength not stated — **downloads 34583 >= 2x best available (8756) in same family+category**
+- Suggest ingest: [Real Beauty](https://civitai.com/models/536170) (pony, 29,549 dl) — `real_beauty` · strength not stated — **downloads 29549 >= 2x best available (8756) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `cervix-pony` | spread pussy, cervix , cervix prolapse | not stated | 8756 | The strength of Lora is recommended to be around 0.8. This Lora may correct the close-up and depiction of the  | [link](https://civitai.com/models/476691?modelVersionId=530182) |
 | `impossible-fit-xl` | impossible fit, imminent penetration, Monster, straddling, Fairy, wings, size di | not stated | 7814 |  | [link](https://civitai.com/models/879144?modelVersionId=984162) |
 | `monsterxgirl-pony` | monsterXgirl | not stated | 7630 | V 1.0 trained with Pony Diffusion V6 XL V 1.0_SP trained with 2.5D_Prony C1.5 | [link](https://civitai.com/models/388308?modelVersionId=433421) |
 | `pet-play-xl-ill-pony` | smpp, chain, pet play, collar, all fours | not stated | 5932 | The strength of Lora is recommended to be around 1.0. The chain is not stable, so please try many times. | [link](https://civitai.com/models/470923?modelVersionId=523892) |
 | `monsterxgirl-hell-pony` | monsterXgirl | not stated | 4718 |  | [link](https://civitai.com/models/414369?modelVersionId=461767) |
+| `clear-cervix-ponyxl-pony` | clear_cervix, urethra,clitoris,anus | not stated | 4161 |  | [link](https://civitai.com/models/906038?modelVersionId=1013882) |
 | `monsterxgirl-alien-pony` | monsterXgirl | not stated | 3654 |  | [link](https://civitai.com/models/414353?modelVersionId=461751) |
 | `enema-pony` | enema, anal object insertion, anal | 0.8 | 3539 | The strength of Lora is recommended to be 0.8〜1.2. I moved here. https://civitai.com/models/512353/enema | [link](https://civitai.com/models/469659?modelVersionId=522547) |
+| `cuminflation-internal-illustriousxl-ponyxl-pony` | cum inflation,x-ray,uterus,stomach bulge | not stated | 3296 |  | [link](https://civitai.com/models/1058050?modelVersionId=1209090) |
+| `speculum-pony` | speculum, pussy, cervix | not stated | 2918 | The strength of Lora is recommended to be around 0.9 | [link](https://civitai.com/models/578804?modelVersionId=645543) |
 | `size-difference-absurd-stomach-bulge-xl-pony` | not stated | not stated | 2890 |  | [link](https://civitai.com/models/798170?modelVersionId=892550) |
 | `gstr-g-string-sd1-5-pony` | gstr | not stated | 2260 | Updated for Pony | [link](https://civitai.com/models/325158?modelVersionId=624600) |
 | `0549-unusual-medical-appointments-2-1-5-an-pony` | ruanyi0549,apron,blue skirt,bow,choker,bra,detached collar,fishnet thighhighs,fr | not stated | 2148 | 0.8-0.9 | [link](https://civitai.com/models/471001?modelVersionId=523983) |
-| `Faceless Femdom Expressive Sub - v1.0 - Eyeless_Femdom` | eyl_dom, eyeless, faceless, | not stated | 1985 |  | [link](https://civitai.com/models/532360?modelVersionId=591672) |
+| `faceless-femdom-expressive-sub-v1-pony` | eyl_dom, eyeless, faceless, | not stated | 1985 |  | [link](https://civitai.com/models/532360?modelVersionId=591672) |
 | `0548-unusual-medical-appointments-1-1-5-an-pony` | ruanyi0548,apron,black thighhighs,bow,choker,detached collar,frills,lace,nurse,r | not stated | 1921 | 0.8 | [link](https://civitai.com/models/470992?modelVersionId=523971) |
 | `queen-s-blade-gamebook-battles-and-defeats-pony` | 1 girl, (cowboy shot) , simple background, white background, Number TEXT,  fight | not stated | 1910 |  | [link](https://civitai.com/models/825664?modelVersionId=923350) |
 | `straining-expression-il-sd-flux-pony` | Str4in, Clenched teeth, sweating, blushing, drool, eyes rolling up | not stated | 1887 |  | [link](https://civitai.com/models/1246430?modelVersionId=1405013) |
 | `asshugger2-pony` | 1 beautiful girl, vaginal, pussy object insertion,  vaginal , anal, sex, <lora:A | not stated | 1857 |  | [link](https://civitai.com/models/619665?modelVersionId=692698) |
-| `Under Toilet Seat - V1 - Under_Toilet_Seat` | under toilet seat, femdom, closed lid, anus, ass focus | not stated | 1835 |  | [link](https://civitai.com/models/855068?modelVersionId=956696) |
+| `under-toilet-seat-v1-pony` | under toilet seat, femdom, closed lid, anus, ass focus | not stated | 1835 |  | [link](https://civitai.com/models/855068?modelVersionId=956696) |
 | `open-mouth-maw-shot-commission-pony` | open mouth, uvula, tongue, saliva, teeth,, 1girl, solo,, close up,, bust shot,,  | not stated | 1798 | Commissioned LoRA. Comment or message me to let me know what to create next. I make whatever is most requested | [link](https://civitai.com/models/941860?modelVersionId=1395881) |
 | `toilet-slave-il-sd-pony` | T0ilet-sl4ve, toilet, bound, bdsm | not stated | 1729 |  | [link](https://civitai.com/models/1561517?modelVersionId=1767009) |
 | `crotch-kick-ballbusting-cbt-pony` | crotch kick, from below, ballbusting, testicles, 1girl, 1boy, , penis,, clothed  | not stated | 1690 |  | [link](https://civitai.com/models/910490?modelVersionId=1296040) |
@@ -34,7 +38,7 @@
 | `KeiYuri Dirty Pair XL - v1.0 - Dirty_Pair_XL` | not stated | not stated | 1507 |  | [link](https://civitai.com/models/462613?modelVersionId=514788) |
 | `asss-000007-ill` | not stated | not stated | 1465 | ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ | [link](https://civitai.com/models/393601?modelVersionId=1104317) |
 | `monsterxgirlxxx-pony` | 1girl, restrained and having vaginal sex with a monster <lora:monsterXgirlXXX:.3 | not stated | 1447 |  | [link](https://civitai.com/models/606336?modelVersionId=677806) |
-| `Femdom Milking - v1.0 - Femdom Milking` | 1boy,bound,femdom,hetero,girl on top,straddling,handjob,penis,erection,on bed,ly | not stated | 1116 |  | [link](https://civitai.com/models/673592?modelVersionId=754037) |
+| `femdom-milking-v1-pony` | 1boy,bound,femdom,hetero,girl on top,straddling,handjob,penis,erection,on bed,ly | not stated | 1116 |  | [link](https://civitai.com/models/673592?modelVersionId=754037) |
 | `instant-loss-2-koma-pony` | nstant loss 2 koma, mating press, sex, 1girl, 1boy,, instant loss, 2koma,, male  | not stated | 1116 | As requested, here's the LoRA. Comment or message me to let me know what to create next. I make whatever is mo | [link](https://civitai.com/models/1375090?modelVersionId=1558206) |
 | `miko-midou-pony` | not stated | not stated | 1091 |  | [link](https://civitai.com/models/394302?modelVersionId=439821) |
 | `size-difference-male-female-pony` | not stated | not stated | 1026 |  | [link](https://civitai.com/models/2353857?modelVersionId=2647408) |
@@ -46,9 +50,12 @@
 | `crotch-rocket-motorcycle-pony` | cr0tchr0ck3t, motorcycle, ground vehicle, motorcycle, | not stated | 859 |  | [link](https://civitai.com/models/629184?modelVersionId=703441) |
 | `bat-bunny-and-blade-bunny-from-pure-onyx-s-pony` | batbunny, club (weapon), holding weapon, bladebunny, dual wield, holding sword,  | not stated | 777 |  | [link](https://civitai.com/models/290309?modelVersionId=486599) |
 | `crotch-kick-ballbusting-cbt-pony-4` | crotch kick, groin kick, penis, testicles, from side, femdom, crotch kick, groin | not stated | 777 |  | [link](https://civitai.com/models/910490?modelVersionId=1035258) |
-| `Humping Leg Femdom Concept LoRA - v1.0 - Humping_Leg_Femdom_Concept_LoRA_v1` | Leg between thighs, Leg Humping, Grinding on leg, ((female standing)), male knee | not stated | 760 |  | [link](https://civitai.com/models/1134610?modelVersionId=1275647) |
+| `humping-leg-femdom-concept-pony` | Leg between thighs, Leg Humping, Grinding on leg, ((female standing)), male knee | not stated | 760 |  | [link](https://civitai.com/models/1134610?modelVersionId=1275647) |
 | `open-mouth-maw-shot-commission-pony-2` | open mouth, tongue, teeth, uvula, maw shot,, open mouth, tongue, teeth, uvula, f | not stated | 752 | Commissioned LoRA. Comment or message me to let me know what to create next. I make whatever is most requested | [link](https://civitai.com/models/941860?modelVersionId=1054409) |
 | `mini-giantess-larger-female-pack-pony` | larger female, gdfutk, 1girl, 1boy, , size difference, | not stated | 740 | As requested, here's the LoRA. Comment or message me to let me know what to create next. I make whatever is mo | [link](https://civitai.com/models/1434351?modelVersionId=1642918) |
+| `boy-over-the-knee-male-focus-spanking-for-pony` | over the knee, otk spanking, spanked, spanking, femdom | not stated | 739 | First and final version. Bleh. Now excuse me while I delete this from my WebUi LoRa folder once and for all. | [link](https://civitai.com/models/862903?modelVersionId=965498) |
+| `lotion-gauze-pony` | lotion gauze, scrubbing penis with gauze, male squirt, glans torture, femdom | not stated | 739 |  | [link](https://civitai.com/models/1057533?modelVersionId=1186686) |
+| `lesbian-play-riding-pony` | 2girls, yuri, nude, shoulder carry, femdom, riding crop | not stated | 737 |  | [link](https://civitai.com/models/988696?modelVersionId=1107662) |
 | `misty-pony` | misty, 1girl, solo, orange hair, shorts, side ponytail, suspenders, blue eyes, a | not stated | 735 |  | [link](https://civitai.com/models/784189?modelVersionId=876961) |
 | `femboys-pony` | FemboyV1, femboyfucks, femboysucks | not stated | 711 | Who doesn't love femboys? This is for my friend RheaFallen who makes some of the hottest art on this whole sit | [link](https://civitai.com/models/1897882?modelVersionId=2148362) |
 | `figures-and-busts-xl-pony` | XFigureX , Xbustx, xcaricaturex, articulated, middlebody, blister, inmyhand, ful | not stated | 709 |  | [link](https://civitai.com/models/437240?modelVersionId=487059) |
@@ -62,12 +69,15 @@
 | `Femdom - pinned arms - Pony v1.0 - Femdom - pinned arms pony v1.0` | femdom, girl on top, pinned, holding arms, assertive female, sex, rough sex, | not stated | 575 |  | [link](https://civitai.com/models/1684954?modelVersionId=1907025) |
 | `daten-route-xl-pony` | 1girl, solo, full body, looking at viewer, virtual youtuber, standing, style par | not stated | 572 |  | [link](https://civitai.com/models/934649?modelVersionId=1046215) |
 | `ann-kim-possible-pony` | ann possible, blue eyes, 1girl, solo, orange hair, short hair, | not stated | 568 |  | [link](https://civitai.com/models/754973?modelVersionId=844190) |
+| `femdom-throatlift-il-pony` | femdom_Throatlift, size difference, 1girl, seductive smile, standing, asphyxiati | 1 | 564 | Weight : 1 Trigger Word : femdom_Throatlift | [link](https://civitai.com/models/1404380?modelVersionId=1587459) |
 | `marie-mamiya-starless-nymphomaniac-s-parad-pony` | Marie Mamiya, short hair, yellow eyes, purple hair, red hair, hair ornament, hai | not stated | 564 |  | [link](https://civitai.com/models/1134088?modelVersionId=1275053) |
 | `gym-clothes-pony` | not stated | not stated | 547 |  | [link](https://civitai.com/models/1169046?modelVersionId=1315270) |
 | `born-to-die-pony` | not stated | not stated | 544 |  | [link](https://civitai.com/models/558392?modelVersionId=621594) |
+| `mistresses-ball-busting-pony` | a man,a woman,penis,femdom,bondage,standing,woman kicking man's testicles,testic | not stated | 534 |  | [link](https://civitai.com/models/1013203?modelVersionId=1135849) |
 | `fat-mons-pony` | pussy | not stated | 530 | v1 | [link](https://civitai.com/models/2084324?modelVersionId=2358331) |
 | `nausicaa-pony` | nausicaa, 1girl, red hair, short hair, uniform, gloves, boots, , animal on shoul | not stated | 512 |  | [link](https://civitai.com/models/807323?modelVersionId=902718) |
 | `scr-throne-of-seal-pony` | not stated | not stated | 503 |  | [link](https://civitai.com/models/461434?modelVersionId=513497) |
+| `cervix-prolapse-pony-2` | cervix, slurvix, pussy | not stated | 502 |  | [link](https://civitai.com/models/635876?modelVersionId=710941) |
 | `trudy-proud-proud-family-pony` | not stated | not stated | 494 |  | [link](https://civitai.com/models/487737?modelVersionId=542356) |
 | `ff7-rebirth-jessie-rasberry-pony-2` | not stated | not stated | 491 |  | [link](https://civitai.com/models/500023?modelVersionId=555804) |
 | `larger-nose-ladies-pony` | bignoselady, large nose, aquiline | not stated | 467 | This is basically a reup or a spiritual successor of my original larger nose ladies lora. Also I run on that f | [link](https://civitai.com/models/2000700?modelVersionId=2264537) |
@@ -91,7 +101,8 @@
 | `human-motorcycle-living-bike-il-sd-pony` | Hum4n_m0t0rcycle, motorcycle, object transformation | not stated | 370 |  | [link](https://civitai.com/models/1484425?modelVersionId=1679133) |
 | `atomic-betty-adult-pony` | atomic betty, 1girl, gloves, solo, green eyes, thigh boots, ponytail, elbow glov | not stated | 362 |  | [link](https://civitai.com/models/756655?modelVersionId=846065) |
 | `bagged-v1-pony` | not stated | not stated | 359 | Plastic bag for consensual BDSM fun! | [link](https://civitai.com/models/853194?modelVersionId=958311) |
-| `femdom-v2 - v2 - femdom-v2` | f3md0m | not stated | 357 | Weights: Down LR: 0,0,0,0,1,1,1,1,0 Mid LR: 1,1,0 Up LR: 0,0,0,0,0,0,1,1,0 Blocks: Dims: 8,8,16,32,12,12,8,8,2 | [link](https://civitai.com/models/1680944?modelVersionId=1902540) |
+| `femdom-v2-v2-pony` | f3md0m | not stated | 357 | Weights: Down LR: 0,0,0,0,1,1,1,1,0 Mid LR: 1,1,0 Up LR: 0,0,0,0,0,0,1,1,0 Blocks: Dims: 8,8,16,32,12,12,8,8,2 | [link](https://civitai.com/models/1680944?modelVersionId=1902540) |
+| `femdom-princess-carry-il-pony` | fd_prca, femdom, 1girl, carrying, princess carry, (female lifting male), 1boy, b | 1 | 352 | Weight : 1 Trigger Word : fd_prca | [link](https://civitai.com/models/1392767?modelVersionId=1574201) |
 | `sadie-miller-steven-universe-pony` | sadie miller, blonde hair, chubby, purple shirt, beige pants, | not stated | 345 | this is my very first Lora, I used the civitai website for the whole thing. | [link](https://civitai.com/models/442099?modelVersionId=492408) |
 | `brigitta-metaphor-pony` | brigitta, dark skin, dark-skinned female, white eyes, white hair, long hair, blu | not stated | 341 |  | [link](https://civitai.com/models/886210?modelVersionId=992010) |
 | `bloom-pony` | bl00m, 1girl, long hair, solo, blue eyes, wings, orange hair | not stated | 339 |  | [link](https://civitai.com/models/687264?modelVersionId=769189) |
@@ -105,11 +116,14 @@
 | `bronze-age-clothing-pony` | BronzeAgeClothes | not stated | 282 |  | [link](https://civitai.com/models/1985745?modelVersionId=2247814) |
 | `sexy-balaclava-pony` | sexy_balaclava, knit mask, two-hole balaclava, three-hole balaclava | not stated | 282 | Initial version | [link](https://civitai.com/models/1097857?modelVersionId=1233208) |
 | `sleepless-marie-mamiya-reupload-pony` | mamiya marie | not stated | 280 |  | [link](https://civitai.com/models/1112147?modelVersionId=1249680) |
+| `femdom-victory-stance-il-pony` | femdom_vi_pose, sadism, 1girl, looking down, smile, stepped on, hand on own hip, | 1 | 275 | Weight : 1 Trigger Word : femdom_vi_pose | [link](https://civitai.com/models/1529972?modelVersionId=1731044) |
 | `reverse-scissors-pony` | not stated | not stated | 272 |  | [link](https://civitai.com/models/1088910?modelVersionId=1222910) |
 | `kanao-tsuyuri-demon-slayer-kimetsu-no-yaib-pony` | 1girl,bangs,purple eyes,long hair,multicolored hair,purple hair,eyelashes,two-to | not stated | 271 |  | [link](https://civitai.com/models/1793244?modelVersionId=2029386) |
 | `am8er-pony` | am8er | not stated | 270 | Initial version | [link](https://civitai.com/models/612229?modelVersionId=684397) |
 | `crotch-kick-ballbusting-cbt-pony-3` | clothed female nude male,, heels,, boots,, ejaculation,, crotch kick, ballbustin | not stated | 269 |  | [link](https://civitai.com/models/910490?modelVersionId=1249414) |
 | `bitch-taken-for-walk-pet-play-walking-il-s-pony` | bitch_taken_for_walk, collar, leash | not stated | 268 | Take your favorite character (bitch) out for a walk, have fun! | [link](https://civitai.com/models/1757303?modelVersionId=1988803) |
+| `castration-for-ponyxl-unreliable-pony` | not stated | not stated | 268 |  | [link](https://civitai.com/models/818583?modelVersionId=915350) |
+| `stanton-women-pony` | Art by Eric Stanton,Stanton, femdom, illustration, smothering, facesitting | not stated | 268 |  | [link](https://civitai.com/models/558885?modelVersionId=622186) |
 | `throat-sit-pony` | Throat_sit | not stated | 267 |  | [link](https://civitai.com/models/1089363?modelVersionId=1223428) |
 | `penelope-pitstop-wacky-races-pony` | not stated | not stated | 264 | this is my first version. | [link](https://civitai.com/models/474199?modelVersionId=527445) |
 | `black-trans-girls-pony` | BlackTransGirl | not stated | 261 | It's so hard to generate good black trans women, so I made a lora for it. | [link](https://civitai.com/models/2084001?modelVersionId=2357970) |
@@ -135,9 +149,10 @@
 | `easteuro-pony` | easteuro, ks_ass, monikav, 1r1ne, n0vaya, k8te, t1ndra | not stated | 208 | Initial version | [link](https://civitai.com/models/1047344?modelVersionId=1175095) |
 | `gudako-pony` | gudako, 1girl, solo, chaldea uniform, orange hair, skirt, pantyhose,, wings, hor | not stated | 207 |  | [link](https://civitai.com/models/781191?modelVersionId=873653) |
 | `mexican-hatsune-miku-pony` | mexican hatsune miku, 1girl, solo, jeans, shirt, jewelry, twin braids, multicolo | not stated | 206 |  | [link](https://civitai.com/models/824601?modelVersionId=922104) |
+| `correct-gaming-posture-meme-pony-2` | c0rrect_p0sture, before and after, gamer, gaming, gender transformation, arched  | not stated | 204 |  | [link](https://civitai.com/models/399445?modelVersionId=445549) |
 | `sophie-anastasia-pony` | sophiea, blonde hair, bbw, fat, purple dress | not stated | 204 |  | [link](https://civitai.com/models/773933?modelVersionId=865608) |
 | `sgpinned-pony` | not stated | not stated | 202 |  | [link](https://civitai.com/models/1084392?modelVersionId=1217629) |
-| `Femdom Reverse amazon position - sdxl - V1 - W5MYBQZ76W9M0VGE28SK9QEBD0` | 2_person_rev_amz_pp, 1 female and 1 male, pov, back view, female penetrated, par | not stated | 201 | Q | [link](https://civitai.com/models/2560402?modelVersionId=2877205) |
+| `femdom-reverse-amazon-position-pony` | 2_person_rev_amz_pp, 1 female and 1 male, pov, back view, female penetrated, par | not stated | 201 | Q | [link](https://civitai.com/models/2560402?modelVersionId=2877205) |
 | `action-figure-box-pony` | action figure b0x | not stated | 200 |  | [link](https://civitai.com/models/1463938?modelVersionId=1655637) |
 | `meyrin-hawke-mobile-suit-gundam-seed-desti-pony` | 1girl,red hair,black eyes,blue eyes,pink hair, twintails,uniform,military unifor | not stated | 200 |  | [link](https://civitai.com/models/1832475?modelVersionId=2073703) |
 | `pvc-pony` | PVC, FIGURE | not stated | 190 |  | [link](https://civitai.com/models/1639957?modelVersionId=1856267) |
@@ -213,9 +228,11 @@
 | `minh-fetish-locator-pony` | minhfl, black hair, short hair | not stated | 100 |  | [link](https://civitai.com/models/773900?modelVersionId=865572) |
 | `multiple-punches-rapid-punches-punch-barra-pony` | multi-punch, multiple punches, rapid punches, punch barrage, | not stated | 98 | Creates the iconic multiple punch barrage seen in action anime scenes. Have fun! | [link](https://civitai.com/models/1449374?modelVersionId=1638683) |
 | `priyanka-maheswaran-steven-universe-pony` | not stated | not stated | 96 |  | [link](https://civitai.com/models/1563494?modelVersionId=1769277) |
+| `uncut-for-virilestallion-pony-3` | uncut, foreskin | not stated | 96 |  | [link](https://civitai.com/models/818068?modelVersionId=914797) |
 | `ensign-olly-pony` | not stated | not stated | 95 |  | [link](https://civitai.com/models/1088428?modelVersionId=1222325) |
 | `gay-interracial-kissing-pony` | gaykissing, gaykissing, embracing, 2boys, interracial, gaykissing, riding, 2boys | not stated | 94 | This is a similar one to the old one I had -- should do the same thing. Enjoy! | [link](https://civitai.com/models/1915665?modelVersionId=2296841) |
 | `lois-lane-harley-quinn-pony` | not stated | not stated | 93 |  | [link](https://civitai.com/models/1635074?modelVersionId=1850750) |
+| `2000-s-cozy-fetish-possession-and-slime-vo-pony` | not stated | not stated | 89 | New training data has been added. More specific tags have as well | [link](https://civitai.com/models/2495953?modelVersionId=2806602) |
 | `asha-greyjoy-book-accurate-asoiaf-pony` | Ash4Gr3joy | not stated | 89 |  | [link](https://civitai.com/models/2386197?modelVersionId=2683205) |
 | `kuromaru-corruption-anm-il-pony` | kuromaru_corruption, slime \(substance\), corrupted, breast_eyes, chest_eye, sto | 2 | 88 | Oh no! Kuromaru has fused with and taken over your waifu or husbando! What ever will you do? I wasn't able to  | [link](https://civitai.com/models/1998379?modelVersionId=2711287) |
 | `planetronika-pony` | Planetronika | not stated | 86 |  | [link](https://civitai.com/models/2638923?modelVersionId=2962950) |
@@ -271,6 +288,7 @@
 | `trill-star-trek-pony` | trill | not stated | 56 | good for making spots, not good for celebrities | [link](https://civitai.com/models/2656509?modelVersionId=2982961) |
 | `jasper-steven-universe-pony` | not stated | not stated | 55 |  | [link](https://civitai.com/models/1555922?modelVersionId=1760675) |
 | `captain-syrup-pony` | not stated | not stated | 54 |  | [link](https://civitai.com/models/1548445?modelVersionId=1752081) |
+| `belldandy-ah-my-goddess-xl-pony` | belldandy_a_pxl, belldandy, aa megami-sama, light brown hair, long hair, high po | not stated | 53 |  | [link](https://civitai.com/models/3069685?modelVersionId=3496052) |
 | `leon-s-kennedy-resident-evil-requiem-pony` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2332869?modelVersionId=2624176) |
 | `middy-cut-hairstyle-pony` | middycut | not stated | 53 |  | [link](https://civitai.com/models/2588106?modelVersionId=2907415) |
 | `vault-dweller-fallout-4-pony` | not stated | not stated | 53 | I made some mistakes on the captions of the original one. | [link](https://civitai.com/models/2586249?modelVersionId=2908135) |
@@ -335,6 +353,7 @@
 | `jean-lunar-pony` | j34nl2 | not stated | 35 |  | [link](https://civitai.com/models/2563634?modelVersionId=2880715) |
 | `party-time-chica-the-secret-of-the-mimic-pony` | not stated | not stated | 35 |  | [link](https://civitai.com/models/1710465?modelVersionId=1935612) |
 | `raze-valorant-pony` | not stated | not stated | 35 |  | [link](https://civitai.com/models/2591506?modelVersionId=2911201) |
+| `rie-petoriyacowa-agent-aika-pony` | Rie Petoriyacowa, r_petori, black hair, long hair, brown eyes, 1girl, solo, medi | not stated | 35 |  | [link](https://civitai.com/models/3054361?modelVersionId=3474117) |
 | `adult-link-ocarina-of-time-pony` | inkoot | not stated | 34 |  | [link](https://civitai.com/models/2688373?modelVersionId=3018538) |
 | `coffee-cowboy-bebop-pony` | not stated | not stated | 34 |  | [link](https://civitai.com/models/2363859?modelVersionId=2658484) |
 | `convent-of-damnation-devil-pony` | CoH_devil | not stated | 34 |  | [link](https://civitai.com/models/2923765?modelVersionId=3308414) |
@@ -352,6 +371,7 @@
 | `belleza-skies-of-arcadia-pony` | b3ll3za | not stated | 32 |  | [link](https://civitai.com/models/2561267?modelVersionId=2878152) |
 | `drolta-tzuentes-castlevania-nocturne-pony` | drolta | not stated | 32 |  | [link](https://civitai.com/models/2641531?modelVersionId=2966013) |
 | `jackie-the-mimic-pony` | not stated | not stated | 32 |  | [link](https://civitai.com/models/1710456?modelVersionId=1935601) |
+| `shinohara-mari-trpgx-pony` | not stated | not stated | 32 |  | [link](https://civitai.com/models/3071109?modelVersionId=3498206) |
 | `aksn-v2-pony` | not stated | not stated | 31 |  | [link](https://civitai.com/models/2970334?modelVersionId=3365945) |
 | `candela-porkyman-pony` | cand3la | not stated | 31 |  | [link](https://civitai.com/models/2586139?modelVersionId=2905261) |
 | `deis-breath-of-fire-pony` | deisbof, lamia | not stated | 31 |  | [link](https://civitai.com/models/2425551?modelVersionId=2727102) |
@@ -405,14 +425,17 @@
 | `atelier-v1-pony` | not stated | not stated | 22 |  | [link](https://civitai.com/models/2968787?modelVersionId=3363996) |
 | `beatrix-ff9-pony-2` | beatrixff9 | not stated | 21 |  | [link](https://civitai.com/models/2422682?modelVersionId=2723887) |
 | `bombchu-lady-ocarina-of-time-pony-2` | bombchu | not stated | 21 |  | [link](https://civitai.com/models/3034272?modelVersionId=3447638) |
+| `gl0ssyink-pony-2` | gl0ssyink | not stated | 21 |  | [link](https://civitai.com/models/3063523?modelVersionId=3487389) |
 | `lilim-monster-rancher-pony` | lilm | not stated | 21 |  | [link](https://civitai.com/models/3034270?modelVersionId=3447584) |
 | `renet-tmnt-2012-pony` | rtiltmnt, smc, actionfigure | not stated | 21 | more options, better results | [link](https://civitai.com/models/493793?modelVersionId=3284966) |
 | `rouge-the-bat-sonic-pony` | rtb | not stated | 21 |  | [link](https://civitai.com/models/2905383?modelVersionId=3285661) |
 | `yoyo-xlv4-pony` | not stated | not stated | 21 | 很奇怪，拟合不够，但是很奇怪的是出来的图还可以，传上来尝尝味吧 | [link](https://civitai.com/models/3041993?modelVersionId=3461729) |
+| `2000-s-cozy-fetish-possession-and-slime-vo-pony-2` | not stated | not stated | 20 | This is the initial version. It will be trained more in the future | [link](https://civitai.com/models/2495953?modelVersionId=2805790) |
 | `bianca-agent-aika-pony` | bianca, bianca_aik, large breasts, short hair, red hair, brown eyes, 1girl, solo | not stated | 20 |  | [link](https://civitai.com/models/3031810?modelVersionId=3444365) |
 | `sailor-pallas-pony` | palla_palla | not stated | 20 |  | [link](https://civitai.com/models/3049148?modelVersionId=3467231) |
 | `toilet-transformation-toilet-objectificati-pony` | toilet transformation, transformation, body modification, toilet modification | not stated | 20 | Transform characters into toilets. Have fun! | [link](https://civitai.com/models/2907619?modelVersionId=3288440) |
 | `queen-vanda-sport-billy-pony` | qvanda | not stated | 19 |  | [link](https://civitai.com/models/2914820?modelVersionId=3297524) |
+| `gl0ssyink-pony` | not stated | not stated | 18 |  | [link](https://civitai.com/models/3063523?modelVersionId=3501449) |
 | `lady-devoid-pony` | ldev | not stated | 18 |  | [link](https://civitai.com/models/2941157?modelVersionId=3329898) |
 | `rose-the-legend-of-dragoon-pony-2` | rosetld | not stated | 18 | updated dataset | [link](https://civitai.com/models/2526943?modelVersionId=2840069) |
 | `marie-untold-sleepy-hollow-pony` | untold_marie | not stated | 17 |  | [link](https://civitai.com/models/3045714?modelVersionId=3462488) |
@@ -426,6 +449,7 @@
 | `belle-delphine-for-ponyxlish-pony` | not stated | not stated |  |  |  |
 | `belle-delphine-pony` | not stated | not stated |  |  |  |
 | `black3ring-pony-16` | not stated | not stated |  |  |  |
+| `brunette-148-ione-kr2-pony` | not stated | not stated |  |  |  |
 | `dora-the-explorer-adult-dora-coldarsenal-pony` | not stated | not stated |  |  |  |
 | `extreame-size-difference-pony` | not stated | not stated |  |  |  |
 | `flaccid-pony` | not stated | not stated |  |  |  |

@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — lighting
 
-15 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+14 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -21,5 +21,4 @@
 | `neon-retro-pixxie-moss` | Pixxi3 | not stated | 43 | Based on a previous design of my character Pixxie. I abandoned the design because I couldn’t reliably prompt f | [link](https://civitai.com/models/3055329?modelVersionId=3475386) |
 | `fleshlight` | not stated | not stated |  |  |  |
 | `golden-hour-moss` | not stated | not stated |  |  |  |
-| `living-cocksleeve-living-fleshlight-moss` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light` | not stated | not stated |  |  |  |

@@ -1,6 +1,6 @@
 # Anima — pose-composition
 
-84 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+87 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -17,7 +17,7 @@
 | `shooulder-deep-fisting` | shoulder-deep-fisting | not stated | 1607 | v1.0 Twin sister of my already existing LoRA, trained on same dataset as latest version. Training params is as | [link](https://civitai.com/models/2652892?modelVersionId=2978840) |
 | `2fspreadanus-pose-and-xl-and-xl-anima-2` | 2-fingers spreading anus, spreading own anus, anal invitation, presenting anus,  | not stated | 1493 | This LoRA is trained on scenes depicting the act of spreading anus with two fingers. Trigger 2-fingers spreadi | [link](https://civitai.com/models/1040532?modelVersionId=3038932) |
 | `more-dynamic-poses-anima` | PoseDaal | 0.5 – 1.5 | 1423 | More Dynamic Posing Move the character. Move the camera. Trigger: PoseDaal Recommended strength: 0.5 – 1.5 Swe | [link](https://civitai.com/models/2914130?modelVersionId=3301762) |
-| `NTR Onahole Commision - v1.0 Anima - ntr_onahole_2` | netorare, pov, from side, 2boys, dark penis, fellatio, looking at viewer, 1girl, | 0.6-1 | 1321 | weight: 0.6-1 | [link](https://civitai.com/models/2756030?modelVersionId=3101124) |
+| `ntr-onahole-commision-v1-anima` | netorare, pov, from side, 2boys, dark penis, fellatio, looking at viewer, 1girl, | 0.6-1 | 1321 | weight: 0.6-1 | [link](https://civitai.com/models/2756030?modelVersionId=3101124) |
 | `spread-eagle-mechanical-restraint-anima` | spread-eagle_mechanical_restraint, mechanical restraint of the limbs, arms up, l | 0.6 | 1023 | Recommended weight: 0.6～0.8 | [link](https://civitai.com/models/2958168?modelVersionId=3351037) |
 | `2fspreadanus-pose-and-xl-and-xl-anima` | 2-fingers spreading anus, spreading own anus, anal invitation, presenting anus,  | not stated | 988 | This LoRA is trained on scenes depicting the act of spreading anus with two fingers. Trigger 2-fingers spreadi | [link](https://civitai.com/models/1040532?modelVersionId=2961911) |
 | `medical-examination-stethoscope-anima` | medical examination | 0.8 | 957 | The English description is translated below the Japanese one at DeepL. 体調不良であったり健康診断であったりで医者が心音等を聞くために聴診器を使います | [link](https://civitai.com/models/1093022?modelVersionId=3153901) |
@@ -46,6 +46,7 @@
 | `side-lying-intimacy-48-anima` | not stated | not stated | 455 | 1.Side-Lying Intimacy, 1152X768 <lora:Side-Lying_IntimacyV2:0.6>, 1girl,1boy,hetero, breasts,on side, closed e | [link](https://civitai.com/models/3039512?modelVersionId=3454452) |
 | `amazon-position-multiple-views-anima` | amazon position, on top, straddling,, {holding another's ankle / spread legs / r | not stated | 445 | Concept | [link](https://civitai.com/models/2995203?modelVersionId=3396891) |
 | `facesitting-man-on-top-anima` | motfaces!tt!ng,, facesitting, man on top, hidden head, hidden face, lying on bac | not stated | 419 | Trigger: motfaces!tt!ng, Prompts: facesitting, man on top, hidden head, hidden face, lying on back, man squatt | [link](https://civitai.com/models/2675260?modelVersionId=3442443) |
+| `tentacle-spread-xxx-imminent-panetration-c-anima` | tentacle spread mouth, tentacle spread anus, tentacle spread pussy, imminent ora | not stated | 419 | 触手掰开概念，目前可作用于嘴，双洞 由于训练集不大，这个lora自带一点ebinavy画风 具体参考https://civitai.red/models/2847607/ebinavystyle-tentacle-lor | [link](https://civitai.com/models/3071396?modelVersionId=3498601) |
 | `concept_indecent_sitting` | 1girl, solo, breasts, navel, jewelry, sitting, nipples, closed eyes, earrings, b | 1 | 411 | Recommended weight 0.5 | [link](https://civitai.com/models/2715865?modelVersionId=3147898) |
 | `amen-pose-anima` | amen pose, from behind, bent over, ass focus, own hands together, straight on, u | 0.8 - 1 | 393 | Amen pose meme for Anima Add the trigger tags 'amen pose, from behind, bent over, ass focus, own hands togethe | [link](https://civitai.com/models/2984708?modelVersionId=3383833) |
 | `foot-archery-pose-anima` | foot archery,  standing on hands, handstand, straight arms, hands on ground, hol | 0.6-1.0 | 367 | Just a random fella doing random things in his spare time. Feel free to use the model or download it. Any feed | [link](https://civitai.com/models/2534845?modelVersionId=3296055) |
@@ -75,6 +76,7 @@
 | `back-breaker-anima` | wrestling, backbreaker, multiple girls, 2girls, | not stated | 163 | Back Breaker | [link](https://civitai.com/models/2960511?modelVersionId=3353895) |
 | `mount-punch-mma-submission-pose-4-postions-anima` | MontPunch, MontPunch-Mount, MontPunch-Impact, femdom girl on top, maledom man on | not stated | 162 | My Mission: Keep the open-source spirit alive. Every bit of Buzz from this model fuels Your support directly f | [link](https://civitai.com/models/2006394?modelVersionId=3402702) |
 | `back-view-sex-every-sex-position-from-behi-anima` | nh_backview, from behind, back view, ass, back | 1.0 | 152 | This LoRA locks the camera into a back view, camera behind her for explicit scenes on Anima. It covers lots of | [link](https://civitai.com/models/3065650?modelVersionId=3490433) |
+| `penis-lifting-breast-pose-anima` | Penis lifting breast, penis under breasts, | not stated | 152 | Penis lifting breast | [link](https://civitai.com/models/3075517?modelVersionId=3504807) |
 | `overhead-sex-every-sex-position-from-above-anima` | nh_overhead, from above, overhead view, top-down view | 1.0 | 138 | This LoRA locks the camera into a high camera looking down from above for explicit scenes on Anima. It covers  | [link](https://civitai.com/models/3065651?modelVersionId=3490434) |
 | `front-view-man-behind-her-every-rear-entry-anima` | nh_frontbehind, from front, facing viewer, looking at viewer, man behind her | 1.0 | 132 | This LoRA locks the camera into a front view of her face and body while the man takes her from behind for expl | [link](https://civitai.com/models/3065652?modelVersionId=3490435) |
 | `zesty-sonic-meme-anima` | zstsc pose | not stated | 130 | Zesty Sonic (Meme) | [link](https://civitai.com/models/3006947?modelVersionId=3411818) |
@@ -86,5 +88,6 @@
 | `world-is-mine-pose-1-outfit-meme-concept-anima` | WIMLP,, pink checkered blanket, lying on back, on floor, knees up, convenient le | not stated | 92 | I'm on a roll with old pose memes. 👀 | [link](https://civitai.com/models/2445576?modelVersionId=3466836) |
 | `romeo-to-cinderella-pose-meme-concept-anima` | RTCPC,  holding fruit, apple, open mouth, lying, on stomach, looking at viewer,  | not stated | 85 | Depending on the additional LoRAs you use the polka dot background can be cranky. So add weight or brackets to | [link](https://civitai.com/models/2498646?modelVersionId=3474229) |
 | `world-is-mine-pose-2-meme-concept-anima` | WIMEP, pink heart background, closed eyes, :o, hand up,, Outfit:, mini crown, cr | not stated | 78 | That song is stuck in my head for hours. Send help! | [link](https://civitai.com/models/2445698?modelVersionId=3466928) |
+| `siobhanpose-anima` | siobhnapose, 1girl, brown hair, long hair, twin braids, braid, horns, antlers, a | not stated | 39 | Concept pose based on doomart | [link](https://civitai.com/models/3046632?modelVersionId=3463700) |
 | `endoscopicview-anima-v1-e10` | not stated | not stated |  |  |  |
 | `mcb-photospread-anima` | not stated | not stated |  |  |  |

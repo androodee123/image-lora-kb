@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — utility
 
-67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+70 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -55,6 +55,7 @@
 | `pregnancy-slider-ill` | not stated | 0 to 2 | 1228 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2762769?modelVersionId=3190720) |
 | `abs-slider-ill` | not stated | 0 to 2 | 1077 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2513137?modelVersionId=3289071) |
 | `puffy-anus-slider-ill` | anus | 0 to 2 | 1053 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2749735?modelVersionId=3131801) |
+| `bdsm-intensity-slider-ill` | not stated | 0 to 1.1 | 1041 | A simple concept LoRA slider designed to make image generation easier and more controllable. Recommended weigh | [link](https://civitai.com/models/2814535?modelVersionId=3174273) |
 | `testicles-size-slider-ill` | testicles | 2 to 2 | 1006 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2757737?modelVersionId=3144470) |
 | `dildo-size-slider-ill` | dildo size slider ill | 0 to 1 | 848 | A simple concept LoRA slider designed to make image generation easier and more controllable. Recommended weigh | [link](https://civitai.com/models/2903799?modelVersionId=3283690) |
 | `bottomheavyslider-ill` | not stated | not stated | 775 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2827092?modelVersionId=3190823) |
@@ -68,6 +69,7 @@
 | `hyper-horse-c-and-b-futa-limited-ill` | Futa, Hyper Breasts, Huge thighs, Hyper Horse Cock, Hyper Horse Balls, Thick Med | not stated | 289 | Unlike the other Hyper Horse Cock And Balls Loras this was (more trained towards Futa/Futanari) then just a bl | [link](https://civitai.com/models/2511166?modelVersionId=2822612) |
 | `bubbly-slider-ill` | not stated | not stated | 282 |  | [link](https://civitai.com/models/2893721?modelVersionId=3382044) |
 | `pectorals-slider-ill-illustrious` | not stated | 0 to 2 | 275 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2746971?modelVersionId=3218717) |
+| `buttocks-asscheeks-slider-ill` | ass | 0 to 2 | 250 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/3058481?modelVersionId=3479971) |
 | `partially-submerged-sex-ill` | partially submerged | not stated | 233 | For those of you that enjoy a bit more aquatic images! Recommend prompts: partially submerged water | [link](https://civitai.com/models/2115191?modelVersionId=2392823) |
 | `shading-slider-bridge-tools-v1-0-ill` | not stated | not stated | 215 | My account got deleted and Civit won't restore it. Goodbye 100k buzz. Increase or decrease the shading of your | [link](https://civitai.com/models/3001662?modelVersionId=3405018) |
 | `pectorals-slider-ill` | not stated | 0 to 2 | 168 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2746971?modelVersionId=3389404) |
@@ -75,5 +77,6 @@
 | `line-weight-slider-bridge-tools-v1-0-ill` | not stated | not stated | 137 | lineweight | [link](https://civitai.com/models/2946010?modelVersionId=3335899) |
 | `chub-ass-hyperpigmentation-dark-crack-ill` | hyperpigmentation, ass, ass focus, solo, from behind, spread ass, dark skin | not stated | 67 | For the enjoyers of chub/fat bodies out in the RL: you ever get behind that big ol' thang.. spread them volupt | [link](https://civitai.com/models/2853677?modelVersionId=3290931) |
 | `hyper-cumfilled-balls-v1-v2-ill` | not stated | not stated | 41 | im still working on this lora. if your able too get a better out put for a image plz share with me so i can po | [link](https://civitai.com/models/3065263?modelVersionId=3490319) |
+| `hyper-balls-and-penis-testlora-v2-ill` | not stated | not stated | 36 | mainly for gigantic hyper balls and penis | [link](https://civitai.com/models/3068664?modelVersionId=3496112) |
 | `hyper-cumfilled-balls-v1-ill` | hyper_cumfilled_balls, | not stated | 23 | im still working on this lora. if your able too get a better out put for a image plz share with me so i can po | [link](https://civitai.com/models/3065263?modelVersionId=3489883) |
 | `hyper-balls-and-penis-testlora-ill` | not stated | not stated | 22 | mainly for gigantic hyper balls and penis | [link](https://civitai.com/models/3068664?modelVersionId=3494632) |

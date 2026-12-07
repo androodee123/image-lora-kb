@@ -2,6 +2,46 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-07
+
+Moved candidate→available 215, added 1154, became on Graydient 0, removed 6, new candidates 1171; HF files +1525/-20.
+
+Candidates now on Graydient (moved to available):
+- `spread-pussy-anima` (anima/anatomy) — spread pussy — https://civitai.com/models/11363?modelVersionId=3408366
+- `long-foreskin-anima` (anima/anatomy) — long foreskin — https://civitai.com/models/1179653?modelVersionId=3068535
+- `gynecology-anima` (anima/anatomy) — gynecological chair, speculum in vulva — https://civitai.com/models/2685508?modelVersionId=3028232
+- `concept-no-testicles-xl-anima` (anima/anatomy) — no testicles, castrated — https://civitai.com/models/379699?modelVersionId=2956205
+- `body-washing-play-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/3069236?modelVersionId=3495438
+- `concept-no-testicles-xl-anima-2` (anima/anatomy) — no testicles, castrated — https://civitai.com/models/379699?modelVersionId=2665928
+- `nipple-clit-injection-anm-il-anima` (anima/anatomy) — nipple injection, needle, clit injection, clitoris, needle, syringe — https://civitai.com/models/3052905?modelVersionId=3485108
+- `gynecology-anima-2` (anima/anatomy) — gynecological chair, speculum in vulva — https://civitai.com/models/2685508?modelVersionId=3015345
+- `gay-facesitting-face-riding-nose-riding-anima` (anima/anatomy) — face deeply buried in ass crack, deep ass smother, thrusting hips back and forth, sitting_on_face, rocking hips back and forth, bouncing on face, grinding ass in face, shaking ass cheeks in face, humping face with ass, bucking hips back and forth, ass on face, face in ass, Riding nose with ass, Riding face with ass, Facesitting, 2boys, — https://civitai.com/models/3069276?modelVersionId=3495490
+- `girl-on-top-licking-nipple-and-nipple-twea-anima` (anima/character) — licking nipple, nipple tweak, sex, girl on top, femdom — https://civitai.com/models/1076614?modelVersionId=3041529
+- `girl-on-top-licking-nipple-and-nipple-twea-anima-2` (anima/character) — trigger not stated — https://civitai.com/models/1076614?modelVersionId=2871779
+- `girl-on-top-licking-nipple-and-nipple-twea-anima-3` (anima/character) — licking nipple, femdom, nipple tweak, girl on top — https://civitai.com/models/1076614?modelVersionId=2685707
+- `akiyama-rinko-taimanin-series-anima` (anima/character) — AT_AkiyamaRinko, akiyama_rinko, blue hair, very long hair, hair between eyes, ponytail, high ponytail, purple eyes,, taimanin suit, shiny clothes, impossible bodysuit, high heels, purple bodysuit, arm guards, covered navel, gloves, skin tight, ninja, underboob, armor, clothing cutout, fishnets, — https://civitai.com/models/3068896?modelVersionId=3494986
+- `igawa-asagi-taimanin-series-anima` (anima/character) — AT_IgawaAsagi, Igawa_Asagi, black hair, blue hair, long hair, hair between eyes, green eyes,, impossible bodysuit, shiny clothes, bodysuit, covered collarbone, covered navel, skin tight, elbow gloves, fishnets, covered nipples, purple bodysuit,ninja, taimanin suit, bare shoulders, high heels, — https://civitai.com/models/3068885?modelVersionId=3494972
+- `mizuki-shiranui-taimanin-series-anima` (anima/character) — AT_MizukiShiranui, mizuki_shiranui,, brown hair, medium hair, red eyes, hair between eyes,, shiny clothes, covered collarbone, thighhighs, covered navel, highleg leotard, hair ribbon, bare shoulders, impossible leotard, skin tight, taimanin suit, elbow gloves, black ribbon, impossible clothes, brown leotard, grey leotard, high heel boots, — https://civitai.com/models/3068900?modelVersionId=3494989
+- … and 200 more
+
+Newly available:
+- `gaping-pussy-v1-anima` (anima/anatomy) — gaping pussy — https://civitai.com/models/1425874?modelVersionId=3031443
+- `hentai-huge-clitoris-spread-pussy-perfect-anima` (anima/anatomy) — (a clitoris and clitoral hood fully erect and enlarged, resembling a penis.), (Developed clitoral hood), perfect huge clitoris, huge clitoris, clitoral hood, clitoris masturbation, clitoris erection, spread legs,  veiny clitoris, pussy,  urethra, clothes lift, puffy nipples, navel, sweat, pussy juice, precum,, Inserting a finger into the anus, well-developed anus, large anus, — https://civitai.com/models/868507?modelVersionId=3172410
+- `big-clit-concept-anima` (anima/anatomy) — big clit, long clit, — https://civitai.com/models/2634684?modelVersionId=2960662
+- `uncut-uncircumcised-penis-anima` (anima/anatomy) — uncut penis, uncircumcised penis, foreskin — https://civitai.com/models/2767972?modelVersionId=3115864
+- `bursting-breast-concept-anima-2` (anima/anatomy) — bursting breast,, ripping clothes,, tight clothes, — https://civitai.com/models/2862686?modelVersionId=3233860
+- `very-long-futanari-2-0-anaconda-penis-anima` (anima/anatomy) — Futanari, Anaconda penis, Very Long Penis, Very long flaccid penis, extremely long penis, foreskin, testicles, Very long erection penis, Impossible very long penis — https://civitai.com/models/2830276?modelVersionId=3200840
+- `concept-no-penis-xl-anima` (anima/anatomy) — no penis, castrated — https://civitai.com/models/380388?modelVersionId=2691067
+- `bursting-breast-concept-anima` (anima/anatomy) — Tight clothes, bursting breast, overflowing breasts, skindentation, — https://civitai.com/models/2862686?modelVersionId=3500140
+- `face-pressed-against-glass-anima` (anima/anatomy) — glassface — https://civitai.com/models/3073250?modelVersionId=3501384
+- `circumcisedperfection-for-v2-anima` (anima/anatomy) — trigger not stated — https://civitai.com/models/2990270?modelVersionId=3390736
+- `marsh-femboy-futa-house-dlc-anima` (anima/anatomy) — marsh_human, marsh_merman — https://civitai.com/models/2596311?modelVersionId=3500325
+- `princess-daphne-dragon-s-lair-and-vpred-anima-2` (anima/character) — princessdaphne,, long hair, blonde hair, blue eyes,, black dress,  crown,  bare legs, see-through, high heels, toeless footwear, see-through sleeves, — https://civitai.com/models/244918?modelVersionId=3073929
+- `kimberly-space-ace-ponyxl-sd-1-5-anima-2` (anima/character) — kimberlydg,, orange hair, long hair, blue eyes,, short blue dress, shoulder pads, headband, — https://civitai.com/models/250599?modelVersionId=3078809
+- `taarna-heavy-metal-l-vpred-ponyxl-anima-3` (anima/character) — Taarnadg,, green eyes, makeup, eyeshadow, white hair, long hair,, red glove, single red pauldron, single glove,  black strap between breasts, black choker, black armored breast cups, black thong, black latex thighhighs,  red armored boots, — https://civitai.com/models/488081?modelVersionId=3047620
+- `teegra-fire-and-ice-ponyxl-anima-2` (anima/character) — teegradg,, black hair, long hair, green eyes,, light purple primitive bikini,  halterneck,light purple thong, — https://civitai.com/models/486439?modelVersionId=3064606
+- … and 1139 more
+
 ## 2026-11-30
 
 Moved candidate→available 0, added 0, became on Graydient 2328, removed 0, new candidates 0; HF files +0/-0.

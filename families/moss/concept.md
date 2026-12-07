@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — concept
 
-216 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+220 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -97,6 +97,7 @@
 | `sleeper-train-twenty-hours-in-a-hard-sleep-moss` | not stated | not stated | 223 | A Chinese train sleeper car: blue upper and lower berths, folded white quilts, a short metal ladder and guard  | [link](https://civitai.com/models/3030594?modelVersionId=3442735) |
 | `male-milking-lora-lora-krea2` | Male Milking LoRA / 男性榨精 LoRA | 0.55–0.75 | 221 | Heads-up: Neither the LoRA training set nor the output set contains real people; this is intended solely for t | [link](https://civitai.com/models/2880597?modelVersionId=3419287) |
 | `nose-hook-mouth-hook-moss` | not stated | 1.0 | 221 | All images posted strength 1.0, 30 steps, res_multistep+beta, CFG 3.0, on the SFT model, 2MP. Trigger prompts: | [link](https://civitai.com/models/3057955?modelVersionId=3479186) |
+| `big-hairy-cunt-moss` | not stated | not stated | 217 | Big Hairy Cunt for MOSS | [link](https://civitai.com/models/3073830?modelVersionId=3502206) |
 | `2003-china-summer-moss` | not stated | not stated | 216 | Casual snapshots of a Chinese summer around 2008: dappled shade, faded warm colours and softly glowing highlig | [link](https://civitai.com/models/3051697?modelVersionId=3474318) |
 | `slug-monster-vore-il-moss` | lrgslg, slug, gntslg, monster,, mtntslg, monster, tentacles,, pinned, [on stomac | not stated | 211 | LoRA for giant, slug-like monsters pinning, absorbing, or swallowing characters. Also available on Moescape (a | [link](https://civitai.com/models/2095472?modelVersionId=3459238) |
 | `full-bleed-video-cover-edge-to-edge-photo-moss` | not stated | not stated | 204 | The kind of cover that sat on a 1990s video rental shelf: the photo runs to every edge, a few people and props | [link](https://civitai.com/models/3033003?modelVersionId=3445943) |
@@ -117,6 +118,7 @@
 | `parcel-sorting-warehouse-conveyor-belts-bo-moss` | not stated | not stated | 184 | Puts a scene in a parcel sorting hub: long conveyor belts, mountains of cardboard boxes and woven sacks, tall  | [link](https://civitai.com/models/3037491?modelVersionId=3451741) |
 | `self-love-moss` | s5lf-l0v3. three side-by-side photos showing the exact same woman and exact same | not stated | 180 | I'm not sure where I was going with this lora... maybe just visualising a fetish, not sure, but there you go.  | [link](https://civitai.com/models/3036694?modelVersionId=3450727) |
 | `rural-wall-print-moss` | not stated | not stated | 178 | A printed picture fastened to a flaking plaster wall in a rural Chinese home: pine mountains with waterfalls a | [link](https://civitai.com/models/3047717?modelVersionId=3465295) |
+| `thick-moss` | very thick thighs,massive huge atomic hips,huge curvy,huge wide hips,huge thighs | not stated | 175 | Like | [link](https://civitai.com/models/3075121?modelVersionId=3504302) |
 | `base-pokies-moss` | p0k1e5	nipple protrusions in clothing fabric | not stated | 173 | try: p0k1e5 nipple protrusions in clothing fabric dial it back if it's too strong. the lora will put pokies in | [link](https://civitai.com/models/3045771?modelVersionId=3462572) |
 | `corruption-moss` | corruption, thighhighs, elbow gloves, dark persona, pubic tattoo, leotard, bare  | not stated | 173 | The strength of Lora is recommended to be around 1.0. The Flux version is a trial version. It has hardly been  | [link](https://civitai.com/models/1077106?modelVersionId=3463126) |
 | `base-watching-groin-moss` | l00k1ng-4t-p3n15	the woman is watching the man's groin | not stated | 168 | try: l00k1ng-4t-p3n15 the woman is watching the man's groin | [link](https://civitai.com/models/3068771?modelVersionId=3494793) |
@@ -167,6 +169,7 @@
 | `hajime-tanaka-from-saimin-seishidou-moss` | not stated | not stated |  |  |  |
 | `hiroko-takashiro-moss` | not stated | not stated |  |  |  |
 | `kiwinestyle_moss_v1` | not stated | not stated |  |  |  |
+| `living-cocksleeve-moss` | not stated | not stated |  |  |  |
 | `mcb-attic-antics` | not stated | not stated |  |  |  |
 | `mcb-beach-moss` | not stated | not stated |  |  |  |
 | `mcb-bedridden` | not stated | not stated |  |  |  |
@@ -215,6 +218,7 @@
 | `strapon-dildo-moss` | not stated | not stated |  |  |  |
 | `suze` | not stated | not stated |  |  |  |
 | `suze-group` | not stated | not stated |  |  |  |
+| `unlokito745-moss` | not stated | not stated |  |  |  |
 | `urethracross_moss_v1` | not stated | not stated |  |  |  |
 | `wet-clothing-moss` | not stated | not stated |  |  |  |
 | `wild-and-wet-moss` | not stated | not stated |  |  |  |

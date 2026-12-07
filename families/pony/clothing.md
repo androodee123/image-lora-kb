@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — clothing
 
-293 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+296 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -133,16 +133,19 @@
 | `costumedon-t-start-now-dua-lipa-pony` | dontstartnow, yellow leotard, cleavage cutout, stomach cutout, pantyhose | not stated | 529 |  | [link](https://civitai.com/models/796434?modelVersionId=890614) |
 | `costumesaree-pony` | saree, (color) saree | not stated | 529 | TAGS: saree, (color) saree looks good with "indian clothes" tag | [link](https://civitai.com/models/1053524?modelVersionId=1185518) |
 | `costumesummer-print-bikini-request-pony` | pink bikini | not stated | 522 |  | [link](https://civitai.com/models/823336?modelVersionId=920684) |
+| `gas-mask-fetish-mix-1-pony` | not stated | not stated | 520 |  | [link](https://civitai.com/models/485363?modelVersionId=539763) |
 | `costumegrey-lingerie-request-pony` | grey bra, grey panties | not stated | 516 |  | [link](https://civitai.com/models/826952?modelVersionId=924774) |
 | `costumeone-shoulder-stripe-bikini-request-pony` | bikini | not stated | 515 |  | [link](https://civitai.com/models/829654?modelVersionId=927908) |
 | `costumestiletto-nails-pony` | stiletto nails, sharp nails | not stated | 509 |  | [link](https://civitai.com/models/813121?modelVersionId=909260) |
 | `costumeshort-dress-05-pony` | short dress, bare shoulders | not stated | 505 |  | [link](https://civitai.com/models/829078?modelVersionId=927237) |
 | `costumeblue-lingerie-request-pony` | blue bra, blue panties | not stated | 504 |  | [link](https://civitai.com/models/841196?modelVersionId=941107) |
+| `male-slave-collar-leash-pet-play-femdom-pony` | Male slave, Squatting male, standing female, Male leg spread, Male arms behind h | not stated | 501 | Femdom: Male slave on leash - Arm behind head and spread leg pose | [link](https://civitai.com/models/1499402?modelVersionId=1696200) |
 | `costumenobara-kugisaki-request-pony` | cropped jacket, long sleeves, blue skirt, high-waist skirt, medium skirt, pantyh | not stated | 499 |  | [link](https://civitai.com/models/835039?modelVersionId=934242) |
 | `costumedokkaebi-casual-request-pony` | purple t-shirt, overalls | not stated | 497 |  | [link](https://civitai.com/models/826375?modelVersionId=924148) |
 | `costumefenty-rihanna-pony` | fenty, purple dress, strapless dress, necklace | not stated | 497 |  | [link](https://civitai.com/models/792232?modelVersionId=885875) |
 | `cammy-realistic-cosplay-pony` | cammyCosplayQuiron, green thong leotard, red beret, cammycosplay | not stated | 494 | 👑 Cammy cosplay - Pony - LORA 👑 ⚙️🔧Model base: Pony ______________ 📝🌟 Trigger: cammyCosplayQuiron, cammycospla | [link](https://civitai.com/models/472765?modelVersionId=968137) |
 | `costumerainbow-lined-lingerie-request-pony` | grey bra, grey panties | not stated | 492 |  | [link](https://civitai.com/models/840565?modelVersionId=940411) |
+| `azpiri-jungle-girls-and-beyond-l-ponyxl-pony` | junglegaldg,, makeup, eyeshadow, lipstick,, loincloth, ankle wrap, armlet, brace | not stated | 490 | 🌺 Azpiri Jungle Girls (and Beyond!) 🎨 (Anima illustrious PonyXL) Not just jungle ladies anymore! 🔥 This starte | [link](https://civitai.com/models/976131?modelVersionId=1093154) |
 | `costumeamerican-flag-bikini-request-pony` | american flag bikini | not stated | 485 |  | [link](https://civitai.com/models/826587?modelVersionId=924377) |
 | `costumetwo-piece-07-pony` | black shirt, long sleeves, spaghetti straps, ribbon, blue skirt | not stated | 485 |  | [link](https://civitai.com/models/808329?modelVersionId=903878) |
 | `costumehaori-request-pony` | haori | not stated | 483 |  | [link](https://civitai.com/models/809402?modelVersionId=905122) |

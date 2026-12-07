@@ -1,6 +1,6 @@
 # Prompt → LoRA matching (worked examples)
 
-Generated 2026-11-30 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
+Generated 2026-12-07 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
 
 Read each pick's *why* before adding it: the matcher ranks by shared words and semantic tags, not by looking at images. Triggers are copied from the source; an empty trigger means the LoRA is registered on Graydient by slug only. Weights marked *default* are workflow defaults, not source-stated values.
 
@@ -53,8 +53,8 @@ Prompt reads as: subject: woman, elf; concept: fantasy, outdoors; clothing: swim
 | # | LoRA | role | why it matches | trigger | weight |
 |---:|---|---|---|---|---|
 | 1 | `<d-erica-tendi-lower-decks-pony:0.7>` | concept | words: armor, hair, sword; clothing/outfit: armor; object/prop: weapon | dericatendi, green skin, green hair | 0.7 (default) |
-| 2 | `<bousou-rampage-xl:0.7>` | concept | words: angry; expression: angry | bousou, angry, rampage | 0.7 (default) |
-| 3 | `<elf-drow-xl:0.7>` | concept | words: elf, fantasy; subject/character: elf; concept/intent: fantasy | — (slug only) | 0.7 (default) |
+| 2 | `<elf-drow-xl:0.7>` | concept | words: elf, fantasy; subject/character: elf; concept/intent: fantasy | — (slug only) | 0.7 (default) |
+| 3 | `<bousou-rampage-xl:0.7>` | concept | words: angry; expression: angry | bousou, angry, rampage | 0.7 (default) |
 | 4 | `<under-lighting-xl:0.7>` | concept | words: below; pose/action/camera: from below | Light_from_below | 0.7 (default) |
 | 5 | `<deshira-the-lust-city-pony:0.7>` | concept | words: dark, hair; concept/intent: outdoors; style/medium: dark gothic | deshira, dark skin, very dark skin | 0.7 (default) |
 | 6 | `<airgenasi-fantasy-xl:0.7>` | concept | words: fantasy; concept/intent: fantasy | AirGenasi | 0.7 (default) |

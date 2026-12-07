@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — quality-detail
 
-52 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+56 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -32,6 +32,7 @@
 | `realistic-pussy-ill` | not stated | 0.5 to 0.9 | 1546 | The goal of this LoRA is to make generated pussies more anatomically realistic and improve their texture and o | [link](https://civitai.com/models/2946804?modelVersionId=3336977) |
 | `tentacles-under-skin-anm-il-noob-ill` | tentacles under skin, tentacles in breasts, tentacles in belly | 1.1 | 1524 | A LoRA for adding tentacles under the subject's skin, usually the breasts but also works with stomach bulges.  | [link](https://civitai.com/models/1831054?modelVersionId=2729793) |
 | `milking-table-diffusion-ill` | MilkingTablehdQuiron | 0.7 - 1.5 | 1416 | 👑 Milking Table Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious ✅ ✔️ 💬 This LORA is capable of gen | [link](https://civitai.com/models/683476?modelVersionId=1561218) |
+| `v7-unretracted-foreskin-dick-foreskin-ill` | unretracted_foreskin1, unretracted foreskin, foreskin | 0.8 - 1.0 | 1289 | new update for anima! with photorealistic. with cartoon (if furry) and anime. lora weight: 0.8 - 1.0 !!!!!Warn | [link](https://civitai.com/models/2068232?modelVersionId=2340298) |
 | `add-micro-details-concept-ill-10` | addmicrodetails | not stated | 1018 | Recommended settings: Steps: 25-40 CFG scale: 5-7 Strength – Varies (Sometimes it's hard to tell which one loo | [link](https://civitai.com/models/1377820?modelVersionId=1556762) |
 | `kinbaku-legs-ill` | kinbaku-legs, bdsm, bound legs | 0.8 | 908 | Version Update: v2 Edited dataset to reduce impact of blurry face and nasty monkey toes. Also removed hairy du | [link](https://civitai.com/models/622435?modelVersionId=1447270) |
 | `real-handcuffs-ill` | real-handcuffs, bound wrists, chain | not stated | 856 | I tried to improve the random shackle/cuff/handcuff things I was getting from Pony, and found out it's tough t | [link](https://civitai.com/models/609661?modelVersionId=1497903) |
@@ -46,8 +47,10 @@
 | `influencer-ca-ill` | influencer-ca, black hair, pale skin | not stated | 264 | Realistic LORA created by combining numerous beautiful brunette women, with an emphasis on dark eyes and makeu | [link](https://civitai.com/models/607271?modelVersionId=1496623) |
 | `hq-fdau-ill` | fdau, top-down bottom-up | 0.7 | 250 | This Lora was created to reproduce a specific pose, similar to my other lora, but with more images and with a  | [link](https://civitai.com/models/622781?modelVersionId=1414049) |
 | `mrw-glossy-skin-ill` | glossy | not stated | 171 | Glossy skin / Illustrious Trigger: glossy | [link](https://civitai.com/models/2894836?modelVersionId=3272857) |
+| `dominatrix-fy-il-ill` | dominatrixfy, 1girl, solo, dominatrix, femdom, holding whip, strap-on, looking a | not stated | 167 | (｡•̀ᴗ-)✧ If you want to support my work 👉 buymeacoffee.com/akahimeproh Also find exclusive not public LoRas on | [link](https://civitai.com/models/1853374?modelVersionId=2097464) |
 | `saniya-your-new-obsession-ill` | SNLY | not stated | 166 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=2682531) |
 | `yuto-clean-tomboy-aesthetic-ill` | Yutosenpai | not stated | 153 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=3065218) |
+| `mechabare-robotization-booster-ill` | Mechabare, Robotization, cybercore, robots, robot joints, mechanical legs, headg | not stated | 134 | Hey everyone! Today I bring you a tag-addressable delta — not just a concept LoRA, but a control panel: Partia | [link](https://civitai.com/models/3069999?modelVersionId=3496751) |
 | `talia-too-pretty-to-pretend-ill` | intherehab, T4LI4 | not stated | 130 | Talia’s got that laid-back confidence that makes her stand out. She’s cute, stylish, and full of quiet energy. | [link](https://civitai.com/models/2028135?modelVersionId=2697690) |
 | `masculine-photorealistic-modern-bedroom-in-ill` | ultra masculine photorealistic modern bedroom 1nt3r10r | not stated | 126 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2784084?modelVersionId=3136141) |
 | `aesthetic-fashion-collection-2-ill` | AF_AestheticFashion_FringeNoir,, large_breasts,cleavage,jewelry,earrings,necklac | not stated | 112 | !!! Please do not use this LORA for commercial purposes !!! This collection includes various fashion and cloth | [link](https://civitai.com/models/2664459?modelVersionId=3371368) |
@@ -59,6 +62,7 @@
 | `mafuyu-logg-realism-2-5d-ill` | mafuyu | not stated | 72 | Mafuyu — LoGG_Realism_2.5D This is my Mafuyu LoRA, trained on HassakuXL with the main focus being on pushing M | [link](https://civitai.com/models/2985764?modelVersionId=3385076) |
 | `bimbocore-aesthetic-fashion-style-ill` | bimbocore, (pink theme), blushing, full face blushing, heavy makeup, eye makeup, | not stated | 70 | Generates images and outfits in the bimbocore aesthetic/style. | [link](https://civitai.com/models/1676822?modelVersionId=3482243) |
 | `enhance-large-glans-nai-ill` | not stated | not stated | 60 | A concept enhancing glans size Trigger words: enhxglans (but not necessary). Using just Large glans is enough | [link](https://civitai.com/models/3009860?modelVersionId=3415584) |
+| `mechabare-robotization-booster-ill-2` | not stated | not stated | 38 | Hey everyone! Today I bring you a tag-addressable delta — not just a concept LoRA, but a control panel: Partia | [link](https://civitai.com/models/3069999?modelVersionId=3502717) |
 | `improves-details-lacike-ill` | not stated | not stated |  |  |  |
 | `smooth-detail-booster-xl` | smooth-detail-booster-xl | not stated |  | SMOOTH ANIMA BOOSTER Update! So no matter how hard I tried I could not make a lora that could work propely on  | [link](https://civitai.com/models/1145743?modelVersionId=1288620) |
 | `tentacles-under-skin-anm-il-noob-ill-2` | not stated | not stated |  |  |  |

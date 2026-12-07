@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — anatomy
 
-135 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+150 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -9,9 +9,12 @@
 | `z-female-body-retouched-xl` | not stated | 0.6-1.0 | 1346 | Krea2 v1: Thanks to krea2 build-in knowledge, this versioin is more likely a aesthetic retouch. ############## | [link](https://civitai.com/models/2196685?modelVersionId=3413047) |
 | `massive-realistic-breasts-macromastia-moss` | not stated | not stated | 1228 | ⚠️ An Important Personal Note & The Reality of Future Models I want to be completely transparent with all of y | [link](https://civitai.com/models/3033173?modelVersionId=3446172) |
 | `flaccid-vtx-flaccid-uncut-penis-moss` | flaccid penis | not stated | 1143 | Not sure if I like MOSS over Krea 2 for photorealism, but it's really fast and can do a wider variety of image | [link](https://civitai.com/models/3008280?modelVersionId=3413532) |
+| `real-innie-vagina-moss` | not stated | 1-2 | 1120 | Real Innie Vagina Trained on over 100 handpicked, cropped and masked photos for 100 epochs. The lora was train | [link](https://civitai.com/models/1385637?modelVersionId=3480290) |
 | `better-pussy-moss` | not stated | not stated | 1113 | Moss knows anatomy pretty well out of the box but i find it likes to make multiple labia lips, or straight roa | [link](https://civitai.com/models/3039119?modelVersionId=3453860) |
 | `f-ing-dick-moss` | not stated | not stated | 1058 | Note: You can significantly improve the quality by using a BBOX (Bounding Box) to show the model where it shou | [link](https://civitai.com/models/3014843?modelVersionId=3422079) |
 | `anus-grip-moss` | not stated | not stated | 1009 | A simple LoRa for helping generation of anus gripping. Use with strenght 0.6-1. No trigger just natural langua | [link](https://civitai.com/models/3031362?modelVersionId=3470241) |
+| `concept-labiaplasty-v1-moss` | not stated | 0.5 - 1.0 | 993 | I'm not sure if I'll continue developing this project. I originally made this LoRA for myself, but maybe you'l | [link](https://civitai.com/models/3066962?modelVersionId=3498759) |
+| `tiny-tits-small-breasts-moss` | tyn33titsntl | 1.15 | 912 | MOSS Small breasts puffy nipples Best strength for me was around 1.15.  Trigger: tyneetitspn Some sample promp | [link](https://civitai.com/models/2733121?modelVersionId=3479245) |
 | `puffy-nipples-moss` | puffynips | not stated | 891 | Puffy Nipples | [link](https://civitai.com/models/3035492?modelVersionId=3449160) |
 | `pussy-grip-moss` | not stated | not stated | 776 | A small helper LoRa for generating pussy grip during vaginal sex. Effective range 0.4-1.2 strenght. Struggle w | [link](https://civitai.com/models/3039983?modelVersionId=3470324) |
 | `thick-inner-labia-moss` | th1ck-l4b1a	Her pussy has thick inner labia | not stated | 769 | try: th1ck-l4b1a Her pussy has thick protruding inner labia, shown curly wrinkled and saggy Yes, I know, it's  | [link](https://civitai.com/models/3032886?modelVersionId=3445800) |
@@ -21,10 +24,12 @@
 | `base-anal-fingering-moss` | 4n4l-f1ng3r1ng	fingers in anus | not stated | 657 | try: 4n4l-f1ng3r1ng fingers in anus add terms to make her actions meaningful Yes, I know, it's frustrating see | [link](https://civitai.com/models/3057275?modelVersionId=3478181) |
 | `prepuce-foreskin-moss` | pr3puc3, prepuce foreskin on tip of penis | not stated | 649 | first MOSS lora, still getting the hang of it. If you like my work, please consider purchasing early access to | [link](https://civitai.com/models/3022195?modelVersionId=3431777) |
 | `extend-into-pussy-v0870-moss` | not stated | not stated | 642 | Even though Version 2.0 still requires gacha pulls, the success rate seems to have improved. The 0.7 strength  | [link](https://civitai.com/models/3049222?modelVersionId=3480870) |
+| `extend-into-pussy-v6750-moss` | not stated | not stated | 640 | Even though Version 2.0 still requires gacha pulls, the success rate seems to have improved. The 0.7 strength  | [link](https://civitai.com/models/3049222?modelVersionId=3496750) |
 | `university-classroom-japanese-american-chi-moss` | not stated | 0.6 | 607 | Description Four kinds of realistic university classrooms (all written as college classes, with adult universi | [link](https://civitai.com/models/3026202?modelVersionId=3436923) |
 | `base-wet-pussy-moss` | w3t-pu55y	leaking grool from pussy | not stated | 590 | generates a more realistic wet pussy. often if you try and describe a wet pussy, the model will generate it as | [link](https://civitai.com/models/3057242?modelVersionId=3478120) |
 | `rear-pussy-moss` | not stated | 1.0 | 582 | This LoRA gives correct and realistic looking female genitalia when viewed from the rear or side with legs tog | [link](https://civitai.com/models/2803632?modelVersionId=3455512) |
 | `fake-ass-silicone-bubble-butt-moss` | not stated | 0.4-0.6 | 565 | Trigger phrase is: "fake ass", or "huge fake ass". Anima: Dataset is IRL photos, recommend higher strength com | [link](https://civitai.com/models/2181576?modelVersionId=3414837) |
+| `concept-labiaplasty-moss` | not stated | 0.5 - 1.0 | 564 | I'm not sure if I'll continue developing this project. I originally made this LoRA for myself, but maybe you'l | [link](https://civitai.com/models/3066962?modelVersionId=3496474) |
 | `natural-penis-moss` | not stated | not stated | 550 | This Lora was created to help generate imagery of naturally hairy (and slightly veiny) penises In an attempt t | [link](https://civitai.com/models/3039866?modelVersionId=3454969) |
 | `feet-moss` | not stated | 0.7 | 543 | A bare-feet concept LoRA for MOSS-Image. Trigger word: feet Trained on 300 real studio photographs (watermark  | [link](https://civitai.com/models/3022702?modelVersionId=3432393) |
 | `lean-squareshape-body-moss` | squ4r35h4p3-body	She has a lean squareshape body. | not stated | 538 | try: squ4r35h4p3-body She has a lean squareshape body leaner version of https://civitai.red/models/3032919/mos | [link](https://civitai.com/models/3032995?modelVersionId=3445934) |
@@ -41,6 +46,7 @@
 | `pole-dance-for-pole-dancing-moss` | pole, poledance, poledancing, polevx | 1.0 | 478 | A pole dance LoRA built to improve pose accuracy, body positioning, and contact with the pole—especially for i | [link](https://civitai.com/models/3024714?modelVersionId=3477181) |
 | `perfect-pussy-moss` | perfect pussy | 0.6 - 0.8 | 477 | Perfect Pussy Perfect Pussy is a Concept LORA (creates an open, delicious Pussy). The results can vary signifi | [link](https://civitai.com/models/3047093?modelVersionId=3464280) |
 | `better-areolae-moss` | Nipz | not stated | 464 | Been playing with Moss LoRa training and must say, the model/checkpoint makes a huge difference in the results | [link](https://civitai.com/models/3057805?modelVersionId=3478999) |
+| `base-open-anus-moss` | 0p3n-4nu5	she has an open anus hole | not stated | 463 | try: 0p3n-4nu5 she has an open anus hole dial it down if it's gaping too wide. | [link](https://civitai.com/models/3066620?modelVersionId=3491711) |
 | `mom-ass-moss` | m0m-455 she has a mom ass. | not stated | 454 | try: m0m-455 she has a mom ass produces a lace rounded ass with thinner ass-crack Yes, I know, it's frustratin | [link](https://civitai.com/models/3027001?modelVersionId=3437950) |
 | `convenience-store-24-hour-shop-at-night-cc-moss` | not stated | 0.6 | 445 | Description A realistic late-night convenience store: the checkout counter, register and lit hot-food cabinet  | [link](https://civitai.com/models/3022889?modelVersionId=3432626) |
 | `squareshape-body-moss` | squ4r35h4p3-body	She has a squareshape body. | not stated | 443 | try: squ4r35h4p3-body She has a squareshape body Yes, I know, it's frustrating seeing a lora on early access.  | [link](https://civitai.com/models/3032919?modelVersionId=3445841) |
@@ -50,19 +56,25 @@
 | `knots-vaginal-knotting-moss` | not stated | not stated | 431 | This lora is designed to produce a vaginal knotting effect. It was trained on the same dataset as my Krea mode | [link](https://civitai.com/models/3048886?modelVersionId=3466860) |
 | `belly-pooch-moss` | b3lly-p00ch, flat abdomen | not stated | 423 | try: b3lly-p00ch flat abdomen flat abdomen is needed to counter the tendency to create a flabby belly. you can | [link](https://civitai.com/models/3035276?modelVersionId=3448845) |
 | `interrogation-room-one-night-behind-the-on-moss` | not stated | not stated | 408 | A realistic police interrogation room: a rectangular table, black mesh chairs, a large dark one-way observatio | [link](https://civitai.com/models/3027864?modelVersionId=3439043) |
+| `phimosis-and-foreskin-femcock-penis-moss` | phimosis | 0.6 – 0.9 | 407 | **Specialized Lork for detailed phimosis and foreskin on futanari or girl / femcock penises.**  **专为扶她与女孩的阴茎上的 | [link](https://civitai.com/models/3021759?modelVersionId=3431161) |
 | `ceiling-fisheye-cam-straight-down-360-secu-moss` | not stated | not stated | 403 | The fisheye security camera mounted flat in the middle of the ceiling and pointing straight down: a circular i | [link](https://civitai.com/models/3032991?modelVersionId=3445929) |
+| `vaginal-object-delivery-moss` | not stated | not stated | 402 | About this Lora: This Lora will create or enhance videos of woman delivering an object through her vagina real | [link](https://civitai.com/models/2973453?modelVersionId=3502107) |
 | `base-pubic-mound-moss` | pub1c-m0und	she has a prominent pubic mound | not stated | 396 | this lora was intended to generate very subtle pubic mounds in long slinky cocktail dresses. which it does. bu | [link](https://civitai.com/models/3036948?modelVersionId=3451060) |
 | `extend-into-pussy-v2-2-moss` | not stated | not stated | 386 | Even though Version 2.0 still requires gacha pulls, the success rate seems to have improved. The 0.7 strength  | [link](https://civitai.com/models/3049222?modelVersionId=3491499) |
 | `perfect-pussy-v2-moss` | not stated | 0.6 - 0.8 | 374 | Perfect Pussy Perfect Pussy is a Concept LORA (creates an open, delicious Pussy). The results can vary signifi | [link](https://civitai.com/models/3047093?modelVersionId=3475280) |
+| `vaginal-fisting-moss` | not stated | 0.6 - 0.7 | 369 | About this Lora: This Lora will create images of a woman/man, who is inserting her/his arm into a woman's vagi | [link](https://civitai.com/models/2580315?modelVersionId=3502098) |
 | `flaccid-uncut-penis-moss` | not stated | not stated | 366 | Note for Krea 2: This needs to be used with a de-censoring LoRA. It does not work by itself. Trained using AI  | [link](https://civitai.com/models/2809864?modelVersionId=3479939) |
 | `brkn-inny-pussy-moss` | not stated | 0.3–0.8 | 364 | BRKN MOSS INNY-PUSSY This LoRA was trained on 50 images over 4,000 steps. It performs well across most checkpo | [link](https://civitai.com/models/3049920?modelVersionId=3468232) |
 | `natural-penis-v2-moss` | uncut, hairy | not stated | 346 | This Lora was created to help generate imagery of naturally hairy (and slightly veiny) penises In an attempt t | [link](https://civitai.com/models/3039866?modelVersionId=3479265) |
 | `detailed-horse-penis-moss` | horse penis with medial-ring and testicles, horse sheath and testicles | not stated | 343 | It's meant to improve equine penis anatomy Please guys, tag the LoRA when you post images made with it. Will h | [link](https://civitai.com/models/3025554?modelVersionId=3436102) |
+| `concept-no-testicles-xl-moss` | castrated, no testicles | not stated | 338 | [2026-11-4] Trained on MOSS Image with experimental new penis under clothing tag. MOSS is such a great model.  | [link](https://civitai.com/models/379699?modelVersionId=3450918) |
 | `round-breasts-moss` | Round Breasts | not stated | 328 | Trigger:  round breasts | [link](https://civitai.com/models/3023341?modelVersionId=3433219) |
 | `hand-milking-moss` | hand_milking | not stated | 327 | MOSS Imageでも試してみました。 TEがよくなっているだけに教師画像のパターン不足がより気になります。 搾乳機が出やすいのが気になったので少々長くトレーニングしたものを選んでいます。 strengthで調整してく | [link](https://civitai.com/models/2823068?modelVersionId=3433125) |
+| `breastsizes-v1-moss` | not stated | not stated | 324 | Breast Size lora from Flat-Humongous Flat, Tiny, Small, Medium, Large, Huge, Massive, Gigantic, Humongous Brea | [link](https://civitai.com/models/3073584?modelVersionId=3501844) |
 | `extend-into-pussy-v4-moss` | not stated | not stated | 321 | Even though Version 2.0 still requires gacha pulls, the success rate seems to have improved. The 0.7 strength  | [link](https://civitai.com/models/3049222?modelVersionId=3474996) |
 | `futanari-helper-moss` | not stated | not stated | 317 | A Futanari Helper for MOSS Image, hopefully, 1st Lora, 10 Epochs, 123 images, start with weights of 0.3 | [link](https://civitai.com/models/2985765?modelVersionId=3385078) |
 | `futanari-penis-bulge-kr2-moss` | not stated | not stated | 311 | V2: Dataset made of reworked typical anime futanari bulge for hyper realistic results, yet keeping the anime f | [link](https://civitai.com/models/2911656?modelVersionId=3437314) |
+| `diverse-penis-moss` | p3n15, large, small, flaccid, erect, stiff, circumcised, uncut, retracted | not stated | 310 | TLDR: MOSS Image version of my Krea 2 Diverse Penis LoRA Makes penises more realistic and is better at uncut t | [link](https://civitai.com/models/3069254?modelVersionId=3495460) |
 | `wide-hips-thigh-gap-moss` | wide pelvis, thigh gap | not stated | 309 | Prompt "wide hips" has become conjoined with concepts like big ass and thick thighs. This is an attempt to fix | [link](https://civitai.com/models/3041324?modelVersionId=3456891) |
 | `breast-implanter-moss` | not stated | 0.7-0.85 | 308 | Probably the most temperamental image model I've used in a while. I feel like outputs are either the worst I'v | [link](https://civitai.com/models/3036871?modelVersionId=3450966) |
 | `pussy-v1-moss` | not stated | not stated | 307 | This LoRA was trained on MOSS-Image-Base and can also be used with MOSS-Image-SFT, but I find that the base mo | [link](https://civitai.com/models/3068091?modelVersionId=3493861) |
@@ -111,6 +123,7 @@
 | `puffy-nipples-v9683-moss` | not stated | not stated | 169 | Puffy Nipples | [link](https://civitai.com/models/3035492?modelVersionId=3469683) |
 | `base-candid-hair-action-moss` | h41r-4ct10n | not stated | 168 | generates mid-action shots of a woman interacting with their hair in various ways try: h41r-4ct10n she is {bru | [link](https://civitai.com/models/3049165?modelVersionId=3467255) |
 | `base-grool-smeared-fingers-moss` | gr00l-sm34r3d-f1ng3r5	grool smeared fingers | not stated | 166 | if you prompt it right, the lora is quit flexible in what it can do. have a look at samples to get some ideas. | [link](https://civitai.com/models/3050314?modelVersionId=3468758) |
+| `fisheye-moss` | fisheyedepth | not stated | 164 | Trained on moss base. As you increase strength it tends to zoom out, saturate & slightly lighten (use this if  | [link](https://civitai.com/models/3073288?modelVersionId=3501444) |
 | `base-pumped-anus-moss` | pump3d-4nu5	pumped anus | not stated | 148 | try: pump3d-4nu5 pumped anus check out samples for some hints on additional detail Yes, I know, it's frustrati | [link](https://civitai.com/models/3065682?modelVersionId=3490481) |
 | `jitome-eyes-jitome-moss` | jitome | not stated | 148 | jitome（ジト目）concept trigger words jitome | [link](https://civitai.com/models/3025020?modelVersionId=3435417) |
 | `cock-shock-stck-penis-shock-moss` | not stated | not stated | 146 | cock shock_STCK_penis shock penis shock and worship model for moss with weights of 1.00 | [link](https://civitai.com/models/3041922?modelVersionId=3457671) |
@@ -127,11 +140,13 @@
 | `base-comparing-small-penis-next-to-large-d-moss` | c0mp4r1ng-p3n15	comparing small penis next to large dildo | not stated | 95 | try: c0mp4r1ng-p3n15 comparing small penis next to large dildo Yes, I know, it's frustrating seeing a lora on  | [link](https://civitai.com/models/3065254?modelVersionId=3489870) |
 | `helmet-focus-the-face-hidden-the-body-in-f-moss` | not stated | not stated | 95 | Puts a helmet on the subject that completely hides the face: a motorcycle full-face with a mirrored visor, mot | [link](https://civitai.com/models/3039150?modelVersionId=3453911) |
 | `stretch-marks-body-areas-moss` | not stated | 0.7 | 92 | Anima This version of the LoRA is build for Anima. It allows you to precisely guide where stretch marks should | [link](https://civitai.com/models/2760948?modelVersionId=3487324) |
+| `base-penis-sleeve-moss` | p3n15-sl33v3	penis sleeve on penis. penis extension on penis | not stated | 77 | try: p3n15-sl33v3 penis extension on penis | [link](https://civitai.com/models/3067658?modelVersionId=3493263) |
 | `base-loser-hand-gesture-moss` | l0s3r-h4nd-g35tur3	loser hand gesture using thumb and forefinger | not stated | 72 | try: l0s3r-h4nd-g35tur3 she/he is making loser hand gesture using thumb and forefinger making an L-shape you c | [link](https://civitai.com/models/3053756?modelVersionId=3473293) |
 | `andrdpna-moss` | not stated | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `breasts` | not stated | not stated |  |  |  |
 | `diffuseddamsel-s-puffy-nipples-moss-xl` | not stated | not stated |  |  |  |
 | `face` | not stated | not stated |  |  |  |
+| `gaping-and-spreading-pussy-and-buttocks-moss` | not stated | not stated |  |  |  |
 | `hands-and-feet` | not stated | not stated |  |  |  |
 | `mcb-boobs-in-a-box` | not stated | not stated |  |  |  |
 | `mcb-pussy-helper` | not stated | not stated |  |  |  |

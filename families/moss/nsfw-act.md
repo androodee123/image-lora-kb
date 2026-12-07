@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — nsfw-act
 
-55 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+58 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -12,6 +12,7 @@
 | `pov-blowjob-moss` | Highly explicit, high-angle, close-up photo of a nude woman. She is performing o | not stated | 1272 | Basic Prompt: Highly explicit, high-angle, close-up photo of a nude woman. She is performing oral sex, blowjob | [link](https://civitai.com/models/2514609?modelVersionId=3434597) |
 | `cum-on-face-moss` | semen on her face, semen dripping from her chin | 0.8-0.6 | 1212 | Probably the only cumshot lora you will ever need. 💦💦 Weight: 0.8-0.6 Trigger words: semen on her face, Specif | [link](https://civitai.com/models/146522?modelVersionId=3434966) |
 | `blowjob-moss` | Highly explicit photo. She is performing oral sex, blowjob on a man whose erect  | not stated | 948 | Basic Prompt: Highly explicit photo of a nude woman. She is performing oral sex, blowjob on a man whose erect  | [link](https://civitai.com/models/2500766?modelVersionId=3431704) |
+| `proper-deepthroat-moss` | not stated | not stated | 744 | Who doesn`t like a quality deepthoat?)) My vision is in this Lora, pretty solid and consistent, knows a lot of | [link](https://civitai.com/models/3072840?modelVersionId=3500752) |
 | `cumonface-cumshot-k3nk-moss` | not stated | not stated | 723 | CumOnFace Cumshot - MOSS Image LoRA - K3NK A highly detailed facial ejaculation LoRA trained on 989 explicit i | [link](https://civitai.com/models/3043811?modelVersionId=3460031) |
 | `teen-18-moss-xl` | not stated | not stated | 719 | Character LoRA for 18+ models Tags - amateur, butt, ass,1girl, solo, nipples, nude, 18, petite, legal, realist | [link](https://civitai.com/models/3010718?modelVersionId=3416742) |
 | `mouth-fuck-cheek-blowjob-moss` | not stated | not stated | 718 | First attempt at creating an NSFW action LoRA for Moss Image. This is a difficult model to train, so consider  | [link](https://civitai.com/models/3038469?modelVersionId=3453039) |
@@ -33,6 +34,7 @@
 | `fine-orgasmic-babe-by-sarcastic-tofu-moss` | Fine_Orgasmic_Babe | not stated | 324 | This LORA exclusively deals with stunningly beautiful erotic photos of fine females who are at the edge of an  | [link](https://civitai.com/models/3061038?modelVersionId=3483734) |
 | `base-pov-fingering-moss` | p0v-f1ng3r1ng    pov view of a female viewer reaching hand between legs and fing | not stated | 323 | try: p0v-f1ng3r1ng pov view of a female viewer reaching hand between legs and fingering pussy slick glistening | [link](https://civitai.com/models/3050006?modelVersionId=3468343) |
 | `mg-blowjob-for-moss` | MGORALMOSS | not stated | 317 | This is my first Lora for MOSS-Image and it still be a draft version. Please understand that it may not be ver | [link](https://civitai.com/models/3057424?modelVersionId=3478384) |
+| `ek-s-living-sex-toy-onahole-moss` | not stated | not stated | 316 | Hello fellow degenerates! This is a Moss Image lora for Onahole or Living sex toy. or however you want to call | [link](https://civitai.com/models/3074791?modelVersionId=3503783) |
 | `trio-for-threesomes-moss` | not stated | not stated | 305 | Trio is a Krea 2 LoRA trained on 153 captioned images of threesomes.  Start your prompt with one of the arrang | [link](https://civitai.com/models/3040250?modelVersionId=3475732) |
 | `rope-bondage-breast-compression-k3nk-moss` | not stated | 0.7-1.0 | 289 | Rope Bondage & Breast Compression - MOSS-Image LoRA - K3NK Trained on: Curated rope bondage dataset / Resoluti | [link](https://civitai.com/models/3029807?modelVersionId=3441663) |
 | `base-leaking-precum-moss` | l34k1ng-pr3cum	precum leaking from tip of penis, A thin, translucent stream of { | not stated | 287 | try: l34k1ng-pr3cum  precum leaking from tip of penis  A thin, translucent stream of {slightly-frothy/} clear  | [link](https://civitai.com/models/3053719?modelVersionId=3473235) |
@@ -44,6 +46,7 @@
 | `fishnet-shibari-moss` | fishnet_bondage ,绳子作为贴身内衣。, 女性被精心编织细的绳索以传统日式束缚（shibari）方式缠绕全身, 且(ropes_gag,gagge | not stated | 227 | Training lora need more buzz, give me support! Please leave a review if you like this lora！ ver. “花と蛇” the jap | [link](https://civitai.com/models/136849?modelVersionId=3441312) |
 | `anal-through-clothes-moss` | anal sex through clothes, anal penetration though fabric | not stated | 212 | Anal through clothes MOSS | [link](https://civitai.com/models/3064732?modelVersionId=3489116) |
 | `lusthra-xxx-moss` | not stated | not stated | 207 | I need the community’s help to test this NSFW LoRa model, which is why it’s freely available. It’s the first N | [link](https://civitai.com/models/3048066?modelVersionId=3465796) |
+| `missionary-sex-position-moss` | not stated | not stated | 200 | Caution: This Lora can be a mess used on its own. I almost did not upload this one as it can be a tentacle mon | [link](https://civitai.com/models/2583336?modelVersionId=3505217) |
 | `shibari-hana-to-hebi-moss` | bondage, shibari, ropes, 1990年代风格 | not stated | 171 | Training lora need more buzz, give me support! Please leave a review if you like this lora！ ver. “花と蛇” the jap | [link](https://civitai.com/models/136849?modelVersionId=3457797) |
 | `nursing-handjob-anima` | nursing_handjob | 0.7 – 0.9 | 156 | Nursing Handjob / Breastfeeding Handjob LoRA Trains the concept of a woman giving a handjob while the man is s | [link](https://civitai.com/models/3064470?modelVersionId=3488740) |
 | `mr-piglets-chavettes-and-essex-women-for-v3796-moss` | not stated | not stated | 124 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3028633?modelVersionId=3443796) |

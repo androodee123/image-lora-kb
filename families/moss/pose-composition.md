@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — pose-composition
 
-29 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+31 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -23,7 +23,9 @@
 | `gyakuebi-moss` | gyakuebi, 1girl, bound, bdsm, rope, arms behind back,legs up | not stated | 359 | The strength of Lora is recommended to be around 0.6. | [link](https://civitai.com/models/680453?modelVersionId=3480269) |
 | `riding-sex-scene-smf-moss` | not stated | not stated | 356 | MOSS IMAGE For hyper realistic photo style use this prompt example: A mid-resolution clear photo taken with an | [link](https://civitai.com/models/107576?modelVersionId=3492081) |
 | `wheelbarrow-position-moss` | wheelbarrow position, arm support, push-ups, sex from behind, 1girl, 1boy | not stated | 297 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/706604?modelVersionId=3480279) |
+| `spread-em-umbrium-x-pose-moss` | x-pose, inverted-x-pose | not stated | 290 | X-Pose spreads a character’s arms and legs into a full-body X, with both feet planted and both hands up. Think | [link](https://civitai.com/models/3067322?modelVersionId=3496028) |
 | `facesitting-moss` | Class37_facesit_moss | not stated | 282 | Facesitting for moss image My first attempt at using moss, just an experiment | [link](https://civitai.com/models/3056167?modelVersionId=3476554) |
+| `pole-dancing-moss` | stripper pole, pole dancing, 1girl, spread legs, grabbing pole,stripper | not stated | 251 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/623481?modelVersionId=3498504) |
 | `upright-kneeling-moss` | upright-kneeling | not stated | 249 | try: she is is upright-kneeling additional: hands behind her head arching back knees apart Yes, I know, it's f | [link](https://civitai.com/models/3030123?modelVersionId=3442126) |
 | `yogabowpose-moss` | yogabowpose | not stated | 220 | The keyword for this model is "yogabowpose" You can change the outfit, background, hair color, accessories. Th | [link](https://civitai.com/models/2987547?modelVersionId=3428836) |
 | `male-bottom-pov-moss` | not stated | not stated | 214 | Male Bottom Pov Vanilla Anima does not seem to reliably generate bottom-POV compositions using tags or caption | [link](https://civitai.com/models/2649530?modelVersionId=3427803) |

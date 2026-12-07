@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — lighting
 
-51 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+54 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -12,6 +12,7 @@
 |---|---|---|---:|---|---|
 | `backgroundpurple-nightclub-ill` | nightclub | not stated | 3749 | The 'nightclub' tag works in regular Illustrious, but I wanted something slightly more defined and purple for  | [link](https://civitai.com/models/1232013?modelVersionId=1388252) |
 | `rei-ayanami-neon-genesis-evangelion-ill` | 1girl,blue hair,red eyes,short hair,bangs,pale skin,hair between eyes, tokyo-3 s | not stated | 2200 | Rei Ayanami from EVA Anima Trigger Word: Rei_Anima Suggested Prompts: Appearance: 1girl,blue hair,red eyes,sho | [link](https://civitai.com/models/1711753?modelVersionId=1937061) |
+| `onahole-package-fleshlight-package-ill` | onahole package, | not stated | 2010 | No unauthorized reproduction. It affects my motivation. 😭It would be encouraging if you could press the like b | [link](https://civitai.com/models/825867?modelVersionId=923580) |
 | `backgroundchinese-interior-collection-ill` | chinese bedroom | not stated | 1379 | These LoRAs are not meant to replicate a specific design, but a general aesthetic! Is it obvious I started pla | [link](https://civitai.com/models/1585872?modelVersionId=1794609) |
 | `maya-ibuki-neon-genesis-evangelion-ill` | Maya_Ibuki, hat, uniform, black hair, beret, boots, black footwear, black eyes,  | not stated | 1222 | Maya Ibuki from EVA Tragger word: Maya_Ibuki Outfit 1: 1girl, uniform, brown hair, short hair, pantyhose, mili | [link](https://civitai.com/models/1613043?modelVersionId=1825441) |
 | `backgroundcolorful-bedroom-collection-ill` | black pink bedroom | not stated | 1213 | Filesize is ~200 MB. These were originally for personal use and I didn't care about making them smaller. I apo | [link](https://civitai.com/models/911052?modelVersionId=1019579) |
@@ -51,6 +52,8 @@
 | `rooms-elven-bedrooms-01-ill` | not stated | 1 | 102 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2061679?modelVersionId=2333012) |
 | `ena-harumi-limelight-lemonade-jam-yuzusoft-ill` | Lemon_Ena, pink hair, long hair, purple eyes,, black-framed eyewear, round glass | not stated | 96 | 需要将浏览级别的X和XXX关闭才能看到我的全部LoRA (Due to the damn site policy, if you wanna see all of my LoRA, you need to turn of | [link](https://civitai.com/models/3043710?modelVersionId=3459909) |
 | `mari-makinami-neon-genesis-evangelion-ill` | mari makinami \(neon genesis evangelion\), dark red hair, long hair, bangs, twin | not stated | 95 | Mari Makinami is a character in Neon Genesis Evangelion. | [link](https://civitai.com/models/3040487?modelVersionId=3455860) |
+| `nina-shadow-over-blackmore-darktoz-femdom-ill` | NinaSOBM, 1girl, solo, 3d, short hair, black hair, swept bangs, undercut, grey e | not stated | 68 | Nina — Darktoz / Shadow over Blackmore Nina is a gothic latex nurse from Darktoz’s 3D femdom work, trained her | [link](https://civitai.com/models/2935751?modelVersionId=3323108) |
+| `sunset-ridersdynamite-lady-ill` | srdynamitelady, blonde hair, brown eyes, lips, large breasts, cowboy hat, blue s | not stated | 63 | OPEN FOR COMMISION, CONTACT ME IF YOU NEED ONE Feel free to support: https://ko-fi.com/netofjustice | [link](https://civitai.com/models/2809696?modelVersionId=3168434) |
 | `rooms-cutaway-worlds-ill` | z1os | 1 | 61 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3007196?modelVersionId=3412161) |
 | `glow-semirealistic-ill` | Glow_Semirealistic | not stated | 56 | This model is focused on a semi-realistic manhwa with lighting sparks, neon colors, glittery fabric and glowin | [link](https://civitai.com/models/3002755?modelVersionId=3406404) |
 | `aspect-of-twilight-ill` | AspectTwiliv1,long hair, orange hair,multicolored hair,blue eye,purple eye,heter | not stated | 50 | Aspect of Twilight | [link](https://civitai.com/models/3047900?modelVersionId=3465562) |

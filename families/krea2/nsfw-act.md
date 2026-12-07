@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — nsfw-act
 
-313 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+324 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -82,6 +82,7 @@
 | `krea2-self-anal-fisting-step2500-k3nk` | not stated | not stated | 2045 | ᴛʜɪꜱ ʟᴏʀᴀ ɪꜱ ᴘʀᴏᴠɪᴅᴇᴅ ᴀꜱ ɪꜱ ᴀɴᴅ ɪɴᴛᴇɴᴅᴇᴅ ꜰᴏʀ ʟᴀᴡꜰᴜʟ ᴀɴᴅ ʀᴇꜱᴘᴏɴꜱɪʙʟᴇ ᴜꜱᴇ. ɪᴛ ᴀᴄᴛꜱ ᴀꜱ ᴀ ɢᴇɴᴇʀᴀʟ-ᴘᴜʀᴘᴏꜱᴇ ʀᴇꜰɪɴᴇᴍᴇ | [link](https://civitai.com/models/2812989?modelVersionId=3172452) |
 | `deepthroat-krea2` | not stated | not stated | 2028 | Simply deep. | [link](https://civitai.com/models/2916719?modelVersionId=3299750) |
 | `krea2-gloryhole-step5000-k3nk` | a woman is seen performing oral sex on an erect fair-skinned penis through a glo | not stated | 1995 | ᴛʜɪꜱ ʟᴏʀᴀ ɪꜱ ᴘʀᴏᴠɪᴅᴇᴅ ᴀꜱ ɪꜱ ᴀɴᴅ ɪɴᴛᴇɴᴅᴇᴅ ꜰᴏʀ ʟᴀᴡꜰᴜʟ ᴀɴᴅ ʀᴇꜱᴘᴏɴꜱɪʙʟᴇ ᴜꜱᴇ. ɪᴛ ᴀᴄᴛꜱ ᴀꜱ ᴀ ɢᴇɴᴇʀᴀʟ-ᴘᴜʀᴘᴏꜱᴇ ʀᴇꜰɪɴᴇᴍᴇ | [link](https://civitai.com/models/2808144?modelVersionId=3166548) |
+| `lifted-legs-double-penetration-v2-krea2` | A woman being held and lifted off the ground by two men who position her in the  | not stated | 1987 | Lora meant to help with creating double penetration images where both of the woman's legs are lifted off the g | [link](https://civitai.com/models/2915092?modelVersionId=3401619) |
 | `device-bondage-krea2` | not stated | 1.0 | 1951 | More complex concept - experimental version. Inspired by kink's device bondage website photoshoots. This LoRA  | [link](https://civitai.com/models/2937046?modelVersionId=3324803) |
 | `female-ejaculation-krea2` | female ejaculation,pussy | not stated | 1950 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/558452?modelVersionId=3356968) |
 | `too-much-cum-krea2` | cum | not stated | 1851 | For those that want ridiculous amounts of cum coverage, this Lora is for you. Please do not abuse this Lora an | [link](https://civitai.com/models/2738551?modelVersionId=3278657) |
@@ -113,10 +114,12 @@
 | `cowgirl-triple-penetration-maybe-triple-an-krea2` | triple anal penetration, tap, triple anal, triple anal sex, three penises in anu | 1.0 | 1425 | Join my discord:https://discord.gg/tMbPUdkP27 Use landscape format for better results something here gets pene | [link](https://civitai.com/models/2923501?modelVersionId=3307948) |
 | `pov-doggy-anal-sex-krea2` | not stated | 0.6 | 1422 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2583036?modelVersionId=3328659) |
 | `blacked-concept-zvet-krea2` | not stated | not stated | 1415 | BLACKED CONCEPT The first real lora on this topic for Krea2 !!  If you like my work don't hesitate to give som | [link](https://civitai.com/models/2893263?modelVersionId=3271282) |
+| `anal-sex-gay-str8-krea2-2` | not stated | not stated | 1396 | This lora creates images of anal sex. | [link](https://civitai.com/models/2915731?modelVersionId=3298571) |
 | `anal-on-side-for-krea2` | onsideanal pose, a woman lies on her side, anal penetration from behind, penis i | 1.0 | 1392 | LEAVE A LIKE & FOLLOW ! ANAL ON SIDE for Krea2 is a dedicated Krea 2 LoRA designed for generating high-quality | [link](https://civitai.com/models/2954548?modelVersionId=3346612) |
 | `anal-insertion-from-behind-krea2` | not stated | 0.7 to 1 | 1379 | This is a LoRA specifically designed for anal insertion from behind. I will soon release another one tailored  | [link](https://civitai.com/models/3021768?modelVersionId=3431197) |
 | `Lesbian Posing - v1.0_Krea2 - krea_lez_v1.0-3000` | not stated | not stated | 1370 | Krea 2 struggles with face to crotch poses with two characters so in order to help things along, I have traine | [link](https://civitai.com/models/2880465?modelVersionId=3255557) |
 | `assisted-blowjob-str8-gay-krea2` | not stated | not stated | 1367 | This lora creates images of assisted blowjob - where a third person is assisting the blowjob by moving the hea | [link](https://civitai.com/models/2928571?modelVersionId=3314230) |
+| `proper-deepthroat-krea2` | not stated | not stated | 1354 | Who doesn`t like a quality deepthoat?)) My vision is in this Lora, pretty solid and consistent, knows a lot of | [link](https://civitai.com/models/3072840?modelVersionId=3500858) |
 | `penetration-expression-krea2` | not stated | not stated | 1348 | trained on 203 images of women during intercourse with focus on their penetration/orgasm expressions. | [link](https://civitai.com/models/2934149?modelVersionId=3321138) |
 | `missionary-double-anal-dap-krea2` | on back, spreading legs, double anal, double anal penetration, two penises, gang | 0.8-1.0 | 1343 | Join my Discord: https://discord.gg/tMbPUdkP27 Strength: 0.8-1.0 Better use landscape format! Have fun! | [link](https://civitai.com/models/2937144?modelVersionId=3324920) |
 | `Thigh job Thigh sex standing front view Flux2 klein 9b - Krea 2 - k_thighjob` | t1gh, thigh sex, thighjob, thighsex, penis between thighs, man behind girl, | 0.5-1.0 | 1332 | Join my Discord: https://discord.gg/tMbPUdkP27 Krea 2 realism trained on realistic Images. not that versatile  | [link](https://civitai.com/models/2472660?modelVersionId=3218573) |
@@ -210,8 +213,10 @@
 | `cum on shoe - Krea 1.0 - cum_on_shoe_Krea_2_epoch_20` | not stated | 0.6 | 489 | Try a strength between 0.6 and 1.0. I used tags, becaus the results are better: high heels, black footwear, 1g | [link](https://civitai.com/models/2888310?modelVersionId=3265202) |
 | `facesitting-handjob-k2-krea2` | Class37_facesit_handjob_K2 | not stated | 486 | Facesitting handjob for Krea | [link](https://civitai.com/models/2988641?modelVersionId=3415405) |
 | `small-tits-cumshot-krea2` | not stated | 0.6 | 485 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2628784?modelVersionId=3399961) |
+| `position-series-missionary-krea2` | hnbmissionary | 0.7 | 484 | Krea 2 Position Series — Missionary Part of a series of single-position LoRAs for Krea 2. This one draws one p | [link](https://civitai.com/models/3072519?modelVersionId=3500297) |
 | `Cum on Armpit - Krea 2 - cum_on_armpit` | armcm | 0.45 – 0.65 | 468 | Trigger: armcm, cum on armpit A concept LoRA trained to generate realistic cum on female armpits. It focuses o | [link](https://civitai.com/models/2868547?modelVersionId=3240833) |
 | `otk-spanking-bdsm-v2-krea2` | otk spanking, over the knee spanking | 0.6 | 464 | Is with a great pleasure that i present this Lora. Change log Anima V1 Cleared motion lines, Made spanked butt | [link](https://civitai.com/models/979512?modelVersionId=3447427) |
+| `sex-face-krea2` | s3x-f4c3	she has a straining reaction on her face while she has sex | not stated | 463 | try: s3x-f4c3 she has a straining reaction on her face while she has sex throw in some mood/demeanor words to  | [link](https://civitai.com/models/3072613?modelVersionId=3500436) |
 | `pillory-stocks-bondage-restraint-krea2` | boundstock | not stated | 441 | LoRA focused on people locked in a pillory / stocks. Trigger word: boundstock Works for both women and men, va | [link](https://civitai.com/models/3045229?modelVersionId=3461836) |
 | `blow-job-krea2` | not stated | not stated | 437 | Based on my SDXL LoRA "Blowjob POV" | [link](https://civitai.com/models/2998848?modelVersionId=3401493) |
 | `double-vaginal-cowgirl-but-for-free-krea2` | d0ubl3, double vaginal penetration, two penises in vagina, threesome, | 0.5-0.9 | 425 | Join my Discord:https://discord.gg/tMbPUdkP27 It is so sad that I need to write in the title "for free" ... I  | [link](https://civitai.com/models/3053111?modelVersionId=3472400) |
@@ -227,6 +232,7 @@
 | `upside-down-face-fuck-zit-krea2` | Upside-down | not stated | 342 | Upside down face fuck LoRA | [link](https://civitai.com/models/3050335?modelVersionId=3468795) |
 | `having-sex-through-stockings-krea2` | not stated | 1 | 341 | Picture prompt words This photograph depicts a close-up, explicit sexual scene. Centered in the image is a wom | [link](https://civitai.com/models/3009924?modelVersionId=3415671) |
 | `penis-cum-shot-zit-krea2` | not stated | not stated | 340 | I took one for the team and trained a penis LoRA, This one is a close up of an ejaculating penis. Enjoy! | [link](https://civitai.com/models/3050099?modelVersionId=3468468) |
+| `anal-sex-gay-str8-krea2` | not stated | not stated | 333 | This lora creates images of anal sex. | [link](https://civitai.com/models/2915731?modelVersionId=3504668) |
 | `gay-orgy-krea2` | not stated | not stated | 322 | This lora creates images of gay orgies/group sex scenes. | [link](https://civitai.com/models/2962058?modelVersionId=3355802) |
 | `Concept Glory Hole - Krea 2 Pruned - Concept Glory Hole Krea2` | Glory_Hole, (Glory_Hole, hole, glory hole, penis in hole, penis, erection, surpr | not stated | 313 | Glory Hole Concept Recommended Tags: (Glory_Hole, hole, penis in hole, penis, erection, surprised female, !?), | [link](https://civitai.com/models/1813250?modelVersionId=3267574) |
 | `fucksaw-power-tool-equipped-with-a-dildo-krea2` | not stated | not stated | 308 | Share Your Creations! I’d love to see your images in the gallery below. Please feel free to post your work! It | [link](https://civitai.com/models/3020002?modelVersionId=3428854) |
@@ -235,12 +241,14 @@
 | `bondage-krea2` | bondage krea2 | not stated | 299 | Trained on 140 images of diverse bondage positions and perspectives. | [link](https://civitai.com/models/661243?modelVersionId=3293024) |
 | `rimjob-japan-girls-stck-krea2` | not stated | not stated | 299 | RIMJOB JAPAN GIRLS STCK posemodel for rimjobs by japanese girls trained on comfyUi generated images with high  | [link](https://civitai.com/models/2873433?modelVersionId=3417630) |
 | `cervix-prolapse-fuck-krea2` | not stated | not stated | 288 | Cervix prolapse is being penetrated Style influence is heavy as usual | [link](https://civitai.com/models/3040017?modelVersionId=3462096) |
+| `messy-mating-press-krea2` | m4t1ngpr3ss, mating press | 0.9 | 280 | A mating press LoRA for Krea 2, seen from behind and low: she lies on her back with her legs folded up, he is  | [link](https://civitai.com/models/3062052?modelVersionId=3485186) |
 | `double-paizuri-krea2` | dblp4izuri, double paizuri | 0.8 - 0.9 | 278 | The first double-paizuri LoRA for Krea 2: two women press their breasts together around one shaft, POV. Krea a | [link](https://civitai.com/models/3060011?modelVersionId=3482228) |
 | `class37-cfnm-handjob-krea2` | Class37_cfnm_handjob | not stated | 261 | Hamdjob | [link](https://civitai.com/models/3063294?modelVersionId=3487054) |
 | `transgender-anal-speculum-krea2` | Tsspeculum | not stated | 254 | Create transgender characters with Anal Speculum | [link](https://civitai.com/models/2989793?modelVersionId=3390144) |
 | `Premium_bukkake_krea2_epoch_20` | premiumbukkake, | not stated | 252 | Bring your girls to take a bukkake on their favourite site | [link](https://civitai.com/models/2230209?modelVersionId=3193680) |
 | `large-orgy-krea2` | not stated | not stated | 252 | This lora helps in creating orgy scenes. | [link](https://civitai.com/models/2959828?modelVersionId=3353052) |
 | `male-stuck-in-wall-v1-krea2` | not stated | 0.85–1.0 | 233 | # Malestuckinwall / 男体卡墙 LoRA Civitai title (EN): Malestuckinwall / Male Stuck in Wall / Kabe-shiri (Krea2)  C | [link](https://civitai.com/models/2887531?modelVersionId=3264236) |
+| `vaginal-squirt-krea2` | vaginal_squirt | not stated | 228 | ok so im kinda having fun making these krea concepts, and i couldent find a workable lora for squirting so i m | [link](https://civitai.com/models/3070632?modelVersionId=3497494) |
 | `self-suck-autofellatio-krea2` | selfsuck | not stated | 217 | Krea 2 v1: I remember when I could do this when I was a limber teen - ahh, the memories! Now I'm liable to bre | [link](https://civitai.com/models/3045512?modelVersionId=3462221) |
 | `gay-fingering-krea2` | not stated | not stated | 201 | This lora helps in creating guys fingering themselves. | [link](https://civitai.com/models/3053999?modelVersionId=3473645) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-3` | not stated | not stated | 193 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3450478) |
@@ -251,12 +259,14 @@
 | `mr-piglets-chavettes-and-essex-women-for-krea2-9` | not stated | not stated | 166 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3442270) |
 | `silver-raw-gay-nsfw-krea2` | d4d1lf | not stated | 165 | Silver RAW a raw, explicit male-focused NSFW LoRA Silver Raw is an NSFW-focused LoRA built upon my original Si | [link](https://civitai.com/models/3006086?modelVersionId=3410723) |
 | `female-private-parts-world-morph-flux1-flu-krea2` | made out of female private parts, multi-toned | not stated | 163 | Female Private Parts — World Morph Welcome to World Morph V2.0! First, an apology: V1.0 was garbage. 😅 It was  | [link](https://civitai.com/models/672874?modelVersionId=3440774) |
+| `chenael-krea2` | chenael | not stated | 158 | Chenael, 30, loves nights out that last until sunrise and dreams of a bank balance big enough to match her tas | [link](https://civitai.com/models/3071931?modelVersionId=3499444) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-4` | not stated | not stated | 151 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3448973) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-12` | Chav1 | not stated | 147 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3442293) |
 | `rimjob-krea2` | rimming | 1.2 | 144 | Pose LoRA for rimming on Krea 2. Trigger: rimming. Use strength 1.2. | [link](https://civitai.com/models/2979408?modelVersionId=3377242) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-6` | not stated | not stated | 142 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3448476) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-11` | not stated | not stated | 140 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3442257) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-10` | not stated | not stated | 138 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3442262) |
+| `threesome-yaoi-krea2` | threesome | not stated | 137 | Trigger words: yaoi, threesome, 3boys Trained on 150 threesome yaoi images. | [link](https://civitai.com/models/2791211?modelVersionId=3145578) |
 | `mr-piglets-chavettes-and-essex-women-for-krea2-5` | not stated | not stated | 128 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3030231?modelVersionId=3448491) |
 | `autopaizuri-under-clothes-krea2` | transgender girl with penis bulge between her breasts | 1 | 124 | Autopaizuri Lora for krea2 - Works with Anime and realistic images. Strength 1 works fine Will obviously tend  | [link](https://civitai.com/models/3043721?modelVersionId=3459991) |
 | `magiccat-footjob-v2-krea2` | mc_footjob | 0.8 | 122 | Footjob V2 — retrained on a curated 21-image dataset (four generation waves, hand-picked frame by frame). Same | [link](https://civitai.com/models/3047676?modelVersionId=3465219) |
@@ -310,6 +320,7 @@
 | `huge-anal-push-krea2-v1` | not stated | not stated |  |  |  |
 | `intense-blowjob-gotd-dick-eater-version-fr-krea2` | not stated | not stated |  |  |  |
 | `mcb-cowgirl-krea2` | not stated | not stated |  |  |  |
+| `mcb-greyscale-bondage-krea2` | not stated | not stated |  |  |  |
 | `nsfw-anal-krea2` | not stated | not stated |  |  |  |
 | `pressed-anal-gotd-firsttime-analsex-krea2` | not stated | not stated |  |  |  |
 | `rimjob-pose-e6-krea2` | not stated | not stated |  |  |  |

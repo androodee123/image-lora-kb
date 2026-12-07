@@ -2,8 +2,8 @@
 
 Graydient availability = file in `Octavian123/civit`, `civit2`, `civit3` or `private` (identical sha counts). Other `Octavian123/*` repos = **HF only, needs adding to Graydient**.
 
-- Available rows: 20424 (Graydient 20400, HF-only 24)
-- Reliability: {'verified': 19320, 'epoch-only': 85, 'name-only': 970, 'family-guess': 25, 'manual-unverified': 24}
+- Available rows: 21787 (Graydient 21763, HF-only 24)
+- Reliability: {'verified': 20653, 'epoch-only': 85, 'name-only': 1001, 'family-guess': 24, 'manual-unverified': 24}
 
 ## HF-only LoRAs (needs adding to Graydient)
 

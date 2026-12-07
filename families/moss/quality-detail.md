@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — quality-detail
 
-49 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+55 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -46,14 +46,20 @@
 | `armpit-sex-realistic-anime-moss` | armpit sex, arm down, arm lowered | 0.7 – 0.8 | 230 | This LoRA was trained primarily on an anime dataset and performs best in anime style generations. It can also  | [link](https://civitai.com/models/3018676?modelVersionId=3427158) |
 | `base-candid-pulling-up-clothing-bottoms-moss` | pu11ng-up, She is pulling up her {underwear/boyshorts/leggings/yogapants/sweat p | not stated | 223 | generates mid-action shots of a woman pulling up panties, pants, shorts, leggings etc in a 'getting dressed' a | [link](https://civitai.com/models/3049141?modelVersionId=3467224) |
 | `eve-skin-suit-stellar-blade-moss` | eve \(stellar blade\), a woman with long black hair tied into a high ponytail ex | 0.8-1.3 | 210 | Trained on MOSS Best result with weight between : 0.8-1.3 Basic prompts : eve \(stellar blade\), a woman with  | [link](https://civitai.com/models/3058650?modelVersionId=3480217) |
+| `v7-unretracted-foreskin-dick-foreskin-moss-2` | unretracted foreskin, foreskin | 0.8 - 1.0 | 205 | new update for anima! with photorealistic. with cartoon (if furry) and anime. lora weight: 0.8 - 1.0 !!!!!Warn | [link](https://civitai.com/models/2068232?modelVersionId=3453930) |
 | `product-detail-seller-photo-vs-buyer-photo-moss` | not stated | not stated | 200 | A portrait shopping-app product page screenshot: a large hero product photo on top (with a 1/6 image counter), | [link](https://civitai.com/models/3021446?modelVersionId=3430750) |
 | `base-candid-inspecting-clothing-item-moss` | ch3ck1ng-cl0th1ng	She is checking an item of clothing in her hand. | not stated | 192 | generates mid-action shots of a woman candidly inspecting an item of clothing, in a getting dressed/undressed  | [link](https://civitai.com/models/3049154?modelVersionId=3467240) |
 | `photoreal-underwear-photography-no-waistba-moss` | Unbranded Underwear | not stated | 179 | Description: Trained on 300+ Only Textless Underwear, Boxer Briefs, & Briefs. Do not write generic or short de | [link](https://civitai.com/models/2995532?modelVersionId=3433752) |
 | `navel-hair-treasure-trail-realistic-anime-moss` | treasure trail, happy trail, navel hair | not stated | 164 | Designed to add a natural treasure trail / navel hair to your characters. It focuses on the abdominal midline  | [link](https://civitai.com/models/3023076?modelVersionId=3432868) |
+| `brand-scar-raised-skin-marks-moss` | brandscarconcept | not stated | 156 | Close natural-light shots of real skin with a raised geometric brand scar: rings, triangles, stars or bars, re | [link](https://civitai.com/models/3063062?modelVersionId=3486689) |
 | `great-geriatric-skin-moss` | not stated | not stated | 151 | Very early version which might work sometimes. Will only generate realistic images. Trained on base. Tested wi | [link](https://civitai.com/models/3014334?modelVersionId=3421439) |
+| `realistic-rubber-latex-moss` | not stated | not stated | 150 | Prompt for latex / rubber and you shall receive it. See example prompts. | [link](https://civitai.com/models/2748761?modelVersionId=3500994) |
 | `better-men-body-hair-texture-moss-image-xl` | not stated | 0.5–1.0 | 145 | Better Hairy Men · MOSS Image A male appearance and photographic style LoRA for MOSS Image, focused on natural | [link](https://civitai.com/models/3010117?modelVersionId=3415929) |
 | `looking-inside-bones-and-mechanical-parts-moss` | not stated | not stated | 132 | Looking inside the body of cyborgs bones and mechanical parts through translucent skin. | [link](https://civitai.com/models/3067385?modelVersionId=3492846) |
+| `malebolgia-custom-goober-89-realistic-focu-moss` | malebolgia, malebolgia, realistic, photorealistic | 1 | 110 | The model I think is fairly self explanatory [Note to the moderators, not a single real woman is in the datase | [link](https://civitai.com/models/3069754?modelVersionId=3496162) |
 | `superb-quality-nsfw-by-sarcastic-tofu-moss` | SQNSFW | not stated | 110 | This LORA aims to help an AI Art prompter to generate quality NSFW images for fine looking women who are eithe | [link](https://civitai.com/models/3024279?modelVersionId=3434436) |
+| `malebolgia-custom-goober-90-realistic-femb-moss` | malebolgia, photo realistic, 1boy, adult femboy | not stated | 77 | The model I think is fairly self explanatory [Note to Skullface (the moderator that sweeps up my messes), not  | [link](https://civitai.com/models/3069938?modelVersionId=3496466) |
+| `the-road-warrior-pursuit-special-v8-interc-moss` | malebolgia, vehicle focus, motor vehicle, car, sports car, wheel, spoiler (autom | 1 | 49 | The model I think is fairly self explanatory https://vocaroo.com/1dCKgpymuk1M Back to my devilish tricks. Work | [link](https://civitai.com/models/3070918?modelVersionId=3497927) |
 | `efes-beer-collection-moss` | not stated | not stated | 40 | EFES Beer Collection / MOSS-Image Developed by GRTSTUDIO® A specialized product LoRA (LoKR) developed for MOSS | [link](https://civitai.com/models/3066867?modelVersionId=3492024) |
 | `polestar-formula-2030-moss` | not stated | 0.85 – 1.0 | 30 | # Polestar Formula 2030 Concept (2026) A specialized LoRA trained on the 2026 Polestar Formula 2030 Concept, a | [link](https://civitai.com/models/3055063?modelVersionId=3475035) |
 | `face-moss` | not stated | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |

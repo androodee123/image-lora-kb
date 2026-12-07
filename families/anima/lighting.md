@@ -1,6 +1,6 @@
 # Anima — lighting
 
-58 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+61 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -31,6 +31,7 @@
 | `3-in-1-ye-shunguang-default-touch-of-dawnl-anima` | ye shunguang,red eyes,leg tattoo,brown tail,fox tail,animal ears,long hair,fox g | not stated | 137 | 本模型为《绝区零》（Zenless Zone Zero）角色叶瞬光的 3-in-1 整合版 LoRA，完整收录了她的三种经典造型： 默认形态（Default）：云岿山弟子常服造型。 「明心境」形态（Enlightened | [link](https://civitai.com/models/3057134?modelVersionId=3477978) |
 | `shops-sakura-stop-anima` | z1os | 1 | 136 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2950258?modelVersionId=3341259) |
 | `rei-ayanami-neon-genesis-evangelion-v1-0-anima` | evarei,, red eyes, short/long hair, light blue hair, hair between eyes,, white h | 0.7 - 1 | 130 | The emotionless girl that was blindly loyal to one of the worst fathers anime. She's still best girl over that | [link](https://civitai.com/models/2908481?modelVersionId=3289450) |
+| `fleshlight-straw-drink-anima` | drinking, drinking straw,drinking cum from artificial vagina,holding pink artifi | not stated | 127 | Put your generation under my post the greatest will be on the lora page Version anima of my lora and maybe las | [link](https://civitai.com/models/2830515?modelVersionId=3193894) |
 | `monumental-luxury-art-deco-salon-interior-anima` | monumental luxury Art Deco salon 1nt3r10r | not stated | 121 | Please don’t rely only on the LoRA title to understand what it does. The preview images are the real represent | [link](https://civitai.com/models/2776768?modelVersionId=3126820) |
 | `duplex-house-duplex-camper-animap2` | duplex house, interior layout, tv, bed, sofa, table, plant, steps, stairs, handr | 2.0 | 118 | Try size: 768 x 1024 or 768 x 1280 Weights: 0.7~1.0 (In krea2, you can use weight 2.0.) Clip skip: 2 Note: The | [link](https://civitai.com/models/2312795?modelVersionId=2954276) |
 | `rooms-onsen-anima` | z1os, animation style, ultra detailed, | 1 | 116 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2800138?modelVersionId=3246405) |
@@ -38,6 +39,7 @@
 | `private-sanctum-anima` | private sanctum | not stated | 112 | Test | [link](https://civitai.com/models/2981185?modelVersionId=3379438) |
 | `arcade-anima` | 4rc4d3, indoors, arcade machines, arcade, neon lights, carpet, joystick, stool | not stated | 108 | Creates an Arcade interior background Trigger: 4rc4d3 Additional: arcade, indoors, arcade machines, neon light | [link](https://civitai.com/models/2850019?modelVersionId=3467655) |
 | `SW Poetic 5 Minis 1 - Anima - Minis 1 - SW_PoeticV5_Minis1_Anima` | z1os. | 1 | 107 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2869844?modelVersionId=3242401) |
+| `backgroundneon-sauna-side-to-side-anima` | neon sauna, sauna bench | not stated | 105 | TAGS: neon sauna, sauna bench MORE: when posing character seated/lying down, use "sitting on sauna bench" "lyi | [link](https://civitai.com/models/3071887?modelVersionId=3499343) |
 | `aquarium-anima` | 4qu4r1um, aquarium, fish, water, tropical fish, indoors, tunnel | not stated | 101 | Creates an Aquarium background Trigger: 4qu4r1um Additional: aquarium, fish, water, tropical fish, indoors, tu | [link](https://civitai.com/models/3044885?modelVersionId=3461429) |
 | `home-of-the-ancients-stone-and-shadow-anima` | z1os | 1 | 100 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3010617?modelVersionId=3416616) |
 | `ultra-luxurious-swimming-pool-anima` | not stated | not stated | 100 | Hi everyone! This LoRA was created to enhance your images with these premium features. Who wouldn't want a rea | [link](https://civitai.com/models/2960380?modelVersionId=3353736) |
@@ -60,5 +62,6 @@
 | `alien-planets-anima` | alien planet | 2 | 60 | About version 1: Most examples are generated with strength of 2. Tried to mix in different things so single tr | [link](https://civitai.com/models/2994763?modelVersionId=3398632) |
 | `neon-nights-penny-anima` | nnpenny, blue shirt, collared shirt, black jacket, open jacket, pencil skirt, bl | not stated | 51 | Penny works as a financial advisor. She's insecure about her body and admires the workers at the Velvet Dreams | [link](https://civitai.com/models/3023643?modelVersionId=3433598) |
 | `neono-harem-heroes-anima` | hh_neono, white hairband, neono-dress, adventurer outfit, hh_neono,vr-dress, pur | not stated | 44 | Lora for generating images of character Neono, from Harem Heroes game. | [link](https://civitai.com/models/2844006?modelVersionId=3455282) |
+| `sunset-ridersdynamite-lady-anima` | srdynamitelady, blonde hair, brown eyes, lips, large breasts, cowboy hat, shirt, | not stated | 40 | OPEN FOR COMMISION, CONTACT ME IF YOU NEED ONE Feel free to support: https://ko-fi.com/netofjustice | [link](https://civitai.com/models/2809696?modelVersionId=3500731) |
 | `mcb-neon-anima` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light-anima` | not stated | not stated |  |  |  |

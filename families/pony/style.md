@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — style
 
-172 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+186 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -23,14 +23,17 @@
 | `bimbo-jp-style-pony` | jpBimboStyleQuiron, johnpersonsQuiron | not stated | 1740 | 👑 Bimbo JP Style - Pony - LORA 👑 ⚙️🔧Model base: Pony ______________ 📝🌟 Trigger: johnpersonsQuiron, jpBimboStyl | [link](https://civitai.com/models/717410?modelVersionId=802260) |
 | `jjfrenchie-style-pdxl-pony` | JJFrenchiestyle | not stated | 1717 |  | [link](https://civitai.com/models/393038?modelVersionId=438409) |
 | `Prison School anime style PDXL - PSV1F - Prison_School_anime_style_Pony_r2` | score_9_up, score_8_up, score_7_up, | not stated | 1686 |  | [link](https://civitai.com/models/525298?modelVersionId=583646) |
+| `nacnac-style-pony-2` | not stated | not stated | 1670 | Style LyCORIS of artist Nacnac | [link](https://civitai.com/models/85747?modelVersionId=378697) |
 | `seishoujo-style-pony-3` | not stated | not stated | 1654 |  | [link](https://civitai.com/models/448957?modelVersionId=499922) |
 | `dragon-ball-battle-comic-random-generator-pony` | DBBattle, (duel:1.25), (comic:1.25), battle, emphasis lines, speed lines, motion | not stated | 1623 |  | [link](https://civitai.com/models/703770?modelVersionId=787236) |
 | `uno-makoto-marumiya-pony-xl` | not stated | not stated | 1603 |  | [link](https://civitai.com/models/347454?modelVersionId=388734) |
 | `zheng-allurmilk-style-sd-1-5-ponydiffusion-pony` | zheng | not stated | 1553 | What's new? Expanded dataset up to 810 images Added trigger word zheng Backported all changes from NoobAI Bett | [link](https://civitai.com/models/11034?modelVersionId=1719824) |
 | `zheng-allurmilk-style-sd-1-5-ponydiffusion-v4-pony` | not stated | not stated | 1471 | What's new? Expanded dataset up to 500 images Better style consistency on unusual characters Reimagined older  | [link](https://civitai.com/models/11034?modelVersionId=1066117) |
+| `nacnac-style-pony` | not stated | not stated | 966 | Style LyCORIS of artist Nacnac | [link](https://civitai.com/models/85747?modelVersionId=1132402) |
 | `murakami-style-pony` | Mur4kam1-f4ce | not stated | 946 | Recreates Murakami's art style, have fun! | [link](https://civitai.com/models/1236500?modelVersionId=1393511) |
 | `terayama-reiko-anime-golden-boy-ponyxl-sd1-pony` | Terayama Reiko, 1girl, , black hair, long hair, makeup, lipstick, brown eyes,, b | not stated | 916 | XL version | [link](https://civitai.com/models/94159?modelVersionId=770710) |
 | `zheng-allurmilk-style-sd-1-5-ponydiffusion-v3-pony` | not stated | not stated | 849 | What's new? Expanded dataset up to 400 images Better style consistency Better dataset quality [JPG] -> [PNG] B | [link](https://civitai.com/models/11034?modelVersionId=874985) |
+| `better-spanking-marks-better-spanked-asses-pony` | spanked, handprint, welts, bruise, whip marks | not stated | 844 | This LoRA tries to rectify the one-dimensional grasp our favorite AI anime porn slop-producing models have on  | [link](https://civitai.com/models/1913298?modelVersionId=2165527) |
 | `rogue-savage-land-marvel-comics-x-men-pony` | Marvel_Rogue_Savage_Land | not stated | 811 | Rogue's time in the Savage Land represents a pivotal and iconic chapter in her history as an X-Men member, beg | [link](https://civitai.com/models/563637?modelVersionId=628129) |
 | `seishoujo-style-pony` | not stated | not stated | 795 | This model is trained using images from a number of games he's working on, including Bible Black, Discipline,  | [link](https://civitai.com/models/559939?modelVersionId=634544) |
 | `panam-palmer-cyberpunk-2077-pony-2` | not stated | not stated | 794 | panam palmer, brown skin, dark skin, panam_jacket, panam_straps, panam_leotard, diamond_tattoo, | [link](https://civitai.com/models/482226?modelVersionId=536302) |
@@ -40,6 +43,7 @@
 | `koni-style-pony` | not stated | not stated | 709 |  | [link](https://civitai.com/models/849146?modelVersionId=950036) |
 | `virtual-on-fei-yen-angelan-pochincoff-styl-pony` | ,Pochincoff_VirtualOn,1 girl, robot, robot joints, armor, bodysuit, colored skin | not stated | 633 |  | [link](https://civitai.com/models/549722?modelVersionId=611623) |
 | `jadf-style-ponyxl-pony` | jadf | not stated | 613 | What's new? Added triggerword - "jadf" Completely revamped old dataset Expanded dataset up to 600 images More  | [link](https://civitai.com/models/101626?modelVersionId=2090090) |
+| `nacnac-style-pony-3` | not stated | not stated | 602 | Style LyCORIS of artist Nacnac | [link](https://civitai.com/models/85747?modelVersionId=335887) |
 | `kyoko-toaru-daikazoku-no-okazu-jijou-kemur-pony` | Kyoko, black hair, black eyes, short hair, hair between eyes, medium breasts, sh | not stated | 582 | If you want to support my work and get access to all my 🔞 models, you can send me a DM on Discord. Every contr | [link](https://civitai.com/models/870784?modelVersionId=974652) |
 | `healthyman-art-style-il-pony` | H3althym4n | not stated | 573 | Recreates Healthyman / ヘルシーマン art style, have fun! | [link](https://civitai.com/models/1232567?modelVersionId=1388887) |
 | `black-dog-kuroinu-juu-s-assorted-sailor-mo-pony` | not stated | not stated | 572 |  | [link](https://civitai.com/models/618038?modelVersionId=690889) |
@@ -67,11 +71,13 @@
 | `jagodibuja-style-illust-pony` | JagoStyle, JagoStylePinup, JagoStyleFlat, , JagoSophie, JagoErika, JagoArtur, Ja | 0.9-0.8 | 295 | Jagodibuja art style and two sub-styles, trained on a dataset of 1284 1343 carefully curated images. Lowering  | [link](https://civitai.com/models/600648?modelVersionId=1342467) |
 | `fellatrix-style-il-pony-2` | F3llatr1x | not stated | 286 | Recreates Felltrix art style, have fun! | [link](https://civitai.com/models/1298395?modelVersionId=1465477) |
 | `koutarou-style-pony` | not stated | not stated | 286 | added more training images. | [link](https://civitai.com/models/624547?modelVersionId=1166207) |
+| `yaoi-anime-style-pony` | not stated | not stated | 286 | v1 | [link](https://civitai.com/models/1529784?modelVersionId=1730831) |
 | `deuza-style-pony-4` | deuzaxl, pin-up, traditional media, | 0.6-1 | 273 | Do you want to support me? Consider Ko-Fi Based on the art of Deuza Art. Instagram. mainly on the hand-colored | [link](https://civitai.com/models/589960?modelVersionId=702953) |
 | `reiq-jiggly-girls-art-style-il-pony` | R3iq | not stated | 272 | Recreates Reiq's art style, have fun! | [link](https://civitai.com/models/1331876?modelVersionId=1503749) |
 | `yanwan-eyangong-style-pony` | not stated | not stated | 269 | Initial release. | [link](https://civitai.com/models/116093?modelVersionId=667046) |
 | `zzo0-uma-musume-pretty-derby-artist-style-pony` | not stated | not stated | 268 |  | [link](https://civitai.com/models/721245?modelVersionId=806474) |
 | `seishoujo-style-pony-2` | not stated | not stated | 265 | This model is trained using images from a number of games he's working on, including Bible Black, Discipline,  | [link](https://civitai.com/models/559939?modelVersionId=623507) |
+| `manga-femdom-dominant-larger-females-pony` | manga femdom, larger female | not stated | 260 | Some manga-style femdom! Dominant female who are generally larger than any male in the scene. A few common tag | [link](https://civitai.com/models/1380105?modelVersionId=1559491) |
 | `adriano-style-pony` | AdrianoStyleV2, analonlystyle, swallowedstyle, nymphostyle, alltrueanalstyle | not stated | 257 |  | [link](https://civitai.com/models/2004821?modelVersionId=2270672) |
 | `akapenguin-asahina-hikage-s-moon-freak-dou-pony` | not stated | not stated | 254 |  | [link](https://civitai.com/models/618021?modelVersionId=690869) |
 | `deuza-style-pony-2` | deuzapinxl, traditional media, pin-up, | 0.6-1 | 246 | Do you want to support me? Consider Ko-Fi Based on the art of Deuza Art. Instagram. mainly on the hand-colored | [link](https://civitai.com/models/589960?modelVersionId=1153962) |
@@ -101,6 +107,7 @@
 | `chris-sanders-art-style-il-sd-pony` | Chr1ss4nd3rs | not stated | 137 | Recreates the art style of Chris Sanders, have fun! | [link](https://civitai.com/models/1423527?modelVersionId=1608990) |
 | `realgreenheart-green-heart-art-style-commi-pony` | Score_9, score_8_up, score_7_up, realgreenheart, 1girl, shiny skin, huge ass, so | not stated | 136 |  | [link](https://civitai.com/models/1957733?modelVersionId=2215920) |
 | `dragged-away-by-rope-dragging-away-il-sd-pony` | Dragged Away by Rope | not stated | 133 | Drag away your favorite character with a rope. Have fun! | [link](https://civitai.com/models/2181129?modelVersionId=2456040) |
+| `melissa-the-genesis-order-by-nlt-media-kr2-pony` | MelissaTGO | not stated | 133 | Model of Melissa from Adult Visual Novel "The Genesis Order" by NLT Media Model trained with the onsite Lora t | [link](https://civitai.com/models/1404838?modelVersionId=1587975) |
 | `namio-harukawa-style-pony` | NamioHStyle, facesitting, femdom, size difference | not stated | 131 | I dunno, I just like Namio Harukawa's work. Lots of face sitting. Enjoy! | [link](https://civitai.com/models/2573177?modelVersionId=2891064) |
 | `glamour-works-lento-assorted-sailor-moon-a-pony` | glamourworkslentoassorteddoujinstylepony | not stated | 130 |  | [link](https://civitai.com/models/1643856?modelVersionId=1860646) |
 | `thief-of-bagdad-style-pony` | BagdadThief | not stated | 123 |  | [link](https://civitai.com/models/2070211?modelVersionId=2342521) |
@@ -110,6 +117,7 @@
 | `muchu-muchu-artstyle-anm-il-noob-pony` | bhm, bhm_new, bhm_old, glossy | not stated | 114 | A LoRA for the style of the artist Muchu Muchu (formerly BHM, which apparently stands for Bearhug Maniac) (Pix | [link](https://civitai.com/models/1263266?modelVersionId=1479316) |
 | `jennifer-samantha-sam-appleby-dmitrys-pony` | not stated | not stated | 108 |  | [link](https://civitai.com/models/1226490?modelVersionId=1381929) |
 | `tooncore-western-art-influenced-illustrati-pony` | not stated | not stated | 108 | While I respect and enjoy anime, sometimes it feels a bit too stylized for my tastes, especially with features | [link](https://civitai.com/models/2794407?modelVersionId=3149531) |
+| `general-anime-style-for-yaoi-pony` | GeneralYaoi_Style | not stated | 101 |  | [link](https://civitai.com/models/2139817?modelVersionId=2420373) |
 | `zensyuui-art-style-il-sd-pony` | z3nsyuui | not stated | 98 |  | [link](https://civitai.com/models/1637194?modelVersionId=1853176) |
 | `deuza-style-pony` | deuzapinxl,, pin-up, traditional media, | 0.6-1 | 97 | Do you want to support me? Consider Ko-Fi Based on the art of Deuza Art. Instagram. mainly on the hand-colored | [link](https://civitai.com/models/589960?modelVersionId=2370602) |
 | `oblivion-art-style-pony` | oblivionarts | not stated | 95 |  | [link](https://civitai.com/models/2008977?modelVersionId=2273810) |
@@ -122,10 +130,12 @@
 | `lady-kayura-ronin-warriors-yoroiden-samura-pony` | ladykayura | not stated | 80 | One of the best baddies, she's from the Ronin Warriors cartoon. I run on that free life and would GLADLY take  | [link](https://civitai.com/models/2032105?modelVersionId=2299843) |
 | `tonyman-tonyman-plus-tony-man-plus-italiya-pony` | T0nyman | not stated | 73 | Recreates the art style of Tonyman Plus, have fun! | [link](https://civitai.com/models/1531777?modelVersionId=1733115) |
 | `megaw-art-style-il-pony` | megaw | not stated | 72 | Recreates MegaW's art style, have fun! | [link](https://civitai.com/models/1321004?modelVersionId=1491406) |
+| `pear-style-minimax-zit-sd-pony` | PEARStyle_TeraWatt | not stated | 72 |  | [link](https://civitai.com/models/3020821?modelVersionId=3430089) |
 | `rbqinori-style-il-sd-pony` | rbqinori | not stated | 70 | Recreates the art style of rbqinori, have fun! | [link](https://civitai.com/models/2124229?modelVersionId=2402871) |
 | `cicada-style-il-z-sd-pony` | not stated | not stated | 65 | Recreates the art style of Cicada. Have fun! | [link](https://civitai.com/models/2381896?modelVersionId=2678563) |
 | `melkor-style-pony` | _j4nic3_h4nson_, _sidn3y_sw4nson_, melkor_style, _chlo3_curr3y_ | not stated | 63 |  | [link](https://civitai.com/models/3023144?modelVersionId=3432951) |
 | `Isawa Nohri いさわのーり artstyle Doujin etc Pony - v1.0 - by_isawa_nohri-pony-000018` | by isawa nohri | not stated | 61 |  | [link](https://civitai.com/models/2860522?modelVersionId=3231192) |
+| `aonatsusu-artstyle-xitter-etc-anime-anima` | @aonatsusu | not stated | 61 | Anima version - v3 because it took some dialing in | [link](https://civitai.com/models/2860853?modelVersionId=3497882) |
 | `revolutionary-girl-utena-anime-style-il-pony` | Ut3n4-style | not stated | 61 | Recreates the 1990s anime, Revolutionary Girl Utena. Have fun! I tried to properly tag characters as well. The | [link](https://civitai.com/models/1416094?modelVersionId=1600572) |
 | `soren3d-soren-jones-art-style-il-sd-pony` | Soren3d, 3d | not stated | 61 | Recreates the art style of Soren3D, or Soren Jones. Have fun! | [link](https://civitai.com/models/1458929?modelVersionId=1649783) |
 | `harepore-artstyle-pixiv-etc-pony` | by harepore | not stated | 60 |  | [link](https://civitai.com/models/2906743?modelVersionId=3287337) |
@@ -159,15 +169,19 @@
 | `kuja-final-fantasy-9-pony` | kuja | not stated | 31 |  | [link](https://civitai.com/models/2669245?modelVersionId=2997208) |
 | `duo-style-pony` | duostyle, flat | not stated | 30 | brap | [link](https://civitai.com/models/3040292?modelVersionId=3455634) |
 | `judy-alvarez-cyberpunk-2077-pony-2` | jalvarez | not stated | 30 |  | [link](https://civitai.com/models/2831677?modelVersionId=3195319) |
+| `honeybread-art-style-by-oyezi7w7-pony` | HoneybreadArtStyle | not stated | 28 |  | [link](https://civitai.com/models/3072319?modelVersionId=3500002) |
 | `incase-style-pony` | incase style | not stated | 26 | Incase Art Style | [link](https://civitai.com/models/2605512?modelVersionId=3487540) |
 | `moms-of-anime-pony` | not stated | not stated | 26 | THIS IS A FUTA MOMS OF ANIME | [link](https://civitai.com/models/2955676?modelVersionId=3347980) |
 | `tamil-style-pony` | tamil | not stated | 26 | an older style | [link](https://civitai.com/models/2900024?modelVersionId=3279045) |
 | `dr-grace-orca-balin-dc-comics-pony` | gborca | not stated | 24 | big orca | [link](https://civitai.com/models/2886792?modelVersionId=3263325) |
 | `milfs-of-anime-pony` | not stated | not stated | 24 | this is a milf model | [link](https://civitai.com/models/2955661?modelVersionId=3347965) |
+| `teteowl-art-style-pony-2` | TeteOwlArtStyle | not stated | 23 |  | [link](https://civitai.com/models/2972260?modelVersionId=3368313) |
 | `ishu-benikawa-xam-d-lost-memories-pony` | IshuBenikawa, inverted half-rim glasses | not stated | 21 | Xam'd was a wild anime, I always thought this lady was hella hot though. | [link](https://civitai.com/models/2170414?modelVersionId=2444121) |
+| `mangamaster-style-pony` | MangamasterStyle | not stated | 19 |  | [link](https://civitai.com/models/3071473?modelVersionId=3498721) |
 | `angel-dynamite-scooby-doo-pony` | andyn | not stated | 18 | bad ass | [link](https://civitai.com/models/3028741?modelVersionId=3440197) |
 | `hash sketch - v 8.26 noobai - Desenho_de_Rachurado` | not stated | not stated | 17 |  | [link](https://civitai.com/models/2242730?modelVersionId=2524719) |
 | `lacf-by-eepol-pony` | not stated | not stated | 17 |  | [link](https://civitai.com/models/3048036?modelVersionId=3465757) |
+| `teteowl-art-style-pony` | TeteOwlStyle2 | not stated | 14 |  | [link](https://civitai.com/models/2972260?modelVersionId=3498490) |
 | `style-aile-leviathan-ashe-ciel-prairie-buz-pony` | buzzlyears, aile, leviathan, ashe, ciel, prairie, | not stated |  |  | [link](https://civitai.com/models/1124128?modelVersionId=1263477) |
 | `style-aqua-arisa-aya-eve-himari-hina-kanon-pony` | lambda,, check description for character triggers | not stated |  |  | [link](https://civitai.com/models/883335?modelVersionId=988780) |
 | `style-davinchi-stheno-kuro-illya-kama-miyu-pony` | mdastarou | not stated |  |  | [link](https://civitai.com/models/922424?modelVersionId=1032518) |

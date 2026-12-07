@@ -1,21 +1,38 @@
 # SDXL — anatomy
 
-44 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+64 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [Perfect Eyes XL](https://civitai.com/models/118427) (sdxl, 101,283 dl) — `green eyes`, `blue eyes`, `brown eyes`, `perfecteyes` · strength not stated — **downloads 101283 >= 2x best available (2620) in same family+category**
-- Suggest ingest: [Real Pussy - Lily](https://civitai.com/models/86788) (sdxl, 99,961 dl) — `pussy_front`, `pussy_rear`, `toys_front`, `toys_rear` · strength not stated — **downloads 99961 >= 2x best available (2620) in same family+category**
-- Suggest ingest: [DetailedEyes_XL](https://civitai.com/models/120723) (sdxl, 95,970 dl) — trigger not stated · strength not stated — **downloads 95970 >= 2x best available (2620) in same family+category**
+- Suggest ingest: [Perfect Eyes XL](https://civitai.com/models/118427) (sdxl, 101,283 dl) — `green eyes`, `blue eyes`, `brown eyes`, `perfecteyes` · strength not stated — **downloads 101283 >= 2x best available (17643) in same family+category**
+- Suggest ingest: [Real Pussy - Lily](https://civitai.com/models/86788) (sdxl, 99,961 dl) — `pussy_front`, `pussy_rear`, `toys_front`, `toys_rear` · strength not stated — **downloads 99961 >= 2x best available (17643) in same family+category**
+- Suggest ingest: [DetailedEyes_XL](https://civitai.com/models/120723) (sdxl, 95,970 dl) — trigger not stated · strength not stated — **downloads 95970 >= 2x best available (17643) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `tgirls-xl-and-sd1-5-xl-2` | penis, erect penis, flaccid penis, small penis, large penis | not stated | 17643 | New Version based on SDXL. Rendering quality and realism are much improved. It also creates way less body horr | [link](https://civitai.com/models/8328?modelVersionId=280840) |
+| `real-pussy-lotte-xl` | pussy_scale3 | not stated | 13799 | Join our Discord to see more images and upcoming updates! Real Pussy - Lotte - Krea 2 v3 I have changed the ta | [link](https://civitai.com/models/89005?modelVersionId=712004) |
+| `real-innie-vagina-xl` | innie | 1-2 | 8871 | Real Innie Vagina Trained on over 100 handpicked, cropped and masked photos for 100 epochs. The lora was train | [link](https://civitai.com/models/1385637?modelVersionId=1565815) |
+| `futa-foreskin-taker-pov-ill` | fftaker | 0.5-1 | 4308 | Futa Taker POV: a shot in which the viewer is implied to be the subject of the a futa's penis. Mostly in an or | [link](https://civitai.com/models/138423?modelVersionId=1294207) |
+| `futa-foreskin-taker-pov-pony-2` | not stated | 0.5-1 | 3710 | Futa Taker POV: a shot in which the viewer is implied to be the subject of the a futa's penis. Mostly in an or | [link](https://civitai.com/models/138423?modelVersionId=367087) |
 | `ski-slope-breasts-mh3-ani-kr2-zit-f1d-pny-xl` | SteepSlopeTiddies, large swooping breasts, medium swooping breasts, small swoopi | 1.10 | 2620 | Moss XXL / MH3 XXL / Ani XXL / Krea2 XXL / ZiT XXL / ZiT 1.2 / F1D XXL / F1D 1.2 / PNY 1.2 / ILL 1.2 / SDXL 1. | [link](https://civitai.com/models/942483?modelVersionId=1642144) |
+| `cruzflesh-s-foreskin-circumcised-penis-and-xl` | a man showing his penis, penis | not stated | 2470 |  | [link](https://civitai.com/models/225192?modelVersionId=522910) |
+| `penis-on-male-face-foreskin-sd1-5-xl-cruzf-xl` | cock on face | not stated | 1975 |  | [link](https://civitai.com/models/225164?modelVersionId=253983) |
 | `male-blowing-futanari-hassaku-xl` | Futa_Blowing_Male, blowjob, futa on male | not stated | 1707 |  | [link](https://civitai.com/models/769133?modelVersionId=860275) |
+| `loose-pussy-xl` | loose pussy, pussy gape, pussy mucosa | not stated | 1688 |  | [link](https://civitai.com/models/1549430?modelVersionId=2270676) |
+| `phimosis-penis-uncut-penis-xl` | Foreskin, Testicles, womanblowjobforeskinbiting | not stated | 1595 |  | [link](https://civitai.com/models/1590374?modelVersionId=1799659) |
 | `Hentai_Pussy_inspection2_SDXL` | Hentai_Pussy_inspection2, (wearing clothes, clothes cover body:1.5), solo, multi | not stated | 1554 |  | [link](https://civitai.com/models/1662102?modelVersionId=1881250) |
+| `pornmaster-vaginal-speculum-xl` | the speculum is inserted into her vagina and the cervix is ​​visible | not stated | 1440 | Vaginal Speculum-sdxl-V1-lora基于PornMaster-Pro-SDXL-V5-VAE训练。 Vaginal Speculum-sdxl-V1-lora is based on PornMas | [link](https://civitai.com/models/1626842?modelVersionId=1844674) |
+| `cruzflesh-s-foreskin-circumcised-penis-and-xl-3` | showing his face and cock | not stated | 1379 | trained on clearer images | [link](https://civitai.com/models/225192?modelVersionId=267124) |
+| `unretracted-foreskin-penis-ponyxl-xl-chrom-xl` | unretracted_foreskin, unretracted foreskin, foreskin | not stated | 1208 | this is with Epsilon-pred. | [link](https://civitai.com/models/529761?modelVersionId=1023882) |
 | `cumface-xl` | facial, cumface | not stated | 1094 |  | [link](https://civitai.com/models/1382629?modelVersionId=1562351) |
+| `loose-pussy-xl-2` | Loose pussy, pussy mucosa,, pussy gape | not stated | 769 |  | [link](https://civitai.com/models/1549430?modelVersionId=2106590) |
+| `loose-pussy-xl-3` | Uz_loose_pussy, Loose pussy,, Wide open pussy, , Labia lips,, pussy mucosa, | not stated | 734 |  | [link](https://civitai.com/models/1549430?modelVersionId=1817554) |
+| `cruzflesh-s-foreskin-circumcised-penis-and-xl-4` | cock and face | not stated | 627 |  | [link](https://civitai.com/models/225192?modelVersionId=254013) |
 | `flat-chest-xl` | flat body | 1.0 | 605 | Updated dataset  Tags - flatties, flat-chest, flat, chest, petite, nipples, solo, 1girl, nude, navel, pussy, r | [link](https://civitai.com/models/2240675?modelVersionId=3145094) |
+| `chubby-man-s-uncut-small-cock-xl` | not stated | not stated | 594 |  | [link](https://civitai.com/models/327430?modelVersionId=495861) |
 | `push-head-down-face-against-floor-il-sd-xl` | Face in pillow, push head down, hand on another's head | not stated | 488 |  | [link](https://civitai.com/models/1726270?modelVersionId=1953666) |
+| `loose-pussy-xl-4` | UZ_loose_pussy,, loose pussy | not stated | 318 |  | [link](https://civitai.com/models/1549430?modelVersionId=1753184) |
 | `futa-on-femboy-goddes-xl` | not stated | not stated | 304 |  | [link](https://civitai.com/models/896260?modelVersionId=1002902) |
 | `ohogao-o-face-ahegao-il-sd-xl` | ohogao,  puckered lips, trembling, tearing up,  v-shaped eyebrows, rolling eyes, | not stated | 302 | Ohogao is a type of ahegao orgasm face where the mouth is in an ovular O shape with puckered lips, sometimes w | [link](https://civitai.com/models/1896670?modelVersionId=2147030) |
 | `bbc-futanari-xl` | bbc futa, giant bbc, futa, futanari, flaccid, erect | not stated | 296 | 7300 steps | [link](https://civitai.com/models/808126?modelVersionId=903633) |
@@ -25,6 +42,7 @@
 | `face-punch-punch-in-the-face-il-sd-flux-xl` | f4ce-punch, face punch, punching, emphasis lines, punched, in the face | not stated | 244 | Face punch pose, have fun! | [link](https://civitai.com/models/1455807?modelVersionId=1647035) |
 | `huge-sag-breasts-xl` | not stated | not stated | 223 |  | [link](https://civitai.com/models/2939810?modelVersionId=3328196) |
 | `forearm-cock-forearm-penis-il-sd-xl` | For4rm_c0ck | not stated | 201 | Creates a forearm cock pose, have fun! | [link](https://civitai.com/models/1250951?modelVersionId=1410241) |
+| `cruzflesh-s-foreskin-circumcised-penis-and-xl-2` | penis, a man showing his penis | not stated | 199 |  | [link](https://civitai.com/models/225192?modelVersionId=520865) |
 | `muscle-mommy-female-bodybuilder-fbb-flux-i-xl` | Muscl3-m0mmy | not stated | 179 | Create your own sexy muscle mommy, have fun! | [link](https://civitai.com/models/1262213?modelVersionId=1423389) |
 | `clayface-monster-form-anm-il-nb-pdxl-ill-2` | clayface, mud, mud creature, absorption | 0.8 | 163 | Oh no! The Muddy Monstrous Menace Clayface has come for your waifu! What will you do? ... Anm_v1: Perhaps a bi | [link](https://civitai.com/models/1208754?modelVersionId=1361374) |
 | `sit-on-belly-feet-on-face-xl` | Sit_on_belly_feet_on_face | not stated | 159 |  | [link](https://civitai.com/models/2044051?modelVersionId=2313452) |
@@ -41,6 +59,7 @@
 | `butt-slam-ass-slam-ass-stomp-butt-stomp-gr-xl` | butt_slam | not stated | 97 | Slam that huge ass down with this butt slam LoRA, have fun! | [link](https://civitai.com/models/1785431?modelVersionId=2020687) |
 | `balls-on-head-testicles-on-head-il-sd-xl` | Balls-on-head | not stated | 94 | Put balls on your favorite character's head. Have fun! | [link](https://civitai.com/models/2279340?modelVersionId=2565418) |
 | `spit-on-face-spitting-on-face-il-sd-xl` | Spitting on face | not stated | 90 | Spit in your favorite character's face (or mouth). Have fun! | [link](https://civitai.com/models/2066221?modelVersionId=2338112) |
+| `noobxl-foreskin-xl` | not stated | not stated | 89 | All models are based on epsilon prediction version of noob v1.1. Version 1 - the only thing it does is improve | [link](https://civitai.com/models/1917354?modelVersionId=2274190) |
 | `skinfluting-cock-on-mouth-xl` | skinfluting, cock worship, penis kissing | not stated | 89 | Cover her mouth with a big cock. Have fun! | [link](https://civitai.com/models/2615831?modelVersionId=2937068) |
 | `80-inch-ass-biggest-ass-il-sd-flux-xl` | 80-inch-ass, hyper ass, | not stated | 88 | Makes a woman with a massive 80 inch ass. Have fun! | [link](https://civitai.com/models/1509570?modelVersionId=1707600) |
 | `married-to-penis-xl` | Married_t0_penis | not stated | 87 | Your favorite character is getting married, to cock! Make the blushing bride of your dreams. Have fun! | [link](https://civitai.com/models/2460701?modelVersionId=2766780) |
@@ -52,5 +71,6 @@
 | `badhand-style-xl` | not stated | not stated | 70 |  | [link](https://civitai.com/models/2341371?modelVersionId=2633607) |
 | `covering-breasts-with-one-arm-armbra-il-sd-xl` | Covering breasts with one arm, armbra | not stated | 68 | This is a sexy and common pose, yet there was no good tag for it. After lots of searching I found "armbra" was | [link](https://civitai.com/models/2203024?modelVersionId=2480449) |
 | `beauty-hair-style-xl` | not stated | not stated | 59 |  | [link](https://civitai.com/models/2308718?modelVersionId=2597561) |
+| `dicktits-dicknipples-morph-various-xl` | dicktits, dicknipples, massive cocks, huge cocks, photomorph, uncut, foreskin | not stated | 59 | SDXL Variation of LoRA | [link](https://civitai.com/models/951973?modelVersionId=1065905) |
 | `mass-effect-omni-tool-xl` | not stated | not stated | 57 |  | [link](https://civitai.com/models/1372442?modelVersionId=1550644) |
 | `solarum-lattice-touched-xl-glowing-teal-la-xl` | jlattice_touched | not stated | 19 | Retrained from scratch on a new dataset (147 DreamUp images, my own prompts). UNet-only training, epoch 4. Rec | [link](https://civitai.com/models/2855521?modelVersionId=3421397) |

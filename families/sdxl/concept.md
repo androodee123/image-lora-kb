@@ -1,17 +1,21 @@
 # SDXL — concept
 
-136 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+142 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [Crazy Girlfriend Mix [XL/PONY]](https://civitai.com/models/500352) (sdxl, 92,997 dl) — `igbaddie` · strength `0.8 to 1` (stated) — **downloads 92997 >= 2x best available (2431) in same family+category**
-- Suggest ingest: [Nude XL](https://civitai.com/models/216129) (sdxl, 28,632 dl) — `girl`, `realistic`, `open mouth`, `tongue out` · strength `0.1` (stated) — **downloads 28632 >= 2x best available (2431) in same family+category**
-- Suggest ingest: [SDXL / Flux.1 D - Matte (Vanta)Black - Experiment](https://civitai.com/models/263107) (sdxl, 23,284 dl) — `vntblk`, `black`, `dark`, `background` · strength not stated — **downloads 23284 >= 2x best available (2431) in same family+category**
+- Suggest ingest: [Crazy Girlfriend Mix [XL/PONY]](https://civitai.com/models/500352) (sdxl, 92,997 dl) — `igbaddie` · strength `0.8 to 1` (stated) — **downloads 92997 >= 2x best available (10504) in same family+category**
+- Suggest ingest: [Nude XL](https://civitai.com/models/216129) (sdxl, 28,632 dl) — `girl`, `realistic`, `open mouth`, `tongue out` · strength `0.1` (stated) — **downloads 28632 >= 2x best available (10504) in same family+category**
+- Suggest ingest: [SDXL / Flux.1 D - Matte (Vanta)Black - Experiment](https://civitai.com/models/263107) (sdxl, 23,284 dl) — `vntblk`, `black`, `dark`, `background` · strength not stated — **downloads 23284 >= 2x best available (10504) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `tgirls-xl-and-sd1-5-xl` | penis, flaccid, erect penis, large penis, bulge, outline, uncut penis, foreskin | not stated | 10504 | Continued training from TGirlsXL with an extented dataset. In my testing this Version was marginally better.   | [link](https://civitai.com/models/8328?modelVersionId=755693) |
+| `cervixuncensored-xl` | spread legs, spread pussy, pussy, clitoris, cervix, close-up | not stated | 6374 |  | [link](https://civitai.com/models/276066?modelVersionId=311143) |
 | `pvc-figure-xl` | PVC figure | not stated | 2431 |  | [link](https://civitai.com/models/133558?modelVersionId=147033) |
+| `speculum-insertion-xl-2` | speculum insertion, metal speculum, plastic speculum | not stated | 1792 |  | [link](https://civitai.com/models/311333?modelVersionId=349410) |
 | `gstr-g-string-sd1-5-xl` | gstr, ystr | not stated | 1514 | Now with SDXL! | [link](https://civitai.com/models/325158?modelVersionId=388651) |
+| `speculum-insertion-xl` | speculum insertion, metal speculum, plastic speculum | not stated | 937 |  | [link](https://civitai.com/models/311333?modelVersionId=1438057) |
 | `cumgalora-xl` | CumgaLoRa | not stated | 880 |  | [link](https://civitai.com/models/1933788?modelVersionId=2188713) |
 | `cortana-xl-sd-1-5-f1d-zib-xl` | Cortana | not stated | 630 | xl v1.0 | [link](https://civitai.com/models/200282?modelVersionId=225378) |
 | `takagi-and-chii-xl` | 2girls, mother and daughter, age difference, takagi-san, nishikata chii, | not stated | 568 |  | [link](https://civitai.com/models/976658?modelVersionId=1093774) |
@@ -92,6 +96,7 @@
 | `nitta-yui-xl` | not stated | not stated | 49 |  | [link](https://civitai.com/models/2409642?modelVersionId=2709307) |
 | `atomicpunk-interior-buildings-ad-xl` | AtoPunInt, interior | not stated | 47 |  | [link](https://civitai.com/models/2949992?modelVersionId=3340943) |
 | `bb-fine-art-xl` | fine art | not stated | 47 |  | [link](https://civitai.com/models/3040989?modelVersionId=3456468) |
+| `belldandy-ah-my-goddess-xl` | belldandy_a_xl, belldandy, aa megami-sama, light brown hair, long hair, high pon | not stated | 47 |  | [link](https://civitai.com/models/3069679?modelVersionId=3496046) |
 | `kitagawa-xl` | not stated | not stated | 47 |  | [link](https://civitai.com/models/2310562?modelVersionId=2599583) |
 | `multiple-punches-rapid-punches-punch-barra-xl` | multi-punch, multiple punches, rapid punches, punch barrage, | not stated | 47 | Creates the iconic multiple punch barrage seen in action anime scenes. Have fun! | [link](https://civitai.com/models/1449374?modelVersionId=1638715) |
 | `sister-in-law-xl` | not stated | not stated | 47 |  | [link](https://civitai.com/models/2328844?modelVersionId=2619711) |
@@ -142,6 +147,7 @@
 | `ballpoint-inspired-xl` | blue_ballpoint | not stated | 20 |  | [link](https://civitai.com/models/3048144?modelVersionId=3465899) |
 | `gloria-xl` | Gloria | not stated | 20 |  | [link](https://civitai.com/models/3007750?modelVersionId=3412877) |
 | `fright-dimension-vezmira-the-bone-empress-xl` | not stated | not stated | 17 |  | [link](https://civitai.com/models/3006758?modelVersionId=3411568) |
+| `homeless-man-xl` | not stated | not stated | 14 |  | [link](https://civitai.com/models/3075914?modelVersionId=3505401) |
 | `diegotrans-xl` | not stated | not stated | 13 |  | [link](https://civitai.com/models/2979631?modelVersionId=3377519) |
 | `julius-zimmerman-violet-parr-xl` | not stated | not stated | 11 |  | [link](https://civitai.com/models/3008933?modelVersionId=3414413) |
 | `purple-panda-starry-tail-red-panda-xl` | purple panda. starry tail, red panda, | not stated | 11 |  | [link](https://civitai.com/models/3047727?modelVersionId=3465311) |

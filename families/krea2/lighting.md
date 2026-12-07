@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — lighting
 
-119 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+122 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -74,12 +74,14 @@
 | `rooms-hotel-bedrooms-with-shower-krea2` | z1os | 1 | 219 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3050488?modelVersionId=3468980) |
 | `onsen-krea2` | 0n53n | 0.7 | 216 | ENGLISH — PUBLICATION DRAFT 0n53n — A luxury onsen ryokan after dark I designed 0n53n around a generic Japanes | [link](https://civitai.com/models/3058468?modelVersionId=3479952) |
 | `internet-cafe-rows-of-pcs-gaming-chairs-in-krea2` | not stated | not stated | 211 | Puts a scene inside an internet café: long rows of bright monitors and headsets, black gaming chairs, narrow p | [link](https://civitai.com/models/3034842?modelVersionId=3454299) |
+| `soviet-post-soviet-room-krea2` | sov_room | 0.7–0.8 | 206 | 📦 Did you like it? Заходи за добавкой Mainly designed for a Soviet Room. Can also generate a Kitchen and Bathr | [link](https://civitai.com/models/3070192?modelVersionId=3496815) |
 | `royal-casino-krea2` | r0y4l c4s1n0 | 0.6-0.9 | 204 | ENGLISH I designed r0y4l c4s1n0 as a background LoRA project built around one spectacular grand casino palace  | [link](https://civitai.com/models/3033616?modelVersionId=3446751) |
 | `japanese-school-hallway-background-ad-krea2` | JapHal | 0.8 to 1.25 | 200 | This is a Kera2 lora for Japanese School Hallway backgrounds. The samples largely came from anime looking pics | [link](https://civitai.com/models/2976602?modelVersionId=3373697) |
 | `keywest-villa-krea2` | k3yw3st v1ll4 | 0.7 | 199 | ENGLISH k3yw3st v1ll4 - A tropical villa caught in an endless golden hour I wanted to create a tropical hideaw | [link](https://civitai.com/models/3030509?modelVersionId=3442630) |
 | `ROOMS Apartments 01 in - KREA 2 - Gokudo Boss Indoors - ROOMS_CW_Apt_001_GBoss_in_Krea2` | z1os, ultra detailed. | 1 | 197 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2857887?modelVersionId=3228011) |
 | `american-motels-krea2` | z1os | 1 | 189 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3042688?modelVersionId=3458629) |
 | `gas-station-bathroom-background-anima-ad-krea2` | GaStPuBa, public bathroom, interior | 0.6 to 1.25 | 189 | This is an Anima lora for making Gas Station Bathroom backgrounds. A weight of 0.6 to 1.25 works well with thi | [link](https://civitai.com/models/2994529?modelVersionId=3396027) |
+| `korean-red-light-district-krea2` | kr_rld, night, candid shot, night, seen from across the street, a row of storefr | not stated | 180 | Since the dataset includes a large number of empty storefront scenes, you can also use this concept LoRA purel | [link](https://civitai.com/models/1779362?modelVersionId=3505218) |
 | `rooms-onsen-v1861-krea2` | z1os, ultra detailed | 0.8 to 1 | 180 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2798756?modelVersionId=3181861) |
 | `rooms-apartments-05-krea2` | z1os, ultra detailed. | 0.8 to 1 | 179 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/2974703?modelVersionId=3371328) |
 | `rooms-tiny-house-krea2` | z1os | 0.8 to 1 | 179 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3028124?modelVersionId=3439374) |
@@ -117,6 +119,7 @@
 | `vespera-cyan-twilight-palette-krea2` | not stated | 1.0 | 93 | Vespera pulls a scene toward dark, cinematic light: a cyan/teal cast in the shadows and a soft pink-magenta tw | [link](https://civitai.com/models/2952194?modelVersionId=3343711) |
 | `anime-sunset-background-ad-krea2` | AnimeSunset, sunset | 0.8 to 1.25 | 92 | This is a Krea2 background lora for anime style sunsets. A weight of 0.8 to 1.25 works well with this with mos | [link](https://civitai.com/models/3038807?modelVersionId=3453464) |
 | `neon-punk-ronin-krea2` | NeonRoninRK | 1 | 92 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3034809?modelVersionId=3448230) |
+| `emerald-bone-blacklight-rave-set-krea2` | not stated | not stated | 91 | Emerald Bone / Blacklight Rave Set Outfit trigger: emrldskel UV glow phrase: blacklight reactive print Emerald | [link](https://civitai.com/models/3072262?modelVersionId=3499912) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-2` | not stated | not stated | 91 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3195801) |
 | `wonder-shops-krea2` | z1os | 1 | 91 | Finding all my models or profile elsewhere than Civitai is without my consent ! Please don't repost my files.  | [link](https://civitai.com/models/3064790?modelVersionId=3489202) |
 | `moodlit-dramatic-lighting-and-shadows-for-krea2-v0-2-sm18` | not stated | not stated | 89 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) Enha | [link](https://civitai.com/models/2829780?modelVersionId=3195808) |

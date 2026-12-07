@@ -1,6 +1,6 @@
 # Anima — utility
 
-76 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+77 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -78,6 +78,7 @@
 | `mimic-wall-merge-golem-transformation-sequ-anima` | mimic_PJQB, 1，mimic_PJQB,slime_(substance),standing，looking at viewer，handcuffs， | 0.8 | 201 | use this lora step by step transform ur wife into a slime golem ！ This LoRA focuses on depicting each distinct | [link](https://civitai.com/models/2482421?modelVersionId=3251646) |
 | `areola-size-slider-anima` | not stated | not stated | 199 | Reliably produces what appears to be a linear change in areola size in the expected direction (larger negative | [link](https://civitai.com/models/3041070?modelVersionId=3456564) |
 | `3d doll slider - v1.0 - ani_dollskin_v2_r6` | not stated | not stated | 192 | Works up to strength 3 | [link](https://civitai.com/models/2886851?modelVersionId=3263401) |
+| `male-skin-tone-color-correction-for-turbo-anima` | not stated | not stated | 140 | It’s super annoying when you add "dark-skinned male" to the negative prompt, but the guy still ends up dark-sk | [link](https://civitai.com/models/3072992?modelVersionId=3500987) |
 | `ref-adapter-r32-40-block-2-9b-structure-re-anima` | not stated | not stated | 135 | anima_ref_adapter_pilot_r32_40remap 28→40 block key remap of ElectronGirl anima_ref_adapter_pilot_r32. Not a n | [link](https://civitai.com/models/3025062?modelVersionId=3435465) |
 | `skin-tone-slider-anti-pale-anima` | not stated | not stated | 133 | between -1[anti-pale] and +1[pale]. | [link](https://civitai.com/models/3065646?modelVersionId=3490428) |
 | `male-ladypot-hyper-experimental-anima` | Pottedboy | not stated | 78 | It is an attempt to bring male Lady pots to Anima. It's quite bad and trained on poor material, like 8 images. | [link](https://civitai.com/models/2768428?modelVersionId=3116444) |

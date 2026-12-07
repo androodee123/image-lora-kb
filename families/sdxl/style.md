@@ -1,6 +1,6 @@
 # SDXL — style
 
-200 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+201 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -22,6 +22,7 @@
 | `murakami-style-xl` | Mur4kam1-f4ce | not stated | 185 | Recreates Murakami's art style, have fun! | [link](https://civitai.com/models/1236500?modelVersionId=1474310) |
 | `fellatrix-style-il-xl` | f3llatr1x | not stated | 163 | Recreates Felltrix art style, have fun! | [link](https://civitai.com/models/1298395?modelVersionId=1549415) |
 | `parnia-chubby-and-charming-xl` | Parnia | not stated | 150 | Chubby but full of style , Realistic yet sexy body type | [link](https://civitai.com/models/2118815?modelVersionId=2477100) |
+| `melissa-the-genesis-order-by-nlt-media-kr2-xl` | MelissaTGO | not stated | 144 | Model of Melissa from Adult Visual Novel "The Genesis Order" by NLT Media Model trained with the onsite Lora t | [link](https://civitai.com/models/1404838?modelVersionId=2412946) |
 | `michael-bastard-manga-style-xl` | michael, white hair, dark skin, angel | not stated | 141 | The angel Michael from Bastard!! with the ultimate style of Hagiwara. | [link](https://civitai.com/models/1590556?modelVersionId=1799878) |
 | `tomiyama-akiji-style-xl` | not stated | not stated | 136 |  | [link](https://civitai.com/models/2342276?modelVersionId=2634644) |
 | `GermanGooGirls SDXL - v1.0 - GGG-Style-v3-SDXL` | not stated | not stated | 135 |  | [link](https://civitai.com/models/2890063?modelVersionId=3267334) |

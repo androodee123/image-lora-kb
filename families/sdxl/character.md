@@ -1,6 +1,6 @@
 # SDXL — character
 
-66 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -50,6 +50,7 @@
 | `shion-the-exorcist-character-pack-anm-xl` | shion rokujou, large breasts, blonde hair, long hair, hair over one eye,  bare s | not stated | 102 | Character pack LoRA for the four playable characters from the H-Game Shion the Exorcist (also available on Ste | [link](https://civitai.com/models/1215971?modelVersionId=1369770) |
 | `mitra-born-to-seduce-xl` | Mitool | not stated | 96 | Refined, seductive, and hypnotic Mitra Luxe embodies luxury with attitude. She’s the model who can go from sof | [link](https://civitai.com/models/2203622?modelVersionId=3049374) |
 | `luna-vchan-first-v1-01-0-xl` | Luna,, futa,, futanari, yandere, dakimakura (medium), dakimakura_(medium), skirt | not stated | 95 | Made with Pixai's Animagine XL v3.1 as base model (should work with any SDXL or Haruka/Hoshino in theory, leas | [link](https://civitai.com/models/1327599?modelVersionId=1498921) |
+| `ferrari-f40-1987-xl-4` | FerrariF40 | 1 | 91 | Anima Meccanica: The Mechanical Soul of Enzo's Last Masterpiece The Ferrari F40 is far more than a supercar; i | [link](https://civitai.com/models/1825103?modelVersionId=2439786) |
 | `anahita-downtown-heat-xl` | Anahita | not stated | 87 | Anahita combines modern hip-hop fashion with editorial refinement, aspirational and authentic. Be supportive p | [link](https://civitai.com/models/2666425?modelVersionId=3000656) |
 | `better-bottom-xl` | not stated | not stated | 80 | Inpainting model for SDXL | [link](https://civitai.com/models/3055526?modelVersionId=3475684) |
 | `mirana-sweet-heat-xl` | Mirana | not stated | 80 | Mirana balances cute charm with quiet allure. | [link](https://civitai.com/models/2355376?modelVersionId=2649278) |

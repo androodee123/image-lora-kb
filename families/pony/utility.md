@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — utility
 
-12 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+14 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -11,7 +11,9 @@
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
 | `hyper-huge-gape-diffusion-sd1-5-pony` | hugeAnusGapeQuiron, anal gape, hyper anus gape, gaping | 0.7 - 1.5 | 5757 | 👑 Hyper A Gape Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious ✅ ✔️ 💬 This LORA is capable of gene | [link](https://civitai.com/models/109087?modelVersionId=1006302) |
-| `Kissing Fetish Hyperlips Kissing Concept LoRA - v1.0 - Kissing_Fetish__Hyperlips_Kissing_Concept_LoRA-000039` | Kissing Fetish, Hyperlips Kiss, Forced Kiss, Femdom, 1girl, 1boy, | not stated | 1183 |  | [link](https://civitai.com/models/1162938?modelVersionId=1308166) |
+| `hyper-stretch-vagina-pony` | cervix,, self stretching front,, self stretching rear, | not stated | 2608 |  | [link](https://civitai.com/models/867831?modelVersionId=971221) |
+| `correct-gaming-posture-meme-pony` | c0rrect_p0sture, before and after, gaming, gamer, gender transformation, arched  | not stated | 1892 | A merge of the UNDERTRAINED and OVERTRAINED models in an attempt to get a balanced outcome | [link](https://civitai.com/models/399445?modelVersionId=445485) |
+| `kissing-fetish-hyperlips-kissing-concept-pony` | Kissing Fetish, Hyperlips Kiss, Forced Kiss, Femdom, 1girl, 1boy, | not stated | 1183 |  | [link](https://civitai.com/models/1162938?modelVersionId=1308166) |
 | `abs-slider-pony` | not stated | 0 to 2 | 867 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2513137?modelVersionId=2879098) |
 | `muscle-slider-pony` | not stated | 0 to 2 | 589 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2518673?modelVersionId=2881011) |
 | `breasts-slider-pony` | not stated | not stated | 381 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2100839?modelVersionId=3196135) |

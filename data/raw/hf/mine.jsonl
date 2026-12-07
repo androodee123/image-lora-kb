@@ -17,6 +17,7 @@
 {"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "andrewyoung1-12.safetensors", "size": 456490716, "sha256": "464a904b3283849c19776a24fc8558be50fd8ebe012afd81807c4a5367489573"}
 {"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "andrewyoung2-12.safetensors", "size": 456490724, "sha256": "1f523f317e2f96583d36d5557bef36c02eb308842d829d3a6f4b6219c836a1d7"}
 {"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "andypandy-illustrious.safetensors", "size": 228458100, "sha256": "565c9cd80200a642610bc63305fca378e52872e536100a55e18e51f299ded052"}
+{"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "tracil-v1-anima-000020.TA_trained.safetensors", "size": 92347056, "sha256": "bd468b71b774bbe7367b15a7943db3ef93163e94b2b2fe2454eb9416ae40c6a8"}
 {"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "youngandrew-krea2-v1-e03.safetensors", "size": 234702976, "sha256": "ee42140017a0ad61fec50e918081041c213bcb3f1f777722c63742837ec40f74"}
 {"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "youngandrew-krea2-v1-e04.safetensors", "size": 234702976, "sha256": "90ad1ed8be862085a95573e024d166bebf5895995dbeb0a16a675c97172d48fd"}
 {"repo": "Octavian123/mine", "repo_type": "model", "on_graydient": false, "path": "youngandrew-krea2-v1-e05.safetensors", "size": 234702976, "sha256": "e9024a6d210a5883448807c5652eb8deb97aa874bacefa7b227b5980cc0cda9a"}

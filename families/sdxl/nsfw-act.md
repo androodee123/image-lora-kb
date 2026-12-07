@@ -1,21 +1,24 @@
 # SDXL — nsfw-act
 
-47 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+50 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
 | `bondage-bdsm-xl` | rope, black tape gag, bondage | not stated | 21468 | Training lora need more buzz, give me support! Please leave a review if you like this lora！ ver. “花と蛇” the jap | [link](https://civitai.com/models/136849?modelVersionId=150991) |
+| `bdsm-tied-breasts-for-zib-zit-xl-breast-bo-xl` | not stated | not stated | 8921 |  | [link](https://civitai.com/models/137725?modelVersionId=183209) |
 | `blowjob-top-of-head-pov-sdxl1-0-xl` | blowjobtopofheadpovQuiron | not stated | 6789 | 👑 Blowjob Top of Head POV - Lora 👑 SDXL1.0 ⚙️🔧Model base: SDXL1.0 ______________ 📝🌟 Trigger: blowjobtopofheadp | [link](https://civitai.com/models/125648?modelVersionId=1312598) |
 | `after-sex-creampie-concept-flux-2-klein-9b-xl` | creampie, legs spread, thick cum on pussy, viscous cum flowing out of pussy, lot | not stated | 4152 | Built on pornographic images of thick creampie. This model replicates the image of a girl having thick viscous | [link](https://civitai.com/models/1741619?modelVersionId=1971021) |
 | `pornmaster-projectile-cumejaculationcumsho-xl` | projectile cum, penis, | not stated | 4139 | SDXL-V1培訓字幕excel檔案下載。 SDXL-V1 training subtitle excel file download. -- 培训图片包含男同性恋，要生成女性图片正面提示词放入女性聚焦(female f | [link](https://civitai.com/models/950655?modelVersionId=1064347) |
 | `futanari-pegging-male-hassaku-v1-xl` | Futa_Pegging_Male, futa on male, futa pegging male, anal sex, | not stated | 2769 |  | [link](https://civitai.com/models/790941?modelVersionId=884496) |
+| `bdsm-tied-breasts-for-zib-zit-xl-breast-bo-xl-2` | breast bondage | not stated | 2501 | 增加了学习力度，增加了正则化图片，不用问，更好用咯。 | [link](https://civitai.com/models/137725?modelVersionId=152525) |
 | `all-in-one-lying-on-back-female-male-futa-xl` | not stated | not stated | 2306 |  | [link](https://civitai.com/models/810132?modelVersionId=905931) |
 | `sex-machine-sdxl` | sex machine, restrained, bound, bdsm, stationary restraints, milking machine,hea | not stated | 1976 | The strength of Lora is recommended to be around 1.0. 使えそうなプロンプトをトリガーワードにいれましたので、好みで選択してください。 | [link](https://civitai.com/models/829330?modelVersionId=930213) |
 | `blowjob-top-of-head-pov-sdxl1-0-xl-2` | BlowjobTopofHeadPOVQuiron pose, a woman with a penis in her mouth, oral | not stated | 1075 | 👑 Blowjob Top of Head POV Lora SDXL1.0👑  v3 🔧Model base: SDXL1.0 _____________ 📝🌟 Trigger: BlowjobTopofHeadPOV | [link](https://civitai.com/models/125648?modelVersionId=137273) |
 | `ahegao-facials-xl` | ahegao_cumshot, ahegao_facial, eyes closed | not stated | 872 |  | [link](https://civitai.com/models/2078761?modelVersionId=2352101) |
 | `bondage-pole-xl` | not stated | not stated | 861 | Model of a bondage pole. Works with hands above head, and behind back | [link](https://civitai.com/models/849903?modelVersionId=950886) |
+| `bdsm-tied-breasts-for-zib-zit-xl-breast-bo-xl-3` | breast bondage | not stated | 682 |  | [link](https://civitai.com/models/137725?modelVersionId=152071) |
 | `cumshot-xl` | not stated | not stated | 455 |  | [link](https://civitai.com/models/1538069?modelVersionId=1740302) |
-| `femdom handjob SDXL - SDXL v1.0 - femdom handjob SDXL_epoch_19` | not stated | 0.6 | 403 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2570715?modelVersionId=2888449) |
+| `femdom-handjob-xl` | not stated | 0.6 | 403 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2570715?modelVersionId=2888449) |
 | `tail-pegging succubus尻尾アナル堀りサキュバス - For-NoobAI-XL - tail pegging-NAI` | tail insertion,girl on top,penis,testicles,1boy,erection,blush,eyebrows visible  | not stated | 359 |  | [link](https://civitai.com/models/86927?modelVersionId=1466812) |
 | `trash-can-sex-garbage-can-sex-stuck-in-gar-xl` | tr4sh-can-s3x, trash can, in container, stuck, lower body, ass, anus, pussy | not stated | 344 | Your favorite character is stuck in a trash can. What's a guy to do 🤣. Have fun! | [link](https://civitai.com/models/1535973?modelVersionId=1737933) |
 | `snowballing-cum-swap-cumswap-cum-sharing-c-xl` | 2girls, snowballing, cum swap, spitting cum into mouth, exchanging cum, sharing  | not stated | 311 | Sharing is caring, and now you can easily have characters snowball (cum swap, share cum), have fun! | [link](https://civitai.com/models/1885457?modelVersionId=2134172) |

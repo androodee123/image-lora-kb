@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — quality-detail
 
-166 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+171 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -78,6 +78,7 @@
 | `photorealistic-detailer-krea2` | not stated | 0.5 to 1 | 565 | This Lora is a model for generating photorealistic and semi-realistic images. Lora strength recomend from 0.5  | [link](https://civitai.com/models/2963957?modelVersionId=3358127) |
 | `forgotten-cinema-technicolor-dreams-krea2` | not stated | 0.9–1.0 | 552 | ☕ Like my work? Feel free to support me on Ko-fi: https://ko-fi.com/granddyser Thanks! 🙏 Classic Technicolor C | [link](https://civitai.com/models/2981349?modelVersionId=3379649) |
 | `girly-skinny-tryouts-amber-krea2` | GST_Amber | not stated | 551 | ... from the series "Girly Skinny Tryouts" ❤️ Amber ❤️ | [link](https://civitai.com/models/3031342?modelVersionId=3443736) |
+| `realistic-rubber-latex-krea2` | latex, rubber | not stated | 551 | Prompt for latex / rubber and you shall receive it. See example prompts. | [link](https://civitai.com/models/2748761?modelVersionId=3092093) |
 | `instagram-influencers-realism-enhancer-krea2` | ITAInFLUENCERS | not stated | 534 | 🇮🇹 New Krea 2 LoRA — Italian Girls Dataset After the success of my ZImage Enhancer, I've trained a new LoRA fo | [link](https://civitai.com/models/2740040?modelVersionId=3439425) |
 | `playful-eating-candid-crazy-eating-krea2` | not stated | 1.0 – 1.8 | 529 | https://ko-fi.com/latentcraft # ❤️ Support My Work If you enjoy using my LoRAs and would like to support my wo | [link](https://civitai.com/models/2969731?modelVersionId=3365198) |
 | `real-skin-pores-freckles-uneven-tone-by-se-krea2` | r3alsk1n | 1.0 | 514 | Real skin for Krea 2. Visible pores, peach fuzz, freckles, uneven tone, a bit of redness, small marks and that | [link](https://civitai.com/models/3054802?modelVersionId=3474686) |
@@ -99,6 +100,7 @@
 | `nKrea - Krea2 LoRA experiment - Initial Commit - nKrea_pruned` | not stated | not stated | 390 | New Update! I have re-tested this LoRA on-site and now, it works (with no action on my side). Welp, in any cas | [link](https://civitai.com/models/2878520?modelVersionId=3253140) |
 | `delirium-psychedelic-dark-surrealism-krea2` | Delirium style | not stated | 367 | About this Style :  Delirium blends vibrant psychedelic aesthetics with dark surrealism, dream logic, and expr | [link](https://civitai.com/models/2881616?modelVersionId=3256991) |
 | `yuto-clean-tomboy-aesthetic-krea2` | Yuto | not stated | 358 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=3170235) |
+| `smoke-room-s-pinups-pt-1-krea2-2` | svmarta | not stated | 339 | Silicone Valley was founded as a safe haven for busty internet models, away from the prying eyes of uncouth in | [link](https://civitai.com/models/1386843?modelVersionId=3249157) |
 | `dinah-black-canary-realistic-oc-krea2` | dinah | not stated | 329 | About Black Canary realistic model, basically a hot blonde girl. trigger: dinah | [link](https://civitai.com/models/3028720?modelVersionId=3440171) |
 | `38th-parallel-krea2` | kodachrome,, Vintage photo, capturing the texture of color reversal film | not stated | 324 | My father was a U.S. military officer stationed on the Korean Peninsula during the 1950s and 1960s. He took ma | [link](https://civitai.com/models/2959304?modelVersionId=3352431) |
 | `high-dynamic-range-hdr-photography-krea2` | not stated | 1.0 | 323 | With this Lora i try to mimic how a High Dynamic Range (HDR) photography captured. Explanation: High Dynamic R | [link](https://civitai.com/models/3037432?modelVersionId=3451675) |
@@ -123,6 +125,7 @@
 | `liora-quiet-radiance-krea2` | Liora | not stated | 227 | Luminous beauty with a timeless luxury aesthetic. | [link](https://civitai.com/models/2785368?modelVersionId=3229274) |
 | `realisticgapets-krea2` | TSRealisticGape | not stated | 221 | This Lora allow you create Shemale/Transgender showing a Huge Anal Gape | [link](https://civitai.com/models/2912218?modelVersionId=3294250) |
 | `peggy-hill-realistic-toontolife-king-of-th-krea2` | a woman with brown hair, square rimmed glasses, and bouffant hair style | not stated | 220 | V4 is the same training data set as V2, however the first two times I trained the model I used images that had | [link](https://civitai.com/models/2749178?modelVersionId=3337619) |
+| `magiccat-s-m-v2-krea2` | MC_SM2 | 0.8 | 216 | MagicCat S&M V2 — a photorealistic S&M and bondage LoRA for Krea 2. Trained on 43 curated images: dominatrix s | [link](https://civitai.com/models/3073840?modelVersionId=3502222) |
 | `jessica-rabbit-realistic-oc-krea2` | jessica | not stated | 212 | About This is what I would imagine a realistic version of Jessica Rabbit to look like, my first Krea2 characte | [link](https://civitai.com/models/3021772?modelVersionId=3431178) |
 | `maleskinmark-tatoo-scar-krea2` | not stated | not stated | 199 | 中文 一个文件两条线：伤痕和纹身。训练短头分别是 skinmark maleheykey 和 skinmark tatoomale（拼写不要改）。标注当初按吻痕写过，出图稳定成浅表擦伤、红斑、结痂边，所以按伤痕处理。 触 | [link](https://civitai.com/models/2895484?modelVersionId=3273359) |
 | `nexblend-semi-realistic-krea2` | not stated | not stated | 196 | Krea 2 NexBlend Semi Realistic | [link](https://civitai.com/models/2832860?modelVersionId=3339004) |
@@ -139,6 +142,7 @@
 | `jay-sharp-edge-krea2` | Jay | not stated | 164 | Sexy, stylish, and unconventional, looks better with short and edgy hairstyles. | [link](https://civitai.com/models/2977759?modelVersionId=3375207) |
 | `rumi-kpop-demon-hunters-realistic-2-outfit-krea2` | rm_perso, rumi yellow outfit, rumi black outfit | 1.0 | 164 | Rumi from KPop Demon Hunters, photorealistic take with her two signature looks. This is a personal interpretat | [link](https://civitai.com/models/3039651?modelVersionId=3454681) |
 | `gradientlace-lucy-krea2` | lucygl | 0.80 | 163 | A 28-year-old blonde character for Krea 2. Trained on a canon-locked 26-image set at 1500 steps, so the face,  | [link](https://civitai.com/models/3030403?modelVersionId=3442493) |
+| `rosalina-super-mario-galaxy-realistic-krea2` | hrmn_perso | 1.0 | 163 | Rosalina from Super Mario Galaxy, in realistic style: very long platinum blonde hair with a long side-swept fr | [link](https://civitai.com/models/3072072?modelVersionId=3499645) |
 | `inkbloom-tattoo-aesthetic-krea2` | not stated | not stated | 157 | **Clean linework. Bold ink. Any style, any placement.** Inkbloom brings realistic, high-quality tattoos to you | [link](https://civitai.com/models/3066875?modelVersionId=3492037) |
 | `realism-krea2` | not stated | not stated | 152 | Add some chaotic realism to your generation! Trained on a large dataset of real life photos, riots and street  | [link](https://civitai.com/models/961407?modelVersionId=3472950) |
 | `beautiful-photorealistic-illustration-krea2` | photorealistic_illustration | not stated | 149 | A beautiful photorealistic illustration style. | [link](https://civitai.com/models/3018212?modelVersionId=3426572) |
@@ -150,6 +154,7 @@
 | `experimental-expression-enhancer-krea2` | mngpose | 1.0 | 127 | Experimental. This is one of my personal experiments with training on Krea 2, made for my own fun. I make no p | [link](https://civitai.com/models/3066968?modelVersionId=3492201) |
 | `naked-dream-krea2` | not stated | not stated | 123 | Naked Dream, similar to my other one, Flux version. Has different picture sets and some of the same.  Naked Dr | [link](https://civitai.com/models/2964873?modelVersionId=3367584) |
 | `realistic-toothless-httyd-live-action-krea2` | toothless | not stated | 118 | It's meant to make Toothless realistic... Maybe it can make in drawing styles too. | [link](https://civitai.com/models/1979838?modelVersionId=3359042) |
+| `magiccat-wetlook-krea2` | mc_wetlook | 0.8 | 116 | MagicCat WetLook — the soaked look, trained properly. A Krea 2 LoRA for the wet look: soaked clothing clinging | [link](https://civitai.com/models/3072399?modelVersionId=3500108) |
 | `iphone-18-pro-krea2` | ip18pro | not stated | 115 | The new iPhone, drawn correctly Every base model knows the _old_ iPhone. Ask for the new one and you get a ran | [link](https://civitai.com/models/3040152?modelVersionId=3455410) |
 | `egirlcore-style-aesthetic-krea2-krea-2-v-1-081` | not stated | not stated | 111 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) V 1. | [link](https://civitai.com/models/1441771?modelVersionId=3196164) |
 | `cyborg-surrealism-krea2` | CyborgArtRK | 1 | 103 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3034839?modelVersionId=3448266) |
