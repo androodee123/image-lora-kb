@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — utility
 
-84 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+86 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -37,6 +37,7 @@
 | `ms-smile-slider-kr2-krea2` | not stated | not stated | 1140 | This slider changes a person's smile. Good results are achieved with weights from -2 (not smiling, annoyed) to | [link](https://civitai.com/models/2952010?modelVersionId=3343482) |
 | `facial-expression-control-slider-series-krea2` | not stated | not stated | 1045 | 系列简介 本系列是一套专为 Krea 2 设计的轻量级面部表情控制滑块 LoRA 模型。通过将面部肌肉运动拆解为独立的控制轴，可精准调节生成人像的表情细节。每个 LoRA 对应一个方向明确的连续控制维度，您只需调节 Lo | [link](https://civitai.com/models/2937585?modelVersionId=3325490) |
 | `depth-of-field-slider-krea2` | not stated | not stated | 926 | 模型简介 本模型是专为 Krea 2 设计的轻量级景深控制滑块 LoRA。通过调节 LoRA 权重，可连续控制画面的景深范围，从浅景深背景虚化到深景深全景清晰。适配真实摄影、二次元插画等多种风格，泛化性强。 功能说明 正 | [link](https://civitai.com/models/2978834?modelVersionId=3376539) |
+| `waist-slider-krea2` | not stated | 0 to 2 | 875 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2521578?modelVersionId=3491464) |
 | `hyper_gigantic_tits - krea2 v2.0 - hyper gigantic breasts v2 01` | krea2hyper, hyper gigantic breasts, 1girl, nipples, nude, solo, couch, closed ey | 0.8 | 838 | If you like my models and want to support my work, please subscribe to my Patreon! For only $3.99 a month, you | [link](https://civitai.com/models/2207995?modelVersionId=3263760) |
 | `norman-rockwell-the-poet-of-everyday-ameri-krea2` | norman rockwell the poet of everyday ameri krea2 | not stated | 779 | Norman Rockwell — The Poet of Everyday America / Saturday Evening Post Covers, Four Freedoms & Small-Town Stor | [link](https://civitai.com/models/2925065?modelVersionId=3309844) |
 | `wand-vibrator-krea2` | not stated | not stated | 709 | An attempt to create a model with a magic wand vibrator. Trigger word: magic_wand. Enjoy. | [link](https://civitai.com/models/2987992?modelVersionId=3387834) |
@@ -86,6 +87,7 @@
 | `pastel-pinup-palooza-sft-qwen-image-2-1-z-krea2` | kkpinup | not stated | 152 | Pastel Pinup Palooza r7 Trigger word: kkpinup Rank / Alpha: 32 Training steps: 3,000 License: Non-commercial O | [link](https://civitai.com/models/3023306?modelVersionId=3435917) |
 | `lynch-s-dream-krea2raw-turbo-krea2` | lynch | 2.0 | 134 | V2 All showcase images for this version were generated with Krea2 Turbo at a LoRA weight of 2.0. Usage tips: T | [link](https://civitai.com/models/2976953?modelVersionId=3374160) |
 | `rachel-amber-life-is-strange-turbo-krea2` | r4ch3l4mb3r, white shirt with a flanel shirt over, feather earring | not stated | 123 | Krea 2 lora for Rachel Amber from life is strange.  Trigger : r4ch3l4mb3r Outfit : white shirt with a flanel s | [link](https://civitai.com/models/2979952?modelVersionId=3377940) |
+| `hip-size-slider-krea2` | HipSliderDM1, HipSliderDM2, HipSliderDM3 | 1.5 | 120 | Hip Size Slider LoRA Controls hip width in anime-style images with one trigger word, so you can change the bod | [link](https://civitai.com/models/3082589?modelVersionId=3515597) |
 | `hyper-futa-krea2` | Futa, Hyper Breasts, Huge thighs, Hyper Cock, Hyper Balls, | not stated | 109 | Hyper Futa Cock And Balls! KREA 2 EDITION! Wanted to try out this new Lora type KREA 2! See what it's all abou | [link](https://civitai.com/models/2817801?modelVersionId=3178247) |
 | `voronyx-krea2` | voronyx style | 0.7–1.0 | 108 | VORONYX — Organic Geometry & Futuristic Sculptural Art Where geometry becomes art and materials defy imaginati | [link](https://civitai.com/models/3020046?modelVersionId=3428918) |
 | `mr-piglets-uglynator-slider-krea2` | not stated | not stated | 70 | Some tool to make you get less likes at Tinder, Hinge, Grinder or wherever you hang out. It´s goes from 0 and  | [link](https://civitai.com/models/3033913?modelVersionId=3447140) |

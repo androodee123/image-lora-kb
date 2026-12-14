@@ -1,6 +1,6 @@
 # Anima — utility
 
-77 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+82 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -74,6 +74,7 @@
 | `submerged-anima` | foaming_cum,underwater,submerged,1girl,1boy,penis,blowing bubbles, | not stated | 448 | 苦しそうで可哀想なのがいい、と、とある方が仰ってたので、私的に考えました。 水中でイラマチオ、です。 リアルではやるなよ!　噛みちぎられても知らんぞ!　意思とは関係なく噛んでしまうんだ、専門家の指導のもとやるようにな!  | [link](https://civitai.com/models/2845616?modelVersionId=3212871) |
 | `line-weight-slider-bridge-tools-anima` | not stated | not stated | 443 | My account got deleted and Civit won't restore it. Goodbye 100k buzz. Do you like an art style but wish it had | [link](https://civitai.com/models/2972655?modelVersionId=3453242) |
 | `ski-slope-breasts-mmax-h3-z-img-turbo-flux-anima` | SteepSlopeTiddies | 1.10 | 314 | Moss XXL / MH3 XXL / Ani XXL / Krea2 XXL / ZiT XXL / ZiT 1.2 / F1D XXL / F1D 1.2 / PNY 1.2 / ILL 1.2 / SDXL 1. | [link](https://civitai.com/models/942483?modelVersionId=3386479) |
+| `color-tone-tweaker-pack-temperature-satura-anima-4` | not stated | not stated | 248 | Four orthogonal 8.46 MB color & tone sliders for Anima: Temperature, Saturation, Brightness, and Contrast. Eng | [link](https://civitai.com/models/3081695?modelVersionId=3514167) |
 | `tsf-concept-anima` | TSF_Concept, TSF_Concept,Fetishinator, before and after transformation.  A two p | not stated | 210 | So, you like giving guys boobs eh? Seeing just HOW many of you guy like my TSF artist styles and anima TSF art | [link](https://civitai.com/models/2899500?modelVersionId=3278383) |
 | `mimic-wall-merge-golem-transformation-sequ-anima` | mimic_PJQB, 1，mimic_PJQB,slime_(substance),standing，looking at viewer，handcuffs， | 0.8 | 201 | use this lora step by step transform ur wife into a slime golem ！ This LoRA focuses on depicting each distinct | [link](https://civitai.com/models/2482421?modelVersionId=3251646) |
 | `areola-size-slider-anima` | not stated | not stated | 199 | Reliably produces what appears to be a linear change in areola size in the expected direction (larger negative | [link](https://civitai.com/models/3041070?modelVersionId=3456564) |
@@ -81,6 +82,10 @@
 | `male-skin-tone-color-correction-for-turbo-anima` | not stated | not stated | 140 | It’s super annoying when you add "dark-skinned male" to the negative prompt, but the guy still ends up dark-sk | [link](https://civitai.com/models/3072992?modelVersionId=3500987) |
 | `ref-adapter-r32-40-block-2-9b-structure-re-anima` | not stated | not stated | 135 | anima_ref_adapter_pilot_r32_40remap 28→40 block key remap of ElectronGirl anima_ref_adapter_pilot_r32. Not a n | [link](https://civitai.com/models/3025062?modelVersionId=3435465) |
 | `skin-tone-slider-anti-pale-anima` | not stated | not stated | 133 | between -1[anti-pale] and +1[pale]. | [link](https://civitai.com/models/3065646?modelVersionId=3490428) |
+| `color-tone-tweaker-pack-temperature-satura-anima-3` | not stated | not stated | 132 | Four orthogonal 8.46 MB color & tone sliders for Anima: Temperature, Saturation, Brightness, and Contrast. Eng | [link](https://civitai.com/models/3081695?modelVersionId=3514191) |
+| `hip-size-slider-anima` | HipSliderDM1, HipSliderDM2, HipSliderDM3 | 1.5 | 132 | Hip Size Slider LoRA Controls hip width in anime-style images with one trigger word, so you can change the bod | [link](https://civitai.com/models/3082589?modelVersionId=3515517) |
+| `color-tone-tweaker-pack-temperature-satura-anima-2` | not stated | not stated | 131 | Four orthogonal 8.46 MB color & tone sliders for Anima: Temperature, Saturation, Brightness, and Contrast. Eng | [link](https://civitai.com/models/3081695?modelVersionId=3514193) |
+| `color-tone-tweaker-pack-temperature-satura-anima` | not stated | not stated | 130 | Four orthogonal 8.46 MB color & tone sliders for Anima: Temperature, Saturation, Brightness, and Contrast. Eng | [link](https://civitai.com/models/3081695?modelVersionId=3514187) |
 | `male-ladypot-hyper-experimental-anima` | Pottedboy | not stated | 78 | It is an attempt to bring male Lady pots to Anima. It's quite bad and trained on poor material, like 8 images. | [link](https://civitai.com/models/2768428?modelVersionId=3116444) |
 | `sakurae-petalbreeze-pure-pure-hyper-genki-anima` | sakurae, sakurae_outfit, short, petite, small breasts, Optional: sakirae_fans | 0.8 – 1.0 | 77 | This is an original character Character & Archetype Kyaaaa~!! You're here!! You're REALLY here!! 🌸✨ Meet Sakur | [link](https://civitai.com/models/3031544?modelVersionId=3443986) |
 | `hyper-muscle-thick-busty-men-and-women-anima` | large muscles,, big muscles,, huge muscles,, gigantic muscles,, hyper muscles.,  | not stated | 22 | v3 of hyper muscle lora now made with more stuff so you can have control over hte output wether its a lad or a | [link](https://civitai.com/models/2143872?modelVersionId=3463205) |

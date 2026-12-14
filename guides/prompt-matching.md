@@ -1,6 +1,6 @@
 # Prompt → LoRA matching (worked examples)
 
-Generated 2026-12-07 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
+Generated 2026-12-14 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
 
 Read each pick's *why* before adding it: the matcher ranks by shared words and semantic tags, not by looking at images. Triggers are copied from the source; an empty trigger means the LoRA is registered on Graydient by slug only. Weights marked *default* are workflow defaults, not source-stated values.
 
@@ -75,7 +75,7 @@ Prompt reads as: subject: woman; concept: outdoors, lighting; clothing: latex, h
 | 2 | `<kubrick-stare-ill:0.7>` | style | words: looking, smirk, viewer; expression: seductive, eye contact | kubrikstare, head tilt, eyes looking up | 0.7 (default) |
 | 3 | `<city-worlds15-xl:0.7>` | concept | words: city; concept/intent: outdoors; style/medium: neon cyberpunk | citybkg | 0.7 (default) |
 | 4 | `<bss-styles-pony-xl:0.7>` | concept | words: lights, neon; subject/character: woman; concept/intent: lighting | NEOST, neon lights | 0.7 (default) |
-| 5 | `<kneeling-ponytail-grab-ill:0.8>` | pose | words: kneeling; pose/action/camera: kneeling | — (slug only) | 0.8 (source) |
+| 5 | `<camel-pose-poses-ill:1.0>` | pose | words: kneeling, looking, viewer; expression: eye contact; pose/action/camera: kneeling | <lora:camel-pose-illustriousxl-lora-nochekaiser:1>, camel pose, solo | 1.0 (source) |
 | 6 | `<Soviet Gothic Architecture Buildings NoobAI AD - v1.0 - Soviet_Gothic_Architecture_Buildings_NoobAI_AD:0.75>` | style | words: city; concept/intent: outdoors | Soviet_Gothic, city, building | 0.75 (source) |
 
 Stacking notes: Two or more style LoRAs fight each other: keep one, or halve both weights. Mixed families in one stack: keep every LoRA in the checkpoint's family (illustrious, pony). Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
@@ -91,11 +91,11 @@ Prompt reads as: subject: woman, mature; concept: sci-fi; clothing: bodysuit, co
 | # | LoRA | role | why it matches | trigger | weight |
 |---:|---|---|---|---|---|
 | 1 | `<morgana-catsuit-ill:0.7>` | clothing | words: bodysuit, red, standing; clothing/outfit: bodysuit; pose/action/camera: standing | S4n74n4Su17, red bodysuit, latex | 0.7 (default) |
-| 2 | `<hikaru-saikou-xl:0.7>` | concept | words: anime, female, mature; subject/character: woman, mature; style/medium: anime | c-hikaru, mature female, black hair | 0.7 (default) |
-| 3 | `<retro-sci-fi-90-s-anime-style-illustriousx-anima-6:0.7>` | style | words: anime, fi, sci; concept/intent: sci-fi; style/medium: anime | retro_scifi_90s, retro_artstyle, retro | 0.7 (default) |
-| 4 | `<standing-over-you-ill:0.7>` | pose | words: standing; pose/action/camera: standing | Standing_over_you_POV_ | 0.7 (default) |
-| 5 | `<roman-futurism-buildings-ad-ill:1.15>` | concept | words: fi, sci; concept/intent: sci-fi | AncRomFut, buildings | 1.15 (source) |
-| 6 | `<prince-albert-piercing-pa-piercing-penis-p-ill:0.7>` | anatomy | words: without | penis, papiercing, papiercing_without_ball | 0.7 (default) |
+| 2 | `<retro-sci-fi-90-s-anime-style-illustriousx-anima-6:0.7>` | style | words: anime, fi, sci; concept/intent: sci-fi; style/medium: anime | retro_scifi_90s, retro_artstyle, retro | 0.7 (default) |
+| 3 | `<hikaru-saikou-xl:0.7>` | concept | words: anime, female, mature; subject/character: woman, mature; style/medium: anime | c-hikaru, mature female, black hair | 0.7 (default) |
+| 4 | `<roman-futurism-buildings-ad-ill:1.15>` | concept | words: fi, sci; concept/intent: sci-fi | AncRomFut, buildings | 1.15 (source) |
+| 5 | `<standing-over-you-ill:0.7>` | pose | words: standing; pose/action/camera: standing | Standing_over_you_POV_ | 0.7 (default) |
+| 6 | `<disembodied-penis-with-no-testicles-withou-ill:0.7>` | anatomy | words: without | disembodied penis | 0.7 (default) |
 
 Stacking notes: Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
 

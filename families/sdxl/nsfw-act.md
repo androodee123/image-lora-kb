@@ -1,6 +1,6 @@
 # SDXL — nsfw-act
 
-50 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+53 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -16,7 +16,9 @@
 | `blowjob-top-of-head-pov-sdxl1-0-xl-2` | BlowjobTopofHeadPOVQuiron pose, a woman with a penis in her mouth, oral | not stated | 1075 | 👑 Blowjob Top of Head POV Lora SDXL1.0👑  v3 🔧Model base: SDXL1.0 _____________ 📝🌟 Trigger: BlowjobTopofHeadPOV | [link](https://civitai.com/models/125648?modelVersionId=137273) |
 | `ahegao-facials-xl` | ahegao_cumshot, ahegao_facial, eyes closed | not stated | 872 |  | [link](https://civitai.com/models/2078761?modelVersionId=2352101) |
 | `bondage-pole-xl` | not stated | not stated | 861 | Model of a bondage pole. Works with hands above head, and behind back | [link](https://civitai.com/models/849903?modelVersionId=950886) |
+| `sarah-petersons-bdsm-nipple-clamp-nipple-p-xl` | <lora:bdsbnnplclpXLrd:{0.6/0.7/0.8/0.9/1}> {bdsbnnplclpxlrd, }{1girl, }{realisti | not stated | 820 |  | [link](https://civitai.com/models/1756048?modelVersionId=1987357) |
 | `bdsm-tied-breasts-for-zib-zit-xl-breast-bo-xl-3` | breast bondage | not stated | 682 |  | [link](https://civitai.com/models/137725?modelVersionId=152071) |
+| `small-tits-cumshot-xl` | not stated | 0.6 | 473 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2628784?modelVersionId=2951489) |
 | `cumshot-xl` | not stated | not stated | 455 |  | [link](https://civitai.com/models/1538069?modelVersionId=1740302) |
 | `femdom-handjob-xl` | not stated | 0.6 | 403 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2570715?modelVersionId=2888449) |
 | `tail-pegging succubus尻尾アナル堀りサキュバス - For-NoobAI-XL - tail pegging-NAI` | tail insertion,girl on top,penis,testicles,1boy,erection,blush,eyebrows visible  | not stated | 359 |  | [link](https://civitai.com/models/86927?modelVersionId=1466812) |
@@ -28,6 +30,7 @@
 | `dual-penetration-dap-xl` | DPTP, DUAL ANAL PENETRATION | not stated | 253 | v1 | [link](https://civitai.com/models/2567761?modelVersionId=2885205) |
 | `fleshlight-position-doggystyle-dangling-le-xl` | Fleshlight position, sex from behind, dangling legs | not stated | 227 | Doggystyle with emphasis on dangling legs from submissive partner. Have fun! | [link](https://civitai.com/models/2243187?modelVersionId=2525284) |
 | `futa-cum-dress-xl` | TSCumDress | not stated | 221 |  | [link](https://civitai.com/models/1597782?modelVersionId=1808086) |
+| `cum-rag-xl` | not stated | not stated | 197 | v1 Beta | [link](https://civitai.com/models/2299814?modelVersionId=2587796) |
 | `futa-handjob-female-xl` | FutaHandjobFemale | not stated | 190 |  | [link](https://civitai.com/models/1336319?modelVersionId=1509014) |
 | `door-of-the-defeated-door-transformation-s-xl` | Door_of_the_defeated, stuck, legs over head, arms behind head, door | not stated | 189 | She's been defeated and is now stuck in the door of the defeated, soon to be petrified. Have fun! | [link](https://civitai.com/models/1856293?modelVersionId=2100925) |
 | `step-sis-bdsm-bondage-simulator-xl` | step-sis_bound | not stated | 181 |  | [link](https://civitai.com/models/3010878?modelVersionId=3416954) |

@@ -1,6 +1,6 @@
 # SDXL — character
 
-67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+69 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -11,6 +11,7 @@
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
 | `pornmaster-age-differencesize-differencesu-xl` | not stated | not stated | 4715 | SDXL模型使用自然语言效果更好。 SDXL models work better using natural language. -- SDXL-V1基于PornMaster-Pro-SDXL-V1-VAE训练。 SD | [link](https://civitai.com/models/279071?modelVersionId=1067539) |
+| `age-difference-old-man-young-woman-xl` | not stated | 0.6 | 1265 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2664778?modelVersionId=2992280) |
 | `age-difference-old-woman-young-man-xl` | not stated | not stated | 438 |  | [link](https://civitai.com/models/2699607?modelVersionId=3031574) |
 | `roxy-the-forbidden-angel-v1381-xl` | R0XY | not stated | 390 | Built for artists who love alluring, confident women, this model gives you both realism and fantasy charm. Ide | [link](https://civitai.com/models/1939052?modelVersionId=2571381) |
 | `cheetara-sdxl1-0-xl` | CheetaraQuiron character, skintight bodysuit, leotard | not stated | 379 | 👑 Cheetara Lora👑 SDXL1.0 v4p  Cheetara from Thundercats series 🔧Model base: SDXL1.0 _____________ 📝🌟 Trigger:  | [link](https://civitai.com/models/127430?modelVersionId=139420) |
@@ -74,6 +75,7 @@
 | `vesper-vampire-glam-creator-free-character-xl` | mmx_free07_vesper_cy | not stated | 33 |  | [link](https://civitai.com/models/3053954?modelVersionId=3473586) |
 | `cartethyia-fleurdelys-wuthering-waves-xl` | cartethyia, blue eyes, grey pupils, blonde hair, forehead tattoo, teardrop earri | not stated | 31 | Makes Cartethyia, had to make her after seeing so many chibi memes. Have fun! | [link](https://civitai.com/models/2453213?modelVersionId=2758457) |
 | `character-elaine-erein-the-seven-deadly-si-xl` | 3L41N3, (The Seven Deadly Sins Style), masterpiece, high score, great score, abs | not stated | 30 | Image sizes and tags are optimized in the tagging process. Trained in Google Collab | [link](https://civitai.com/models/3013598?modelVersionId=3420514) |
+| `character-videl-videl-style-onlyrony-videl-xl` | V1D3LOR, [Dragon Ball Z Style], colorful digital illustration, 2d anime style, c | not stated | 29 | Updated with new images; the labeling and images in the dataset have been improved. Trained on Google Colab. | [link](https://civitai.com/models/3078813?modelVersionId=3509697) |
 | `morgana-witchy-apothecary-creator-free-cha-xl` | mmx_free06_morgana_cy | not stated | 27 |  | [link](https://civitai.com/models/3053943?modelVersionId=3473567) |
 | `character-minako-ano-ko-no-kawari-ni-suki-xl` | M1N4K0, colorful digital illustration, 2d anime style, crisp lines, masterpiece, | not stated | 26 | Image sizes and tags are optimized in the tagging process. | [link](https://civitai.com/models/3055898?modelVersionId=3476177) |
 | `elodie-elf-princess-influencer-free-charac-xl` | mmx_free05_elodie_cy | not stated | 23 |  | [link](https://civitai.com/models/3053936?modelVersionId=3473558) |

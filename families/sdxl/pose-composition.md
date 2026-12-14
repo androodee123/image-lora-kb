@@ -1,6 +1,6 @@
 # SDXL — pose-composition
 
-19 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+20 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -13,6 +13,7 @@
 | `gaping-assholes-all-fours-sdxl1-0-concept-xl` | GapingAssholesAllFourQuiron pose, all fours, from behind, spread ass | not stated | 7022 | 👑 Gaping Assholes All Fours LORA 👑 SDXL1.0 v5.1p 🔧Model base: SDXL1.0 📝🌟 Trigger: (GapingAssholesAllFourQuiron | [link](https://civitai.com/models/130866?modelVersionId=143716) |
 | `female-masturbation-from-above-xl` | not stated | 0.6 | 895 | Try a strength between 0.6 and 1.0. I recommend negative promts like: "maleformed hands, malformed fingers, mu | [link](https://civitai.com/models/2718384?modelVersionId=3054666) |
 | `femdom-holding-down-xl` | fdom_held | not stated | 497 | "You're not getting away~" For femdom scenes where the sub's upper body is being physically held in place by t | [link](https://civitai.com/models/988434?modelVersionId=1263949) |
+| `toilet-slave-il-sd-xl` | T0ilet-sl4ve, toilet, bound, bdsm | not stated | 374 | Ties your favorite character to a toilet, have fun! | [link](https://civitai.com/models/1561517?modelVersionId=1767032) |
 | `step-sis-riding-dildo-simulator-xl` | cbfk_riding, front view, back view | 0.75 | 213 | STEP-SIS RIDING DILDO SIMULATOR XL SDXL + Illustrious XL + Realistic Pony XL / Front & Back View A specialized | [link](https://civitai.com/models/3017064?modelVersionId=3425076) |
 | `bathroom-booty-selfie-pose-sink-butt-influ-xl` | Bo0ty_s3lfie_p0se | not stated | 193 | Improve your AI influencer with a classic fan-favorite pose of the booty selfie (also called "sink butt" as so | [link](https://civitai.com/models/2406389?modelVersionId=2705689) |
 | `the-pose-prone-with-legs-crossed-il-sd-xl` | Th3_p0se | not stated | 171 | Makes "The Pose", have fun! | [link](https://civitai.com/models/1412908?modelVersionId=1597335) |

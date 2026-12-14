@@ -1,6 +1,6 @@
 # SDXL — anatomy
 
-64 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+69 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -17,21 +17,25 @@
 | `futa-foreskin-taker-pov-pony-2` | not stated | 0.5-1 | 3710 | Futa Taker POV: a shot in which the viewer is implied to be the subject of the a futa's penis. Mostly in an or | [link](https://civitai.com/models/138423?modelVersionId=367087) |
 | `ski-slope-breasts-mh3-ani-kr2-zit-f1d-pny-xl` | SteepSlopeTiddies, large swooping breasts, medium swooping breasts, small swoopi | 1.10 | 2620 | Moss XXL / MH3 XXL / Ani XXL / Krea2 XXL / ZiT XXL / ZiT 1.2 / F1D XXL / F1D 1.2 / PNY 1.2 / ILL 1.2 / SDXL 1. | [link](https://civitai.com/models/942483?modelVersionId=1642144) |
 | `cruzflesh-s-foreskin-circumcised-penis-and-xl` | a man showing his penis, penis | not stated | 2470 |  | [link](https://civitai.com/models/225192?modelVersionId=522910) |
+| `pussy-spreader-anima` | pussy spreader, spread pussy, bdsm | not stated | 1992 | The strength of Lora is recommended to be around 1.0. The shape is not stable and random, but I think it is in | [link](https://civitai.com/models/589918?modelVersionId=1395073) |
 | `penis-on-male-face-foreskin-sd1-5-xl-cruzf-xl` | cock on face | not stated | 1975 |  | [link](https://civitai.com/models/225164?modelVersionId=253983) |
 | `male-blowing-futanari-hassaku-xl` | Futa_Blowing_Male, blowjob, futa on male | not stated | 1707 |  | [link](https://civitai.com/models/769133?modelVersionId=860275) |
 | `loose-pussy-xl` | loose pussy, pussy gape, pussy mucosa | not stated | 1688 |  | [link](https://civitai.com/models/1549430?modelVersionId=2270676) |
 | `phimosis-penis-uncut-penis-xl` | Foreskin, Testicles, womanblowjobforeskinbiting | not stated | 1595 |  | [link](https://civitai.com/models/1590374?modelVersionId=1799659) |
 | `Hentai_Pussy_inspection2_SDXL` | Hentai_Pussy_inspection2, (wearing clothes, clothes cover body:1.5), solo, multi | not stated | 1554 |  | [link](https://civitai.com/models/1662102?modelVersionId=1881250) |
+| `oiled-body-xl` | oiled body, shiny skin, oil | not stated | 1466 |  | [link](https://civitai.com/models/1888365?modelVersionId=2309824) |
 | `pornmaster-vaginal-speculum-xl` | the speculum is inserted into her vagina and the cervix is ​​visible | not stated | 1440 | Vaginal Speculum-sdxl-V1-lora基于PornMaster-Pro-SDXL-V5-VAE训练。 Vaginal Speculum-sdxl-V1-lora is based on PornMas | [link](https://civitai.com/models/1626842?modelVersionId=1844674) |
 | `cruzflesh-s-foreskin-circumcised-penis-and-xl-3` | showing his face and cock | not stated | 1379 | trained on clearer images | [link](https://civitai.com/models/225192?modelVersionId=267124) |
 | `unretracted-foreskin-penis-ponyxl-xl-chrom-xl` | unretracted_foreskin, unretracted foreskin, foreskin | not stated | 1208 | this is with Epsilon-pred. | [link](https://civitai.com/models/529761?modelVersionId=1023882) |
 | `cumface-xl` | facial, cumface | not stated | 1094 |  | [link](https://civitai.com/models/1382629?modelVersionId=1562351) |
+| `big-nipple-rings-xl` | not stated | not stated | 783 |  | [link](https://civitai.com/models/1725274?modelVersionId=1952446) |
 | `loose-pussy-xl-2` | Loose pussy, pussy mucosa,, pussy gape | not stated | 769 |  | [link](https://civitai.com/models/1549430?modelVersionId=2106590) |
 | `loose-pussy-xl-3` | Uz_loose_pussy, Loose pussy,, Wide open pussy, , Labia lips,, pussy mucosa, | not stated | 734 |  | [link](https://civitai.com/models/1549430?modelVersionId=1817554) |
 | `cruzflesh-s-foreskin-circumcised-penis-and-xl-4` | cock and face | not stated | 627 |  | [link](https://civitai.com/models/225192?modelVersionId=254013) |
 | `flat-chest-xl` | flat body | 1.0 | 605 | Updated dataset  Tags - flatties, flat-chest, flat, chest, petite, nipples, solo, 1girl, nude, navel, pussy, r | [link](https://civitai.com/models/2240675?modelVersionId=3145094) |
 | `chubby-man-s-uncut-small-cock-xl` | not stated | not stated | 594 |  | [link](https://civitai.com/models/327430?modelVersionId=495861) |
 | `push-head-down-face-against-floor-il-sd-xl` | Face in pillow, push head down, hand on another's head | not stated | 488 |  | [link](https://civitai.com/models/1726270?modelVersionId=1953666) |
+| `licking-breasts-xl` | Superlickingbreasts | not stated | 340 | I wanted a Lora to make some breast foreplay. I am trying to build one myself, and see what we will create wit | [link](https://civitai.com/models/1938744?modelVersionId=2194258) |
 | `loose-pussy-xl-4` | UZ_loose_pussy,, loose pussy | not stated | 318 |  | [link](https://civitai.com/models/1549430?modelVersionId=1753184) |
 | `futa-on-femboy-goddes-xl` | not stated | not stated | 304 |  | [link](https://civitai.com/models/896260?modelVersionId=1002902) |
 | `ohogao-o-face-ahegao-il-sd-xl` | ohogao,  puckered lips, trembling, tearing up,  v-shaped eyebrows, rolling eyes, | not stated | 302 | Ohogao is a type of ahegao orgasm face where the mouth is in an ovular O shape with puckered lips, sometimes w | [link](https://civitai.com/models/1896670?modelVersionId=2147030) |
@@ -73,4 +77,5 @@
 | `beauty-hair-style-xl` | not stated | not stated | 59 |  | [link](https://civitai.com/models/2308718?modelVersionId=2597561) |
 | `dicktits-dicknipples-morph-various-xl` | dicktits, dicknipples, massive cocks, huge cocks, photomorph, uncut, foreskin | not stated | 59 | SDXL Variation of LoRA | [link](https://civitai.com/models/951973?modelVersionId=1065905) |
 | `mass-effect-omni-tool-xl` | not stated | not stated | 57 |  | [link](https://civitai.com/models/1372442?modelVersionId=1550644) |
+| `yuki-mori-space-battleship-yamato-2199-xl` | m_yuki_a_xl, mori yuki, blonde hair, light brown hair, long hair, swept bangs, b | not stated | 38 |  | [link](https://civitai.com/models/3078820?modelVersionId=3509705) |
 | `solarum-lattice-touched-xl-glowing-teal-la-xl` | jlattice_touched | not stated | 19 | Retrained from scratch on a new dataset (147 DreamUp images, my own prompts). UNet-only training, epoch 4. Rec | [link](https://civitai.com/models/2855521?modelVersionId=3421397) |

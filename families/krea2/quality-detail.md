@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — quality-detail
 
-171 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+180 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -49,6 +49,7 @@
 | `enhance-nsfw-krea2` | not stated | not stated | 1089 | This lora was created for enhancing NSFW/sex scenes. The goal was to make the final images feel as real as pos | [link](https://civitai.com/models/3025782?modelVersionId=3436388) |
 | `koda64krea2_c1-st4000` | not stated | 0.6-1.0 | 1085 | Strength: 0.6-1.0 | [link](https://civitai.com/models/2842466?modelVersionId=3208904) |
 | `massive-realistic-breasts-macromastia-krea2` | massive realistic breasts macromastia krea2 | not stated | 1033 | This model is trained on a dataset composed almost entirely of real-world photography. The primary goal was to | [link](https://civitai.com/models/2783019?modelVersionId=3134559) |
+| `amateurs-madness-krea2` | not stated | not stated | 985 | a remake of my 1.5 sd model! its pretty bad xd ( if you get weird faces use in negative: ugly,ugly face,deform | [link](https://civitai.com/models/2861111?modelVersionId=3377364) |
 | `naturalbeauty-nsfw-female-nudity-krea2` | NaturalBeauty - NSFW Female Nudity | not stated | 972 | NaturalBeauty is a photorealistic LoRA for creating nude and topless images of beautiful women. It's available | [link](https://civitai.com/models/2532692?modelVersionId=3399575) |
 | `realistichugegape-krea2` | RealisticHugeGape, huge anal gape | not stated | 969 | create women with realistic huge anal gape | [link](https://civitai.com/models/2920878?modelVersionId=3304779) |
 | `rly-thot-shot-sable-krea2` | rlysable, gradient hair | not stated | 932 | Exclusive LoRAs and premium content: RLY Ko-Fi Sable is the 64th release in a series (RLY Thot Shots) of femal | [link](https://civitai.com/models/2956742?modelVersionId=3349308) |
@@ -70,6 +71,7 @@
 | `realisticgape-krea2` | realisticgape krea2 | not stated | 664 | THIS LORA create Realistic huge anal gape, you need to use Realistic Gape as a tag word, or increase to 0.8 or | [link](https://civitai.com/models/2911225?modelVersionId=3292976) |
 | `v67-quality-boost-krea2` | (quality boost:1.2), ultra detailed, sharp focus, high clarity, crisp textures,  | not stated | 637 | V67 Quality Boost – A Quality Enhancement LoRA for Krea 2, Moss-Image and Z Image Turbo. If you decide to use  | [link](https://civitai.com/models/2966205?modelVersionId=3360903) |
 | `sensuallens-nfsw-krea2` | not stated | not stated | 622 | About this model This model was created using a total of 756 high-quality NSFW images, the training dataset co | [link](https://civitai.com/models/2982408?modelVersionId=3429106) |
+| `rly-thot-shot-poppy-krea2` | rlypoppy, dark hair | not stated | 606 | If you're enjoying the free RLY Thot Shots series and want to say thanks, a Ko-Fi, tips or other support is al | [link](https://civitai.com/models/3077203?modelVersionId=3507272) |
 | `schmusrealism-flyaways-krea2` | not stated | not stated | 594 | SchmusRealism: Flyaways Clean up stray hairs without changing the person. Krea 2 loves a glowing halo of loose | [link](https://civitai.com/models/3040066?modelVersionId=3455266) |
 | `realistic-trans-woman-brazil-krea2` | Brazilian Trans Woman | not stated | 581 | Trained on 104 images with now mostly automated captioning. Can do multiple poses with correct anatomy. Muito  | [link](https://civitai.com/models/2993586?modelVersionId=3394840) |
 | `naturalbeauty-nsfw-female-nudity-v3-krea2` | not stated | not stated | 576 | NaturalBeauty is a photorealistic LoRA for creating nude and topless images of beautiful women. It's available | [link](https://civitai.com/models/2532692?modelVersionId=3478806) |
@@ -98,6 +100,8 @@
 | `detailed-woman-genitals-for-krea2` | detailed woman genitals for krea2 | not stated | 408 | Trained from my existing dataset using quality photorealistic images. Not enough information? I’m kinda lazy,  | [link](https://civitai.com/models/2911674?modelVersionId=3293571) |
 | `realistic-photo-by-studio-atelier-krea2` | not stated | not stated | 393 | A professional studio look: grey, taupe or blue-grey seamless paper, soft directional light, and portraits (he | [link](https://civitai.com/models/3048437?modelVersionId=3468256) |
 | `nKrea - Krea2 LoRA experiment - Initial Commit - nKrea_pruned` | not stated | not stated | 390 | New Update! I have re-tested this LoRA on-site and now, it works (with no action on my side). Welp, in any cas | [link](https://civitai.com/models/2878520?modelVersionId=3253140) |
+| `realistic-sexy-human-nsfw-krea2` | not stated | not stated | 386 | The goal was to create a realistic human of which all body parts can be focused on and it will be able to good | [link](https://civitai.com/models/3081927?modelVersionId=3514531) |
+| `kreawaii-world-nsfw-kawaii-krea2` | kreawaii | 1 | 373 | ✨ KREA 2 KREAWAII ✨ — v1 Hey everyone! This is my very first LoRA, so be kind… and be naughty. 💖 KREAWAII is a | [link](https://civitai.com/models/3078268?modelVersionId=3508809) |
 | `delirium-psychedelic-dark-surrealism-krea2` | Delirium style | not stated | 367 | About this Style :  Delirium blends vibrant psychedelic aesthetics with dark surrealism, dream logic, and expr | [link](https://civitai.com/models/2881616?modelVersionId=3256991) |
 | `yuto-clean-tomboy-aesthetic-krea2` | Yuto | not stated | 358 | Balanced between masculine edge and feminine elegance , perfect for minimal and modern scenes | [link](https://civitai.com/models/2281454?modelVersionId=3170235) |
 | `smoke-room-s-pinups-pt-1-krea2-2` | svmarta | not stated | 339 | Silicone Valley was founded as a safe haven for busty internet models, away from the prying eyes of uncouth in | [link](https://civitai.com/models/1386843?modelVersionId=3249157) |
@@ -106,6 +110,7 @@
 | `high-dynamic-range-hdr-photography-krea2` | not stated | 1.0 | 323 | With this Lora i try to mimic how a High Dynamic Range (HDR) photography captured. Explanation: High Dynamic R | [link](https://civitai.com/models/3037432?modelVersionId=3451675) |
 | `rd-realism-and-prompt-enhancer-krea2` | not stated | 1 | 321 | Weight: 1 | [link](https://civitai.com/models/3028170?modelVersionId=3439545) |
 | `ideogrammatic-krea2` | 1d30gr4m | not stated | 311 | Generate highly detailed images in the style of Ideogram 4. | [link](https://civitai.com/models/2943663?modelVersionId=3333013) |
+| `skinsuit-for-krea2` | skinsuit | not stated | 306 | 一个全新的用于Krea2的皮物Lora。 My X: https://x.com/Ayin987 我的X账号：https://x.com/Ayin987 The English description is attach | [link](https://civitai.com/models/2755803?modelVersionId=3174841) |
 | `score-magazine-1990s-krea2` | not stated | not stated | 295 | Generates a generalized body type for women appearing in Score Magazine during its heydey in the 1990s. Score  | [link](https://civitai.com/models/3041809?modelVersionId=3457513) |
 | `anissa-invincible-realistic-oc-krea2` | anissa | not stated | 294 | About This is a realistic version of the character Anissa from the comic/show Invincible made for Krea2 Use Us | [link](https://civitai.com/models/3026555?modelVersionId=3437386) |
 | `skinwalker-krea2` | Skinwalker | not stated | 289 | Creates creepy images of Skinwalkers on camera | [link](https://civitai.com/models/2874277?modelVersionId=3247792) |
@@ -146,6 +151,7 @@
 | `inkbloom-tattoo-aesthetic-krea2` | not stated | not stated | 157 | **Clean linework. Bold ink. Any style, any placement.** Inkbloom brings realistic, high-quality tattoos to you | [link](https://civitai.com/models/3066875?modelVersionId=3492037) |
 | `realism-krea2` | not stated | not stated | 152 | Add some chaotic realism to your generation! Trained on a large dataset of real life photos, riots and street  | [link](https://civitai.com/models/961407?modelVersionId=3472950) |
 | `beautiful-photorealistic-illustration-krea2` | photorealistic_illustration | not stated | 149 | A beautiful photorealistic illustration style. | [link](https://civitai.com/models/3018212?modelVersionId=3426572) |
+| `mai-v1-krea2` | mai | not stated | 149 | Mai V1 – Photorealistic Character LoRA A photorealistic character LoRA based on Shiranui Mai from The King of  | [link](https://civitai.com/models/3077192?modelVersionId=3507257) |
 | `skin-textures-krea2` | texture, skin pattern, animal print | not stated | 142 | Give your image some animal like patterns and textures. Use this LoRA to add dimension to skin. Use the trigge | [link](https://civitai.com/models/3030771?modelVersionId=3442953) |
 | `victorian-britain-male-realistic-period-ph-krea2` | not stated | not stated | 138 | 维多利亚时代英国的写实照片：木工坊、煤气灯酒吧、雾中码头、书房、蒸汽火车站台；马甲、衬衫卷袖、皮围裙、礼服外套、领巾、鸭舌帽、铜扣制服。光线柔和、色调偏旧，像精心布景的历史剧照。 Realistic period pho | [link](https://civitai.com/models/3007840?modelVersionId=3412991) |
 | `breast-tattoo-krea2` | not stated | not stated | 134 | Now this is unique, breast tattoo's for Krea 2. For now this will be a random type of breast tattoo, I will ma | [link](https://civitai.com/models/3009453?modelVersionId=3419402) |
@@ -159,10 +165,12 @@
 | `egirlcore-style-aesthetic-krea2-krea-2-v-1-081` | not stated | not stated | 111 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) V 1. | [link](https://civitai.com/models/1441771?modelVersionId=3196164) |
 | `cyborg-surrealism-krea2` | CyborgArtRK | 1 | 103 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3034839?modelVersionId=3448266) |
 | `dragon-maw-krea2` | not stated | not stated | 97 | Dragon Maw, can be combined with a folded, or other type of Lora with a female or male inside or on the jaws o | [link](https://civitai.com/models/2971585?modelVersionId=3367489) |
+| `kromerealism-v3-krea2` | not stated | 2 | 93 | This is a LoRA extracted from version 3 of the KromaRealism checkpoint by Vis_Major, which itself is a merge o | [link](https://civitai.com/models/3082672?modelVersionId=3515661) |
 | `lumon-macrodata-refindment-department-seve-krea2` | not stated | not stated | 85 | Welcome, a handshake is avaliable on request. Join the team at the MDR Depertment and let your innie do the wo | [link](https://civitai.com/models/3045617?modelVersionId=3462347) |
 | `skeleton-pirate-krea2` | not stated | not stated | 79 | The skeleton pirate, or cursed pirate, could be related the the famous movie. | [link](https://civitai.com/models/2978742?modelVersionId=3376428) |
 | `esil-radiru-solo-leveling-realistic-krea2` | eslrdrv2_perso | 0.8-1.0 | 75 | Esil Radiru from Solo Leveling — the cheerful demon noble — in a realistic photographic style, for Krea 2. She | [link](https://civitai.com/models/3031420?modelVersionId=3443829) |
 | `hover-cars-krea2` | not stated | not stated | 72 | Hovercars Finally, Flying Cars Without the Wheels! Ever lost your mind trying to generate a flying car, only f | [link](https://civitai.com/models/2992395?modelVersionId=3393398) |
+| `nsfw-only-fans-beauty-krea2` | ofcheat | not stated | 71 | A collection of loras, your realistic chat buddies from OF. Quality loras with 3+ years experience and refinem | [link](https://civitai.com/models/2811800?modelVersionId=3514579) |
 | `schmusrealism-german-beer-krea2` | not stated | 1.0 | 66 | SchmusRealism: German Beer German swing-top beer bottles with labels you make up. Brown glass, white ceramic s | [link](https://civitai.com/models/3045470?modelVersionId=3462176) |
 | `junkerqueen-zeus-skin-overwatch-2-mrjohn-krea2` | JunkerQueenZeus_ByMrJohn, a very muscular, athletic dark-skinned woman with broa | not stated | 47 | Un saludo a Dreamerland | [link](https://civitai.com/models/2971342?modelVersionId=3367186) |
 | `girlskiss-krea2` | girlskiss | not stated | 13 | NSFW, hi quality | [link](https://civitai.com/models/2966468?modelVersionId=3471032) |
@@ -170,6 +178,7 @@
 | `cosmo2-0-krea2` | Cosmo2 | not stated |  | Cosmo is a character-identity LoRA designed to reproduce a consistent, photorealistic appearance of a fictiona | [link](https://civitai.com/models/3007267?modelVersionId=3412265) |
 | `andrd_peekaboostring-krea2-000010.TA_trained` | not stated | not stated |  |  |  |
 | `catalyst-ultimate-image-enhancer-style-xal-krea2` | not stated | not stated |  |  |  |
+| `cunnyfunky-style-semi-realistic-anime-skin-krea2` | not stated | not stated |  |  |  |
 | `dark-skin-krea2` | not stated | not stated |  |  |  |
 | `gotd-realistic-nsfw-booster-krea2` | not stated | not stated |  |  |  |
 | `realistic-pregnant-bodies-krea2` | Pregnant | not stated |  | Built on pornographic images of pregnant women. This models replicates a realistic pregnant body. | [link](https://civitai.com/models/2886591?modelVersionId=3263065) |

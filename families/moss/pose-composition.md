@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — pose-composition
 
-31 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+32 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -22,6 +22,7 @@
 | `female-pov-xl` | female pov, mating press | 0.6-1.0 | 366 | HerPOV — First-Person Female POV -- Moss Image Base-- V2.0 Update: Reduced the data set to 69 very high qualit | [link](https://civitai.com/models/2725753?modelVersionId=3414323) |
 | `gyakuebi-moss` | gyakuebi, 1girl, bound, bdsm, rope, arms behind back,legs up | not stated | 359 | The strength of Lora is recommended to be around 0.6. | [link](https://civitai.com/models/680453?modelVersionId=3480269) |
 | `riding-sex-scene-smf-moss` | not stated | not stated | 356 | MOSS IMAGE For hyper realistic photo style use this prompt example: A mid-resolution clear photo taken with an | [link](https://civitai.com/models/107576?modelVersionId=3492081) |
+| `spreader-gag-moss` | spreader_gag | not stated | 297 | Trained on dental ring and spider style. As well as other spreader gags. Spreader_Gag as a trigger With descri | [link](https://civitai.com/models/3048909?modelVersionId=3466891) |
 | `wheelbarrow-position-moss` | wheelbarrow position, arm support, push-ups, sex from behind, 1girl, 1boy | not stated | 297 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/706604?modelVersionId=3480279) |
 | `spread-em-umbrium-x-pose-moss` | x-pose, inverted-x-pose | not stated | 290 | X-Pose spreads a character’s arms and legs into a full-body X, with both feet planted and both hands up. Think | [link](https://civitai.com/models/3067322?modelVersionId=3496028) |
 | `facesitting-moss` | Class37_facesit_moss | not stated | 282 | Facesitting for moss image My first attempt at using moss, just an experiment | [link](https://civitai.com/models/3056167?modelVersionId=3476554) |

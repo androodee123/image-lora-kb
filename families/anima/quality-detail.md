@@ -1,6 +1,6 @@
 # Anima — quality-detail
 
-81 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+86 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -23,6 +23,7 @@
 | `zoda-nsfw-detailer-anima-3` | zoda nsfw detailer anima 3 | 1.3 - 1.8 | 1423 | v3_illustrious have 2 files: zoda_v3_illu_hires.safetensors (435MB, Hi-Res version , default option) zoda_v3_i | [link](https://civitai.com/models/1879987?modelVersionId=2955753) |
 | `realskin-slider-anima-2` | realskin slider anima 2 | not stated | 1311 | -1：更平滑、更二次元的皮肤质感  0：接近底模原始效果 +1：更真实的皮肤纹理、材质和光影表现 -1 = flat anime skin  0 = base +1 = realistic skin texture | [link](https://civitai.com/models/2682590?modelVersionId=3012160) |
 | `realistic-pussy-anima` | not stated | 0.5 to 0.9 | 1304 | The goal of this LoRA is to make generated pussies more anatomically realistic and improve their texture and o | [link](https://civitai.com/models/2946804?modelVersionId=3389800) |
+| `skinsuit-for-2333333-anima` | not stated | not stated | 1176 | 一个新的用于Anima的皮物lora。例图链接：https://www.pixiv.net/artworks/142021330 （注意：点开某张图下载才会是带metadata的原图） A skinsuit lora f | [link](https://civitai.com/models/2447159?modelVersionId=2751605) |
 | `background-detail-krea2` | Clutter, Background, Detailed background, Elaborate, Rich, Dynamic, Immersive, I | 0.1-0.75 | 1034 | ✨REFERRAL CODE: DMD9XGMN ℹ️ Model Overview This LoRA enhances the background of the image, adding more detail  | [link](https://civitai.com/models/633524?modelVersionId=3410179) |
 | `tentacles-under-skin-anm-il-noob-anima` | tentacles under skin, tentacles in breasts, veiny breasts,, tentacles in belly,  | 1.1 | 1003 | A LoRA for adding tentacles under the subject's skin, usually the breasts but also works with stomach bulges.  | [link](https://civitai.com/models/1831054?modelVersionId=3058201) |
 | `Deeper Skin - Anima v1.0 - Anima_Deeper_SkinV1` | deeper skin | 1.0 | 880 | This is a more exaggerated version of the deep skin tag. It should works for breasts, asses, and bellies and p | [link](https://civitai.com/models/1701939?modelVersionId=3230243) |
@@ -35,10 +36,13 @@
 | `better-details-anima` | not stated | not stated | 525 | 优化细节的结构正确性 v6.0 景深 对比图，右侧是有lora的 | [link](https://civitai.com/models/2943602?modelVersionId=3349549) |
 | `NM_College_Girls_anm` | NM_College_girls, | not stated | 507 | A Lora of College girls/Student girls. trigger tag: NM_College_girls, You can support my work by following the | [link](https://civitai.com/models/1295775?modelVersionId=3170618) |
 | `shiny-wet-skin-anima` | shiny skin | 0.5-1.4 | 485 | This Lora can generate a wet skin with a strong gloss. If you are using Checkpoints or LoRAs with flat colorin | [link](https://civitai.com/models/2900158?modelVersionId=3447568) |
+| `milfer-realistic-milf-realistic-skin-and-a-anima` | Mature woman, realistic body, detailed skin | not stated | 390 | Realistic Milf Lora Specifically trained on Indian mature women, but will add realistic skin on any of your ch | [link](https://civitai.com/models/2734946?modelVersionId=3075108) |
+| `skinsuit-anima` | not stated | not stated | 355 | 用于anima skinsuit 相关内容，我自己用了感觉还行，配合我自己写的软件，效果还不错，软件生成提示词推荐使用gemini3.7flash，效果挺好的,软件详情看readme，在压缩包里 English vers | [link](https://civitai.com/models/2877484?modelVersionId=3251859) |
 | `conceptscrapbook-aesthetic-anima` | scr4pbook, washi tape, sticker, white outline, white border | not stated | 321 | TAGS scr4pbook, washi tape, sticker, white outline wildcard .yaml file is optional download. the file is used  | [link](https://civitai.com/models/2986089?modelVersionId=3385482) |
 | `transparent-skin-skeleton-visible-anima` | transparent_skin, skeleton visible, transparent skin, | 0.8-1.0 | 299 | Prompts: transparent_skin, skeleton visible, transparent skin, Strength: 0.8-1.0 I love making these LoRAs for | [link](https://civitai.com/models/1828110?modelVersionId=3400112) |
 | `glossy-matte-skin-texture-grossy-ver-anima` | not stated | 0.3 | 289 | Recommended weight: 0.3~0.8 (Too heavy weight may cause bad effect on character face or other styles) Trained  | [link](https://civitai.com/models/2981652?modelVersionId=3380032) |
-| `Amateur Madness Anima - 0.1 - AmateurPHOTO` | not stated | not stated | 277 | a remake of my 1.5 sd model! its pretty bad xd ( if you get weird faces use in negative: ugly,ugly face,deform | [link](https://civitai.com/models/2861111?modelVersionId=3231968) |
+| `amateurs-madness-anima` | not stated | not stated | 279 | a remake of my 1.5 sd model! its pretty bad xd ( if you get weird faces use in negative: ugly,ugly face,deform | [link](https://civitai.com/models/2861111?modelVersionId=3511127) |
+| `amateurs-madness-anima-2` | not stated | not stated | 277 | a remake of my 1.5 sd model! its pretty bad xd ( if you get weird faces use in negative: ugly,ugly face,deform | [link](https://civitai.com/models/2861111?modelVersionId=3231968) |
 | `real-hosiery-texture-anima-8` | real_hosiery_texture | 0.7 | 254 | Real Hosiery Texture is a detail LoRA set that makes pantyhose and tights look like real nylon fabric - softer | [link](https://civitai.com/models/3065617?modelVersionId=3490397) |
 | `enhanced-environment-hospital-ee-5-anima` | intricate environment | not stated | 244 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3033498?modelVersionId=3446583) |
 | `enhanced-environment-urban-alley-ee-50-anima` | intricate environment | not stated | 231 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3050302?modelVersionId=3468747) |
@@ -62,6 +66,7 @@
 | `enhanced-environment-sauna-spa-ee-90-anima` | intricate environment | not stated | 145 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3072823?modelVersionId=3500725) |
 | `hollow-vore-skinsuit-monster-transform-seq-anima` | hollowskin_MST, 1,hollowskin_MST,scared face,tears,crying,orange tentacles,livin | 1 | 142 | A parasitic skinsuit monster grabbed ur waifu！ Use this LoRA and follow the steps below to easily envelop your | [link](https://civitai.com/models/2573907?modelVersionId=3304724) |
 | `enhanced-environment-cruise-ship-ee-46-anima` | intricate environment | not stated | 137 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3048713?modelVersionId=3466618) |
+| `enhanced-environment-savanna-ee-101-anima` | intricate environment | not stated | 136 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3076958?modelVersionId=3506913) |
 | `real-hosiery-texture-anima-2` | real_hosiery_texture | 0.55 | 135 | Real Hosiery Texture is a detail LoRA set that makes pantyhose and tights look like real nylon fabric - softer | [link](https://civitai.com/models/3065617?modelVersionId=3490383) |
 | `enhanced-environment-office-ee-24-anima` | intricate environment | not stated | 132 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3041686?modelVersionId=3457368) |
 | `talia-too-pretty-to-pretend-anima` | Talia | not stated | 131 | Talia’s got that laid-back confidence that makes her stand out. She’s cute, stylish, and full of quiet energy. | [link](https://civitai.com/models/2028135?modelVersionId=3307426) |

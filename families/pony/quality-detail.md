@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — quality-detail
 
-29 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+30 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -11,6 +11,7 @@
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
 | `penis-real-diffusion-realistic-pony` | penisQuiron | 0.7 - 1.3 | 6585 | 👑 Penis Real Diffusion - Illustrious - LORA 👑 realistic ⚙️🔧Model base: Illustrious This LORA is capable of gen | [link](https://civitai.com/models/696766?modelVersionId=936819) |
+| `fisting-pony-2` | 1girl,pussy,spread legs,fisting, | not stated | 4356 | younger realistic images used to generate this LoRA. | [link](https://civitai.com/models/604923?modelVersionId=1063857) |
 | `amateur-style-diffusion-pony` | amateurQuironStyle, amateurQuiron, flash photo, webcam photo | 0.7 - 1 | 4157 | 👑 Amateur Style Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious Based on Illustrious this LORA sui | [link](https://civitai.com/models/745518?modelVersionId=833676) |
 | `deep-throat-diffusion-pony` | deepThroatsideQuiron, fellatio | 0.7 - 1.3 | 3561 | 👑 Deep Throat Diffusion - Illustrious - LORA 👑 ⚙️🔧Model base: Illustrious This LORA is capable of generating s | [link](https://civitai.com/models/360549?modelVersionId=944969) |
 | `trendcraft-the-peoples-style-detailer-xl-b-pony` | not stated | not stated | 2847 | V2.0 new tagging method used | [link](https://civitai.com/models/1378661?modelVersionId=1557746) |

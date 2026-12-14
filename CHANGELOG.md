@@ -2,6 +2,46 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-14
+
+Moved candidate→available 349, added 2906, became on Graydient 0, removed 0, new candidates 1139; HF files +3474/-0.
+
+Candidates now on Graydient (moved to available):
+- `concept-nipple-pull-pinching-anima` (anima/anatomy) — nipple pull, pinching, pinching another's nipples, pinching own nipples — https://civitai.com/models/2959217?modelVersionId=3352318
+- `floor-stock-ass-up-hogtie-anima` (anima/anatomy) — floor_stock_anima — https://civitai.com/models/2216324?modelVersionId=3513228
+- `penis-orament-anima` (anima/anatomy) — ppballbra, ppcover, ppsheath, ppsleeve, ppstocking, sheath+bra, sleeve+bra — https://civitai.com/models/376863?modelVersionId=3426106
+- `dark-anus-anima` (anima/anatomy) — dark anus — https://civitai.com/models/3076326?modelVersionId=3506039
+- `hishizaki-shaia-angel-ender-hentai-angel-b-anima` (anima/character) — hishizaki shaia, mature female, 1girl, blonde hair, long hair, blue eyes, earrings, makeup, heart armlet, white swimsuit, white slingshot swimsuit, o-ring swimsuit, o-ring strap, halterneck, purple slingshot swimsuit, o-ring swimsuit, heart o-ring, slingshot swimsuit, crop top, purple shirt, turtleneck, highleg bikini, bikini bottom only, eyewear on head, sunglasses, red-tinted eyewear, round eyewear, hishizaki shaia, blue eyes, blonde hair, alternate hairstyle, makeup, pink headwear, beanie, goggles, necklace, heart bracelet, cropped shirt, crop top, goggles on head, eyewear on head, pink gloves, striped thighhighs, pink thighhighs, blue thighhighs, short shorts, black shorts, green shirt, t-shirt, clothes writing, text on shirt "meo", hishizaki shaia, blonde hair, helmet, masked, red-tinted eyewear, high ponytail, shrug \(clothing\), shoulder armor, elbow gloves, black gloves, heart bracelet, heart knee pads, thigh boots, pubic tattoo, wing tattoo, yellow tattoo, large breasts, nipples, thighs, pussy — https://civitai.com/models/154919?modelVersionId=3505598
+- `maezono-chika-kenzen-living-a-healthy-life-anima` (anima/character) — Maezono Chika, gloves, necktie, bodysuit, nipple piercing, police uniform, — https://civitai.com/models/1728032?modelVersionId=3483346
+- `character-base-princess-peach-toadstool-pi-anima` (anima/character) — PRP34CH, (The Super Mario Movie 1-2), masterpiece, best quality, score_9, score_8, score_7, year 2025, newest, highres, absurdres, very aesthetic, 3d, rendered, cgi, scenery, long hair, blue eyes, blonde hair, earrings, eyelashes, lips, crown, mini crown, sphere earrings, long hair, blue eyes, blonde hair, earrings, eyelashes, lips, sphere earrings, gloves, dress, holding, jewelry, short sleeves, heart, puffy sleeves, elbow gloves, white gloves, puffy short sleeves, umbrella, gem, brooch, pink dress, holding umbrella, long dress, skirt hold, parasol, closed umbrella, princess, pink umbrella, gloves, dress, holding, jewelry, short sleeves, heart, puffy sleeves, elbow gloves, white gloves, puffy short sleeves, umbrella, gem, brooch, pink dress, holding umbrella, long dress, skirt hold, parasol, open umbrella, princess, pink umbrella, gloves, dress, jewelry, short sleeves, puffy sleeves, elbow gloves, white gloves, white dress, puffy short sleeves, brooch, long dress, princess, gem, gloves, dress, jewelry, short sleeves, puffy sleeves, elbow gloves, white gloves, white dress, puffy short sleeves, brooch, long dress, princess, gem, white sandals, white high heels, shirt, gloves, navel, white shirt, pants, midriff, white gloves, fingerless gloves, crop top, white pants, baggy pants, yellow vest, puffy pants, boots, belt, white gloves, scarf, bodysuit, helmet, pink footwear, bandana, white bodysuit, pink gloves, pink scarf, biker clothes, pink belt, motorcycle helmet, bikesuit, belt, white gloves, scarf, bodysuit, bandana, white bodysuit, pink gloves, pink scarf, biker clothes, pink belt, bikesuit, gloves, dress, jewelry, bare shoulders, choker, elbow gloves, white gloves, white dress, strapless, veil, strapless dress, wedding dress, bridal veil, bride, gloves, dress, jewelry, bare shoulders, choker, elbow gloves, white gloves, strapless, pink dress, veil, strapless dress, long dress, wedding dress, bridal veil, bride, white dress — https://civitai.com/models/3076402?modelVersionId=3506148
+- `ayako-kawai-hajimete-no-hitozuma-dragons-k-anima` (anima/character) — Ayako Kawai — https://civitai.com/models/3054515?modelVersionId=3508906
+- `edelyn-chaos-zero-nightmare-anima` (anima/character) — edelyn_czn, edelyn_outfit — https://civitai.com/models/3076101?modelVersionId=3505681
+- `mandy-vi-fan-inspired-character-anima` (anima/character) — trigger not stated — https://civitai.com/models/3076215?modelVersionId=3505880
+- `drinking-from-condom-anima` (anima/clothing) — holding used condom, arm up, cum trail, open mouth, tongue out, cum on tongue — https://civitai.com/models/2855244?modelVersionId=3224702
+- `slave-clothes-anima` (anima/clothing) — slave clothes, collar, chain, cuffs — https://civitai.com/models/2412529?modelVersionId=2960412
+- `cupless-body-harness-anima` (anima/clothing) — body harness, bondage outfit, crotchless harness, completely nude, pussy — https://civitai.com/models/2361372?modelVersionId=3045172
+- `rietta-s-slutty-nun-costume-il-anima` (anima/clothing) — slutty nun outfits, purple habit, penis-shaped earrings, choker with ♂, fishnets, pink one-piece swimsuit, sideless, backless, heart cutout, nipple cutout, detached sleeves, crotchless, thong, fishnets thighhighs,, praying, arms up, arms above head, — https://civitai.com/models/1623776?modelVersionId=3377335
+- `bow-bra-panties-lingerie-anima` (anima/clothing) — bow, lace, underwear, panties, side-tie panties, strappy bra — https://civitai.com/models/3076431?modelVersionId=3506188
+- … and 334 more
+
+Newly available:
+- `concept-body-bridge-v0-anima` (anima/anatomy) — body bridge, on back, arm support, tiptoes, full body, from side, arched back — https://civitai.com/models/2875579?modelVersionId=3249483
+- `pinch-ans-pull-labia-anima` (anima/anatomy) — pinching labia, pulled labia, a girl is pinching and pulling her labia by her fingers., pinching labia, pulled labia, a man is pinching and pulling a girl's labia by his fingers., pov hand,, disembodied hand,, grabbing from behind,, (extremely long labia:1.3), — https://civitai.com/models/1320852?modelVersionId=2978823
+- `vaginal-uterine-ovary-prolapse-v2-anima` (anima/anatomy) — vaginal_prolapse, uterine_prolapse, ovary_prolapse, fallopian_tubes — https://civitai.com/models/2734823?modelVersionId=3074970
+- `ovary-uterine-vaginal-prolapse-fictional-l-anima` (anima/anatomy) — vaginal_prolapse, uterine_prolapse, ovary_prolapse, fallopian_tubes — https://civitai.com/models/2719083?modelVersionId=3055513
+- `anus-slit-vertical-anus-anima` (anima/anatomy) — @anusslit, anus, — https://civitai.com/models/2633333?modelVersionId=3102146
+- `excessive-pubic-hair-anima` (anima/anatomy) — pubic hair peeking out, excessive pubic hair — https://civitai.com/models/1026384?modelVersionId=2998879
+- `hentai-huge-clitoris-spread-pussy-perfect-anima-2` (anima/anatomy) — (a clitoris and clitoral hood fully erect and enlarged, resembling a penis.), (Developed clitoral hood), perfect huge clitoris, huge clitoris, clitoral hood, clitoris masturbation, clitoris erection, spread legs,  veiny clitoris, pussy,  urethra, clothes lift, puffy nipples, navel, sweat, pussy juice, precum,, Inserting a finger into the anus, well-developed anus, large anus, — https://civitai.com/models/868507?modelVersionId=3172410
+- `big-clit-concept-anima-2` (anima/anatomy) — big clit, long clit, — https://civitai.com/models/2634684?modelVersionId=2960662
+- `grabbing-breasts-by-one-hand-anima` (anima/anatomy) — grabbing_breasts_by_one_hand — https://civitai.com/models/2867067?modelVersionId=3239072
+- `feline-penis-anima` (anima/anatomy) — feline penis, animal penis, barbed penis, spiked penis — https://civitai.com/models/2712234?modelVersionId=3047033
+- `ex-ahegao-ugly-face-female-anima` (anima/anatomy) — ex ahegao, crazy face,rolling eyes, tongue out,ugly face, dilated pupils, ecstasy,, ugly face, rolling eyes, dilated pupils, ecstasy, wavy tongue out, runny huge nose, huge nostrils, female excessive tears, excessive snot, excessive saliva, — https://civitai.com/models/3078149?modelVersionId=3508637
+- `slutty-submissive-face-anm-anima` (anima/anatomy) — slutty submissive face — https://civitai.com/models/3078048?modelVersionId=3508509
+- `penis-nipples-anima` (anima/anatomy) — penis nipples, — https://civitai.com/models/352270?modelVersionId=2853422
+- `ponyxl-ilxl-pull-out-penis-cumtrail-anima` (anima/anatomy) — ctrail_a, vtp_a, mtp_a, btp_a, atp_a — https://civitai.com/models/467896?modelVersionId=3501060
+- `cervine-penis-anima` (anima/anatomy) — cervine penis, animal penis, futanari — https://civitai.com/models/2711604?modelVersionId=3046239
+- … and 2891 more
+
 ## 2026-12-07
 
 Moved candidate→available 215, added 1154, became on Graydient 0, removed 6, new candidates 1171; HF files +1525/-20.

@@ -15,12 +15,12 @@ Metadata only: nothing here downloads weights; no tokens are stored.
 
 | family | on Graydient | HF only | candidates |
 |---|---:|---:|---:|
-| illustrious | 6978 | 14 | 5810 |
-| sdxl | 592 | 0 | 1940 |
-| pony | 1848 | 7 | 1825 |
-| anima | 5517 | 0 | 2536 |
-| krea2 | 5152 | 3 | 2808 |
-| moss | 1286 | 0 | 1393 |
+| illustrious | 8859 | 14 | 5955 |
+| sdxl | 641 | 0 | 2055 |
+| pony | 2178 | 7 | 1971 |
+| anima | 6061 | 0 | 2676 |
+| krea2 | 5349 | 3 | 2999 |
+| moss | 1424 | 0 | 1567 |
 
 ## Updating
 

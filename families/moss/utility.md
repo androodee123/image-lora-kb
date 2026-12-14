@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — utility
 
-38 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+40 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -36,7 +36,9 @@
 | `thick-arms-muscular-arms-slider-moss` | not stated | 0 to 2 | 232 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2843356?modelVersionId=3442051) |
 | `muscle-slider-moss` | not stated | 2 | 230 | MOSS Image Muscle Slider: from soft to bodybuilder, same person A slider LoRA for MOSS Image. Positive strengt | [link](https://civitai.com/models/3071731?modelVersionId=3499127) |
 | `pubic-hair-removal-for-women-only-slider-moss` | not stated | not stated | 207 | This Slider LoRA is designed to control Pubic Hair Removal (for women only) with anime-style illustrations. ca | [link](https://civitai.com/models/3065429?modelVersionId=3490099) |
+| `hyper-saggy-breast-madness-moss-2` | not stated | not stated | 188 | 2 models one for hyper and massive breast and another one for more natural sagging breast for moss! | [link](https://civitai.com/models/3081853?modelVersionId=3514417) |
 | `abs-slider-moss` | not stated | 0 to 2 | 167 | Recommended negative prompt: lowres, bad quality, worst quality, bad anatomy, jpeg artifacts, signature, water | [link](https://civitai.com/models/2513137?modelVersionId=3438321) |
+| `hyper-saggy-breast-madness-moss` | huge sagging breast, massive sagging breast | not stated | 115 | 2 models one for hyper and massive breast and another one for more natural sagging breast for moss! | [link](https://civitai.com/models/3081853?modelVersionId=3514420) |
 | `camera-zoom-slider-moss` | not stated | not stated | 102 | This Slider LoRA is designed to control the camera zoom (zoom-in / zoom-out) in anime-style illustrations. cau | [link](https://civitai.com/models/3049841?modelVersionId=3468127) |
 | `3d-skingrad-slider-moss` | not stated | not stated | 92 | This Slider LoRA is designed to control the skin shading (3D rendering) of anime-style characters. caution For | [link](https://civitai.com/models/3049827?modelVersionId=3468108) |
 | `realistic-hyper-muscular-arms-flux-moss` | not stated | not stated | 90 | Oversized/Hyper muscular arms. Use trigger words: "hyper muscular arms" The model will create massively oversi | [link](https://civitai.com/models/1101505?modelVersionId=3455054) |

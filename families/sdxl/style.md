@@ -1,6 +1,6 @@
 # SDXL — style
 
-201 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+209 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -13,11 +13,17 @@
 | `pvc-figure-style-xl` | figure style,photorealistic,photo \(medium\) | not stated | 3670 |  | [link](https://civitai.com/models/293000?modelVersionId=397752) |
 | `action-figure-style-xl` | not stated | not stated | 2570 | This update mainly focuses on increasing stability and enhancing flexibility. I removed some low-resolution ma | [link](https://civitai.com/models/222736?modelVersionId=252532) |
 | `anime-figure-xl` | anifigurestyle | 0.5 to 0.7 | 792 | Trained with SDXL base model, using this lora with other XL models will produce uncontrolled results. Using st | [link](https://civitai.com/models/429926?modelVersionId=508307) |
+| `artist-style-92m-anima` | not stated | not stated | 758 |  | [link](https://civitai.com/models/480107?modelVersionId=538390) |
 | `christmas-style-sdxl1-0-xl` | ChristmasQuiron style | not stated | 578 | 👑 Christmas style LORA SDXL1.0👑 📝🔧Version : V1 ⚙️🔧Model base: SdXL1.0 - SdXL1.0 VisionOfAi 📷 ❤️ Modelspec reso | [link](https://civitai.com/models/229046?modelVersionId=258501) |
+| `artist-style-erect-sawaru-erect-touch-for-xl` | not stated | not stated | 576 |  | [link](https://civitai.com/models/525011?modelVersionId=779235) |
+| `doujinshi-convention-xl` | comiket, table, chair, book, indoors, photo background, indoors,, ccs, table, ch | not stated | 555 |  | [link](https://civitai.com/models/633941?modelVersionId=708722) |
+| `doujinshi-magazines-cover-style-xl` | not stated | not stated | 516 |  | [link](https://civitai.com/models/188727?modelVersionId=211968) |
 | `art-deco-ce-xl-2` | artdcoCE_style, art deco | not stated | 504 | An art deco style, filled with a linear and curvilinear art deco style. | [link](https://civitai.com/models/998799?modelVersionId=1119294) |
 | `hmd-style-xl` | not stated | not stated | 448 | my first Lora for HMD(汁っけの多い柘榴, 一億万軒茶屋, ミミズサウザンド, 川中島工房, ビックフットの森)(pixiv: https://www.pixiv.net/users/73799355 | [link](https://civitai.com/models/2755777?modelVersionId=3100814) |
 | `pvc-figure-illustrated-by-asanagi-for-anim-xl` | asanagi-figure | not stated | 379 |  | [link](https://civitai.com/models/362689?modelVersionId=405273) |
 | `hammer-vampire-film-style-xl` | h4mm3r, fangs, pale, vampire | 0.6 | 327 | Model trained on various Hammer Studios vampire films. See version info for key word description | [link](https://civitai.com/models/533126?modelVersionId=592560) |
+| `retro-gaming-room-xl` | r3tr0g4m1ng, vintage aesthetic, cinematic photo, saturated colors, warm tones, f | not stated | 308 |  | [link](https://civitai.com/models/1834056?modelVersionId=2075483) |
+| `musashino-sekai-style-xl` | not stated | not stated | 267 |  | [link](https://civitai.com/models/642545?modelVersionId=718710) |
 | `thicknesslord-style-xl` | not stated | not stated | 229 |  | [link](https://civitai.com/models/921472?modelVersionId=1031432) |
 | `murakami-style-xl` | Mur4kam1-f4ce | not stated | 185 | Recreates Murakami's art style, have fun! | [link](https://civitai.com/models/1236500?modelVersionId=1474310) |
 | `fellatrix-style-il-xl` | f3llatr1x | not stated | 163 | Recreates Felltrix art style, have fun! | [link](https://civitai.com/models/1298395?modelVersionId=1549415) |
@@ -69,6 +75,7 @@
 | `kimura-naoki-style-xl` | not stated | not stated | 79 |  | [link](https://civitai.com/models/2351923?modelVersionId=2645237) |
 | `tanaka-naburu-style-xl` | not stated | not stated | 79 |  | [link](https://civitai.com/models/2309368?modelVersionId=2598277) |
 | `Technical Blueprint Art Style SDXL LoRA - v1.0 - art_technical_blueprint_v1` | not stated | not stated | 78 |  | [link](https://civitai.com/models/2870213?modelVersionId=3242837) |
+| `bright-white-photography-studio-raunchy-ve-xl` | bright white photography stud10 | not stated | 77 |  | [link](https://civitai.com/models/2682876?modelVersionId=3012492) |
 | `kiduki-sai-style-xl` | not stated | not stated | 77 |  | [link](https://civitai.com/models/2310736?modelVersionId=2599773) |
 | `nakao-hamu-style-xl` | not stated | not stated | 77 |  | [link](https://civitai.com/models/2386431?modelVersionId=2683458) |
 | `shinozuka-george-style-xl` | not stated | not stated | 77 |  | [link](https://civitai.com/models/2423205?modelVersionId=2724480) |
@@ -122,6 +129,7 @@
 | `yamada-shiguma-style-xl` | not stated | not stated | 63 |  | [link](https://civitai.com/models/2351944?modelVersionId=2645260) |
 | `yoshijima-ataru-style-xl` | not stated | not stated | 63 |  | [link](https://civitai.com/models/2351772?modelVersionId=2645069) |
 | `asakura-mitsuru-style-xl` | not stated | not stated | 62 |  | [link](https://civitai.com/models/2380075?modelVersionId=2676484) |
+| `bright-white-photography-studio-xl` | bright white ph0t0gr4phy studio | not stated | 62 |  | [link](https://civitai.com/models/2680207?modelVersionId=3009484) |
 | `mitsuba-minoru-style-xl` | not stated | not stated | 62 |  | [link](https://civitai.com/models/2354918?modelVersionId=2648565) |
 | `momi-style-xl` | not stated | not stated | 62 |  | [link](https://civitai.com/models/2291999?modelVersionId=2579203) |
 | `tokiwa-youko-style-xl` | not stated | not stated | 62 |  | [link](https://civitai.com/models/2351822?modelVersionId=2645122) |

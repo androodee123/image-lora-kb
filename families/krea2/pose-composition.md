@@ -1,25 +1,24 @@
 # Krea2 (detailed-krea2) — pose-composition
 
-145 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+149 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [(Mainly) POV Blowjob](https://civitai.com/models/380283) (krea2, 14,845 dl) — `bjl0r4` · strength not stated — **downloads 14845 >= 2x best available (5912) in same family+category**
+- Suggest ingest: [(Mainly) POV Blowjob](https://civitai.com/models/380283) (krea2, 14,845 dl) — `bjl0r4` · strength not stated — **downloads 14845 >= 2x best available (4565) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
-| `krea2 sex 淫模 - carry - krea2 standing and carry` | zitstanding, stand_and_carry, 1girl, 1boy, hetero, penis, sex, nude, ass, testic | 0.6–0.7 | 5912 | If you like my models, you can support me on Patreon for $3.99/mo. It is comics only—no videos or real-person  | [link](https://civitai.com/models/2801881?modelVersionId=3170121) |
 | `character-sheet-helper-krea2` | FBcs | 0.6 | 4565 | This model is designed to help you build a character sheet for a character you plan to train, create reference | [link](https://civitai.com/models/2933017?modelVersionId=3319758) |
 | `riding-sex-scene-smf-krea2` | not stated | not stated | 4165 | MOSS IMAGE For hyper realistic photo style use this prompt example: A mid-resolution clear photo taken with an | [link](https://civitai.com/models/107576?modelVersionId=3220216) |
-| `krea2 sex 淫模 - Leg - standing_on_one_leg_sex_epoch_10` | not stated | 0.6–0.7 | 3697 | If you like my models, you can support me on Patreon for $3.99/mo. It is comics only—no videos or real-person  | [link](https://civitai.com/models/2801881?modelVersionId=3249142) |
 | `femdom-facesitting-krea2` | not stated | not stated | 3265 | LORA trained pretty good on KREA2. No keyword is needed. *PLEASE NOTE: ALL PROMPTS GENERATED WITH GEMMA 31B UN | [link](https://civitai.com/models/2744320?modelVersionId=3086707) |
 | `dildo-posing-krea2` | dildo posing krea2 | 0.8 | 2660 | A LoRA that generates a variety of poses for a solo girl and a dildo. KREA 2 VERSION Trained locally on my RTX | [link](https://civitai.com/models/2126834?modelVersionId=3280862) |
-| `Nude women in more poses - v2.0 - nude2_000003000` | czk_pose | not stated | 2525 | Showcasing more challenging nude poses of women, v2.0 I reduced the training steps to 3000, and after testing  | [link](https://civitai.com/models/2874963?modelVersionId=3261913) |
+| `nude-women-in-more-poses-v2-krea2` | czk_pose | not stated | 2525 | Showcasing more challenging nude poses of women, v2.0 I reduced the training steps to 3000, and after testing  | [link](https://civitai.com/models/2874963?modelVersionId=3261913) |
 | `legs_behind_head_krea_epoch_10` | Legs Behind Head | not stated | 2080 | Krea-2 version 80% same dataset. requires more prompting in human language, simple tags work poorly. ZIT versi | [link](https://civitai.com/models/984286?modelVersionId=3213317) |
 | `speculum-krea2` | speculum, surgical glove, cervix, uvula | not stated | 1895 | I chose 53 carefully selected images for my dataset, including from apparent porn along with medical presentat | [link](https://civitai.com/models/2840051?modelVersionId=3205793) |
 | `standing-carry-pose-krea2` | st4nd1ng-c4rry-p0s3, {side profile/} snapshot photo viewed from three-quarters a | not stated | 1844 | generates standing-carry poses. try: a man is carrying a woman and they are facing each other. {high/mid/low}- | [link](https://civitai.com/models/2904099?modelVersionId=3284062) |
 | `folded-pose-krea2` | folded, legs up | not stated | 1835 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/623820?modelVersionId=3325391) |
 | `_Krea2__Taking_selfie_from_3rd-person_view_epoch_6` | th1rd-p3rson-self1e third-person view of, viewed from a three-quarters angle, sh | not stated | 1779 | Give it a go. It generates images of [women] taking selfies. Not a selfie image as such, as it's from a third  | [link](https://civitai.com/models/2818090?modelVersionId=3178646) |
+| `bondage-shibari-ebi-pose-back-krea2` | In Shibari Bondage | not stated | 1747 | Can specify: From front / From side, Low angle / High angle Rope color Leaning against ... - Will give a more  | [link](https://civitai.com/models/2791782?modelVersionId=3146196) |
 | `fpov-female-point-of-view-for-krea2` | From a top-down view, From a first-person perspective | 1 | 1728 | V1 (alone): This is the main version. This LoRa is the result of 2 years of testing on Flux, but I wasn’t able | [link](https://civitai.com/models/2918304?modelVersionId=3301630) |
 | `kissing-with-extra-krea2` | not stated | 0.5-0.8 | 1726 | kissing with extra ;) FLUX2_klein_9b NEW ;) DEEP KISS, Tongue, and some white, viscous fluid . . . tongue, if  | [link](https://civitai.com/models/402198?modelVersionId=3378205) |
 | `hm1girl-phone-camera-realism-for-krea2` | hm1girl | not stated | 1714 | Free ComfyUI workflows, Runpod templates, and guides: 👉 hearmemanai.com For more LoRAs and updates, Join my Di | [link](https://civitai.com/models/2967466?modelVersionId=3362360) |
@@ -34,6 +33,8 @@
 | `69-side-view-krea2` | not stated | not stated | 1313 | I've really struggled to get Krea 2 to do a decent 69 pose, so here's my attempt to train one. Occasionally, i | [link](https://civitai.com/models/3031889?modelVersionId=3444467) |
 | `window-view-krea2` | w1nd0w-v13w, see notes | not stated | 1295 | This took some time getting right and I'm not 100% convinced it's there. Have a look and see what you get. pro | [link](https://civitai.com/models/2984989?modelVersionId=3384165) |
 | `Nude women in more poses - v1.0 - nude1_000070000` | not stated | not stated | 1237 | Showcasing more challenging nude poses of women, v2.0 I reduced the training steps to 3000, and after testing  | [link](https://civitai.com/models/2874963?modelVersionId=3248654) |
+| `javn-mouth-spreader-krea2` | mouthspreader | not stated | 1193 | Mouth Spreader for Krea 2 For when you need to ensure your gens mouths stay open! Just use the trigger word mo | [link](https://civitai.com/models/2788730?modelVersionId=3142415) |
+| `joschek-s-spreader-gag-for-krea2` | not stated | not stated | 1190 | works | [link](https://civitai.com/models/2735979?modelVersionId=3076384) |
 | `amazon-position-krea2` | 4m4z0n pose | not stated | 1155 | Amazon position.  Works well if you say which direction they are facing, what is visible, etc. Trained lightly | [link](https://civitai.com/models/2813561?modelVersionId=3175735) |
 | `sexy-selfies-krea2` | s3lf1es | not stated | 1150 | Trained on 25 images of bikini pics. Selfies and Mirror Selfies. | [link](https://civitai.com/models/1570056?modelVersionId=3155738) |
 | `pole-dancing-krea2` | stripper pole, pole dancing, 1girl,, grabbing pole | not stated | 1093 | The strength of Lora is recommended to be around 1.0. | [link](https://civitai.com/models/623481?modelVersionId=3389725) |
@@ -81,6 +82,7 @@
 | `Krea2 - Jack-o Pose lora - v1.0 - Krea2_jackOpose8` | not stated | 1.0 | 603 | Trigger: jack-o pose Full retrain of the jack-o pose LoRA, focused on the two weaknesses reported against v1:  | [link](https://civitai.com/models/2886093?modelVersionId=3262470) |
 | `bodycam-view-vlogger-chest-cam-pov-krea2` | not stated | not stated | 550 | A chest-mounted action camera POV: a low, chest-height wide-angle frame facing the person who is talking to th | [link](https://civitai.com/models/3021452?modelVersionId=3452410) |
 | `selfies-2-v2054-krea2` | Side Spread | not stated | 550 | About: A collection of universal low-rank adaptation models that add camera angles and shots to Krea 2. Traine | [link](https://civitai.com/models/3044600?modelVersionId=3482054) |
+| `mouth-spreader-krea2` | dental cheek spreader, lip retractor, mouth spreader | 0.20 | 529 | It's a dental tool, as I recall, giving the person easy access to all of the teeth and gums. Some triggers tha | [link](https://civitai.com/models/2837113?modelVersionId=3202164) |
 | `female-pov-krea2` | not stated | 0.6 | 524 | Try a strength between 0.6 and 1.0. | [link](https://civitai.com/models/2838055?modelVersionId=3458125) |
 | `shirt-lift-mirror-selfie-krea2` | yt_takushiage, mirror selfie, smartphone, lifting shirt with one hand, bra visib | not stated | 518 | これは鏡越しのセルフィーで、女性がトイレなどのプライベートな空間で、鏡越しに片手で服を持ち上げて胸元を見せるシチュエーションを再現するためのLoRAです。 様々な衣装や世界観でも自然な「たくし上げセルフィー」を生成できま | [link](https://civitai.com/models/2788613?modelVersionId=3392746) |
 | `pov-missionary-krea2` | not stated | not stated | 513 | POV Missionary for Krea 2. The camera is the man kneeling between her legs, looking down at her as she lies on | [link](https://civitai.com/models/3043046?modelVersionId=3459072) |
@@ -108,6 +110,7 @@
 | `selfies-2-krea2` | Rear Undershot | not stated | 387 | About: A collection of universal low-rank adaptation models that add camera angles and shots to Krea 2. Traine | [link](https://civitai.com/models/3044600?modelVersionId=3461043) |
 | `side-view-arcade-fighters-krea2` | not stated | 2 | 334 | 中文描述 固定侧视镜头、完整的双人格斗画面，以及细腻的90年代街机像素质感。 两名格斗角色在同一条横向地面上对峙、出拳、踢击、跳跃或释放能量招式。阶梯状轮廓、清晰的像素色块和分层舞台背景，让画面呈现经典街机格斗游戏的感觉 | [link](https://civitai.com/models/2990884?modelVersionId=3391514) |
 | `selfies-2-v0498-krea2` | Foot Reach | not stated | 324 | About: A collection of universal low-rank adaptation models that add camera angles and shots to Krea 2. Traine | [link](https://civitai.com/models/3044600?modelVersionId=3480498) |
+| `jaw-spreader-krea2` | jaw spreader | not stated | 319 | Krea 2 can make all sorts of interesting objects, including this one, and it did just that for my dataset. Why | [link](https://civitai.com/models/2823920?modelVersionId=3185661) |
 | `dynamic-pose-yaoi-krea2` | not stated | not stated | 318 | Trigger words: dynamic pose, dynamic angle, yaoi I recommend the 13500 version if you want more variety with s | [link](https://civitai.com/models/2777543?modelVersionId=3128480) |
 | `handcuffing-standing-arrest-krea2` | not stated | 0.8–1.0 | 312 | One woman handcuffing another while both stand: wrists pulled behind the back, one cuff locked and the other c | [link](https://civitai.com/models/3031754?modelVersionId=3444289) |
 | `pov-strap-on-from-below-kneeling-krea2` | pvstrp9 strap-on POV | 0.8–1.0 | 308 | A submissive POV of a woman wearing a strap-on: you look up at her from below her hips, or from kneeling heigh | [link](https://civitai.com/models/3042252?modelVersionId=3458094) |
@@ -135,6 +138,7 @@
 | `kawaii-wide-angle-krea2` | KawaiiWideRK | 1 | 144 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3034756?modelVersionId=3448169) |
 | `tsukatsuki-rio-elegant-pose-krea2` | rio battlesuit | not stated | 141 | Tsukatsuki Rio - elegant pose | [link](https://civitai.com/models/3028485?modelVersionId=3443588) |
 | `pov-human-ashtray-smoking-from-below-krea2` | pvsmk7 smoking POV | 0.8–1.0 | 140 | A human ashtray POV for smoking fetish fans: you're the ashtray. The camera sits just below her chest and look | [link](https://civitai.com/models/3039314?modelVersionId=3454159) |
+| `mouth-spreader-gokkun-krea2` | cheek retractor, gokkun, | not stated | 137 | A mouth spreader for your girls to receive all the loads you want | [link](https://civitai.com/models/1347512?modelVersionId=3193663) |
 | `albino-glow-portraits-krea2` | AlbinoGlowRK | 1 | 132 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3036437?modelVersionId=3450390) |
 | `v67-floral-composition-krea2` | (Floral composition:1.1), ikebana, kadō, bouquet, floral still life, flower arra | 1.1 | 122 | V67 Floral Composition LoRA for Z Image Turbo and Krea 2 – Timeless Floral Art from Classical Bouquets to Japa | [link](https://civitai.com/models/2541590?modelVersionId=3310196) |
 | `chest-sitting-krea2` | Class37_chest_sitting_k2 | not stated | 121 | Classic chest sit | [link](https://civitai.com/models/2961905?modelVersionId=3355593) |

@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — concept
 
-220 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+231 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -13,6 +13,7 @@
 | `flat-chest-moss-xl` | not stated | not stated | 912 | Trained on v2 flat chest sdxl dataset | [link](https://civitai.com/models/3010807?modelVersionId=3416868) |
 | `nude-men-moss` | not stated | 1 | 903 | Trained over six hours for 4000 steps from a dataset of ~900 images from r/TwinksAndTwunks, r/CollegeBoys, som | [link](https://civitai.com/models/3009062?modelVersionId=3414581) |
 | `indoor-peep-moss` | p33p, see notes | not stated | 827 | this is tricky to prompt. try to keep the compositional aspects abstract, ie the framing, the composition, ang | [link](https://civitai.com/models/3027149?modelVersionId=3438147) |
+| `super-busty-petite-fit-figure-moss-2` | SUPERBUSTYPETITE | not stated | 794 | Concept lora for thin and fit and busty | [link](https://civitai.com/models/3060800?modelVersionId=3483371) |
 | `livestream-live-stream-screenshot-phone-de-moss` | not stated | not stated | 772 | It still works when switched to English. A convincing livestream viewer screenshot in two layouts: - Phone por | [link](https://civitai.com/models/3014584?modelVersionId=3421742) |
 | `social-photo-the-post-you-scroll-past-moss` | not stated | not stated | 676 | A convincing social-feed post screenshot: status bar and "Feed" title at the top, author avatar and username,  | [link](https://civitai.com/models/3014538?modelVersionId=3421687) |
 | `peek-hiddenviewconcept-moss` | not stated | 0.70–0.90 | 674 | Hiddenviewconcept / Concealed Camera Peek LoRA  隐藏镜头 / 家具内往外看 / Peek LoRA Trigger / 总触发词: hiddenviewconcept == | [link](https://civitai.com/models/2862797?modelVersionId=3417063) |
@@ -38,15 +39,18 @@
 | `shibari-sd-xl-ill-moss` | shibati, crotch rope | not stated | 426 | The strength of Lora is recommended to be around 0.4. | [link](https://civitai.com/models/591433?modelVersionId=3452113) |
 | `cry-time-crying-for-moss` | crying | .5-1.5 | 413 | This models assists with female sadness :'(. Use keyword crying. Weight at .5-1.5. | [link](https://civitai.com/models/3039664?modelVersionId=3454701) |
 | `realdownblouse-for-downblouse-moss` | downblouse | not stated | 413 | This LoRA is intended to facilitate downblouse style images. | [link](https://civitai.com/models/3059623?modelVersionId=3481648) |
+| `super-extreme-expressions-moss` | extreme expression | not stated | 409 | focus on extreme expression | [link](https://civitai.com/models/3060853?modelVersionId=3483449) |
 | `short-video-vertical-short-video-app-scree-moss` | not stated | not stated | 408 | One image, one video you just scrolled past: a vertical clip filling the whole screen, "For You / Following" t | [link](https://civitai.com/models/3016038?modelVersionId=3423648) |
 | `perky-tits-v2-moss` | not stated | 0.7–1.3 | 386 | LoRA for a firmer / more pointed breast shape, strength 0.7–1.3 trigger: perkytits | [link](https://civitai.com/models/3045382?modelVersionId=3464011) |
 | `passionately-kissing-french-kiss-moss-xl` | passionate kiss | not stated | 380 | Better kissing for MOSS NOTE: Just using the key words is not enough! "passionately kissing": intimate, passio | [link](https://civitai.com/models/3010106?modelVersionId=3415916) |
 | `college-partys-moss` | not stated | not stated | 377 | An American college house party: strings of fairy lights over the living room, red plastic cups, pizza boxes a | [link](https://civitai.com/models/3031310?modelVersionId=3443699) |
+| `super-busty-petite-fit-figure-moss` | not stated | not stated | 361 | Concept lora for thin and fit and busty | [link](https://civitai.com/models/3060800?modelVersionId=3507385) |
 | `winged-eyeliner-moss` | w1ng3d-3y3l1n3r winged eye-liner | not stated | 357 | try: w1ng3d-3y3l1n3r she has winged eye-liner Yes, I know, it's frustrating seeing a lora on early access. Jus | [link](https://civitai.com/models/3031492?modelVersionId=3443927) |
 | `ponygirl-xl` | not stated | 1.0 - 1.5 | 352 | Trained on 105 varied images with ai-toolkit Krea-2-Raw, with default params with differential guidance enable | [link](https://civitai.com/models/2759284?modelVersionId=3412041) |
 | `spankingmachine-moss` | not stated | not stated | 336 | The Moss-Version of my SpankingMachine LoRA, working with natural language as long you use Spanking Machine in | [link](https://civitai.com/models/3012697?modelVersionId=3419320) |
 | `base-sticky-clingy-grool-moss` | cl1ngy-gr00l	sticky slick grool leaking from pussy and clinging to skin | not stated | 330 | generates stringy clingy grool, leaking from vulva and sticking to inner thigh etc, try: cl1ngy-gr00l  A thin, | [link](https://civitai.com/models/3056772?modelVersionId=3477425) |
 | `cane-marks-moss` | cane marks | not stated | 329 | BDSM stylle cane marks and rattan cane | [link](https://civitai.com/models/3022464?modelVersionId=3432097) |
+| `soft-pokies-moss` | not stated | 0.7–1.0 | 329 | moss_pokies — Concept LoRA for MOSS-Image-Base Ultra-photorealistic concept LoRA focused on huge heavy breasts | [link](https://civitai.com/models/3047608?modelVersionId=3468892) |
 | `saggy-floppy-titties-xl` | not stated | not stated | 317 | Make em droopy V1_MOSS: Now trained on MOSS-Image. i've uploaded checkpoints 2000, 2500, and 3000. it was kind | [link](https://civitai.com/models/1219119?modelVersionId=3417495) |
 | `underground-parking-moss` | not stated | not stated | 317 | A level of an underground car park: rows of cars in white-lined bays, a broad driving lane with painted white  | [link](https://civitai.com/models/3031038?modelVersionId=3443343) |
 | `ready-to-burst-moss` | 0m0r4sh1, she is standing grabbing her crotch | not stated | 314 | try: 0m0r4sh1 she is standing grabbing her crotch sheepish, impatient, giddy etc dont bother trying: {w3t, l34 | [link](https://civitai.com/models/3030064?modelVersionId=3442028) |
@@ -104,6 +108,7 @@
 | `construction-site-scaffolding-rebar-hard-h-moss` | not stated | not stated | 199 | Puts a scene on an ordinary construction site: scaffolding, exposed rebar, concrete, a tower crane, hard hats  | [link](https://civitai.com/models/3035037?modelVersionId=3448521) |
 | `more-real-mosaics-moss` | not stated | not stated | 197 | An ordinary casual phone snapshot with one coarse pixelated mosaic patch (or a black bar) slapped on top, like | [link](https://civitai.com/models/3017679?modelVersionId=3425878) |
 | `under-desk-helper-moss` | She is sneakilly hidden under the desk | not stated | 197 | It's now more easy to generate girls under table, this wasn't done yet with Krea 2 so here it goes. | [link](https://civitai.com/models/3035974?modelVersionId=3472658) |
+| `soft-pokies-moss-2` | not stated | 0.7–1.0 | 194 | moss_pokies — Concept LoRA for MOSS-Image-Base Ultra-photorealistic concept LoRA focused on huge heavy breasts | [link](https://civitai.com/models/3047608?modelVersionId=3465134) |
 | `vr180sbs-moss` | vr180_sbs | not stated | 194 | Hey! New here to Civitai, just trying to learn all i can and found an area that doesn't really exist yet, if y | [link](https://civitai.com/models/3047430?modelVersionId=3468820) |
 | `asianathman-natural-young-east-asian-athle-moss` | not stated | not stated | 193 | 本LoRA已有一更好版本 https://civitai.red/models/3004112/sinomale-ultraor-krea2?modelVersionId=3408191 但并非在同一训练集完成 因此不作 | [link](https://civitai.com/models/2839911?modelVersionId=3417167) |
 | `base-nipslip-moss` | n1p5l1p, her {breast/nipple} is glimpsed | not stated | 193 | try: n1p5l1p  her {breast/nipple} is glimpsed Yes, I know, it's frustrating seeing a lora on early access. Jus | [link](https://civitai.com/models/3045815?modelVersionId=3462634) |
@@ -116,6 +121,7 @@
 | `aura-krea2` | 4ur4 | not stated | 185 | Aura adds dynamic aura effects to people, creatures and objects, including fire, lightning, ice, shadow, flowe | [link](https://civitai.com/models/600793?modelVersionId=3429768) |
 | `base-flipping-the-bird-moss` | fl1pp1ng-b1rd	she is making a crude middle finger hand gesture | not stated | 185 | try: fl1pp1ng-b1rd {she/he} is making a crude middle finger hand gesture | [link](https://civitai.com/models/3053779?modelVersionId=3473326) |
 | `parcel-sorting-warehouse-conveyor-belts-bo-moss` | not stated | not stated | 184 | Puts a scene in a parcel sorting hub: long conveyor belts, mountains of cardboard boxes and woven sacks, tall  | [link](https://civitai.com/models/3037491?modelVersionId=3451741) |
+| `tanlines-madness-moss` | not stated | 1.0 | 181 | # Tan Lines v1.2 (MOSS-Image / Krea 2) A concept LoRA for realistic tan lines: the skin a garment covered stay | [link](https://civitai.com/models/3080126?modelVersionId=3515495) |
 | `self-love-moss` | s5lf-l0v3. three side-by-side photos showing the exact same woman and exact same | not stated | 180 | I'm not sure where I was going with this lora... maybe just visualising a fetish, not sure, but there you go.  | [link](https://civitai.com/models/3036694?modelVersionId=3450727) |
 | `rural-wall-print-moss` | not stated | not stated | 178 | A printed picture fastened to a flaking plaster wall in a rural Chinese home: pine mountains with waterfalls a | [link](https://civitai.com/models/3047717?modelVersionId=3465295) |
 | `thick-moss` | very thick thighs,massive huge atomic hips,huge curvy,huge wide hips,huge thighs | not stated | 175 | Like | [link](https://civitai.com/models/3075121?modelVersionId=3504302) |
@@ -127,6 +133,7 @@
 | `service-arrival-your-worker-is-on-the-way-moss` | not stated | not stated | 162 | A portrait at-home service app screenshot: a two-column worker card on top (a real photo on the left; name, te | [link](https://civitai.com/models/3031080?modelVersionId=3443406) |
 | `dizzle-s-1950-s-mens-magazine-moss` | dz_1950 | 1.0 | 159 | Flip open a 1950s men’s magazine and this is the page you land on. Glossy, saturated mid-century illustration  | [link](https://civitai.com/models/3057587?modelVersionId=3478628) |
 | `billboards-moss` | not stated | not stated | 157 | Big outdoor billboards in the city: rooftop steel-frame boards, single-pole roadside boards and commercial-str | [link](https://civitai.com/models/3046098?modelVersionId=3479155) |
+| `japanese-teen-18-moss` | not stated | not stated | 155 | Japanese teen LoRA, Does student cosplay and bikinis well | [link](https://civitai.com/models/3049238?modelVersionId=3493295) |
 | `fatmannaked-k2-moss` | not stated | not stated | 154 | Moss-image Trained on Moss-image base, works with SFT and 8/4 step Turbo LoRAs. Rank 16, 750 steps. Capable of | [link](https://civitai.com/models/2820267?modelVersionId=3420912) |
 | `sideways-under-clothes-press-side-armhole-moss` | @side_press. | 0.95–1.00 | 149 | Sideways Under-Clothes Press · MOSS Edition v1 (MOSS-Image-SFT & KroMOSS) Trigger: @side_press. (Natural-Langu | [link](https://civitai.com/models/3057599?modelVersionId=3478662) |
 | `male-smoke-moss` | not stated | not stated | 140 | 顾名思义，抽烟 SMOKING | [link](https://civitai.com/models/3012685?modelVersionId=3419306) |
@@ -154,12 +161,16 @@
 | `just-a-ra-men-noukou-kotteri-moss` | ramen | not stated | 66 | noukou kotteri ramen trigger words ramen | [link](https://civitai.com/models/3021863?modelVersionId=3431303) |
 | `cockvore-moss` | cockvore | not stated | 61 | Notes for MOSS users Do NOT use the prompt enhancer. It's not built for cockvore, so you would be getting nigh | [link](https://civitai.com/models/2881795?modelVersionId=3493595) |
 | `dizzle-s-midnight-oil-moss` | dz_night | 0.9 to 1.0 | 59 | Deep midnight nocturnes rendered in luminous oil. This bathes your subject in rich inky navy and black, lit by | [link](https://civitai.com/models/3047472?modelVersionId=3464794) |
+| `golden-arcana-tarot-card-zit-moss` | not stated | not stated | 58 | Inspired by the Creator Arcana, a quick test of a multi training from the same dataset on-site. Usage: Golden  | [link](https://civitai.com/models/3078970?modelVersionId=3509914) |
 | `dizzle-s-thrown-sand-moss` | dz_sand | not stated | 57 | Somebody threw a fistful of neon at a black wall and it stayed. Say dz_sand and everything in the picture gets | [link](https://civitai.com/models/3059523?modelVersionId=3481509) |
 | `dizzle-s-sidewalk-chalk-moss` | dz_sidewalk | 1.0 | 56 | Sidewalk chalk, but make it a gallery piece. Every image comes out looking like someone knelt on the pavement  | [link](https://civitai.com/models/3066944?modelVersionId=3492145) |
+| `dizzle-travels-the-globe-painted-dessert-moss` | dz_world_painted | 1.0 | 50 | Old cartoons, older rock, and every surface striped like a sunset. This one is 1930s rubber-hose animation dro | [link](https://civitai.com/models/3082544?modelVersionId=3515450) |
+| `lapis-lazuli-sft-gmr-moss` | lapis lazuli | not stated | 45 | A LoRa to enhance the lapis lazuli effect on MOSS-SFT. If you like my work and want to support me you can do s | [link](https://civitai.com/models/3077121?modelVersionId=3507149) |
 | `andrdpna_moss_v1` | not stated | not stated |  |  |  |
 | `andybara_moss_v1` | not stated | not stated |  |  |  |
 | `ball-gag-and-or-bound-moss` | not stated | not stated |  |  |  |
 | `big-dildo` | not stated | not stated |  |  |  |
+| `clrspeculum-moss` | not stated | not stated |  |  |  |
 | `coloncontactcross_moss_v1` | not stated | not stated |  |  |  |
 | `colonpelviscross_moss_v1` | not stated | not stated |  |  |  |
 | `coop` | not stated | not stated |  |  |  |

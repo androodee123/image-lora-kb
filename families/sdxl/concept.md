@@ -1,32 +1,45 @@
 # SDXL — concept
 
-142 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+164 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
-- Suggest ingest: [Crazy Girlfriend Mix [XL/PONY]](https://civitai.com/models/500352) (sdxl, 92,997 dl) — `igbaddie` · strength `0.8 to 1` (stated) — **downloads 92997 >= 2x best available (10504) in same family+category**
-- Suggest ingest: [Nude XL](https://civitai.com/models/216129) (sdxl, 28,632 dl) — `girl`, `realistic`, `open mouth`, `tongue out` · strength `0.1` (stated) — **downloads 28632 >= 2x best available (10504) in same family+category**
-- Suggest ingest: [SDXL / Flux.1 D - Matte (Vanta)Black - Experiment](https://civitai.com/models/263107) (sdxl, 23,284 dl) — `vntblk`, `black`, `dark`, `background` · strength not stated — **downloads 23284 >= 2x best available (10504) in same family+category**
+- Suggest ingest: [Crazy Girlfriend Mix [XL/PONY]](https://civitai.com/models/500352) (sdxl, 92,997 dl) — `igbaddie` · strength `0.8 to 1` (stated) — **downloads 92997 >= 2x best available (13483) in same family+category**
+- Suggest ingest: [Nude XL](https://civitai.com/models/216129) (sdxl, 28,632 dl) — `girl`, `realistic`, `open mouth`, `tongue out` · strength `0.1` (stated) — **downloads 28632 >= 2x best available (13483) in same family+category**
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
+| `hidden-spycam-changing-room-xl` | hidden camera, spycam, voyeur,, changing room, dressing room, fitting room, , Pe | not stated | 13483 |  | [link](https://civitai.com/models/490174?modelVersionId=545059) |
 | `tgirls-xl-and-sd1-5-xl` | penis, flaccid, erect penis, large penis, bulge, outline, uncut penis, foreskin | not stated | 10504 | Continued training from TGirlsXL with an extented dataset. In my testing this Version was marginally better.   | [link](https://civitai.com/models/8328?modelVersionId=755693) |
 | `cervixuncensored-xl` | spread legs, spread pussy, pussy, clitoris, cervix, close-up | not stated | 6374 |  | [link](https://civitai.com/models/276066?modelVersionId=311143) |
+| `lovehotel-xl` | lovehotel, LHbedpanel, scenery, bed, indoors, lamp, couch, pillow, table, couch, | not stated | 4269 |  | [link](https://civitai.com/models/13142?modelVersionId=469276) |
 | `pvc-figure-xl` | PVC figure | not stated | 2431 |  | [link](https://civitai.com/models/133558?modelVersionId=147033) |
 | `speculum-insertion-xl-2` | speculum insertion, metal speculum, plastic speculum | not stated | 1792 |  | [link](https://civitai.com/models/311333?modelVersionId=349410) |
 | `gstr-g-string-sd1-5-xl` | gstr, ystr | not stated | 1514 | Now with SDXL! | [link](https://civitai.com/models/325158?modelVersionId=388651) |
+| `tentacles-needle-anima` | tentacles needle, tentacles injection, nipple stimulation,lactation,nipples twea | not stated | 1357 | The strength of Lora is recommended to be around 0.8. It's not stable.  This was made with reference to the fo | [link](https://civitai.com/models/738280?modelVersionId=1387024) |
+| `il-degraded-bitch-xl` | 1girl, breasts, solo, used_condom, degrading_tattoo, pussy_peircing, condom, use | not stated | 1063 |  | [link](https://civitai.com/models/1767081?modelVersionId=1999818) |
 | `speculum-insertion-xl` | speculum insertion, metal speculum, plastic speculum | not stated | 937 |  | [link](https://civitai.com/models/311333?modelVersionId=1438057) |
+| `sarah-petersons-cash-money-ft15-xl` | <lora:cshmnyXLrd:{0.6/0.7/0.8/0.9/1}> {cshmnyxlrd, }{realistic, }{money, /}{1gir | not stated | 930 |  | [link](https://civitai.com/models/1605325?modelVersionId=1816627) |
 | `cumgalora-xl` | CumgaLoRa | not stated | 880 |  | [link](https://civitai.com/models/1933788?modelVersionId=2188713) |
+| `toilet-humiliation-xl` | Swirlie, Wedgie, Head in toilet, Licking toilet seat | not stated | 680 |  | [link](https://civitai.com/models/909197?modelVersionId=1099331) |
 | `cortana-xl-sd-1-5-f1d-zib-xl` | Cortana | not stated | 630 | xl v1.0 | [link](https://civitai.com/models/200282?modelVersionId=225378) |
 | `takagi-and-chii-xl` | 2girls, mother and daughter, age difference, takagi-san, nishikata chii, | not stated | 568 |  | [link](https://civitai.com/models/976658?modelVersionId=1093774) |
 | `make-em-thicc-bustyfier-xl` | bustylora | not stated | 422 | Flux Model is trained on 1000 images of diverse thicc and busty women. about 50/50 mix of amateur and professi | [link](https://civitai.com/models/550708?modelVersionId=612863) |
 | `bagged-xl` | not stated | not stated | 414 | Plastic bag for consensual BDSM fun! | [link](https://civitai.com/models/853194?modelVersionId=954596) |
-| `toilet-slave-il-sd-xl` | T0ilet-sl4ve, toilet, bound, bdsm | not stated | 374 |  | [link](https://civitai.com/models/1561517?modelVersionId=1767032) |
+| `medical-macromastia-beauties-xl` | not stated | not stated | 382 |  | [link](https://civitai.com/models/915044?modelVersionId=1024139) |
 | `indian-scout-bobber-motorcycle-xl` | Scout Bobber, motorcycle | not stated | 261 |  | [link](https://civitai.com/models/610941?modelVersionId=682931) |
+| `nanami-neromashin-xl` | not stated | not stated | 246 |  | [link](https://civitai.com/models/574037?modelVersionId=639936) |
 | `straining-expression-il-sd-flux-xl` | str4in, clenched teeth, sweating, blushing, drool, eyes rolling up | not stated | 240 |  | [link](https://civitai.com/models/1246430?modelVersionId=1405076) |
+| `musaxlv1-xl` | musashino_sekai | not stated | 235 | V1 | [link](https://civitai.com/models/422338?modelVersionId=803689) |
+| `amanojaxl-xl` | amanoja9 | not stated | 213 | V1 | [link](https://civitai.com/models/639943?modelVersionId=715713) |
 | `teerz-xl` | teerz, crying with open eyes, glistening tears, running_mascara | not stated | 208 | Trained on higher resolution images with more accurate tags. Shoul be more versatile and better at working wit | [link](https://civitai.com/models/1560832?modelVersionId=3315636) |
+| `chinbotsoxl-xl` | chinbotsu | not stated | 204 | V1 | [link](https://civitai.com/models/725188?modelVersionId=810914) |
 | `bitch-taken-for-walk-pet-play-walking-il-s-xl` | bitch_taken_for_walk, collar, leash | not stated | 197 | Take your favorite character (bitch) out for a walk, have fun! | [link](https://civitai.com/models/1757303?modelVersionId=1988831) |
+| `abandoned-hospital-surgery-room-xl` | abandoned hospital surgery r00m | not stated | 182 |  | [link](https://civitai.com/models/1842182?modelVersionId=2084741) |
+| `old-macintosh-computer-xl` | not stated | not stated | 182 |  | [link](https://civitai.com/models/657363?modelVersionId=735492) |
+| `torture-crucifixion-xl` | crucifixion on high area, cross with foot rest, made to stand, legs together, st | not stated | 178 |  | [link](https://civitai.com/models/2361667?modelVersionId=2656074) |
 | `action-figure-box-xl` | action figure b0x | not stated | 171 |  | [link](https://civitai.com/models/1463737?modelVersionId=1655392) |
+| `bright-cozy-bedroom-live-stream-xl` | bright cozy b3dr00m | not stated | 165 |  | [link](https://civitai.com/models/2621316?modelVersionId=2943041) |
 | `zebra-people-xl` | BW3, very dark-skinned female, dark-skinned female, multiple girls, dark skin, 1 | not stated | 153 |  | [link](https://civitai.com/models/2719130?modelVersionId=3055569) |
 | `branding-branding-iron-il-sd-xl` | br4nding, branded, branding, branding iron | not stated | 148 | Use a branding iron on your favorite characters. Have fun! | [link](https://civitai.com/models/1619387?modelVersionId=1832742) |
 | `head-hold-victory-humiliation-il-sd-xl` | v1ct0ry, hold by head, head grab, legs off ground, legs dangling, arms dangling, | not stated | 146 | Creates a pose with a defeated heroine being held by their head as the winner humiliates them. Have fun! | [link](https://civitai.com/models/1257399?modelVersionId=1417818) |
@@ -38,12 +51,15 @@
 | `instant-loss-2koma-bad-end-2koma-il-sd-xl` | inst4nt_l0ss_2k0ma, instant loss 2koma | not stated | 126 |  | [link](https://civitai.com/models/1622099?modelVersionId=1835827) |
 | `PublicPink Packin Flash - SDXL Tgirl LoRA - v1.0 - cutepnk_sdxl_lora` | cutepnk | not stated | 125 | Initial release. SDXL LoRA, trigger cutepnk @ 0.85. | [link](https://civitai.com/models/2797823?modelVersionId=3153723) |
 | `garrote-rope-choking-il-sd-xl` | garrote | not stated | 125 | Garrote your favorite character, make her choke! Have fun! | [link](https://civitai.com/models/2127273?modelVersionId=2406510) |
+| `gaming-set-xl` | not stated | not stated | 124 |  | [link](https://civitai.com/models/629005?modelVersionId=703233) |
 | `olga-v1-xl` | not stated | not stated | 124 |  | [link](https://civitai.com/models/3024098?modelVersionId=3434204) |
 | `human-motorcycle-living-bike-il-sd-xl` | hum4n_m0t0rcycle, motorcycle, object transformation | not stated | 116 |  | [link](https://civitai.com/models/1484425?modelVersionId=1679470) |
 | `civchan-sd-flux-xl` | Civchan, pink hair, purple eyes, maid outfit | not stated | 115 |  | [link](https://civitai.com/models/1444802?modelVersionId=1633388) |
+| `clo-milf-slut-turquoise-xl` | CLO_milf_slut-turquoise | not stated | 112 | Un système LORA pour habiller vos mannequins. N'hésitez pas à voter pour ce projet ; cela m'encourage pour mes | [link](https://civitai.com/models/2404324?modelVersionId=2703345) |
 | `il-osteospermum-xl` | Osteospermum,, flower,leaf, | not stated | 111 | 気づいたら、めっちゃ使ってもらってる、嬉しい!　ありがとうございます! オステオスペルマムです。 なんやそれ、と言われそうですが、オステオスペルマム(花)のLoRAです。 ガーデニングが趣味なので、熱に浮かされたついでに | [link](https://civitai.com/models/1516221?modelVersionId=1715870) |
 | `throat-sit-2-xl` | _throat_sit_V2_ | not stated | 108 |  | [link](https://civitai.com/models/1927379?modelVersionId=2181411) |
 | `toilet-symbol-il-sd-xl` | Toilet symbol on back, Toilet symbol on breast, Toilet symbol on shoulder, Toile | not stated | 106 | Puts a toilet symbol on your favorite character. Have fun! | [link](https://civitai.com/models/1714027?modelVersionId=1939682) |
+| `sailor-saturn-hotaru-tomoe-sailor-moon-old-xl` | not stated | not stated | 102 |  | [link](https://civitai.com/models/987359?modelVersionId=1106120) |
 | `black-dames-xl` | BW3, 1girl, solo, dark-skinned female, black hair, jewelry, large breasts, looki | not stated | 97 |  | [link](https://civitai.com/models/2725597?modelVersionId=3063502) |
 | `fountain-transformation-il-sd-xl` | Fountain_transformation, fountain, change of status, petrification | not stated | 93 | Your favorite character has been defeated, petrified, and turned into a fountain for public use and humiliatio | [link](https://civitai.com/models/1862982?modelVersionId=2108517) |
 | `pyupyu-onaona-pararissa-xl` | not stated | not stated | 93 |  | [link](https://civitai.com/models/2296425?modelVersionId=2584093) |
@@ -77,6 +93,7 @@
 | `margaret-xl-2` | not stated | not stated | 56 |  | [link](https://civitai.com/models/2377807?modelVersionId=2673995) |
 | `enkouji-kaori-xl` | not stated | not stated | 55 |  | [link](https://civitai.com/models/2401784?modelVersionId=2700508) |
 | `minakami-saki-xl` | not stated | not stated | 55 |  | [link](https://civitai.com/models/2308054?modelVersionId=2596842) |
+| `unsweet-haha-kazumi-wakui-from-tanaka-aji-xl` | not stated | not stated | 55 |  | [link](https://civitai.com/models/2361570?modelVersionId=2655969) |
 | `tomioka-yukino-xl` | not stated | not stated | 54 |  | [link](https://civitai.com/models/2312643?modelVersionId=2601888) |
 | `amano-saki-xl` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2407028?modelVersionId=2706386) |
 | `aunt-sayuri-xl` | not stated | not stated | 53 |  | [link](https://civitai.com/models/2327082?modelVersionId=2617788) |
@@ -123,6 +140,7 @@
 | `lenceria-de-lujo-en-maniquies-sin-cabeza-xl` | luxheadlingerie | not stated | 39 |  | [link](https://civitai.com/models/3023735?modelVersionId=3433732) |
 | `maeda-hiromi-xl` | not stated | not stated | 39 |  | [link](https://civitai.com/models/2329040?modelVersionId=2619924) |
 | `suzui-takako-xl` | not stated | not stated | 37 |  | [link](https://civitai.com/models/2332904?modelVersionId=2624218) |
+| `makin-xl` | not stated | not stated | 36 | - | [link](https://civitai.com/models/2394727?modelVersionId=2692603) |
 | `yord-xl` | not stated | not stated | 36 |  | [link](https://civitai.com/models/2999455?modelVersionId=3402214) |
 | `hairy-female-concept-xl-2` | not stated | not stated | 35 |  | [link](https://civitai.com/models/2532645?modelVersionId=3223976) |
 | `miami-beach-hotel-interior-background-ad-xl` | MiaBeaHotInt, interior | not stated | 35 |  | [link](https://civitai.com/models/2819289?modelVersionId=3180166) |
@@ -131,6 +149,7 @@
 | `Vertical World - v1.0 - small - novan_vworld_v3-000003fn` | novan_vworld | not stated | 32 | small | [link](https://civitai.com/models/2853663?modelVersionId=3242153) |
 | `cuffed13-xl` | cuffed | not stated | 32 | Cuffed13-XL | [link](https://civitai.com/models/3039995?modelVersionId=3455158) |
 | `ask-ketchum-pikachu-suit-xl` | ashketchumpikachusuit, futa anthro, bulge, skinsuit, fem pikachu tail, ash ketch | not stated | 31 |  | [link](https://civitai.com/models/2982655?modelVersionId=3381285) |
+| `rowdy-reiko-rumble-roses-xl` | rowdy_a_xl, rowdy reiko, rumble roses, blonde hair, short hair, messy hair, swep | not stated | 30 |  | [link](https://civitai.com/models/3077976?modelVersionId=3508386) |
 | `mermaid-xl` | Mermaid | not stated | 29 |  | [link](https://civitai.com/models/3013515?modelVersionId=3420411) |
 | `lilith-lc-xl` | lilith_lc | not stated | 28 |  | [link](https://civitai.com/models/3012861?modelVersionId=3419548) |
 | `Greek Island Terrace Lifestyle Scene Backdrop SDXL LoRA - v1.0 - scene_greek_island_terrace_v1` | not stated | not stated | 27 |  | [link](https://civitai.com/models/2872943?modelVersionId=3246147) |
@@ -147,6 +166,8 @@
 | `ballpoint-inspired-xl` | blue_ballpoint | not stated | 20 |  | [link](https://civitai.com/models/3048144?modelVersionId=3465899) |
 | `gloria-xl` | Gloria | not stated | 20 |  | [link](https://civitai.com/models/3007750?modelVersionId=3412877) |
 | `fright-dimension-vezmira-the-bone-empress-xl` | not stated | not stated | 17 |  | [link](https://civitai.com/models/3006758?modelVersionId=3411568) |
+| `maxxpro-us-military-vehicle-xl` | maxxpro | not stated | 17 |  | [link](https://civitai.com/models/3081113?modelVersionId=3513153) |
+| `cougar-mrap-us-military-vehicle-xl` | cougar | not stated | 15 |  | [link](https://civitai.com/models/3081319?modelVersionId=3513502) |
 | `homeless-man-xl` | not stated | not stated | 14 |  | [link](https://civitai.com/models/3075914?modelVersionId=3505401) |
 | `diegotrans-xl` | not stated | not stated | 13 |  | [link](https://civitai.com/models/2979631?modelVersionId=3377519) |
 | `julius-zimmerman-violet-parr-xl` | not stated | not stated | 11 |  | [link](https://civitai.com/models/3008933?modelVersionId=3414413) |

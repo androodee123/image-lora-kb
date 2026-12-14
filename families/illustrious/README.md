@@ -1,21 +1,21 @@
 # Illustrious / NoobAI (Illustrious-XL based) — text-to-image LoRAs
 
-On Graydient: **6978** distinct LoRAs · HF repo only (needs adding to Graydient): **14** · ingest candidates: **5810**
+On Graydient: **8859** distinct LoRAs · HF repo only (needs adding to Graydient): **14** · ingest candidates: **5955**
 
 Per-category pages (sorted: Graydient first, then by CivitAI downloads). Complete data: `data/loras.jsonl` (filter `family == illustrious`).
 
 | category | on Graydient | HF only | page |
 |---|---:|---:|---|
-| character | 2523 | 1 | [character.md](character.md) |
-| style | 1334 | 0 | [style.md](style.md) |
-| anatomy | 590 | 3 | [anatomy.md](anatomy.md) |
-| clothing | 1043 | 0 | [clothing.md](clothing.md) |
-| pose-composition | 173 | 0 | [pose-composition.md](pose-composition.md) |
-| lighting | 54 | 0 | [lighting.md](lighting.md) |
-| quality-detail | 56 | 0 | [quality-detail.md](quality-detail.md) |
-| nsfw-act | 506 | 0 | [nsfw-act.md](nsfw-act.md) |
-| concept | 629 | 10 | [concept.md](concept.md) |
-| utility | 70 | 0 | [utility.md](utility.md) |
+| character | 2830 | 1 | [character.md](character.md) |
+| style | 1750 | 0 | [style.md](style.md) |
+| anatomy | 962 | 3 | [anatomy.md](anatomy.md) |
+| clothing | 1217 | 0 | [clothing.md](clothing.md) |
+| pose-composition | 291 | 0 | [pose-composition.md](pose-composition.md) |
+| lighting | 69 | 0 | [lighting.md](lighting.md) |
+| quality-detail | 62 | 0 | [quality-detail.md](quality-detail.md) |
+| nsfw-act | 798 | 0 | [nsfw-act.md](nsfw-act.md) |
+| concept | 788 | 10 | [concept.md](concept.md) |
+| utility | 92 | 0 | [utility.md](utility.md) |
 
 ## In another HF repo, not on Graydient (flag: needs adding)
 
