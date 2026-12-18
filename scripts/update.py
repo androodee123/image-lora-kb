@@ -4,7 +4,7 @@
   bash scripts/update.sh [--dry-run] [--no-civitai] [--max-minutes 30] [--pages 3] [--allow-dirty] [--no-push]
 
 Steps: pull -> re-list EVERY Octavian123 HF repo (Graydient = civit/civit2/civit3/private) -> CivitAI hash/model lookup
-for new files (cached, incremental) -> pull newest CivitAI LoRAs into the candidate cache (monthly full refresh)
+for new files (cached, incremental) -> pull newest CivitAI LoRAs into the candidate cache
 -> rebuild catalogs/families/SKILL/accessibility/ingest queue/export pack (candidates now on Graydient move to
 available) -> proposals + CHANGELOG -> secret scan -> commit + push only if something changed -> ONE JSON line.
 
@@ -131,15 +131,6 @@ def run(a, clock, summary, today):
             U.restore_tree(ROOT) if summary["_clean_start"] else None
             return
         with clock.step("civitai: merge newest LoRAs into candidate cache"):
-            stamp = RAW / "harvest_full.stamp"
-            full_due = (not stamp.exists()) or (date.today() - date.fromisoformat(stamp.read_text().strip() or "2000-01-01")).days >= 30
-            if full_due:
-                r = U.sh([PY, "scripts/harvest.py", "--full", "--deadline", str(clock.deadline - 500)], ROOT, check=False)
-                if r.returncode == 0 and time.time() < clock.deadline - 500:
-                    stamp.write_text(today)
-                else:
-                    summary["warnings"].append("monthly full harvest incomplete; will retry next run")
-                summary["full_harvest"] = True
             r = U.sh([PY, "scripts/harvest.py", "--merge-newest", str(a.pages), "--deadline", str(clock.deadline - 400)], ROOT, check=False)
             if r.returncode == 0 and r.stdout.strip():
                 j = json.loads(r.stdout.strip().split("\n")[-1])
