@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — pose-composition
 
-291 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+371 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -88,7 +88,7 @@
 | `penis-size-diff-standing-man-femboy-ill-xl` | penis size difference, otoko no ko, small penis, large penis, height difference, | not stated | 1342 | a very basic 1femboy + 1man penis size difference pose lora. i keep getting more buzz than i can spend so mayb | [link](https://civitai.com/models/2201688?modelVersionId=2478951) |
 | `deep-spitroast-from-side-nsfw-concept-ill-2` | 1girl, 2boys, from side, mmf threesome, spitroast, group sex, oral, irrumatio, d | 0.6-0.8 | 1341 | Like my model? Review, like, and post an image! Hope you have a nice day! Thanks! Side view spitroast because  | [link](https://civitai.com/models/2255572?modelVersionId=2539050) |
 | `headdownkneelingbench-ill` | HeaddownKneelingbench, stationary restraints,bound arms,bound legs,bdsm,bondage, | not stated | 1339 | SpankingBenchの、お腹のベンチなしでお尻を高く上げて固定するタイプの拘束台です。 トリガーワードは「HeaddownKneelingbench」、推奨プロンプトは「stationary restraints, | [link](https://civitai.com/models/2255507?modelVersionId=2538978) |
-| `Against Wall solo and Femdom Poses PonyiLLus - V1.0 iLLustrious - Againt_wall` | Against Wall  femdom, Against wall,solo,ass focus | not stated | 1334 | Against Wall solo Poses | [link](https://civitai.com/models/1229937?modelVersionId=1574708) |
+| `against-wall-solo-and-femdom-poses-illus-ill` | Against Wall  femdom, Against wall,solo,ass focus | not stated | 1334 | Against Wall solo Poses | [link](https://civitai.com/models/1229937?modelVersionId=1574708) |
 | `pointing-on-own-genitals-pussy-penis-conce-ill` | pog, pointing down, pointing on penis, pointing on pussy | not stated | 1332 | Pony Version: https://civitai.com/models/662288/pointing-on-own-genitals-conceptpose-pony?modelVersionId=74115 | [link](https://civitai.com/models/1649492?modelVersionId=1866991) |
 | `nyotengu-scissors-position-femdom-il-ill` | Nyo_ss_po, 1girl, straddling, muscular female, assertive female, femdom, amazon  | 0.8 | 1325 | Weight : 0.8 ~ 1 Trigger Word : Nyo_ss_po | [link](https://civitai.com/models/1352069?modelVersionId=1879999) |
 | `spread-legs-ill` | kk_jm,low angle, from below,dynamic pose, falling, mid-air, legs extended,legs a | not stated | 1318 | Dear Non-Japanese speakers Please right click to translate. 画像に対して削除警告がなされた場合、1枚を残して、すべて削除する予定なので、必要な方は、ローカルへダ | [link](https://civitai.com/models/2315567?modelVersionId=2605128) |
@@ -166,7 +166,7 @@
 | `fake-cover-obscene-pose-8961152-ill` | hiwa13 | not stated | 548 | The LORA model for the Pretzel Pose I released earlier was a byproduct of this. A resolution of 896×1152 is es | [link](https://civitai.com/models/1971588?modelVersionId=2231606) |
 | `motorcycle-poses-ill` | not stated | not stated | 548 | Add a bit of sexy machinery to your images! Trained on multiple poses | [link](https://civitai.com/models/1692062?modelVersionId=1914959) |
 | `French_girl_pose` | fr girl ps,, couch,on couch,on side,arm up,breasts squeezed together, | 0.9 | 532 | Note:(↓↓↓日本語/中文↓↓↓) Recommended weight: 0.9~1.0 This LoRA is designed to recreate the iconic and alluring scen | [link](https://civitai.com/models/2758067?modelVersionId=3103631) |
-| `L19 Pov Cage femdom - L19 Pov cage - L19_Pov_cage` | bdsm cage scene, (dog cage:1.2), dominant woman from below, teasing gaze, domina | not stated | 532 | A very perverted concept - a view of the Mistress from inside the cage. There are two options: A regular cage  | [link](https://civitai.com/models/1955986?modelVersionId=2876824) |
+| `l19-pov-cage-femdom-ill` | bdsm cage scene, (dog cage:1.2), dominant woman from below, teasing gaze, domina | not stated | 532 | A very perverted concept - a view of the Mistress from inside the cage. There are two options: A regular cage  | [link](https://civitai.com/models/1955986?modelVersionId=2876824) |
 | `bent-over-ill` | bent over,touching the ground with both hands,, spread legs, | not stated | 529 | 足首パンティの過剰フィットで、片足パンティがでにくく成ってるので、やりたいときは足首パンティを禁止してください。 トリガー単体でも、絶対にでないというわけではないので、価値を感じる方だけ使ってください。ファイルサイズでか | [link](https://civitai.com/models/2951020?modelVersionId=3342197) |
 | `double_tentacle_mouth_pull v1.023` | double tentacle mouth pull, two tentacles pulling mouth corners to sides, spread | 0.5 | 525 | 取扱説明書 STRENGTH：0.5～0.7 ネガティブプロンプト suction cups, boy, pov penis Instruction manual STRENGTH：0.5～0.7 Negative pr | [link](https://civitai.com/models/2624629?modelVersionId=2946771) |
 | `zako-laugh-ill` | hand to mouth, spread fingers, \////, \///, shouting with hand, fingers together | not stated | 522 | a zaako! zaako! laugh enhancer because prompting hand to mouth, spread fingers, furrowed brow, raiser inner ey | [link](https://civitai.com/models/1984237?modelVersionId=2246070) |
@@ -295,9 +295,89 @@
 | `loser-gesture-ill` | not stated | 0.8 | 36 | L | [link](https://civitai.com/models/2910393?modelVersionId=3477520) |
 | `kneeling-ill` | Class37_kneesey_peasey_ | not stated | 30 | Kneeling on submissive | [link](https://civitai.com/models/2732031?modelVersionId=3071577) |
 | `Forbidden_Care` | Forbidden_CareV1. | not stated |  | Download Forbidden Care 禁断介護 / elderly care 老人介護 (COMMISSION) oldman sex V1, a LORA for Illustrious. 1 file: F | [link](https://civitai.com/models/2606225?modelVersionId=2926429) |
+| `all-fours-from-below-concept-ill` | not stated | not stated |  |  |  |
+| `all-fours-from-below-concept-ill-2` | not stated | not stated |  |  |  |
+| `av-porn-recording-studio-film-set-camera-p-ill` | not stated | not stated |  |  |  |
+| `backseat-van-interview-concept-ill` | not stated | not stated |  |  |  |
+| `bed-ceiling-camera-ill` | not stated | not stated |  |  |  |
+| `bending-over-poses-for-il-ill` | not stated | not stated |  |  |  |
+| `bent-over-spred-holes-pose-il-ill` | not stated | not stated |  |  |  |
+| `blacked-portrait-pose-meme-concept-ill` | not stated | not stated |  |  |  |
+| `camera-angles-for-piano-based-youtuber-you-ill` | not stated | not stated |  |  |  |
+| `caught-on-cellphone-camera-recording-holdi-ill` | not stated | not stated |  |  |  |
+| `ccd-camera-insertion-concept-ill` | not stated | not stated |  |  |  |
+| `civitai-nsfw-il-pov-leaning-over-reverse-u-ill` | not stated | not stated |  |  |  |
 | `creature-inside-multiple-views-2koma-conce-ill` | not stated | not stated |  |  |  |
+| `crotch-split-ill` | not stated | not stated |  |  |  |
+| `dangling-legs-pose-ill` | not stated | not stated |  |  |  |
+| `dildo-sitting-reveal-ill` | not stated | not stated |  |  |  |
+| `dildo-tester-pose-ill` | not stated | not stated |  |  |  |
+| `dog-like-obedience-pose-ill` | not stated | not stated |  |  |  |
+| `elevator-ceiling-camera-base-ill` | not stated | not stated |  |  |  |
+| `elevator-ceiling-camerav2-base-ill` | not stated | not stated |  |  |  |
+| `facesitting-table-size-difference-femdom-ill` | not stated | not stated |  |  |  |
+| `fixed-point-camera-ill` | not stated | not stated |  |  |  |
+| `gay-selfie-ill` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-2` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-3` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-4` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-5` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-6` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-7` | not stated | not stated |  |  |  |
+| `gay-selfie-ill-8` | not stated | not stated |  |  |  |
+| `hidden-camera-concept-ill` | not stated | not stated |  |  |  |
+| `il-concept-pose-signing-on-camera-drawing-ill` | not stated | not stated |  |  |  |
+| `illustriousxl-legs-over-head-scorpion-pose-ill` | not stated | not stated |  |  |  |
 | `instant-regret-multiple-views-2koma-concep-ill` | not stated | not stated |  |  |  |
+| `l19-pov-cage-femdom-ill-2` | not stated | not stated |  |  |  |
+| `large-insertion-pov-ill` | not stated | not stated |  |  |  |
+| `laying-on-the-back-pose-ill` | not stated | not stated |  |  |  |
+| `malebolgia-male-milker-pose-ill` | not stated | not stated |  |  |  |
 | `mcb-photospread-ill` | not stated | not stated |  |  |  |
+| `mimic-chest-internal-view-ill` | not stated | not stated |  |  |  |
+| `mount-punch-mma-submission-pose-4-postions-ill` | not stated | not stated |  |  |  |
+| `news-reporter-journalist-interview-tv-show-ill` | not stated | not stated |  |  |  |
+| `ntr-recording-pov-netorase-netorase-cuckol-ill` | not stated | not stated |  |  |  |
+| `one-leg-up-all-fours-pose-ill` | not stated | not stated |  |  |  |
+| `photo-restrained-pov-side-concept-single-c-ill` | not stated | not stated |  |  |  |
+| `pose-anilingus-1-ill` | not stated | not stated |  |  |  |
 | `pose-dodging-from-behind-ill` | not stated | not stated |  |  |  |
+| `pov-against-the-wall-remake-ill` | not stated | not stated |  |  |  |
 | `pov-bj-ill` | not stated | not stated |  |  |  |
+| `pov-frottage-frotting-ill` | not stated | not stated |  |  |  |
 | `pov-kiss-multiple-views-2koma-concept-vers-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v1-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v10-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v11-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v2-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v3-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v4-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v5-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v6-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v7-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v8-ill` | not stated | not stated |  |  |  |
+| `random-nsfw-poses-concept-v9-ill` | not stated | not stated |  |  |  |
+| `receiving-pov-ill` | not stated | not stated |  |  |  |
+| `remote-control-vibrator-rcv-pov-concept-il-ill` | not stated | not stated |  |  |  |
+| `reverse-amazon-position-front-view-illustr-ill` | not stated | not stated |  |  |  |
+| `reverse-amazon-position-rear-view-illustri-ill` | not stated | not stated |  |  |  |
+| `showing-baby-to-a-supermarket-camera-meme-ill` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-10` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-11` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-2` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-3` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-4` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-5` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-6` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-7` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-8` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-ill-9` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-pony` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-pony-2` | not stated | not stated |  |  |  |
+| `size-difference-poses-pack-bigger-dom-il-s-pony-3` | not stated | not stated |  |  |  |
+| `spread-legs-dakimakura-ill` | not stated | not stated |  |  |  |
+| `spread-legs-dakimakura-ill-2` | not stated | not stated |  |  |  |
+| `spread-legs-dakimakura-xl` | not stated | not stated |  |  |  |
+| `standing-ankle-lock-wrestling-pose-femdom-ill` | not stated | not stated |  |  |  |
+| `victory-pose-ill` | not stated | not stated |  |  |  |

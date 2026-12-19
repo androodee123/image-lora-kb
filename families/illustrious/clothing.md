@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — clothing
 
-1217 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+1288 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -1195,12 +1195,64 @@
 | `hotdog-costume-ill` | not stated | 0.8 | 18 | weiner | [link](https://civitai.com/models/2591466?modelVersionId=3477629) |
 | `women-s-clothing-n-99-ill` | not stated | not stated | 15 | Women's clothing - N° 99 Original DR-pelli V1 Clothing_01, swimsuit, navel, highleg swimsuit, thigh strap, Hig | [link](https://civitai.com/models/3083312?modelVersionId=3516592) |
 | `Marin Kitagawa My Dress-up Darling Illustrious AiConviction - Illustrious - Marin Kitagawa` | Marin Kitagawa from My Dress-up Darling, long hair, swept bangs, multicolored ha | not stated | 4 | Creates Marin Kitagawa from My Dress-up Darling. by AiConviction ⭐If you like my work, leave a review. I reall | [link](https://civitai.com/models/2887598?modelVersionId=3264318) |
+| `adjusting-panties-v1-ill` | not stated | not stated |  |  |  |
+| `ass-focus-panty-pull-ill` | not stated | not stated |  |  |  |
+| `backless-panties-goofy-ai-ill` | not stated | not stated |  |  |  |
 | `bikini-xl` | not stated | not stated |  |  |  |
+| `boryeon-last-origin-school-uniform-ill` | not stated | not stated |  |  |  |
+| `boryeon-last-origin-school-uniform-ill-pony` | not stated | not stated |  |  |  |
+| `buttplug-bulge-v1-ill` | not stated | not stated |  |  |  |
+| `buttplug-under-pantyhose-ill` | not stated | not stated |  |  |  |
+| `buttplugs-and-more-v6021-ill` | not stated | not stated |  |  |  |
+| `chastix-il-female-chastity-belt-ill` | not stated | not stated |  |  |  |
+| `christmas-leotard-ill` | not stated | not stated |  |  |  |
+| `clear-peen-heels-ill` | not stated | not stated |  |  |  |
 | `clothes-pull-undressing-concept-version-ill` | not stated | not stated |  |  |  |
 | `cockrings-illustrious` | not stated | not stated |  |  |  |
 | `cockrings-xl-4` | not stated | not stated |  |  |  |
+| `condom-tf-ill` | not stated | not stated |  |  |  |
 | `condomrealism-xl` | not stated | not stated |  |  |  |
+| `cosplay-photoshoot-ill` | not stated | not stated |  |  |  |
 | `costumelace-strap-ill` | not stated | not stated |  |  |  |
+| `crochet-bikini-flux-2-klein-9b-4b-zimage-t-ill` | not stated | not stated |  |  |  |
+| `cutting-panties-concept-ill` | not stated | not stated |  |  |  |
+| `deimon-devil-bats-cheerleader-cosplay-eyes-ill` | not stated | not stated |  |  |  |
+| `dildo-under-panties-ill` | not stated | not stated |  |  |  |
+| `dildo-under-panties-ill-2` | not stated | not stated |  |  |  |
+| `dildo-under-panties-ill-3` | not stated | not stated |  |  |  |
+| `dildo-under-panties-ill-4` | not stated | not stated |  |  |  |
+| `dildo-under-panties-ill-5` | not stated | not stated |  |  |  |
+| `dildo-under-panties-ill-6` | not stated | not stated |  |  |  |
+| `erwin-in-bikini-girls-und-panzer-ill` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-flux2` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-ill` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-ill-2` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-ill-3` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-pony` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-pony-2` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-pony-3` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-pony-4` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-pony-5` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-xl` | not stated | not stated |  |  |  |
+| `female-chastity-belt-chastity-bra-zit-il-x-zimage` | not stated | not stated |  |  |  |
+| `flat-chastity-cage-ill` | not stated | not stated |  |  |  |
+| `flat-chastity-ill` | not stated | not stated |  |  |  |
+| `futastocking-v1-ill` | not stated | not stated |  |  |  |
+| `gingerbread-man-bodysuit-ill` | not stated | not stated |  |  |  |
+| `girly-risky-outfits-ill` | not stated | not stated |  |  |  |
+| `girly-risky-outfits-ill-2` | not stated | not stated |  |  |  |
+| `glass-buttplug-ill` | not stated | not stated |  |  |  |
+| `high-heel-sounding-ill` | not stated | not stated |  |  |  |
+| `huge-buttplug-in-ass-ill` | not stated | not stated |  |  |  |
+| `huge-buttplug-in-ass-ill-2` | not stated | not stated |  |  |  |
+| `il-femboy-chastity-ill` | not stated | not stated |  |  |  |
+| `isabel-escape-from-misantria-femdom-game-ill` | not stated | not stated |  |  |  |
+| `l31-chastity-cage-ill` | not stated | not stated |  |  |  |
+| `latex-combatant-corruption-sequence-ill` | not stated | not stated |  |  |  |
+| `licking-plug-ill` | not stated | not stated |  |  |  |
+| `licking-plug-ill-2` | not stated | not stated |  |  |  |
+| `malebolgia-my-own-femboy-nurse-costume-ill` | not stated | not stated |  |  |  |
+| `malebolgia-my-own-misc-femboy-costume-1-ill` | not stated | not stated |  |  |  |
 | `mcb-black-dress-ill` | not stated | not stated |  |  |  |
 | `mcb-black-fishnet-ill` | not stated | not stated |  |  |  |
 | `mcb-blue-bikini-ill` | not stated | not stated |  |  |  |
@@ -1218,12 +1270,31 @@
 | `mcb-teal-bikini-ill` | not stated | not stated |  |  |  |
 | `mcb-white-dress-ill` | not stated | not stated |  |  |  |
 | `mcb-white-skintight-dress-ill` | not stated | not stated |  |  |  |
+| `motomiya-chiaki-swimsuit-blue-archive-ill` | not stated | not stated |  |  |  |
 | `opearl-latex-1-10-ill` | not stated | not stated |  |  |  |
+| `panty-pull-pov-concept-ill` | not stated | not stated |  |  |  |
+| `panty-pull-pov-concept-ill-2` | not stated | not stated |  |  |  |
+| `penis-pushing-panties-bulge-ill` | not stated | not stated |  |  |  |
+| `pikachu-booty-shorts-ill` | not stated | not stated |  |  |  |
+| `pikachu-booty-shorts-ill-2` | not stated | not stated |  |  |  |
 | `red-cockring-illustrious` | not stated | not stated |  |  |  |
+| `rei-no-kabe-that-wall-il-ill` | not stated | not stated |  |  |  |
+| `robert-porter-robaato-negarobo-artist-styl-ill` | not stated | not stated |  |  |  |
+| `sexy-santa-leotard-ill` | not stated | not stated |  |  |  |
+| `shoes-ill` | not stated | not stated |  |  |  |
 | `show-me-a-split-x-ray-glasses-vision-conce-ill` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v3-14b-ill-xl` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v4-10-ill-xl` | not stated | not stated |  |  |  |
 | `style-stocking-panty-scanty-kneesocks-guns-ill` | not stated | not stated |  |  |  |
+| `swimsuit-armbinder-restraining-swimsuit-ill` | not stated | not stated |  |  |  |
 | `tiny-panties-xl` | dt_pnt, micro panties | not stated |  | Dear Non-Japanese speakers, Please right click to translate. フロリダ半島の南端、プエルトリコ、バミューダ諸島を結ぶ三角形の海域… あらゆるものを飲み込んでしま | [link](https://civitai.com/models/1418843?modelVersionId=1603702) |
+| `tonkatsu-jacket-freak-femdom-style-ill` | not stated | not stated |  |  |  |
+| `ultra-slingshot-bikini-clothing-ill` | not stated | not stated |  |  |  |
+| `upside-down-gem-butt-plug-concept-ill` | not stated | not stated |  |  |  |
 | `upskirt-pantyshot-multiple-views-2koma-con-ill` | not stated | not stated |  |  |  |
 | `vittorio-veneto-bikini-della-cingcia-1outf-ill` | not stated | not stated |  |  |  |
+| `vivy-in-a-black-bikini-from-vivy-fluorite-ill` | not stated | not stated |  |  |  |
+| `vivy-in-a-black-bikini-from-vivy-fluorite-ill-2` | not stated | not stated |  |  |  |
+| `wet-panties-with-love-juice-ill` | not stated | not stated |  |  |  |
+| `winford-academy-uniform-walkure-romanze-ill` | not stated | not stated |  |  |  |
+| `zh-like-what-you-see-muscle-attention-nsfw-ill` | not stated | not stated |  |  |  |

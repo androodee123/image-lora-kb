@@ -1,6 +1,6 @@
 # Anima — pose-composition
 
-95 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+106 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -77,6 +77,7 @@
 | `side-view-sex-every-sex-position-from-the-anima` | nh_side, from side, profile, side view | 1.0 | 180 | This LoRA locks the camera into a clean side view (profile) for explicit scenes on Anima. It covers lots of se | [link](https://civitai.com/models/3065648?modelVersionId=3490431) |
 | `ah-eto-bleh-meme-animab1-anima` | ah eto... bleh \(meme\), hands on own head, tongue out, closed eyes, raised inne | not stated | 179 | The "Ah, eto... bleh!" meme pose. Trigger is ah eto... bleh \(meme\), hands on own head, tongue out, closed ey | [link](https://civitai.com/models/3006803?modelVersionId=3411626) |
 | `spit-roast-pose-anima` | spit-roasted, breasts, 1 girl, several boys, sex, group sex, heterosexual, oral, | not stated | 179 | LoRa of a sexual break for a contest | [link](https://civitai.com/models/3044197?modelVersionId=3485273) |
+| `spread-legs-dakimakura-v1-2-anima` | Futamata Dakimakura | not stated | 171 | ONLY work well on 2:3 aspect ratio, better to download it on your local environment. Suggest to use in 2:3 asp | [link](https://civitai.com/models/726590?modelVersionId=3251833) |
 | `oversplit-with-standing-sitting-split-anima` | split,oversplit,flexible, front split, side split | not stated | 170 | This model is mainly used for generate oversplit images. Front standing oversplit: Positive: split, standing s | [link](https://civitai.com/models/2896742?modelVersionId=3274951) |
 | `close-up-sex-every-sex-act-up-close-vagina-anima` | nh_closeup, close-up, cropped | 1.0 | 168 | This LoRA locks the camera into a tight close-up crop of the action for explicit scenes on Anima. It covers lo | [link](https://civitai.com/models/3065653?modelVersionId=3490436) |
 | `motorcycle-poses-anima` | motorcycle, straddling motorcycle, sitting on motorcycle, laying on motorcycle,  | not stated | 167 | Add a bit of sexy machinery to your images! Trained on multiple poses | [link](https://civitai.com/models/1692062?modelVersionId=3310680) |
@@ -97,5 +98,15 @@
 | `romeo-to-cinderella-pose-meme-concept-anima` | RTCPC,  holding fruit, apple, open mouth, lying, on stomach, looking at viewer,  | not stated | 85 | Depending on the additional LoRAs you use the polka dot background can be cranky. So add weight or brackets to | [link](https://civitai.com/models/2498646?modelVersionId=3474229) |
 | `world-is-mine-pose-2-meme-concept-anima` | WIMEP, pink heart background, closed eyes, :o, hand up,, Outfit:, mini crown, cr | not stated | 78 | That song is stuck in my head for hours. Send help! | [link](https://civitai.com/models/2445698?modelVersionId=3466928) |
 | `siobhanpose-anima` | siobhnapose, 1girl, brown hair, long hair, twin braids, braid, horns, antlers, a | not stated | 39 | Concept pose based on doomart | [link](https://civitai.com/models/3046632?modelVersionId=3463700) |
+| `asuka-shikinami-langley-rebuild-of-evangel-anima` | not stated | not stated |  |  |  |
 | `endoscopicview-anima-v1-e10` | not stated | not stated |  |  |  |
+| `gay-bottom-pov-taker-pov-anima` | not stated | not stated |  |  |  |
+| `gay-facesitting-anima` | not stated | not stated |  |  |  |
+| `gay-fullweight-facesitting-anima` | not stated | not stated |  |  |  |
+| `i-pose-stretch-restraint-i-anima` | not stated | not stated |  |  |  |
 | `mcb-photospread-anima` | not stated | not stated |  |  |  |
+| `spread-legs-dakimakura-v1-anima` | not stated | not stated |  |  |  |
+| `v1-0-asuka-langley-souryuu-asuka-shikinami-anima` | not stated | not stated |  |  |  |
+| `v1-0-asuka-langley-souryuu-asuka-shikinami-anima-2` | not stated | not stated |  |  |  |
+| `v1-0-asuka-langley-souryuu-asuka-shikinami-anima-3` | not stated | not stated |  |  |  |
+| `v1-0-asuka-langley-souryuu-asuka-shikinami-anima-4` | not stated | not stated |  |  |  |

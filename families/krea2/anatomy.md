@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — anatomy
 
-458 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+481 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -51,7 +51,7 @@
 | `Footjob POV Frontview Flux 2 klein 9b - Krea2 - k_footjob` | f00t, footjob, penis between feet, male pov, | 0.9 | 2257 | Huggingface for lost Loras: https://huggingface.co/quadratrund Thanks to @AnubisParoh for setting up the datas | [link](https://civitai.com/models/2512932?modelVersionId=3251688) |
 | `oiled-ass-pose-thong-aside-thong-pulled-do-krea2` | oiled ass,, (color) thong,, thong aside,, thong pulled down,, ass grab, spreadin | not stated | 2223 | Just a commission to help a man of culture ;) Krea 2 The Lora can do the following: Showing an oiled as (duh.. | [link](https://civitai.com/models/2857784?modelVersionId=3227867) |
 | `tiny-tits-small-breasts-krea2-3` | t!nyt!ts, small breasts, flat chested | 1.15 | 2196 | MOSS Small breasts puffy nipples Best strength for me was around 1.15.  Trigger: tyneetitspn Some sample promp | [link](https://civitai.com/models/2733121?modelVersionId=3072920) |
-| `xSpeculumx_krea2_v1_000002500` | vaginal speculum | not stated | 2171 | Adds a clear plastic vaginal speculum Example prompt: a transparent vaginal speculum inserted and open, angled | [link](https://civitai.com/models/2740793?modelVersionId=3082323) |
+| `vaginal-speculum-krea2` | vaginal speculum | not stated | 2171 | Adds a clear plastic vaginal speculum Example prompt: a transparent vaginal speculum inserted and open, angled | [link](https://civitai.com/models/2740793?modelVersionId=3082323) |
 | `grippy-pussy-v1-krea2` | not stated | not stated | 2123 | Based on my Grippy Pussy SDXL model | [link](https://civitai.com/models/2997185?modelVersionId=3399402) |
 | `tits_ass_against_glass - krea2 v1.0 - krea2 tits ass against glass` | breasts against glass, zitagainst, 1girl, breasts, solo, nude, nipples, realisti | 0.9 | 2111 | Krea2 tits_ass_against_glass Lora type:Krea2 trigger：breasts against glass, zitagainst, 1girl, breasts, nipple | [link](https://civitai.com/models/2253159?modelVersionId=3170139) |
 | `thecock-krea2` | TheC0ck, perfect_cock, glans, prominent glans, pubic hair, testicles, penis, hai | not stated | 2094 | UPDATE: MOSS version is out! Thank you to those of you who share your prompts. I featured some of your prompts | [link](https://civitai.com/models/2917012?modelVersionId=3300100) |
@@ -425,17 +425,25 @@
 | `Krea2. penisbasev01 - V1 - V1` | not stated | not stated |  |  |  |
 | `ahegao-face-krea2` | is making the ahegao face - eyes rolled back and tongue hanging out | not stated |  | Trigger: She is making the ahegao face - eyes rolled back and tongue hanging out. (Be creative here, the model | [link](https://civitai.com/models/2743970?modelVersionId=3086237) |
 | `andrd_clitpenis-v1-krea2-000008.TA_trained` | not stated | not stated |  |  |  |
+| `anime-foot-sole-hosiery-specialty-krea2` | not stated | not stated |  |  |  |
+| `ass-to-mouth-oral-krea2` | not stated | not stated |  |  |  |
+| `azumi-nobody-from-nowhere-v1-krea2` | not stated | not stated |  |  |  |
+| `balloons-round-breast-implants-krea2` | not stated | not stated |  |  |  |
 | `bbs-breast-worship-krea2` | not stated | not stated |  |  |  |
 | `big-clitoris-krea2` | big clitoris krea2 | not stated |  | Trigger: She has a big clitoris. V2 - Now with rear view! NOW WITH PROPER REAR VIEW! | [link](https://civitai.com/models/2742556?modelVersionId=3108808) |
 | `big-clitoris-krea2-2` | she has a big clitoris | not stated |  | Trigger: She has a big clitoris. V2 - Now with rear view! | [link](https://civitai.com/models/2742556?modelVersionId=3084483) |
+| `bimbo-body-bubble-butt-krea2` | not stated | not stated |  |  |  |
 | `body-type-series-no-face-interfence-krea2` | not stated | not stated |  |  |  |
 | `bodymod-multiple-body-types-krea2` | not stated | not stated |  |  |  |
+| `comparing-small-penis-next-to-large-dildo-krea2` | not stated | not stated |  |  |  |
+| `covered-nipples-krea2` | not stated | not stated |  |  |  |
 | `cutiefeet-krea2` | not stated | not stated |  |  |  |
 | `diffuseddamsel-s-inverted-nipples-krea2` | not stated | not stated |  |  |  |
 | `diffuseddamsel-s-puffy-nipples-krea2` | not stated | not stated |  |  |  |
 | `diffuseddamsel-s-real-breasts-krea2` | not stated | not stated |  |  |  |
 | `east-west-shape-breast-krea2` | ewbreast | 1.0 |  | # KREA2 — EAST WEST BREASTS Trigger word: ewbreast ## What it does This LoRA gives breasts a natural East-West | [link](https://civitai.com/models/2907661?modelVersionId=3288466) |
 | `erectclit-krea2-anima-v1` | not stated | not stated |  |  |  |
+| `eye-speculum-baraquer-krea2` | not stated | not stated |  |  |  |
 | `futaonboy-krea2-000006.TA_trained` | not stated | not stated |  |  |  |
 | `godt-cutefuta-krea2` | not stated | not stated |  |  |  |
 | `gotd-banana-breasts-krea2` | banana breasts | not stated |  | Krea2 Banana Breasts This LoRA is trained by a high Quality Dataset from 41 different Views of Banana-formed-B | [link](https://civitai.com/models/2913251?modelVersionId=3295549) |
@@ -451,6 +459,8 @@
 | `gotd-small-breasts-krea2` | smallbreasts, goddesbreasts | not stated |  | This LoRA is trained by a high Quality Dataset from 41 different Views of small-Breasts, with slightly puffy A | [link](https://civitai.com/models/2916115?modelVersionId=3299019) |
 | `gotd-spread-pussy-krea2` | not stated | not stated |  |  |  |
 | `gotd-yummy-anus-krea2` | not stated | not stated |  |  |  |
+| `high-mileage-pussy-krea2` | not stated | not stated |  |  |  |
+| `just-poking-out-penis-krea2` | not stated | not stated |  |  |  |
 | `marie-pussyassist-krea2` | MCBPHK2 | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `mcb-bodypainting-krea2` | not stated | not stated |  |  |  |
 | `mcb-boobs-in-a-box-krea2` | not stated | not stated |  |  |  |
@@ -458,12 +468,25 @@
 | `mcb-face-krea2` | not stated | not stated |  |  |  |
 | `mcb-pussy-playground-krea2` | not stated | not stated |  |  |  |
 | `mcb-snowballs-krea2` | not stated | not stated |  |  |  |
+| `musclematt-body-style-krea2` | not stated | not stated |  |  |  |
 | `mypeniserect-krea2` | andrewpns | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `narrow-hips-krea2` | not stated | not stated |  |  |  |
+| `opening-vagina-krea2` | not stated | not stated |  |  |  |
+| `penis-flopped-out-krea2` | not stated | not stated |  |  |  |
 | `penis-male-female-erect-flaccid-krea2` | penis male female erect flaccid krea2 | not stated |  | Triggers His/Her penis is erect. His/Her penis is flaccid. ***Flaccid penis is still hit or miss with v2... I  | [link](https://civitai.com/models/2754935?modelVersionId=3099753) |
 | `penis-male-female-erect-flaccid-krea2-2` | penis male female erect flaccid krea2 2 | not stated |  | Triggers His/Her penis is erect. His/Her penis is flaccid. ***Flaccid penis is still hit or miss with v2... I  | [link](https://civitai.com/models/2754935?modelVersionId=3175085) |
 | `pussy-mix-krea2` | goddespussy, pussymix | not stated |  | Krea2 Pussy Mix This LoRA is trained by a high Quality AI generated Dataset from >45 different Views of Pussy´ | [link](https://civitai.com/models/2914781?modelVersionId=3297475) |
+| `real-pussy-krea2` | not stated | not stated |  |  |  |
+| `real-pussy-krea2-2` | not stated | not stated |  |  |  |
+| `shaving-pussy-krea2` | not stated | not stated |  |  |  |
+| `shirt-tug-underboob-krea2` | not stated | not stated |  |  |  |
+| `sith-eyes-krea2` | not stated | not stated |  |  |  |
+| `slender-body-type-t1-krea2` | not stated | not stated |  |  |  |
+| `slime-face-krea2` | not stated | not stated |  |  |  |
 | `small-breasts-krea2` | not stated | not stated |  |  |  |
 | `spread-ass-gotd-detailed-version-krea2` | not stated | not stated |  |  |  |
+| `testicles-ballsack-worship-or-just-good-ol-krea2` | not stated | not stated |  |  |  |
+| `thin-inner-labia-and-thin-outer-labia-krea2` | not stated | not stated |  |  |  |
 | `tiny-breasts-flat-chest-krea2` | she is flat chested., she has a flat chest. | 1.0 |  | New LTX-2.3 Sulphur version... It isn't perfect yet, but it is a good start! Trigger She is flat chested. She  | [link](https://civitai.com/models/2761774?modelVersionId=3110596) |
 | `tiny-breasts-flat-chest-krea2-2` | tiny breasts flat chest krea2 2 | 1.0 |  | New LTX-2.3 Sulphur version... It isn't perfect yet, but it is a good start! Trigger She is flat chested. She  | [link](https://civitai.com/models/2761774?modelVersionId=3108181) |
 | `marie-pussyassist-krea2-v1e12` **[HF only]** | not stated | not stated |  |  |  |

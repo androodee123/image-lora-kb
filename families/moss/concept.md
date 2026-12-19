@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — concept
 
-231 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+278 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -168,18 +168,46 @@
 | `lapis-lazuli-sft-gmr-moss` | lapis lazuli | not stated | 45 | A LoRa to enhance the lapis lazuli effect on MOSS-SFT. If you like my work and want to support me you can do s | [link](https://civitai.com/models/3077121?modelVersionId=3507149) |
 | `andrdpna_moss_v1` | not stated | not stated |  |  |  |
 | `andybara_moss_v1` | not stated | not stated |  |  |  |
+| `apple-hardware-moss` | not stated | not stated |  |  |  |
+| `ayano-kashiwagi-from-kisaku-moss` | not stated | not stated |  |  |  |
 | `ball-gag-and-or-bound-moss` | not stated | not stated |  |  |  |
+| `base-smartphone-snapshot-photo-reality-sty-moss` | not stated | not stated |  |  |  |
+| `belledelphine-moss` | not stated | not stated |  |  |  |
+| `better-gropping-squezing-moss` | not stated | not stated |  |  |  |
 | `big-dildo` | not stated | not stated |  |  |  |
+| `bimbofication-frames-diffusion-moss` | not stated | not stated |  |  |  |
+| `bruised-moss` | not stated | not stated |  |  |  |
+| `busty-and-clothed-moss` | not stated | not stated |  |  |  |
+| `cala-from-viper-rsr-moss` | not stated | not stated |  |  |  |
+| `class37-reverse-facesit-moss` | not stated | not stated |  |  |  |
 | `clrspeculum-moss` | not stated | not stated |  |  |  |
 | `coloncontactcross_moss_v1` | not stated | not stated |  |  |  |
 | `colonpelviscross_moss_v1` | not stated | not stated |  |  |  |
+| `concept-dildo-under-clothes-xl-moss` | not stated | not stated |  |  |  |
 | `coop` | not stated | not stated |  |  |  |
+| `couples-anatomy-v1-v2-moss` | not stated | not stated |  |  |  |
+| `couples-anatomy-v1-v3-moss` | not stated | not stated |  |  |  |
+| `couples-anatomy-v1-v4-moss` | not stated | not stated |  |  |  |
+| `darleen-ai-girlfriend-moss` | not stated | not stated |  |  |  |
 | `diffuseddamsel-s-soft-curvy-cuties-moss-xl` | not stated | not stated |  |  |  |
+| `dildo-for-moss` | not stated | not stated |  |  |  |
+| `dildo-for-v2-moss` | not stated | not stated |  |  |  |
 | `elin-s-race-moss` | not stated | not stated |  |  |  |
 | `emma-moss` | not stated | not stated |  |  |  |
+| `g00nc4ve-moss` | not stated | not stated |  |  |  |
 | `hajime-tanaka-from-saimin-seishidou-moss` | not stated | not stated |  |  |  |
+| `hakozume-moss` | not stated | not stated |  |  |  |
+| `hazuki-izuna-jigoku-sennsei-nube-moss` | not stated | not stated |  |  |  |
 | `hiroko-takashiro-moss` | not stated | not stated |  |  |  |
+| `hitomi-dead-or-alive-moss` | not stated | not stated |  |  |  |
+| `hucow-milking-moss` | not stated | not stated |  |  |  |
+| `human-built-megastructure-moss` | not stated | not stated |  |  |  |
+| `jopuari-moss` | not stated | not stated |  |  |  |
+| `kanemaru-gaitobridge-trako-moss` | not stated | not stated |  |  |  |
+| `kaos-moss` | not stated | not stated |  |  |  |
+| `kitagawa-marin-sono-bisque-doll-wa-koi-wo-moss` | not stated | not stated |  |  |  |
 | `kiwinestyle_moss_v1` | not stated | not stated |  |  |  |
+| `lecture-hall-moss` | not stated | not stated |  |  |  |
 | `living-cocksleeve-moss` | not stated | not stated |  |  |  |
 | `mcb-attic-antics` | not stated | not stated |  |  |  |
 | `mcb-beach-moss` | not stated | not stated |  |  |  |
@@ -218,20 +246,39 @@
 | `mcbrose_moss_v1` | not stated | not stated |  |  |  |
 | `medpelvis3d_moss_v1` | not stated | not stated |  |  |  |
 | `memyself` | not stated | not stated |  |  |  |
+| `mesopotamian-masano-shimo-kiyomasa-sinmama-moss` | not stated | not stated |  |  |  |
 | `mimasaka` | not stated | not stated |  |  |  |
+| `misao-takamine-from-saimin-seishidou-v3-moss` | not stated | not stated |  |  |  |
+| `mossbg-v6411-moss` | not stated | not stated |  |  |  |
+| `mossnsfw-aiss-curvy-full-figured-nurse-in-moss` | not stated | not stated |  |  |  |
+| `natsuyasumi-yuu-hazuki-and-natsuki-moss` | not stated | not stated |  |  |  |
 | `nikuringo-moss` | not stated | not stated |  |  |  |
+| `obsssn1-moss` | not stated | not stated |  |  |  |
 | `pelvicanatomycross_moss_v1` | not stated | not stated |  |  |  |
 | `pelvicprocedurecross_moss_v1` | not stated | not stated |  |  |  |
+| `policewoman-keisatsu-fetish-moss` | not stated | not stated |  |  |  |
 | `prostate-massage` | not stated | not stated |  |  |  |
 | `prostatecross_moss_v1` | not stated | not stated |  |  |  |
+| `rave-influencer-moss` | not stated | not stated |  |  |  |
+| `reika-kurashiki-from-saimin-seishidou-v3-moss` | not stated | not stated |  |  |  |
+| `rjbstyle-moss` | not stated | not stated |  |  |  |
 | `rockin-jelly-bean` | not stated | not stated |  |  |  |
 | `rockstar-games-grand-theft-auto-vi-concept-moss` | not stated | not stated |  |  |  |
+| `serenity-moss` | not stated | not stated |  |  |  |
 | `strapon-dildo-moss` | not stated | not stated |  |  |  |
+| `summer-smith-moss` | not stated | not stated |  |  |  |
 | `suze` | not stated | not stated |  |  |  |
 | `suze-group` | not stated | not stated |  |  |  |
+| `tamagochiiii-cattleya-s-messy-shower-ai-ge-moss` | not stated | not stated |  |  |  |
+| `technobrake-moss` | not stated | not stated |  |  |  |
+| `thong-madness-moss` | not stated | not stated |  |  |  |
+| `under-hill-malicious-reload-ii-gameover-ga-moss` | not stated | not stated |  |  |  |
 | `unlokito745-moss` | not stated | not stated |  |  |  |
 | `urethracross_moss_v1` | not stated | not stated |  |  |  |
+| `vulgar-reverie-moss` | not stated | not stated |  |  |  |
+| `wacom-cintiq-moss` | not stated | not stated |  |  |  |
 | `wet-clothing-moss` | not stated | not stated |  |  |  |
 | `wild-and-wet-moss` | not stated | not stated |  |  |  |
 | `xeg-moss` | not stated | not stated |  |  |  |
+| `yofukashi-no-heya-yonayona-sekai-no-owarix-moss` | not stated | not stated |  |  |  |
 | `zanierstyle-moss` | not stated | not stated |  |  |  |

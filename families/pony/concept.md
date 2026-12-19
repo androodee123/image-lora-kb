@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — concept
 
-538 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+609 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -526,21 +526,92 @@
 | `lexi-pony` | not stated | not stated | 15 |  | [link](https://civitai.com/models/3047950?modelVersionId=3465622) |
 | `my-oc-agatha-the-milf-demon-pony` | AgathaMILFDemonOC, gilf, bimbo, futanari, demon girl, white hair, long hair, asy | not stated | 14 |  | [link](https://civitai.com/models/3049051?modelVersionId=3467106) |
 | `eutimia-v1-pony` | not stated | not stated | 8 |  | [link](https://civitai.com/models/3052817?modelVersionId=3472049) |
+| `alira-evertale-pony` | not stated | not stated |  |  |  |
+| `alyssa-belwyn-pony` | not stated | not stated |  |  |  |
+| `apple-hardware-pony` | not stated | not stated |  |  |  |
+| `bananarama-pony` | not stated | not stated |  |  |  |
+| `barbwire-femdom-3072ad-pony` | not stated | not stated |  |  |  |
 | `belle-delphine-for-ponyxlish-pony` | not stated | not stated |  |  |  |
 | `belle-delphine-pony` | not stated | not stated |  |  |  |
 | `black3ring-pony-16` | not stated | not stated |  |  |  |
+| `blood-pony` | not stated | not stated |  |  |  |
 | `brunette-148-ione-kr2-pony` | not stated | not stated |  |  |  |
+| `climbing-ladder-pony` | not stated | not stated |  |  |  |
+| `concept-upside-down-shibari-pony` | not stated | not stated |  |  |  |
+| `crotch-lift-for-pony` | not stated | not stated |  |  |  |
+| `d-tox-3072ad-femdom-pony` | not stated | not stated |  |  |  |
+| `dangling-legs-ponyxl-pony` | not stated | not stated |  |  |  |
+| `deep-throat-dildo-gag-pony` | not stated | not stated |  |  |  |
+| `dildoes-in-a-box-pony` | not stated | not stated |  |  |  |
 | `dora-the-explorer-adult-dora-coldarsenal-pony` | not stated | not stated |  |  |  |
+| `double-ended-dildo-ponyxl-pony` | not stated | not stated |  |  |  |
+| `embedded-penetrable-sextoy-pony` | not stated | not stated |  |  |  |
 | `extreame-size-difference-pony` | not stated | not stated |  |  |  |
+| `female-urethra-insertion-pony` | not stated | not stated |  |  |  |
 | `flaccid-pony` | not stated | not stated |  |  |  |
+| `front-loading-washing-machine-concept-pony` | not stated | not stated |  |  |  |
+| `gay-tribes-pony` | not stated | not stated |  |  |  |
+| `giantess-clothing-entrapment-pony` | not stated | not stated |  |  |  |
+| `giantess-clothing-entrapment-pony-2` | not stated | not stated |  |  |  |
 | `gillian-anderson-pony` | not stated | not stated |  |  |  |
 | `giving-recieving-pony` | not stated | not stated |  |  |  |
+| `huge-dildo-goofy-ai-pony` | not stated | not stated |  |  |  |
+| `ingrid-trpgx-pony` | not stated | not stated |  |  |  |
+| `izeumane-pony` | not stated | not stated |  |  |  |
+| `jairou-kozi-s-bus-guide-captian-nemo-douji-pony` | not stated | not stated |  |  |  |
+| `jairou-kozi-s-captain-nemo-to-nakadashi-da-pony` | not stated | not stated |  |  |  |
 | `kali-pony` | not stated | not stated |  |  |  |
+| `kaori-tower-of-trample-femdom-pony` | not stated | not stated |  |  |  |
+| `kaori-tower-of-trample-femdom-pony-2` | not stated | not stated |  |  |  |
+| `katherine-nyatorase-shared-passions-sadcat-pony` | not stated | not stated |  |  |  |
+| `khulan-tower-of-trample-femdom-pony` | not stated | not stated |  |  |  |
+| `khulan-tower-of-trample-femdom-pony-2` | not stated | not stated |  |  |  |
+| `lesbian-double-dildo-pony` | not stated | not stated |  |  |  |
+| `lesbian-fun-in-porn-room-pony` | not stated | not stated |  |  |  |
+| `looking-through-legs-pony` | not stated | not stated |  |  |  |
 | `mcb-hotline-pony` | not stated | not stated |  |  |  |
 | `mcb-shower-pony` | not stated | not stated |  |  |  |
+| `metroid-creature-holding-sucking-metroidiz-pony` | not stated | not stated |  |  |  |
 | `mildred-plush-pony` | not stated | not stated |  |  |  |
+| `mimi-bond-astral-party-pony` | not stated | not stated |  |  |  |
+| `mimi-team-manager-astral-party-pony` | not stated | not stated |  |  |  |
+| `minigiantess-zit-flux-pony` | not stated | not stated |  |  |  |
+| `minigiantess-zit-flux-pony-2` | not stated | not stated |  |  |  |
+| `misa-hayase-super-dimension-fortress-macro-pony` | not stated | not stated |  |  |  |
+| `miss-clause-santa-tower-of-trample-femdom-pony` | not stated | not stated |  |  |  |
+| `pamelina-regressed-warrior-female-dominanc-pony` | not stated | not stated |  |  |  |
 | `penile-oviposition-pony` | not stated | not stated |  |  |  |
 | `piss-drinking-femdom-pissing-part-4-pony` | not stated | not stated |  |  |  |
+| `rachel-takarajo-energy-kyouka-tamatsuyada-pony` | not stated | not stated |  |  |  |
+| `red-tentacle-mosnter-for-nsfw-pony` | not stated | not stated |  |  |  |
+| `ren-adult-astral-party-pony` | not stated | not stated |  |  |  |
+| `request-jabba-the-hutt-star-wars-pony` | not stated | not stated |  |  |  |
+| `rjbstyle-pony` | not stated | not stated |  |  |  |
+| `sensei-rei-sumida-yubune-pony` | not stated | not stated |  |  |  |
+| `shivie-aika-agent-aika-pony` | not stated | not stated |  |  |  |
+| `size-difference-larger-female-pony` | not stated | not stated |  |  |  |
+| `size-difference-pony` | not stated | not stated |  |  |  |
+| `size-difference-pony-2` | not stated | not stated |  |  |  |
+| `smaller-dom-bara-pony` | not stated | not stated |  |  |  |
+| `smaller-dom-bara-pony-2` | not stated | not stated |  |  |  |
+| `strapon-dildo-illustrios-pony` | not stated | not stated |  |  |  |
+| `strapped-under-centaur-pony` | not stated | not stated |  |  |  |
+| `strapped-under-centaur-pony-2` | not stated | not stated |  |  |  |
+| `tentacle-pit-illus-pony` | not stated | not stated |  |  |  |
+| `the-invitation-william-pony` | not stated | not stated |  |  |  |
+| `tight-vore-internals-pony` | not stated | not stated |  |  |  |
+| `tight-vore-internals-pony-2` | not stated | not stated |  |  |  |
+| `tight-vore-internals-pony-3` | not stated | not stated |  |  |  |
+| `tomoko-hajimete-no-hitozuma-pony` | not stated | not stated |  |  |  |
+| `too-many-dildos-ponyxl-pony` | not stated | not stated |  |  |  |
+| `too-many-dildos-ponyxl-pony-2` | not stated | not stated |  |  |  |
+| `trans-women-pony` | not stated | not stated |  |  |  |
+| `vector-baddragon-dildo-pony` | not stated | not stated |  |  |  |
+| `wacom-cintiq-pony` | not stated | not stated |  |  |  |
+| `warts-dildo-pony` | not stated | not stated |  |  |  |
+| `wedgie-xl-pony` | not stated | not stated |  |  |  |
+| `woomy-7-lara-croft-pony` | not stated | not stated |  |  |  |
+| `woomy-7-lara-croft-pony-2` | not stated | not stated |  |  |  |
 | `yuffie-ff7-rebirth-pony` | not stated | not stated |  |  |  |
 | `yukokiryu-rapelay-illusion-pony` | not stated | not stated |  |  |  |
 | `yukokiryu-rapelay-illusion-pony-2` | not stated | not stated |  |  |  |

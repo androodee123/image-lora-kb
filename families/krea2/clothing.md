@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — clothing
 
-630 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+642 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -80,7 +80,7 @@
 | `standing-pussyjob-jerking-off-into-panties-krea2` | PJobStanding | not stated | 888 | Pony: I did a lot of ai stuff a couple years ago, just SD1.5; I took a break when XL was just coming out. I re | [link](https://civitai.com/models/1050123?modelVersionId=3397340) |
 | `stand-alone-and-inserted-buttplugs-krea2` | buttplug | 1.0 | 881 | Object LoRA for Krea 2 WHAT IS THIS? I trained this LoRA because I needed egg-shaped buttplugs as interactable | [link](https://civitai.com/models/3061404?modelVersionId=3484245) |
 | `pubic-mound-panties-gap-krea2` | pub1c-m0und-p4nti3s-g4p, A gap is shown between the fabric of her low-waist  und | not stated | 879 | This ones also a niche and very narrow aesthetic. the lora will try to create a gap between the panties waistb | [link](https://civitai.com/models/2870351?modelVersionId=3243004) |
-| `Crochet Bikini - Krea 2 Zimage Turbo Flux 2 Klein 9B 4B - Krea 2 Version - Crochet_Bikini_tags_epoch_10` | crochet bikini | 0.7 - 1.0 | 878 | A outfit lora based on replicating crochet bikinis Recommended strength: 0.7 - 1.0. | [link](https://civitai.com/models/2859194?modelVersionId=3242793) |
+| `crochet-bikini-flux-2-klein-9b-4b-zimage-t-krea2` | crochet bikini | 0.7 - 1.0 | 878 | A outfit lora based on replicating crochet bikinis Recommended strength: 0.7 - 1.0. | [link](https://civitai.com/models/2859194?modelVersionId=3242793) |
 | `fishnet-stockings-with-garter-belt-krea2` | fishnet stockings garter belt, f1shn3tst0ck | 0.7 – 0.95 | 871 | LoRA: Fishnet Stockings with Garter Belt A focused LoRA trained on women wearing classic black fishnet stockin | [link](https://civitai.com/models/2901644?modelVersionId=3281066) |
 | `lace-me-up-krea2` | L4c3M3Up,, lingerie, garter belt, thighhighs, | not stated | 864 | Triggers; L4c3M3Up, lingerie, garter belt, thighhighs, | [link](https://civitai.com/models/2492990?modelVersionId=3262414) |
 | `provocateur-mini-dress-krea2` | Pr0v0c4t3ur,, dress, thighhighs, garter straps, panties, cross-laced clothes, | not stated | 853 | Triggers; Pr0v0c4t3ur, dress, thighhighs, garter straps, panties, cross-laced clothes, | [link](https://civitai.com/models/2676283?modelVersionId=3291186) |
@@ -598,13 +598,19 @@
 | `black-platform-loafer-heels-krea2` | not stated | not stated |  |  |  |
 | `black-spider-queen-high-heels-krea2` | not stated | not stated |  |  |  |
 | `blacktriringcockring-krea2-v1` | blk3ring | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `blue-latex-catsuit-krea2` | not stated | not stated |  |  |  |
 | `buttplug-krea2` | buttp1ug | not stated |  | Download Buttplug krea2 v1.0, a LORA for Krea 2. 2 files: buttp1ug.yaml (1 KB), buttp1ug-kr2_v1.safetensors (2 | [link](https://civitai.com/models/2662589?modelVersionId=3269758) |
 | `chastitysound-KREA2-v1-4` | not stated | not stated |  |  |  |
 | `chastitysoundv1-krea2` | ucagedev | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `condom-krea2` | andrd_condomfit | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `crotchless-g-string-panties-krea2` | crotchless g string panties krea2 | not stated |  | She is wearing crotchless g-string panties. | [link](https://civitai.com/models/2790471?modelVersionId=3144572) |
+| `dildo-under-panties-toy-insertion-through-krea2` | not stated | not stated |  |  |  |
+| `dildo-under-panties-toy-insertion-through-krea2-2` | not stated | not stated |  |  |  |
+| `glass-butt-plug-krea2` | not stated | not stated |  |  |  |
+| `holding-glasses-in-her-hand-krea2` | not stated | not stated |  |  |  |
 | `latex-stockings-krea2` | not stated | not stated |  |  |  |
 | `latex-v02-krea2` | latex v02 krea2 | not stated |  | Лора похожа на предыдущуюб но обучена на большем количестве изображений и разнообразии поз. Шаги- 8 cfg- 1 шум | [link](https://civitai.com/models/2911608?modelVersionId=3293484) |
+| `leather-star-corsett-krea2` | not stated | not stated |  |  |  |
 | `mcb-black-dress-krea2` | not stated | not stated |  |  |  |
 | `mcb-black-fishnet-krea2` | not stated | not stated |  |  |  |
 | `mcb-blue-bikini-krea2` | not stated | not stated |  |  |  |
@@ -622,11 +628,14 @@
 | `mcb-teal-bikini-krea2` | not stated | not stated |  |  |  |
 | `mcb-white-dress-krea2` | not stated | not stated |  |  |  |
 | `mcb-white-skintight-dress-krea2` | not stated | not stated |  |  |  |
+| `midnight-fae-outfit-krea2` | not stated | not stated |  |  |  |
+| `phat-pussy-with-thick-labia-krea2` | not stated | not stated |  |  |  |
 | `pink-cutout-ankle-heels-krea2` | not stated | not stated |  |  |  |
 | `red-laced-high-heels-krea2` | not stated | not stated |  |  |  |
 | `red-suede-platform-heels-krea2` | not stated | not stated |  |  |  |
 | `revealing-dress-v5744-krea2` | not stated | not stated |  |  |  |
 | `seductress-witch-halloween-costume-cosplay-krea2` | not stated | not stated |  |  |  |
+| `sexy-dress-indoor-cosplay-scene-krea2` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-krea2` | niplstrch | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `stretched-nipple-piercing-v1e01-krea2` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v1e02-krea2` | not stated | not stated |  |  |  |
@@ -637,5 +646,8 @@
 | `stretched-nipple-piercing-v1e07-krea2` | not stated | not stated |  |  |  |
 | `suze-fetish-latex-krea2-v1` | not stated | not stated |  |  |  |
 | `syrn-s-the-fantasy-lace-halter-bodysuit-krea2` | not stated | not stated |  |  |  |
+| `uniform-wardrobe-cabin-crew-pack-10-styles-krea2` | not stated | not stated |  |  |  |
+| `uniform-wardrobe-work-wear-pack-10-outfits-krea2` | not stated | not stated |  |  |  |
 | `upskirt-exposed-front-krea2` | not stated | not stated |  |  |  |
 | `wilma-deering-inspired-space-costume-krea2` | not stated | not stated |  |  |  |
+| `winter-fox-sweater-outfit-by-mrgazz-krea2` | not stated | not stated |  |  |  |

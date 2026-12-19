@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — clothing
 
-129 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+135 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -106,6 +106,9 @@
 | `cockring-urethral-sound` | not stated | not stated |  |  |  |
 | `condom` | not stated | not stated |  |  |  |
 | `condom-moss` | not stated | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `crochet-bikini-flux-2-klein-9b-4b-zimage-t-moss` | not stated | not stated |  |  |  |
+| `floral-lace-lingerie-clothes-moss` | not stated | not stated |  |  |  |
+| `hipster-panties-moss` | not stated | not stated |  |  |  |
 | `mcb-black-dress-moss` | not stated | not stated |  |  |  |
 | `mcb-black-fishnet-moss` | not stated | not stated |  |  |  |
 | `mcb-blue-bikini-moss` | not stated | not stated |  |  |  |
@@ -132,4 +135,7 @@
 | `mcb-white-dress-moss` | not stated | not stated |  |  |  |
 | `mcb-white-skintight-dress-moss` | not stated | not stated |  |  |  |
 | `red-plug` | not stated | not stated |  |  |  |
+| `sexy-dress-indoor-cosplay-scene-moss` | not stated | not stated |  |  |  |
 | `slave-leia-costume-moss` | not stated | not stated |  |  |  |
+| `starling-power-vacuum-what-why-games-moss` | not stated | not stated |  |  |  |
+| `super-lowleg-panties-moss` | not stated | not stated |  |  |  |

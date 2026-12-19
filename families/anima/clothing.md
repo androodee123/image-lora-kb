@@ -1,6 +1,6 @@
 # Anima — clothing
 
-919 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+949 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -904,11 +904,32 @@
 | `candyhot-satin-dress-anima` | short dress, satin dress, pencil dress, short sleeves, collarbone, bare shoulder | 0.8-1 | 11 | Strength 0.8-1 Trigger word: short dress,satin dress,pencil dress,short sleeves,collarbone,bare shoulders, For | [link](https://civitai.com/models/1944466?modelVersionId=3516591) |
 | `lace-shirt-dress-anima` | lace shirt, white dress, frills | not stated | 446 | TAGS: white dress, frills, lace shirt commissions https://ko-fi.com/aiadoreyou | [link](https://civitai.com/models/2592564?modelVersionId=2959544) |
 | `NTR V1 chastity cage ANIMA Commission - v1.0 - NTR_V1` | not stated | not stated |  |  |  |
+| `ade-2outfits-nikke-anima` | not stated | not stated |  |  |  |
 | `aeldari-howling-banshee-grimdark40k-anima` | howlingbanshee | not stated |  | Howling Banshees are swift Aeldari melee Aspect Warriors known for their masks, close-combat weapons and aggre | [link](https://civitai.com/models/2874409?modelVersionId=3247951) |
+| `all-gags-ball-gag-harness-ring-gag-plug-ga-anima` | not stated | not stated |  |  |  |
 | `andrd_inflatableplug_anima` | not stated | not stated |  |  |  |
 | `backless-panties-anima` | not stated | not stated |  |  |  |
+| `bikini-with-bow-accents-and-triple-cutouts-anima` | not stated | not stated |  |  |  |
+| `bow-cutout-lingerie-anima` | not stated | not stated |  |  |  |
+| `bridal-lingerie-babydoll-anima` | not stated | not stated |  |  |  |
+| `buttplug-dildo-under-clothes-female-anima` | not stated | not stated |  |  |  |
 | `chastity-anima` | not stated | not stated |  |  |  |
+| `christmas-leotard-anima` | not stated | not stated |  |  |  |
+| `clear-peen-heels-anima` | not stated | not stated |  |  |  |
 | `condom-anima-v1-000010.TA_trained` | not stated | not stated |  |  |  |
+| `condom-tf-anima` | not stated | not stated |  |  |  |
+| `crochet-bikini-flux-2-klein-9b-4b-zimage-t-anima` | not stated | not stated |  |  |  |
+| `cut-out-floral-lingerie-anima` | not stated | not stated |  |  |  |
+| `deimon-devil-bats-cheerleader-cosplay-eyes-anima` | not stated | not stated |  |  |  |
+| `dildo-under-panties-anima` | not stated | not stated |  |  |  |
+| `dildo-under-panties-anima-2` | not stated | not stated |  |  |  |
+| `futa-skirt-peak-anima` | not stated | not stated |  |  |  |
+| `gag-under-mask-anima` | not stated | not stated |  |  |  |
+| `gingerbread-man-bodysuit-anima` | not stated | not stated |  |  |  |
+| `imperial-officer-outfit-star-wars-anima` | not stated | not stated |  |  |  |
+| `iuno-2outfits-wuthering-waves-anima` | not stated | not stated |  |  |  |
+| `koko-kamitsubaku-studio-3outfits-anima` | not stated | not stated |  |  |  |
+| `latex-combatant-corruption-sequence-anima` | not stated | not stated |  |  |  |
 | `mcb-black-dress-anima` | not stated | not stated |  |  |  |
 | `mcb-black-fishnet-anima` | not stated | not stated |  |  |  |
 | `mcb-blue-bikini-anima` | not stated | not stated |  |  |  |
@@ -926,5 +947,14 @@
 | `mcb-teal-bikini-anima` | not stated | not stated |  |  |  |
 | `mcb-white-dress-anima` | not stated | not stated |  |  |  |
 | `mcb-white-skintight-dress-anima` | not stated | not stated |  |  |  |
+| `micro-triangle-bikini-anima` | not stated | not stated |  |  |  |
 | `pantyjob パンツコキ パンコキ V2 ANIMA - v1.0 - pantyjob_V2` | not stated | not stated |  |  |  |
+| `pearl-chain-lingerie-anima` | not stated | not stated |  |  |  |
+| `pearl-lingerie-set-anima` | not stated | not stated |  |  |  |
 | `peekaboobikini-anima-000012.TA_trained` | not stated | not stated |  |  |  |
+| `santa-outfit-1-anima` | not stated | not stated |  |  |  |
+| `semi-cutout-narrow-style-bikini-anima` | not stated | not stated |  |  |  |
+| `serika-uniform-anima` | not stated | not stated |  |  |  |
+| `sexy-santa-leotard-anima` | not stated | not stated |  |  |  |
+| `sexy-serafuku-sailors-outfit-anima` | not stated | not stated |  |  |  |
+| `tasseled-erotic-lingerie-anima` | not stated | not stated |  |  |  |

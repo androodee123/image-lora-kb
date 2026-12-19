@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — character
 
-346 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+355 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -354,5 +354,14 @@
 | `stlye-nozomi-kaori-ami-curemelody-curebeau-pony` | cyclone, , nozomi, kaori, ami, curemelody, curebeauty, nanoha, fate, curesword,  | not stated |  |  | [link](https://civitai.com/models/1069462?modelVersionId=1200397) |
 | `style-some-original-character-maron-maron-pony` | maron, , check description for character names | not stated |  |  | [link](https://civitai.com/models/880396?modelVersionId=985537) |
 | `Pony Girl - V1 - V1` | not stated | not stated |  |  |  |
+| `breast-sandwich-girl-sandwich-double-breas-pony` | not stated | not stated |  |  |  |
+| `breast-sandwich-girl-sandwich-double-breas-pony-2` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-pony` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-pony-2` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-pony-3` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-pony-4` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-pony-5` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-pony-6` | not stated | not stated |  |  |  |
 | `milf-older-woman-x-younger-male-lascalae-a-pony` | not stated | not stated |  |  |  |
+| `model-pony` | not stated | not stated |  |  |  |
 | `oltlo-orushibu-art-style-many-characters-pony` | not stated | not stated |  |  |  |

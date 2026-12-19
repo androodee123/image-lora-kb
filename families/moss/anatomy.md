@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — anatomy
 
-161 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+168 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -156,12 +156,19 @@
 | `andrdpna-moss` | not stated | 0.4 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `breasts` | not stated | not stated |  |  |  |
 | `diffuseddamsel-s-puffy-nipples-moss-xl` | not stated | not stated |  |  |  |
+| `equine-cock-moss` | not stated | not stated |  |  |  |
 | `face` | not stated | not stated |  |  |  |
 | `gaping-and-spreading-pussy-and-buttocks-moss` | not stated | not stated |  |  |  |
+| `glans-penis-anatomical-moss` | not stated | not stated |  |  |  |
+| `glans-penis-anatomical-v2-moss` | not stated | not stated |  |  |  |
+| `hand-in-cloth-illustriousmoss-image-moss` | not stated | not stated |  |  |  |
 | `hands-and-feet` | not stated | not stated |  |  |  |
 | `mcb-boobs-in-a-box` | not stated | not stated |  |  |  |
 | `mcb-pussy-helper` | not stated | not stated |  |  |  |
 | `mcb-pussy-playground` | not stated | not stated |  |  |  |
 | `nipple-stretchers` | not stated | not stated |  |  |  |
+| `perfect-pussy-v3-moss` | not stated | not stated |  |  |  |
 | `sea-indonesian-penises-moss` | not stated | not stated |  |  |  |
+| `slime-face-moss` | not stated | not stated |  |  |  |
 | `test-concept-labiaplasty-moss` | not stated | not stated |  |  |  |
+| `underboob-pov-from-below-moss` | not stated | not stated |  |  |  |

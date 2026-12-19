@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — quality-detail
 
-62 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+64 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -69,6 +69,8 @@
 | `goonette-aesthetic-ill` | not stated | not stated | 42 | Recreates the aesthetic/body type of goonette girls. | [link](https://civitai.com/models/2001023?modelVersionId=3508492) |
 | `super-toned-anatomy-detail-concept-ill` | toned_body_taut_skin_detailed_anatomy | not stated | 40 | Despite have a billion Illustrious models, I realize now I didnt train any as a Concept lora that (hopefully)  | [link](https://civitai.com/models/3082028?modelVersionId=3514694) |
 | `mechabare-robotization-booster-ill-2` | not stated | not stated | 38 | Hey everyone! Today I bring you a tag-addressable delta — not just a concept LoRA, but a control panel: Partia | [link](https://civitai.com/models/3069999?modelVersionId=3502717) |
+| `enhanced-rear-shots-concept-ill` | not stated | not stated |  |  |  |
 | `improves-details-lacike-ill` | not stated | not stated |  |  |  |
+| `second-skin-ultra-skin-tight-ill` | not stated | not stated |  |  |  |
 | `smooth-detail-booster-xl` | smooth-detail-booster-xl | not stated |  | SMOOTH ANIMA BOOSTER Update! So no matter how hard I tried I could not make a lora that could work propely on  | [link](https://civitai.com/models/1145743?modelVersionId=1288620) |
 | `tentacles-under-skin-anm-il-noob-ill-2` | not stated | not stated |  |  |  |

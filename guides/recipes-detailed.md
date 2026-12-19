@@ -631,7 +631,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 
 - Suggest ingest: [[Flux/Pony] Perfect Full Round Breasts & Slim Waist](https://civitai.com/models/61099) (pony, 143,865 dl) — `busty breasts` · strength not stated — **downloads 143865 >= 2x best available (13926) in same family+category**
 - Suggest ingest: [Sagging Breasts](https://civitai.com/models/139131) (illustrious, 93,244 dl) — `sagging breasts`, `breasts apart` · strength `1.0` (stated) — **downloads 93244 >= 2x best available (13466) in same family+category**
-- Suggest ingest: [PornMaster-颜射，內射，精液滴下，精液，肛交後，做愛後-bukkake,creampie,cumdrip,cum,after an](https://civitai.com/models/96933) (illustrious, 77,853 dl) — `(realistic, real skin:1.2)`, `cum, bukkake, cum on her face`, `cum on glasses`, `creampie, cum in ass, cum in pussy, cum on crotch` · strength not stated — **downloads 77853 >= 2x best available (38542) in same family+category**
+- Suggest ingest: [Nipples XL](https://civitai.com/models/171014) (sdxl, 73,706 dl) — `oval nipples`, `puffy nipples`, `dark nipples`, `ghost nipples` · strength not stated — **downloads 73706 >= 2x best available (17643) in same family+category**
 
 ### 16. Penis, scrotum and futa anatomy
 
@@ -1187,9 +1187,9 @@ Use ONE position LoRA per image.
 - `after-sex-creampie-concept-flux-2-klein-9b-moss` — `After Sex Creampie`, `Cum oozing out of pussy` · strength not stated · 630 dl · Built on pornographic images of thick creampie. This model replicates the image of a girl having thi · [source](https://civitai.com/models/1741619?modelVersionId=3507739)
 - `base-sex-face-moss` — `s3x-f4c3	she has a straining reaction on her face while she has sex` · strength not stated · 368 dl · Moss can do the poses. use this lora for the face. try: s3x-f4c3 she has a straining reaction on her · [source](https://civitai.com/models/3070598?modelVersionId=3497453)
 
-- Suggest ingest: [PornMaster-颜射，內射，精液滴下，精液，肛交後，做愛後-bukkake,creampie,cumdrip,cum,after an](https://civitai.com/models/96933) (illustrious, 77,853 dl) — `(realistic, real skin:1.2)`, `cum, bukkake, cum on her face`, `cum on glasses`, `creampie, cum in ass, cum in pussy, cum on crotch` · strength not stated — **downloads 77853 >= 2x best available (38542) in same family+category**
 - Suggest ingest: [Mating press](https://civitai.com/models/90532) (pony, 61,812 dl) — `mating press` · strength not stated — **downloads 61812 >= 2x best available (8495) in same family+category**
 - Suggest ingest: [Upright straddle sex front view](https://civitai.com/models/82128) (sdxl, 59,134 dl) — `1boy, sex, hetero, upright straddle, straddling, girl on top` · strength `1.0` (stated) — **downloads 59134 >= 2x best available (7022) in same family+category**
+- Suggest ingest: [Doggystyle face down](https://civitai.com/models/124027) (pony, 55,360 dl) — `top-down bottom-up`, `from behind`, `ass`, `doggystyle` · strength not stated — **downloads 55360 >= 2x best available (14402) in same family+category**
 
 ### 29. Cum, fluids and aftermath
 
@@ -1235,7 +1235,7 @@ Use ONE position LoRA per image.
 
 - Suggest ingest: [NSFW POV All In One SDXL (Realistic/Anime/WD14 - 74MB Version Availabl](https://civitai.com/models/144203) (sdxl, 222,847 dl) — `blowjob`, `butterfly sex`, `cumshot`, `doggy style` · strength `0.5 - 0.8` (stated) — **downloads 222847 >= 2x best available (1779) in same family+category**
 - Suggest ingest: [Bukkake / excessive cum](https://civitai.com/models/109745) (pony, 105,734 dl) — `excessive cum` · strength not stated — **downloads 105734 >= 2x best available (14402) in same family+category**
-- Suggest ingest: [PornMaster-颜射，內射，精液滴下，精液，肛交後，做愛後-bukkake,creampie,cumdrip,cum,after an](https://civitai.com/models/96933) (illustrious, 77,853 dl) — `(realistic, real skin:1.2)`, `cum, bukkake, cum on her face`, `cum on glasses`, `creampie, cum in ass, cum in pussy, cum on crotch` · strength not stated — **downloads 77853 >= 2x best available (38542) in same family+category**
+- Suggest ingest: [Cumflood](https://civitai.com/models/18665) (illustrious, 36,366 dl) — `cumallover`, `cumflooding`, `fillingpool`, `hyperejaculation` · strength not stated — **downloads 36366 >= 2x best available (9653) in same family+category**
 
 ### 30. Solo, masturbation and fingering
 
@@ -1275,7 +1275,6 @@ Use ONE position LoRA per image.
 - `deep-throat-dildo-gag-moss` — `deep throating deepdilgag`, `dildo gag strapped into throat`, `bulging throat` · strength not stated · 642 dl · Generates big, thick cock gags in the subject's throat. Currently only trained on a pool of female i · [source](https://civitai.com/models/2383141?modelVersionId=3425010)
 - `self-anal-fisting-k3nk-moss` — trigger not stated · strength not stated · 371 dl · Self Anal Fisting - MOSS-Image LoRA An explicit LoRA trained on 179 images of women performing self- · [source](https://civitai.com/models/3045434?modelVersionId=3462124)
 
-- Suggest ingest: [Multiple Boys - Concept](https://civitai.com/models/1431750) (illustrious, 23,068 dl) — `<lora:multiple-boys-v9-illustriousxl-lora-nochekaiser:1>, multiple boy` · strength `1.0` (stated) — **downloads 23068 >= 2x best available (9653) in same family+category**
 - Suggest ingest: [仕込みローター/ vibrator under clothes(ILL,pony)](https://civitai.com/models/534430) (illustrious, 19,900 dl) — `vibrator under clothes`, `remote control vibrator`, `vibrator in thighhighs` · strength not stated — **downloads 19900 >= 2x best available (9653) in same family+category**
 
 ### 31. BDSM, bondage and restraints

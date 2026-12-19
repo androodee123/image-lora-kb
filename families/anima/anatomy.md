@@ -1,6 +1,6 @@
 # Anima — anatomy
 
-392 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+418 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -288,7 +288,6 @@
 | `nipple-tweak-with-crossed-arms-anima` | nipple tweak, crossed arms, pinching nipples, He is pinching his nipple between  | not stated | 176 | nipple tweak, crossed arms, pinching nipples, He is pinching his nipple between his thumb and index finger. | [link](https://civitai.com/models/2692352?modelVersionId=3023031) |
 | `heart-shaped-areola-anima` | @heart-shaped areola | not stated | 173 | This is my first Lora, please enjoy ^^ I noticed that I couldn't generate heart shaped areola so I decided to  | [link](https://civitai.com/models/2761961?modelVersionId=3108418) |
 | `knmp050_futanari_tentaclepool ` | not stated | not stated | 173 | A futanari ejaculates into a pool of eggs to perform artificial insemination. Since the model was trained on i | [link](https://civitai.com/models/2743176?modelVersionId=3085249) |
-| `Spread Legs Dakimakura - ANI v1.0 - ANI Futamata Dakimakura 1000Steps` | Futamata Dakimakura | not stated | 171 | ONLY work well on 2:3 aspect ratio, better to download it on your local environment. Suggest to use in 2:3 asp | [link](https://civitai.com/models/726590?modelVersionId=3251833) |
 | `nipple-sucking-tentacles-demonization-sequ-anima` | TenDembreast_MST, 1,TenDembreast_MST,arms up,nipples,scared face,tears,crying,lo | 0.8-1.0 | 171 | Use this LoRA to step by step,assist this demonic tentacle monster in draining your waifu's milk, bestowing up | [link](https://civitai.com/models/2605492?modelVersionId=3321793) |
 | `magic-circle-belly-tattoo-il-anima` | magic circle belly tattoo, big belly, pregnant | not stated | 170 | Niche concept I came across while scrapping art for another project. Basically what the title says, it's for t | [link](https://civitai.com/models/3032234?modelVersionId=3456690) |
 | `bursting-breast-concept-anima` | Tight clothes, bursting breast, overflowing breasts, skindentation, | not stated | 167 | Bursting Breast Concept | [link](https://civitai.com/models/2862686?modelVersionId=3500140) |
@@ -382,17 +381,44 @@
 | `moutheyes-anima` | eyemouth, pink eyes, eating popsicle with eyemouth, eating popsicle with eye, ea | not stated | 28 | Bit of Abnormal and niche things: 3 mouth anime girl instead of eyes. | [link](https://civitai.com/models/32875?modelVersionId=3514177) |
 | `beavis-beavis-and-butt-head-anima` | beavis, blonde hair, jutting chin,, blue "METALLICA" print shirt, gray shorts,   | not stated | 27 | Since the original work does not feature much movement, unintended errors may occur during complex actions. Du | [link](https://civitai.com/models/3082482?modelVersionId=3515361) |
 | `butt-head-beavis-and-butt-head-anima` | buttead, brown hair, buck teeth,, gray "AC DC" print shirt, red shorts, white so | not stated | 24 | Please note that the trigger word is "buttead," not "Butt-Head." If you use "Butt-Head," the model may interpr | [link](https://civitai.com/models/3082621?modelVersionId=3515565) |
+| `aletta-witch-of-eclipse-illustriousxl-anima` | not stated | not stated |  |  |  |
 | `andrd_clitpenis-v1-anima-000006.TA_trained` | not stated | not stated |  |  |  |
+| `anime-foot-sole-hosiery-specialty-v2-anima` | not stated | not stated |  |  |  |
 | `ass-ripple-ai-pro-style-anima` | not stated | not stated |  |  |  |
+| `bimbo-body-bubble-butt-anima` | not stated | not stated |  |  |  |
 | `blood-angels-death-company-grimdark40k-anima` | deathcompany | not stated |  | The dataset is built around Blood Angels Death Company Space Marines in black power armour, specifically empha | [link](https://civitai.com/models/2875606?modelVersionId=3249488) |
+| `breast-smother-il-anima` | not stated | not stated |  |  |  |
+| `cock-vore-anima` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-anima` | not stated | not stated |  |  |  |
+| `concept-meme-balls-touching-take-your-pick-anima` | not stated | not stated |  |  |  |
+| `dakimakura-body-pillow-concept-anima` | not stated | not stated |  |  |  |
+| `eye-of-the-abyss-fumyr-epic-seven-anima` | not stated | not stated |  |  |  |
+| `fake-breasts-bolt-ons-v1-anima` | not stated | not stated |  |  |  |
+| `fake-breasts-bolt-ons-v3-anima` | not stated | not stated |  |  |  |
+| `foot-on-testicles-anima` | not stated | not stated |  |  |  |
+| `freaky-dicks-anima` | not stated | not stated |  |  |  |
 | `futaonboy-anima-000010.TA_trained` | not stated | not stated |  |  |  |
 | `grotesque-aliens-creature-with-alien-penis-anima` | not stated | not stated |  |  |  |
+| `hand-in-cloth-illustriousmoss-image-anima` | not stated | not stated |  |  |  |
 | `hayeon-elegant-korean-beauty-anima` | Hayeon, Korean female | not stated |  | Calm, pretty, and stylish incldues face and body shape , supports artistic style loras even with high strength | [link](https://civitai.com/models/2103188?modelVersionId=3290351) |
+| `high-caliber-penis-thick-base-anima` | not stated | not stated |  |  |  |
+| `high-caliber-penis-thick-base-v8387-anima` | not stated | not stated |  |  |  |
 | `mcb-bodypainting-anima` | not stated | not stated |  |  |  |
 | `mcb-boobs-in-a-box-anima` | not stated | not stated |  |  |  |
 | `mcb-breast-anima` | not stated | not stated |  |  |  |
 | `mcb-face-anima` | not stated | not stated |  |  |  |
 | `mcb-pussy-playground-anima` | not stated | not stated |  |  |  |
 | `mcb-snowballs-anima` | not stated | not stated |  |  |  |
+| `milking-table-full-body-anima` | not stated | not stated |  |  |  |
 | `missmtf-huge-breasts-wide-hips-lips-lowere-anima` | not stated | not stated |  |  |  |
+| `musclematt-body-style-anima` | not stated | not stated |  |  |  |
+| `pencil-mustache-face-pencil-between-nose-a-anima` | not stated | not stated |  |  |  |
+| `penis-doodle-anima` | not stated | not stated |  |  |  |
+| `penis-popsicle-anima` | not stated | not stated |  |  |  |
+| `saria-mage-kanade-s-futanari-dungeon-quest-anima` | not stated | not stated |  |  |  |
+| `sexy-defined-muscles-anima` | not stated | not stated |  |  |  |
+| `sith-eyes-anima` | not stated | not stated |  |  |  |
+| `slit-play-penis-tip-2-penises-noob-anima` | not stated | not stated |  |  |  |
+| `steely-bird-angelthighs-style-anima` | not stated | not stated |  |  |  |
+| `too-hot-hafu-hafu-face-steam-teary-eyes-anima` | not stated | not stated |  |  |  |
 | `グロマン Meaty Labia Slutty Pussy ANIMA - v1.0 - Meaty_Labia` | not stated | not stated |  |  |  |

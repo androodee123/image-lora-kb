@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — nsfw-act
 
-358 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+370 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -327,15 +327,20 @@
 | `enhanced-fucktoys-krea2` | EnhancedRK | 1 | 4 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3045785?modelVersionId=3462592) |
 | `footjob-cum-krea2` | FootjobCumRK | 1 | 4 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3048955?modelVersionId=3466956) |
 | `reverse-titfuck-krea2` | RevTF | not stated |  | Supposed to help with reverse titfuck position when female is lying on her back. Experimental LoRA. Please pos | [link](https://civitai.com/models/2978108?modelVersionId=3377229) |
+| `69-position-yuri-sixtynine-lesbians-krea2` | not stated | not stated |  |  |  |
 | `aegir-darkroom-gotd-bdsm-exploration-krea2` | not stated | not stated |  |  |  |
+| `anal-plug-action-krea2` | not stated | not stated |  |  |  |
 | `andrd_hugeanal-krea2-v2-000010.TA_trained` | not stated | not stated |  |  |  |
 | `artistic-doggystyle-krea2` | not stated | not stated |  |  |  |
 | `bdsm-expressions-gotd-fictional-scenes-krea2` | not stated | not stated |  |  |  |
+| `cum-anywhere-concept-krea2` | not stated | not stated |  |  |  |
 | `cum-dripping-from-anus-closeup-version-krea2` | not stated | not stated |  |  |  |
 | `cunnilingus-krea2-2` | not stated | not stated |  |  |  |
 | `extravaganzza-blowjob-krea2` | not stated | not stated |  |  |  |
+| `fellatio-and-masturbation-krea2` | not stated | not stated |  |  |  |
 | `footjob-gotd-unbaked-version-krea2` | not stated | not stated |  |  |  |
 | `fuck-face-gotd-1-expression-version-krea2` | not stated | not stated |  |  |  |
+| `gay-bathhouse-sauna-sex-club-vibes-krea2` | not stated | not stated |  |  |  |
 | `gotd-anal-plugs-krea2` | not stated | not stated |  |  |  |
 | `gotd-anal-supporter-v01-krea2` | a55sex | not stated |  | Krea2 ANAL SUPPORTER V01 First! Most Krea2 Basemodels(finetuned) know Analsex best. This LoRA i create, should | [link](https://civitai.com/models/2924989?modelVersionId=3309754) |
 | `gotd-bdsm-booster-krea2` | not stated | not stated |  |  |  |
@@ -353,12 +358,19 @@
 | `gotd-realistic-cum-on-x-krea2` | not stated | not stated |  |  |  |
 | `huge-anal-push-krea2-v1` | not stated | not stated |  |  |  |
 | `intense-blowjob-gotd-dick-eater-version-fr-krea2` | not stated | not stated |  |  |  |
+| `josh-collection-gay-missionary-bottom-pov-krea2` | not stated | not stated |  |  |  |
 | `mcb-cowgirl-krea2` | not stated | not stated |  |  |  |
 | `mcb-greyscale-bondage-krea2` | not stated | not stated |  |  |  |
+| `nipple-fuck-nipple-penetration-krea2` | not stated | not stated |  |  |  |
 | `nsfw-anal-krea2` | not stated | not stated |  |  |  |
 | `pressed-anal-gotd-firsttime-analsex-krea2` | not stated | not stated |  |  |  |
 | `rimjob-pose-e6-krea2` | not stated | not stated |  |  |  |
+| `sex-sling-krea2` | not stated | not stated |  |  |  |
+| `sideways-blowjob-krea2` | not stated | not stated |  |  |  |
+| `sideways-fellatio-krea2` | not stated | not stated |  |  |  |
+| `size-difference-sex-str8-gay-krea2` | not stated | not stated |  |  |  |
 | `spitting-splash-cum-krea2` | not stated | not stated |  |  |  |
 | `strapon-dildo-krea2` | strapon dildo | not stated |  | Trigger: She is wearing a strapon dildo. | [link](https://civitai.com/models/2738206?modelVersionId=3079143) |
 | `wet-pussyplay-gotd-how-to-squirt-while-krea2` | not stated | not stated |  |  |  |
 | `wide-anal-speculum-krea2` | not stated | not stated |  |  |  |
+| `woman-gives-titjob-with-cum-krea2` | not stated | not stated |  |  |  |

@@ -2,6 +2,31 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-19
+
+Moved candidate→available 1, added 2491, became on Graydient 0, removed 0, new candidates 0; HF files +2822/-0.
+
+Candidates now on Graydient (moved to available):
+- `silvana-anima` (anima/style) — @silvana — https://civitai.com/models/2627091
+
+Newly available:
+- `balloons-round-breast-implants-v1-anima` (anima/anatomy) — breast implants — https://civitai.com/models/1975088?modelVersionId=3192655
+- `aletta-witch-of-eclipse-illustriousxl-anima` (anima/anatomy) — trigger not stated
+- `anime-foot-sole-hosiery-specialty-v2-anima` (anima/anatomy) — trigger not stated
+- `bimbo-body-bubble-butt-anima` (anima/anatomy) — trigger not stated
+- `breast-smother-il-anima` (anima/anatomy) — trigger not stated
+- `cock-vore-anima` (anima/anatomy) — trigger not stated
+- `colored-glowing-testicles-anima` (anima/anatomy) — trigger not stated
+- `concept-meme-balls-touching-take-your-pick-anima` (anima/anatomy) — trigger not stated
+- `dakimakura-body-pillow-concept-anima` (anima/anatomy) — trigger not stated
+- `eye-of-the-abyss-fumyr-epic-seven-anima` (anima/anatomy) — trigger not stated
+- `fake-breasts-bolt-ons-v1-anima` (anima/anatomy) — trigger not stated
+- `fake-breasts-bolt-ons-v3-anima` (anima/anatomy) — trigger not stated
+- `foot-on-testicles-anima` (anima/anatomy) — trigger not stated
+- `freaky-dicks-anima` (anima/anatomy) — trigger not stated
+- `hand-in-cloth-illustriousmoss-image-anima` (anima/anatomy) — trigger not stated
+- … and 2476 more
+
 ## 2026-12-14
 
 Moved candidate→available 349, added 2906, became on Graydient 0, removed 0, new candidates 1139; HF files +3474/-0.

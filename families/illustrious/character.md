@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — character
 
-2831 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+2900 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -643,7 +643,7 @@
 | `uketsuke-succubus-045-konosuba-ill` | 04549_cnr, 1girl, long hair, red eyes, black hair, large breasts, low twintails, | 0.9 | 356 | ✨ Hello everyone! Welcome to another one of my LoRAs. She's one of the 52 'workers' at the Succubus Cafe.  I m | [link](https://civitai.com/models/3002778?modelVersionId=3406430) |
 | `stunning-emily-ill` | Stunning_emily | .55 | 355 | Emily ( fictional character ) Very versatile female character, especially good for NSFW and fetish type creati | [link](https://civitai.com/models/1143204?modelVersionId=1285695) |
 | `kairi-kingdom-hearts-ill` | 1girl,blue eyes,brown hair,red hair,short hair, dress,pink dress,red dress,sleev | not stated | 354 | Kairi (カイリ) from Kingdom Hearts Appearance: 1girl,blue eyes,brown hair,red hair,short hair Outfit 1: dress,pin | [link](https://civitai.com/models/2385321?modelVersionId=2682255) |
-| `Bunny Bunny Villainess Quest 2 Femdom Illustrious - Illustrious - Bunny_Bunny_Villainess_Quest_2_Femdom_Illustrious` | 1girl, long hair, very long hair, twin drills, pink hair, red eyes, bunny ears,  | not stated | 353 | Bunny Bunny from femdom game: Villainess Quest 2 | [link](https://civitai.com/models/1782395?modelVersionId=2017211) |
+| `bunny-bunny-villainess-quest-2-femdom-ill` | 1girl, long hair, very long hair, twin drills, pink hair, red eyes, bunny ears,  | not stated | 353 | Bunny Bunny from femdom game: Villainess Quest 2 | [link](https://civitai.com/models/1782395?modelVersionId=2017211) |
 | `milf-kasuga-chihiro-heiantei-il-ill` | milfchihiro, brown hair, blue eyes, blonde highlights, heart-shaped eyewear | not stated | 353 | v1 Illustrious Trigger words: milfchihiro, brown hair (alt: blonde highlights) , blue eyes  Optional: heart-sh | [link](https://civitai.com/models/1345188?modelVersionId=1519221) |
 | `mion-sonozaki-ill` | collared shirt, green hair, long hair, open vest, red necktie, short sleeves, wh | 1 | 353 | LoRA is trained on anime screencaps. Always use ADetailer to get detailed eyes. Recommended lora weight:1. | [link](https://civitai.com/models/2020090?modelVersionId=2286330) |
 | `anna-disney-s-frozen-ill` | 1girl,blue eyes,freckles,orange hair,brown hair,lips,long hair, braid,twin braid | not stated | 352 | Anna from Disney's Frozen Appearance: 1girl,blue eyes,freckles,orange hair,brown hair,lips,long hair Outfit 1: | [link](https://civitai.com/models/2561161?modelVersionId=2878040) |
@@ -1082,9 +1082,9 @@
 | `mordred-pendragon-fate-apocrypha-ill` | 1girl,aqua eyes,green eyes,blonde hair,long hair,ponytail,french braid,braid,ban | not stated | 233 | Mordred Pendragon (モードレッド) from Fate/Apocrypha  Appearance: 1girl,aqua eyes,green eyes,blonde hair,long hair,p | [link](https://civitai.com/models/2967556?modelVersionId=3362476) |
 | `owl-partita-saint-seiya-the-lost-canvas-ill` | 1girl,brown eyes,yellow eyes,blue hair,long hair,very long hair,bangs,sidelocks, | not stated | 233 | Owl Partita (無星梟のパルティータ) from Saint Seiya: The Lost Canvas Appearance: 1girl,brown eyes,yellow eyes,blue hair, | [link](https://civitai.com/models/2519270?modelVersionId=2831525) |
 | `sanbi-no-kitsune-onmyoji-ill` | 1girl,pink eyes,fox ears,animal ears,red eyes,black hair,long hair,lipstick,make | not stated | 233 | Sanbi no Kitsune (三尾狐) from Onmyoji  Default Skin Appearance: 1girl,pink eyes,fox ears,animal ears,red eyes,bl | [link](https://civitai.com/models/2115876?modelVersionId=2393586) |
+| `Kirill_Jairou_IL` | kyrill | not stated | 232 | Jairou's character: Kirill san | [link](https://civitai.com/models/2435408?modelVersionId=2738307) |
 | `haman-karn-mobile-suit-zeta-gundam-ill` | 1girl,purple eyes,brown eyes,pink hair,short hair,bangs,blunt bangs, medium hair | not stated | 232 | Haman Karn (ハマーン・カーン) from Mobile Suit Zeta Gundam Appearance: 1girl,purple eyes,brown eyes,pink hair,short ha | [link](https://civitai.com/models/2882141?modelVersionId=3257647) |
 | `huijin-park-jungle-juice-ill` | 1girl,eyelashes,pink eyes,red eyes,ahoge,black hair,pink hair,multicolored hair, | not stated | 232 | Huijin Park (박희진) from Jungle Juice Appearance: 1girl,eyelashes,pink eyes,red eyes,ahoge,black hair,pink hair, | [link](https://civitai.com/models/2315372?modelVersionId=2604914) |
-| `kirill-jairou-il-ill` | kyrill | not stated | 232 | Jairou's character: Kirill san | [link](https://civitai.com/models/2435408?modelVersionId=2738307) |
 | `uss-new-jersey-azur-lane-ill` | 1girl,blue eyes,purple eyes,blue hair,long hair,bangs,hair between eyes,very lon | not stated | 232 | USS New Jersey (ニュージャージー) from Azur Lane Appearance: 1girl,blue eyes,purple eyes,blue hair,long hair,bangs,hai | [link](https://civitai.com/models/2997738?modelVersionId=3400115) |
 | `cetus-chris-saint-seiya-the-lost-canvas-ill` | 1girl,blue eyes,white hair,long hair,very long hair, horns,bare shoulders,wings, | not stated | 231 | Cetus Chris (天損星 ケートスのクリス ) from Saint Seiya: The Lost Canvas Appearance: 1girl,blue eyes,white hair,long hair | [link](https://civitai.com/models/1947515?modelVersionId=2204179) |
 | `il-kotonomiya-yuki-ill-2` | koto_yuki, y_maiddress,y_maidapron,lace trim,wrist cuffs,red ascot,green brooch, | not stated | 231 | ※ギャラリー消したくなかったので、ver.1も再公開しています。 Dear Non-Japanese speakers, Please right click to translate. 琴乃宮雪さん(水月)ver.2で | [link](https://civitai.com/models/1453744?modelVersionId=1643721) |
@@ -2240,7 +2240,7 @@
 | `meronpannax-ill` | not stated | not stated | 75 | A character who strongly claims to be Melonpanna. Don't think too deeply about it. | [link](https://civitai.com/models/2305160?modelVersionId=2593673) |
 | `mitra-born-to-seduce-v0285-ill` | Mitool | not stated | 75 | Refined, seductive, and hypnotic Mitra Luxe embodies luxury with attitude. She’s the model who can go from sof | [link](https://civitai.com/models/2203622?modelVersionId=3050285) |
 | `peach-dmitrys-ill` | peachdmitrys, short hair, blonde hair, pink hair, colored tips, blue eyes | not stated | 75 | Another Comission. | [link](https://civitai.com/models/2732431?modelVersionId=3072059) |
-| `pixxie-pretty-in-pink-and-white-ill` | not stated | 1.0 | 75 | An update has been long overdue. It’s much improved…more to come! | [link](https://civitai.com/models/3014236?modelVersionId=3421314) |
+| `pixxie-original-character-ill-2` | not stated | 1.0 | 75 | An update has been long overdue. It’s much improved…more to come! | [link](https://civitai.com/models/3014236?modelVersionId=3421314) |
 | `reika-shimohira-gantz-ill` | reika shimohira \(gantz\), black hair, long hair, bangs, black eyes, black bodys | not stated | 75 | Reika Shimohira is a character in Gantz. | [link](https://civitai.com/models/3072865?modelVersionId=3500792) |
 | `risa-ecchi-x-fechi-ill` | risaef, 1girl, jirai kei, dark purple hair, multicolored hair, streaked hair, co | 0.6 - 1 | 75 | Risa from えち×ふぇちっ！ -地雷系女子は、臭いフェチＭ男を弄びたい Recommended weight: 0.6 - 1 Hires Fix Recommended | [link](https://civitai.com/models/3080869?modelVersionId=3512758) |
 | `samin-bare-signal-ill` | Samin | not stated | 75 | Works best in clean styling, neutral light, and confident framing. Do not prompt body porpotions for maximum c | [link](https://civitai.com/models/2342516?modelVersionId=3158212) |
@@ -2828,16 +2828,85 @@
 | `kabaki-100m-ill` | kabaki-1male focus, black_kabaki_hair, black_kabaki_eyes | not stated |  | Zoomy young kid wants friend to zoom! KABAKI from 100M! 🫓🫓🫓  📌1stversion: ILXL  📌Only need one trigger word: e | [link](https://civitai.com/models/3031670?modelVersionId=3444152) |
 | `mage-dungeon-fighter-arad-ill` | aradmage | not stated |  | Prompts - aradmage Lora download (Free download access 7days) https://buymeacoffee.com/ccbbaaa | [link](https://civitai.com/models/925483?modelVersionId=2368711) |
 | `memmeln-zenshu-ill` | memmeln | not stated |  | Character - memmeln https://fansly.com/bbccaaa/ Extra BS https://x.com/BbccAaa74875 | [link](https://civitai.com/models/1135263?modelVersionId=1276412) |
+| `21-00-woman-bitch-in-front-of-the-camera-ill` | not stated | not stated |  |  |  |
 | `belle-delphine-shadman-ill` | b31le_d3lph1ne, not furry, solo, female, thick eyelashes, pink hair, breasts, bl | not stated |  | Download Belle Delphine - Shadman - Illustrious v1.0, a LORA for Illustrious. 2 files: belle delphine shad.zip | [link](https://civitai.com/models/2342098?modelVersionId=2634449) |
 | `belle-delphine-shadman-ill-2` | b31le_d3lph1ne, not furry, solo, female, thick eyelashes, pink hair, breasts, bl | not stated |  | Download Belle Delphine - Shadman - Illustrious v1.0, a LORA for Illustrious. 2 files: belle delphine shad.zip | [link](https://civitai.com/models/2342098?modelVersionId=2634449) |
+| `big-woman-giantess-concept-bridal-carry-fe-ill` | not stated | not stated |  |  |  |
+| `big-woman-giantess-concept-bridal-carry-fe-ill-2` | not stated | not stated |  |  |  |
+| `big-woman-giantess-concept-bridal-carry-fe-ill-3` | not stated | not stated |  |  |  |
+| `big-woman-giantess-concept-bridal-carry-fe-ill-4` | not stated | not stated |  |  |  |
+| `breast-sandwich-girl-sandwich-double-breas-ill` | not stated | not stated |  |  |  |
 | `candice-suzuna-pokemon-diamond-and-pearl-ill` | not stated | not stated |  |  |  |
+| `character-set-shounen-ga-otona-ni-natta-na-ill` | not stated | not stated |  |  |  |
+| `character-set-space-adventure-cobra-the-mo-ill` | not stated | not stated |  |  |  |
+| `character-sheet-ill` | not stated | not stated |  |  |  |
 | `chinatsu-aikawa-from-the-idolm-ster-series-ill` | not stated | not stated |  |  |  |
+| `civitai-nsfw-nsfw-girl-s-front-view-revers-ill` | not stated | not stated |  |  |  |
+| `conjoined-model-ill` | not stated | not stated |  |  |  |
 | `cover-girl-ill` | not stated | not stated |  |  |  |
+| `cow-girl-strawberry-xl` | not stated | not stated |  |  |  |
+| `cute-cosplay-girl-ass-ill` | not stated | not stated |  |  |  |
+| `dirty-old-man-character-ill` | not stated | not stated |  |  |  |
+| `doppelganger-monster-girl-encyclopedia-mge-ill` | not stated | not stated |  |  |  |
+| `doppelganger-monster-girl-encyclopedia-mge-ill-2` | not stated | not stated |  |  |  |
+| `fantasy-girl-jungle-girl-ill` | not stated | not stated |  |  |  |
+| `fenqury-character-pack-ram-rem-emilia-beat-ill` | not stated | not stated |  |  |  |
+| `iono-pokemon-ill` | not stated | not stated |  |  |  |
+| `jairou-catboys-imageset-characters-style-ill` | not stated | not stated |  |  |  |
+| `jairou-style-some-characters-ill` | not stated | not stated |  |  |  |
+| `julie-smith-from-powerpuff-girl-ill` | not stated | not stated |  |  |  |
+| `lilith-taimanin-rpgx-character-art-style-ill` | not stated | not stated |  |  |  |
+| `lisa-minci-a-sobriquet-under-shade-genshin-ill` | not stated | not stated |  |  |  |
+| `lisa-minci-genshin-impact-ill` | not stated | not stated |  |  |  |
+| `lucy-cartoon-character-ill` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-ill` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-ill-2` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-ill-3` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-ill-4` | not stated | not stated |  |  |  |
+| `lupin-the-3rd-fujiko-mine-character-variou-ill-5` | not stated | not stated |  |  |  |
+| `lying-on-person-concept-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-marsy-femboy-character-ill` | not stated | not stated |  |  |  |
+| `mature-woman-aging-40-s-50-s-anime-ill` | not stated | not stated |  |  |  |
 | `milf-character-test-3-ai-ill` | not stated | not stated |  |  |  |
+| `mini-person-onahole-ill` | not stated | not stated |  |  |  |
 | `model-ill` | not stated | not stated |  |  |  |
+| `model-ill-16` | not stated | not stated |  |  |  |
+| `model-ill-17` | not stated | not stated |  |  |  |
+| `model-ill-18` | not stated | not stated |  |  |  |
+| `model-ill-19` | not stated | not stated |  |  |  |
+| `model-ill-20` | not stated | not stated |  |  |  |
+| `model-ill-21` | not stated | not stated |  |  |  |
+| `model-ill-22` | not stated | not stated |  |  |  |
+| `mualani-genshin-impact-ill` | not stated | not stated |  |  |  |
+| `nami-one-piece-ill` | not stated | not stated |  |  |  |
+| `nami-one-piece-ill-2` | not stated | not stated |  |  |  |
+| `nami-one-piece-ill-3` | not stated | not stated |  |  |  |
 | `nessa-pokemon-nsfw-support-ill` | Nessa, 1girl, nessa (pokemon), dark-skinned female, dark skin, long hair, jewelr | 1 - 0.7 |  | Nessa (Pokemon) - LoRA Illustrious [NSFW Support] This LoRa is from the character "Nessa" from the "Pokemon".  | [link](https://civitai.com/models/2898048?modelVersionId=3276568) |
+| `oc-original-character-goggle-man-ill` | not stated | not stated |  |  |  |
 | `oltlo-orushibu-art-style-many-characters-ill` | not stated | not stated |  |  |  |
+| `onta-doxy-marty-character-style-ill` | not stated | not stated |  |  |  |
+| `onta-doxy-unigan-blue-character-style-ill` | not stated | not stated |  |  |  |
+| `persona-high-cut-bikini-armor-concept-ill` | not stated | not stated |  |  |  |
+| `pixxie-original-character-ill` | not stated | not stated |  |  |  |
+| `pixxie-original-character-ill-3` | not stated | not stated |  |  |  |
+| `pixxie-original-character-ill-4` | not stated | not stated |  |  |  |
+| `pixxie-original-character-ill-5` | not stated | not stated |  |  |  |
+| `pixxie-original-character-ill-6` | not stated | not stated |  |  |  |
+| `pixxie-original-character-ill-7` | not stated | not stated |  |  |  |
+| `rosaria-thorny-benevolence-genshin-impact-ill` | not stated | not stated |  |  |  |
+| `ruby-dasher-reindeer-girl-original-charact-ill` | not stated | not stated |  |  |  |
+| `ryoko-character-style-ill` | not stated | not stated |  |  |  |
+| `ryoko-character-v7-ill` | not stated | not stated |  |  |  |
+| `sasaki-momo-jairou-character-il-ill` | not stated | not stated |  |  |  |
+| `shindol-style-alt-some-characters-ill` | not stated | not stated |  |  |  |
+| `shiori-kanzuki-jairou-character-il-ill` | not stated | not stated |  |  |  |
+| `sigrid-varg-gothic-viking-girl-original-ch-ill` | not stated | not stated |  |  |  |
 | `slimification-waifu-slime-girl-concept-ver-ill` | not stated | not stated |  |  |  |
+| `soviet-girl-illustriousxl-ill` | not stated | not stated |  |  |  |
 | `style-sakura-characters-futotta-obasan-ill` | not stated | not stated |  |  |  |
+| `the-hypnotise-woman-from-nimuno-japanese-s-ill` | not stated | not stated |  |  |  |
 | `toilet-use-waifus-voyeurism-spy-concept-ve-ill` | not stated | not stated |  |  |  |
+| `wendigo-monster-girl-encyclopedia-mge-ill` | not stated | not stated |  |  |  |
+| `yoshizawa-kasumi-persona-persona-ill` | not stated | not stated |  |  |  |
+| `zone-hentai-key-girl-character-ill` | not stated | not stated |  |  |  |
 | `Coochies_Manager_-_Art_of_Jaguar_v1.0` **[HF only]** | c00chiesManager, 1girl, white hair, short hair, grey eyes, huge breasts,, white  | 1.5 | 95 | Diner manager from art of Jaguar. Sometimes you might need to crank up the strength to 1.5 to get results. | [link](https://civitai.com/models/2018495?modelVersionId=2284476) |

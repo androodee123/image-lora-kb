@@ -1,6 +1,6 @@
 # Anima — nsfw-act
 
-278 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+298 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -119,7 +119,7 @@
 | `cum-blast-anima` | not stated | 0.7 | 676 | lora for cum_blast depicting huge projectile cum. strength 0.7~0.8. Prompts: cum blast, cum shot, cum_explosio | [link](https://civitai.com/models/2964531?modelVersionId=3358884) |
 | `reverse-prayer-shibari-bondage-concept-anima` | reverse prayer,, fingers bound with rope,, hands wrapped in tape, | not stated | 673 | This LoRA has overfitting, and correct hand anatomy is not always guaranteed, especially in more difficult ang | [link](https://civitai.com/models/2919839?modelVersionId=3303501) |
 | `after-sex-xl` | aftersex | not stated | 671 | Try playing around with the tokens depending on the type of image you have in mind. I recommend using the "nau | [link](https://civitai.com/models/1679775?modelVersionId=3378331) |
-| `anal_jelly_v1_204085` | Anal jelly, anal grip, anal expulsion | not stated | 666 | LoRA for inserting a jelly-like object into a girl's anus. Please share your results here. | [link](https://civitai.com/models/2845648?modelVersionId=3212889) |
+| `anal-jelly-anima` | Anal jelly, anal grip, anal expulsion | not stated | 666 | LoRA for inserting a jelly-like object into a girl's anus. Please share your results here. | [link](https://civitai.com/models/2845648?modelVersionId=3212889) |
 | `sex-toy-in-preparation-anima` | Pov hand is holding a large anal beads. Lotion is being poured from a bottle ont | 1 | 658 | This LoRA portrays the act of preparing with lotion before using sex toy. From a first-person perspective, I’l | [link](https://civitai.com/models/2903967?modelVersionId=3283906) |
 | `condom stuck in pussy` | condom stuck in pussy, condom in pussy, condom on penis, | not stated | 649 | condom stuck in | [link](https://civitai.com/models/2796746?modelVersionId=3152379) |
 | `wuhua-bondage-shibari-concept-anima` | WHDB concept, | 1.5 | 649 | Wuhua is a traditional bondage technique from ancient China. This LoRA is designed to reproduce the characteri | [link](https://civitai.com/models/2922518?modelVersionId=3306730) |
@@ -243,7 +243,7 @@
 | `gokkun-cum-in-mug-xl-v2-anima` | gokkun_IL, stray pubic hair in mug | 1.2 | 190 | About A concept LoRA for Illustrious XL and Anima, focusing on gokkun and cum-filled containers. Designed to i | [link](https://civitai.com/models/3057110?modelVersionId=3500788) |
 | `Mutual penetration` | mutpen, futanari, mutual insertion, double penetration, double insertion | not stated | 185 | Mutual Penetration | [link](https://civitai.com/models/2333718?modelVersionId=3058548) |
 | `stuck-in-trash-can-after-sex-disposal-anima` | stuck in trash can, photo on trash can, body writing, tally marks, legs spread | 0.8 | 173 | Trigger: stuck in trash can Optional prompt variations:  legs spread/legs to one side/ ass only/feet off groun | [link](https://civitai.com/models/3082673?modelVersionId=3515662) |
-| `figure_bukkake8` | figure bukkake, sof, cum on figure, | not stated | 170 | I saw a video of a guy in drag ejaculating on a figure, so I decided to give it a try. Anyway, since “male mas | [link](https://civitai.com/models/2731955?modelVersionId=3125661) |
+| `figure-bukkake8` | figure bukkake, sof, cum on figure, | not stated | 170 | I saw a video of a guy in drag ejaculating on a figure, so I decided to give it a try. Anyway, since “male mas | [link](https://civitai.com/models/2731955?modelVersionId=3125661) |
 | `air-blowjob-v2-anima` | not stated | not stated | 164 | 1.pretend blowjob, <lora:airblowjob_V2:0.9>, 1girl, pretend blowjob, air blowjob, white background, simple bac | [link](https://civitai.com/models/3058716?modelVersionId=3480335) |
 | `pierc-bdsm-p-fanbox-anima` | not stated | not stated | 164 | A BDSM theme featuring piercings and chains. In the dataset, all the images were censored. | [link](https://civitai.com/models/3067558?modelVersionId=3493122) |
 | `spanking-marks-bdsm-spanking-anima` | @spankingmarks | 0.8 to 1.0 | 164 | Adds red spanking marks to a character's butt. Anima LoRA. Trigger word: @spankingmarks. Recommended weight 0. | [link](https://civitai.com/models/3044857?modelVersionId=3461390) |
@@ -277,12 +277,32 @@
 | `reverse-paizuri-hinanagusa-anima` | hinanagusa, invisible man,pov anilingus,tongue x-ray,silhouette penis, reverse p | not stated | 36 | reverse paizuri,invisible man,pov anilingus,tongue x-ray,silhouette penis | [link](https://civitai.com/models/3083235?modelVersionId=3516473) |
 | `soft-touch-tamra-s-styles-v3466769-anima` | not stated | not stated | 27 | This is a mix of multiple Lora that i use -- one of them being the Legendary Silvana x Tamra Mix Style Lora fr | [link](https://civitai.com/models/3010270?modelVersionId=3466769) |
 | `Delivery_HealthANIMA` | deriheru_V2 | not stated |  | Download デリヘル / Delivery Health V2 (ANIMA) v1.0, a LORA for Anima. 1 file: Delivery_HealthANIMA.safetensors (1 | [link](https://civitai.com/models/2845017?modelVersionId=3212091) |
+| `anal-fingering-anal-masturbation-anima` | not stated | not stated |  |  |  |
 | `andrd-hugeanal-anima-e16` | not stated | not stated |  |  |  |
+| `anime-style-gangbang-anima` | not stated | not stated |  |  |  |
+| `civitai-nsfw-il-nsfw-facials-in-mouth-ejac-anima` | not stated | not stated |  |  |  |
+| `civitai-nsfw-il-nsfw-multi-view-doggy-styl-anima` | not stated | not stated |  |  |  |
 | `concept-deep-penetration-includes-ass-ripp-anima` | not stated | not stated |  |  |  |
 | `doggywith_analfingeringANIMA` | analfingeringV1 | not stated |  | Download doggy with anal fingering / バックでアナル指入れ (ANIMA) v1.0, a LORA for Anima. 1 file: doggywith_analfingerin | [link](https://civitai.com/models/2676899?modelVersionId=3005705) |
+| `double-barrel-paizuri-2-anima` | not stated | not stated |  |  |  |
+| `forced-handjob-woman-s-hand-on-penis-man-s-anima` | not stated | not stated |  |  |  |
+| `gay-69-anima` | not stated | not stated |  |  |  |
+| `gay-sucked-and-fucked-concept-anima` | not stated | not stated |  |  |  |
+| `giant-dom-il-fantasy-sex-concept-anima` | not stated | not stated |  |  |  |
+| `giant-dom-il-fantasy-sex-concept-anima-2` | not stated | not stated |  |  |  |
+| `giant-dom-il-fantasy-sex-concept-anima-3` | not stated | not stated |  |  |  |
+| `giant-dom-il-fantasy-sex-concept-anima-4` | not stated | not stated |  |  |  |
 | `golfcourse_sexANIMA` | golfcoursesex | not stated |  | Download golf course sex / ゴルフ場でのセックス (ANIMA) outdoors sex v1.0, a LORA for Anima. 1 file: golfcourse_sexANIMA | [link](https://civitai.com/models/2688629?modelVersionId=3018826) |
 | `mcb-cowgirl-anima` | not stated | not stated |  |  |  |
 | `mcb-greyscale-bondage-anima` | not stated | not stated |  |  |  |
+| `multiple-penetration-vaginal-anal-anima` | not stated | not stated |  |  |  |
+| `multiple-penetration-vaginal-anal-oral-anima` | not stated | not stated |  |  |  |
 | `nursing_handjob_anima10` | not stated | not stated |  |  |  |
+| `pov-bondage-chair-illustious-animagine-sd1-anima` | not stated | not stated |  |  |  |
 | `sex-pee-leak-peeing-during-sex-concept-anima` | not stated | not stated |  |  |  |
+| `sex-toy-in-preparation-anima-2` | not stated | not stated |  |  |  |
+| `spraying-cum-from-pussy-anima` | not stated | not stated |  |  |  |
+| `stealth-hidden-sex-netorare-netorase-conce-anima` | not stated | not stated |  |  |  |
+| `tsuzuhara-kozue-hypnosfuck-anima` | not stated | not stated |  |  |  |
+| `urethral-fingering-ill-anima` | not stated | not stated |  |  |  |
 | `ヨガ教室でセックス yoga sex ANIMA - v1.0 - yoga_sex` | not stated | not stated |  |  |  |

@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — style
 
-1750 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+1947 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -172,7 +172,7 @@
 | `[Style] Fellatrix [Illustrious-XL]` | F3LL4TR1X | 0.7-1.0 | 920 | Trained on Anima-Illustrious XL Anima trigger:@fellatrix Advised strength:0.7-1.0 Illustrious Trigger:F3LL4TR1 | [link](https://civitai.com/models/1903810?modelVersionId=2154919) |
 | `seishoujo-yoshiten-bible-black-gaiden-kanz-ill` | bible_black_gaiden_kanzenhan | 1 | 908 | The model I think is fairly self explanatory. Works fine at a strength of 1. Previews made with novaFurryXL_il | [link](https://civitai.com/models/1114521?modelVersionId=1252418) |
 | `otochichi-2011-2018-femdom-style-eas-chara-ill` | Otochichi_(classic), eas, 1girl, solo, silver hair, black headband, red eyes, bl | not stated | 904 | Trained on the work of Japanese hentai artist Otochichi between approximately 2011-2018. Otochichi has been pr | [link](https://civitai.com/models/1672711?modelVersionId=1893274) |
-| `Bernin - Femdom Style - Illustrious - Bernin_-_Femdom_Style` | bernin | not stated | 902 | Trained on the work of Bernin, a NSFW/hentai artist, by request. Support their original content: https://berni | [link](https://civitai.com/models/1720596?modelVersionId=1947135) |
+| `bernin-femdom-style-ill` | bernin | not stated | 902 | Trained on the work of Bernin, a NSFW/hentai artist, by request. Support their original content: https://berni | [link](https://civitai.com/models/1720596?modelVersionId=1947135) |
 | `puranpuman-riimu-is-down-for-anything-douj-ill` | riimuisdownforanythingil | 1 | 901 | The model I think is fairly self explanatory. THE UNIVERSAL BUTTOCKS CLAUSE PermaLicense Agreement v1.69 By do | [link](https://civitai.com/models/1559109?modelVersionId=1764295) |
 | `akabur-witch-trainer-hermione-granger-char-ill` | wtchtrnr | 1 | 889 | The model I think is fairly self explanatory. Works well at a strength of 1. -Small edit = LoRA downloaded fil | [link](https://civitai.com/models/1360793?modelVersionId=2311724) |
 | `pvc-figure-style-for-asanagi-s-work-for-xl-ill` | asanagi-figure, cum on figure | 1.1 | 887 | 2024/12/25 update: use highfix or ADetailer if character's face get blurry or twisted. Recommand Weight: 1.1 ~ | [link](https://civitai.com/models/869628?modelVersionId=2387479) |
@@ -182,7 +182,7 @@
 | `dragged-away-by-leg-dragging-away-il-sd-ill` | Dragged away by leg | not stated | 861 | Drag away your favorite character by their leg. Have fun! | [link](https://civitai.com/models/2191821?modelVersionId=2468369) |
 | `sei-shoujo-style-zilient-ill-2` | not stated | 0.7-1.0 | 850 | Based on the art of 聖 少女 (Sei Shoujo) Weight 0.7-1.0 works well. Tested on AutismMix and Prefect Illustrious X | [link](https://civitai.com/models/517891?modelVersionId=1449231) |
 | `tokimachi-eisei-femdom-style-ill` | tokimachi_eisei | not stated | 841 | Trained on the work of Tokimachi Eisei, a NSFW/hentai artist. This work is titled as "Femdom Style" because th | [link](https://civitai.com/models/1789129?modelVersionId=2024693) |
-| `Herencia - Femdom Style - Illustrious - Herencia_-_Femdom_Style` | herencia | not stated | 838 | Trained on the illustrations of the Japanese hentai circle "Herencia," well known for their femdom-focused 'Pr | [link](https://civitai.com/models/1610383?modelVersionId=1822429) |
+| `herencia-femdom-style-ill` | herencia | not stated | 838 | Trained on the illustrations of the Japanese hentai circle "Herencia," well known for their femdom-focused 'Pr | [link](https://civitai.com/models/1610383?modelVersionId=1822429) |
 | `hard-degenerate-style-ill` | etarah | not stated | 835 | 💰Style Model Commissions Here -> CLICK ME 🖼️More Images on my Patreon -> CLICK ME 📧Join my Discord -> CLICK ME | [link](https://civitai.com/models/2119414?modelVersionId=2397555) |
 | `kyouko-karamare-tsuma-no-kyouko-urakan-art-ill` | Kyouko, black hair, black eyes, ponytail, mature female | not stated | 826 | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/1409440?modelVersionId=1593302) |
 | `strap-on-girls-by-aixplosion-ilxl-pdxl-ill` | str4p0n, strap-on, dildo at viewer, horse dildo, animal penis, hand on own penis | 1.4 | 822 | Women Exercising Their Second Amendment Rights Recommended Weight Illustrious: 1.4 Recommended Weight Pony: 1. | [link](https://civitai.com/models/900009?modelVersionId=1532753) |
@@ -232,7 +232,7 @@
 | `odenden-etori-yuuya-there-s-just-no-way-a-ill` | ore_saimin_appli | 1 | 654 | The model I think is fairly self explanatory. Works fine at a strength of 1. Previews made with novaFurryXL_il | [link](https://civitai.com/models/1146495?modelVersionId=1289442) |
 | `nakamura-regura-style-ill` | nakamuraxd | not stated | 650 | Hello and welcome! Hope you like my loras! Feel free to give me a review and upload your images! Your support  | [link](https://civitai.com/models/2015843?modelVersionId=2281435) |
 | `dmitrys-style-ill-2` | by dmitrys | not stated | 649 | SDXL LoRA trained with Civit-AI trainer for illustrious trained checkpoints / merges. The LoRA trained on the  | [link](https://civitai.com/models/987684?modelVersionId=1106489) |
-| `2vs Siina Tai - Femdom Style - Illustrious - 2vs__Siina_Tai_-_Femdom_Style` | 2vs | not stated | 648 | Trained on the illustrations of the Japanese hentai circle "2vs", with the primary illustrator being Siina Tai | [link](https://civitai.com/models/1620131?modelVersionId=1833545) |
+| `2vs-siina-tai-femdom-style-ill` | 2vs | not stated | 648 | Trained on the illustrations of the Japanese hentai circle "2vs", with the primary illustrator being Siina Tai | [link](https://civitai.com/models/1620131?modelVersionId=1833545) |
 | `illustriousxl-joel-jurion-aka-jjfrenchie-s-ill` | jjurion | not stated | 645 | Model trained on 73 images of Joel Jurion aka JJFrenchie style artworks. Only tested on Plant Milk (Coconut) b | [link](https://civitai.com/models/1528947?modelVersionId=1729884) |
 | `yuzuki-yukari-ai-vocaloid6-v6-ill` | yuzuki_yukari_v6, 1girl, Collared tie, black tie, white dress, black frills, bla | not stated | 645 | SAMPLE <LORA>->Body--Underwear-Etc-------------------------------------------- <lora:YuzukiYukariV6_Anime_IL_V | [link](https://civitai.com/models/1851413?modelVersionId=2095227) |
 | `the-amanoja9-style-ill` | th34m4n0j49 | not stated | 644 | A lora based on the works of a living legend called The Amanoja9, maker of 2d masterpieces about newhalf, futa | [link](https://civitai.com/models/1101180?modelVersionId=1850158) |
@@ -296,7 +296,7 @@
 | `enokiya-eno-the-spirit-of-candid-individua-ill` | Enokiya | 1 | 564 | The model I think is fairly self explanatory. https://vocaroo.com/1dCKgpymuk1M Back to my devilish tricks. Wor | [link](https://civitai.com/models/2335855?modelVersionId=2627515) |
 | `gura-nyuuto-style-ill` | g0r4nyuut0, vintage anime | not stated | 564 | A Lora based on the works of an artist called Gura Nyuuto, an old school artist focused on females, futanari a | [link](https://civitai.com/models/1229050?modelVersionId=1860060) |
 | `hbo-henkuma-no-hou-ga-zutto-mae-kara-suki-ill` | nohougazuttomaekarasukidattanonidoujinstyleil | 1 | 564 | The model I think is fairly self explanatory. THE UNIVERSAL BUTTOCKS CLAUSE -  PermaLicense Agreement v1.69 By | [link](https://civitai.com/models/1738548?modelVersionId=1967566) |
-| `Kuraren Su - Femdom Style - Illustrious - Kuraren_Su_-_Femdom_Style` | kuraren_su | not stated | 561 | Trained on the work of Japanese hentai artist Kuraren Su. This work is titled as "Femdom Style" because the im | [link](https://civitai.com/models/1626341?modelVersionId=1840723) |
+| `kuraren-su-femdom-style-ill` | kuraren_su | not stated | 561 | Trained on the work of Japanese hentai artist Kuraren Su. This work is titled as "Femdom Style" because the im | [link](https://civitai.com/models/1626341?modelVersionId=1840723) |
 | `shiwasu-no-okina-style-ill` | by_shiwasu | not stated | 561 | Shiwasu no Okina Style Artist style | [link](https://civitai.com/models/1938484?modelVersionId=2193972) |
 | `fully-peeled-banana-il-ill` | banana, Banane | not stated | 557 | banana (object) for Illustrious Trigger: banana, Banane The second trigger word is german, it is not "Banane"  | [link](https://civitai.com/models/2282665?modelVersionId=2569084) |
 | `susan-steel-style-ill` | SusanSteelQuiron, superhero, muscular female | 0.7 - 1.4 | 557 | 👑 Susan Steel Style - Illustrious - LORA 👑  ⚙️🔧Model base: Illustrious ______________ 📝🌟 Trigger: SusanSteelQu | [link](https://civitai.com/models/1292861?modelVersionId=1459044) |
@@ -328,9 +328,9 @@
 | `girls-girls-girls-myosuki-style-ill` | my0s0k1 | not stated | 505 | A lora based on the works of the Group Myosuki, makers of a visual novel about a dude that is "forced" to mana | [link](https://civitai.com/models/1844532?modelVersionId=2087376) |
 | `hoyhoy-colo-weekend-shagger-rush-blue-arch-ill` | hoyh | 1 | 504 | The model I think is fairly self explanatory. https://vocaroo.com/1dCKgpymuk1M Back to my devilish tricks. Wor | [link](https://civitai.com/models/2266142?modelVersionId=2550772) |
 | `totemo-zako-sugoku-zako-doujin-omnibus-sty-ill` | Sugoku_Omnibus, Otouto_Ana_To, Kare_wa_Boku2, Kare_wa_Boku, Joshigakusei_o_Rachi | not stated | 502 | The model I think is fairly self explanatory. This ones a bit of an experiment on the Omnibus variants I do, b | [link](https://civitai.com/models/1113153?modelVersionId=1250899) |
-| `1407db09-a88b-4185-bdcf-7c135f144a57.TA_trained` | ly1m4ss-mt, light purple tentacles, Transparent tentacles, urethral insertion, b | not stated | 499 | The data comes from the work of LYMSS. If you like it, please support the original author: https://x.com/LYMSS | [link](https://civitai.com/models/1848475?modelVersionId=2091886) |
+| `lymss-tentacles-style-ill` | ly1m4ss-mt, light purple tentacles, Transparent tentacles, urethral insertion, b | not stated | 499 | The data comes from the work of LYMSS. If you like it, please support the original author: https://x.com/LYMSS | [link](https://civitai.com/models/1848475?modelVersionId=2091886) |
 | `wokada-style-hatsune-miku-art-ill` | wokada style, hatsune miku | not stated | 499 | Hatsune miku in the style of the author of Wokada. Base Model: Illustrious | [link](https://civitai.com/models/1069704?modelVersionId=1200672) |
-| `FUTADOM WORLD Style - IL v1.0 - FutaDom_World_Style_IL` | fut4d0m | not stated | 494 | A lora based on the works from a game called FutaDom World, a world controlled by futanari, a place where male | [link](https://civitai.com/models/944781?modelVersionId=1789006) |
+| `futadom-world-style-ill` | fut4d0m | not stated | 494 | A lora based on the works from a game called FutaDom World, a world controlled by futanari, a place where male | [link](https://civitai.com/models/944781?modelVersionId=1789006) |
 | `chinbotsu-style-xl-ill` | chinbotsu | not stated | 493 | Style of the Artist Chinbotsu | [link](https://civitai.com/models/1516319?modelVersionId=1715435) |
 | `PlumpBody_Style` | not stated | 0.35 - 0.45 | 491 | ■LoRA Description / Overview PlumpBody is a LoRA designed to create fuller, softer, and more voluptuous anime- | [link](https://civitai.com/models/2662729?modelVersionId=2989962) |
 | `il-manzai-sugar-artist-style-nsfw-style-ill` | ManzLss, futa with female,, animal penis, huge penis, veiny penis, huge testicle | 0.7-0.8 | 491 | Like my model? Review, like, and post an image! Hope you have a nice day! Thanks! Manzai Sugar artist style. F | [link](https://civitai.com/models/2445917?modelVersionId=2750116) |
@@ -403,7 +403,7 @@
 | `chiune-chiukorone-sugite-kivotos-o-horobos-ill` | sugitekivotosohoroboshitasenseidoujinstyleil, yuuka (blue archive) | 1 | 403 | The model I think is fairly self explanatory. THE UNIVERSAL BUTTOCKS CLAUSE -  PermaLicense Agreement v1.69 By | [link](https://civitai.com/models/1779820?modelVersionId=2014263) |
 | `chrome-inspired-by-hajime-sorayama-style-i-ill` | chrome, shiny skin, chrome clothing, chrome skin | 0.8-1 | 401 | Trained on NoobAI0.5 with 45 pictures. Best result with weight between : 0.8-1. Prompts : chrome, shiny skin,  | [link](https://civitai.com/models/1273601?modelVersionId=1436789) |
 | `inariya-inari-live-from-shimakaze-kun-s-ro-ill` | lfzr | 1 | 401 | The model I think is fairly self explanatory. https://vocaroo.com/1dCKgpymuk1M Back to my devilish tricks. Wor | [link](https://civitai.com/models/2103813?modelVersionId=2380131) |
-| `education - v1.0 - checkpoint-e66_s1320` | pinkjoe, femdom, long_hair_girl | not stated | 400 | femdom | [link](https://civitai.com/models/1884307?modelVersionId=2132822) |
+| `education-ill` | pinkjoe, femdom, long_hair_girl | not stated | 400 | femdom | [link](https://civitai.com/models/1884307?modelVersionId=2132822) |
 | `sexy-robot-hajime-sorayama-by-leaf-ill` | SexyRobot, no humans, robot, silver body, 1girl, | not stated | 400 | Recommended setting is 1 | [link](https://civitai.com/models/1196233?modelVersionId=1346914) |
 | `mmm-mon-milf-mix-ai-style-slop-ill` | MMM | not stated | 398 | Made an AI style for Milf Lover | [link](https://civitai.com/models/2520701?modelVersionId=2833088) |
 | `bunybunyboi-style-ill` | not stated | 0.3 - 0.4 | 397 | NoobAI 0.65 - 1.0 V-Pred Please, check the description, there is a little bit of useful information. Should al | [link](https://civitai.com/models/1144408?modelVersionId=1287092) |
@@ -1692,34 +1692,206 @@
 | `style-saki-temari-ume-kurachina-sumika-sen-ill` | gaku3d | not stated |  | Prompts - gaku3d Lora download (Free download access 7days) https://buymeacoffee.com/ccbbaaallery | [link](https://civitai.com/models/1343769?modelVersionId=1517558) |
 | `style-tomari-eri-natsume-eri-ill` | natsueri | not stated |  | Prompts - natsueri Lora download (Free download access 7days) https://buymeacoffee.com/ccbbaaa | [link](https://civitai.com/models/1300172?modelVersionId=1467495) |
 | `stylegongsunxufubotantaisui-xl` | heiqing, gongsun, xufu, botan, taisui | not stated |  | Prompts - heiqing Lora download (Free download access 7days) https://buymeacoffee.com/ccbbaaa | [link](https://civitai.com/models/1042064?modelVersionId=1356938) |
+| `100kcal-1micron-femdom-style-ill` | not stated | not stated |  |  |  |
+| `80s-vintage-style-xl` | not stated | not stated |  |  |  |
+| `Jairou_style_-_IL` | not stated | not stated |  |  |  |
 | `Kei Dirty Pair Manga - Commission LoRA Illustrious NSFW Support - v1.0 - KeiDP_illustrious_v1` | not stated | not stated |  |  |  |
 | `Yuri Dirty Pair Manga - Commission LoRA Illustrious NSFW Support - v1.0 - YuriDP_illustrious_v1` | not stated | not stated |  |  |  |
 | `agata-style4-xl` | Agata | not stated |  | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/874143?modelVersionId=2183465) |
+| `aleriia-v-aka-lerapi-art-style-ill` | not stated | not stated |  |  |  |
+| `aleriia-v-aka-lerapi-art-style-ill-2` | not stated | not stated |  |  |  |
+| `alice-wonder-oc-by-shirowalker-ill` | not stated | not stated |  |  |  |
+| `alp-amoral-island-jou-manga-style-ill` | not stated | not stated |  |  |  |
+| `andrew-tarusov-assorted-comic-style-blend-ill` | not stated | not stated |  |  |  |
+| `angelicalsofty-style-ill` | not stated | not stated |  |  |  |
 | `anime-imani-blackwood-oc-ill` | not stated | not stated |  |  |  |
+| `animeheart-v2-ill` | not stated | not stated |  |  |  |
 | `argonchann-style-ill` | not stated | not stated |  |  |  |
+| `artist-style-zenra-qq-ill` | not stated | not stated |  |  |  |
+| `artistia-divinestroke-style-ill` | not stated | not stated |  |  |  |
+| `assorted-doujin-style-blend-ill` | not stated | not stated |  |  |  |
+| `ataruman-artist-style-ill` | not stated | not stated |  |  |  |
+| `ayato-ayari-doujin-omnibus-style-compilati-ill` | not stated | not stated |  |  |  |
 | `belle-delphine-by-shadman-il-ill` | xbellex, pink hair, long hair, brown eyes, freckles | not stated |  | Download Belle Delphine by Shadman [Pony/IL] IL, a LORA for Illustrious. 1 file: shdmn-belle.safetensors (55 M | [link](https://civitai.com/models/712801?modelVersionId=1330109) |
+| `bigbig-style-chroma-boogu-ill` | not stated | not stated |  |  |  |
+| `bigbig-style-chroma-boogu-ill-2` | not stated | not stated |  |  |  |
+| `bigbig-style-chroma-boogu-xl` | not stated | not stated |  |  |  |
+| `bittercream-artist-style-ill` | not stated | not stated |  |  |  |
+| `bittercream-artist-style-ill-2` | not stated | not stated |  |  |  |
+| `bole-artist-style-ill` | not stated | not stated |  |  |  |
+| `brabustersystem-femdom-style-ill` | not stated | not stated |  |  |  |
+| `calamitail-assorted-doujin-blend-ill` | not stated | not stated |  |  |  |
+| `candy-fine-tmnt-comics-ill` | not stated | not stated |  |  |  |
+| `carnage-style-blood-gore-xl` | not stated | not stated |  |  |  |
+| `commission-jeneral-style-ill` | not stated | not stated |  |  |  |
 | `corruption-ntr-xl` | large breasts, elbow gloves, thighhighs, sex, 2boys, tongue out, from side, blur | not stated |  | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/2069153?modelVersionId=2341352) |
+| `cozywatercolor-style-ill` | not stated | not stated |  |  |  |
+| `cream3-14-doxy-sweet-sting-zootopia-doujin-ill` | not stated | not stated |  |  |  |
 | `creamycakez-old-style-ill` | not stated | not stated |  |  |  |
+| `cryterry11-artist-ill` | not stated | not stated |  |  |  |
 | `cuckold-xl` | threesome, facing away, faceless male, bald, back, cheating (relationship), neto | not stated |  | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/1961958?modelVersionId=2220739) |
+| `darabri-artist-style-ill` | not stated | not stated |  |  |  |
+| `darabri-artist-style-ill-2` | not stated | not stated |  |  |  |
+| `delta-9-artist-style-ill` | not stated | not stated |  |  |  |
+| `denchi-femdom-style-ill` | not stated | not stated |  |  |  |
 | `djeeta-granblue-fantasy-ill` | not stated | not stated |  |  |  |
+| `doskoinpo-noobaixl-v1-0-femdom-style-ill` | not stated | not stated |  |  |  |
+| `doskoinpo-noobaixl-v1-0-femdom-style-ill-2` | not stated | not stated |  |  |  |
+| `doxy-onta-artist-style-ill` | not stated | not stated |  |  |  |
+| `doxy-onta-early-years-style-ill` | not stated | not stated |  |  |  |
+| `doxy-onta-rock-bottom-girls-comic-style-ill` | not stated | not stated |  |  |  |
+| `doxy-onta-rock-bottom-girls-comic-style-ill-2` | not stated | not stated |  |  |  |
+| `doxy-onta-rock-bottom-girls-comic-style-ill-3` | not stated | not stated |  |  |  |
+| `doxy-style-ill` | not stated | not stated |  |  |  |
+| `doxy-style-ill-2` | not stated | not stated |  |  |  |
+| `doxy-super-mario-bros-image-set-style-ill` | not stated | not stated |  |  |  |
+| `dp1up-artist-style-ill` | not stated | not stated |  |  |  |
+| `echosaber-style-ill` | not stated | not stated |  |  |  |
+| `echosaber-style-v2-ill` | not stated | not stated |  |  |  |
+| `female-link-shindol-style-ill` | not stated | not stated |  |  |  |
+| `fujiya-honten-thomas-assorted-doujin-style-ill` | not stated | not stated |  |  |  |
+| `fuya-artist-style-ill` | not stated | not stated |  |  |  |
+| `fuya-artist-style-ill-2` | not stated | not stated |  |  |  |
 | `ganbang-nsfw-anime-style-xl` | not stated | not stated |  |  |  |
+| `gay-comic-ill` | not stated | not stated |  |  |  |
 | `general-adult-comic-style-v1-ill` | not stated | not stated |  |  |  |
+| `gin-shioyude-femdom-style-ill` | not stated | not stated |  |  |  |
+| `gujira-kawaii-shounen-wa-suki-desuka-manga-ill` | not stated | not stated |  |  |  |
+| `hardcore-bbc-ntr-concept-style-ill` | not stated | not stated |  |  |  |
+| `hardcore-bbc-ntr-concept-style-ill-2` | not stated | not stated |  |  |  |
 | `hatsune-miku-wokada-style-v0-2-ill` | not stated | not stated |  |  |  |
+| `heroine-soft-femdom-style-ill` | not stated | not stated |  |  |  |
+| `hitingmotia-artist-style-ill` | not stated | not stated |  |  |  |
+| `ikezaki-misa-omnibus-doujin-style-blend-ill` | not stated | not stated |  |  |  |
+| `il-v0-1-manhwa-style-censoring-request-ill` | not stated | not stated |  |  |  |
+| `inariya-inari-mesu-gao-complex-doujin-styl-ill` | not stated | not stated |  |  |  |
+| `inariya-inari-mesu-gao-complex-doujin-styl-ill-2` | not stated | not stated |  |  |  |
 | `izayoi-seishin-style-ill` | not stated | not stated |  |  |  |
+| `jairou-kozi-s-bus-tour-guide-doujin-art-st-ill` | not stated | not stated |  |  |  |
+| `jairou-style-ill-2` | not stated | not stated |  |  |  |
+| `jcm2-artstyle-ill` | not stated | not stated |  |  |  |
+| `jukusei-kakuzatou-sugarbt-assorted-doujin-ill` | not stated | not stated |  |  |  |
+| `kajin-man-kajinman-art-artist-style-v2-ill` | not stated | not stated |  |  |  |
 | `kapurikon-art-style-ill` | not stated | not stated |  |  |  |
+| `karuro-kun-artist-style-ill` | not stated | not stated |  |  |  |
+| `kikusa-peperon-style-ill` | not stated | not stated |  |  |  |
+| `kittew-style-by-muragee-ill` | not stated | not stated |  |  |  |
+| `kkoi-evelyn-orc-imageset-style-ill` | not stated | not stated |  |  |  |
+| `kobinbin-artist-style-ponyxl-ill` | not stated | not stated |  |  |  |
 | `korean-comic-offering-a-gentle-wife-jung-h-ill` | not stated | not stated |  |  |  |
+| `krekk0v-artist-style-ill` | not stated | not stated |  |  |  |
 | `kun-kotoba-style-ill` | not stated | not stated |  |  |  |
+| `kurimanjuu-femdom-style-ill` | not stated | not stated |  |  |  |
+| `kuroishi-ringo-femdom-style-ill` | not stated | not stated |  |  |  |
+| `kurono-taitsu-femdom-style-ill` | not stated | not stated |  |  |  |
+| `lara-croft-3d-by-wildeerstudio-ill` | not stated | not stated |  |  |  |
+| `lara-croft-3d-by-wildeerstudio-ill-2` | not stated | not stated |  |  |  |
+| `lewdcactus64-artist-style-ill` | not stated | not stated |  |  |  |
+| `lilith-taimanin-yukikaze-2-gamecg-style-ill` | not stated | not stated |  |  |  |
+| `lilith-taimanin-yukikaze-2-gamecg-style-ill-2` | not stated | not stated |  |  |  |
+| `mad8nana-artist-style-ponyxl-ill` | not stated | not stated |  |  |  |
+| `magnetus-artist-style-ill` | not stated | not stated |  |  |  |
+| `magnetus-artist-style-ill-2` | not stated | not stated |  |  |  |
+| `magnetus-artist-style-ill-3` | not stated | not stated |  |  |  |
+| `magnetus-artist-style-ill-4` | not stated | not stated |  |  |  |
+| `magnetus-artist-style-ill-5` | not stated | not stated |  |  |  |
+| `majenta-rose-succubus-t-g-d-gamecg-style-ill` | not stated | not stated |  |  |  |
+| `majenta-rose-succubus-t-g-d-gamecg-style-ill-2` | not stated | not stated |  |  |  |
+| `majenta-rose-succubus-t-g-d-gamecg-style-ill-3` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-1-style-mashup-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-18-style-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-19-style-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-20-style-pixel-ar-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-22-style-po-ju-in-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-3-femboy-style-ma-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-31-style-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-6-femboy-style-ma-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-8-femboy-style-ma-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-9-style-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-style-49-human-fe-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-style-53-furry-fe-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-style-54-furry-fe-ill` | not stated | not stated |  |  |  |
+| `malebolgia-custom-goober-style-57-femboy-c-ill` | not stated | not stated |  |  |  |
+| `mario-almanac-mario-metalslug-doujin-serie-ill` | not stated | not stated |  |  |  |
+| `martial-artist-seiyoku-ni-shoujiki-sugiru-ill` | not stated | not stated |  |  |  |
+| `mattsu-style-ill` | not stated | not stated |  |  |  |
+| `minamoto-mutton-femdom-style-ill` | not stated | not stated |  |  |  |
+| `minazuki-juuzou-gerupin-general-artist-sty-ill` | not stated | not stated |  |  |  |
+| `minority-kyou-wa-netorare-youbi-manga-styl-ill` | not stated | not stated |  |  |  |
+| `mrpotatoparty-lewdverse-1-ben-10-comic-sty-ill` | not stated | not stated |  |  |  |
 | `mrsadbat-modern-style-ill` | not stated | not stated |  |  |  |
 | `mrsadbat-new-style-ill` | not stated | not stated |  |  |  |
 | `mrsadbat-newer-style-ill` | not stated | not stated |  |  |  |
 | `mrsadbat-other-style-ill` | not stated | not stated |  |  |  |
 | `mrsadbat-style-ill` | not stated | not stated |  |  |  |
 | `my-style-ill` | not stated | not stated |  |  |  |
+| `nani-nani-ny-o-ph-style-ill` | not stated | not stated |  |  |  |
+| `negoroya-style-ill` | not stated | not stated |  |  |  |
+| `neku-oneneko-artist-style-ponyxl-ill` | not stated | not stated |  |  |  |
+| `niche-no-sacchi-femdom-style-ill` | not stated | not stated |  |  |  |
+| `noodlenood-assorted-doujin-style-blend-ill` | not stated | not stated |  |  |  |
 | `norman-rockwell-style-xl` | not stated | not stated |  |  |  |
+| `nova-style-ill` | not stated | not stated |  |  |  |
+| `null-nyanpyoun-artist-style-ill` | not stated | not stated |  |  |  |
+| `null-nyanpyoun-artist-style-ill-2` | not stated | not stated |  |  |  |
+| `null-nyanpyoun-artist-style-ill-3` | not stated | not stated |  |  |  |
+| `oda-non-assorted-doujin-style-blend-ill` | not stated | not stated |  |  |  |
+| `ogin-bara-style-princess-heart-link-kenki-ill` | not stated | not stated |  |  |  |
+| `ohigetan-assorted-doujin-artstyle-blend-ill` | not stated | not stated |  |  |  |
+| `ohigetan-assorted-doujin-artstyle-blend-ill-2` | not stated | not stated |  |  |  |
+| `onee-san-milf-park-juvenil-pornograph-by-k-ill` | not stated | not stated |  |  |  |
+| `onta-doxy-cross-platform-comic-style-ill` | not stated | not stated |  |  |  |
+| `onta-doxy-one-last-load-comic-style-ill` | not stated | not stated |  |  |  |
+| `otto-cubze-cubze-ocubze-femdom-style-ill` | not stated | not stated |  |  |  |
 | `owasobi-style-ill` | not stated | not stated |  |  |  |
+| `paint-lab-l-s-femdom-style-ill` | not stated | not stated |  |  |  |
+| `paint-lab-l-s-femdom-style-ill-2` | not stated | not stated |  |  |  |
+| `piririnegi-femdom-style-ill` | not stated | not stated |  |  |  |
+| `po-ju-artist-style-ill` | not stated | not stated |  |  |  |
+| `po-ju-assboy-2-doujin-style-ill` | not stated | not stated |  |  |  |
+| `po-ju-zappa-go-secret-journey-manga-style-ill` | not stated | not stated |  |  |  |
+| `po-ju-zappa-go-secret-journey-manga-style-ill-2` | not stated | not stated |  |  |  |
 | `princess-chiho-yukiyo-ichiya-monogatari-3-ill` | not stated | not stated |  |  |  |
+| `private-psycho-lessons-sara-iijima-anime-h-ill` | not stated | not stated |  |  |  |
+| `realdoll-style-ill` | not stated | not stated |  |  |  |
+| `rei-miyamoto-manga-highschool-of-the-dead-ill` | not stated | not stated |  |  |  |
+| `rei-miyamoto-manga-highschool-of-the-dead-ill-2` | not stated | not stated |  |  |  |
+| `rei-miyamoto-manga-highschool-of-the-dead-ill-3` | not stated | not stated |  |  |  |
+| `restrained-by-big-moster-with-four-arms-ill` | not stated | not stated |  |  |  |
+| `rga-style-matriarchal-size-difference-ill` | not stated | not stated |  |  |  |
+| `rikishivszombie-style-for-ill` | not stated | not stated |  |  |  |
+| `rnubo-femdom-style-ill` | not stated | not stated |  |  |  |
+| `sabudenego-artist-style-ill` | not stated | not stated |  |  |  |
+| `sadistic-alice-hiyokobanchou-femdom-style-ill` | not stated | not stated |  |  |  |
+| `sado-bu-femdom-style-ill` | not stated | not stated |  |  |  |
+| `sakura-no-tomoru-hi-e-artist-style-ill` | not stated | not stated |  |  |  |
 | `sakura-no-tomoru-hie-art-style-many-charac-ill` | not stated | not stated |  |  |  |
+| `saya-takagi-manga-highschool-of-the-dead-ill` | not stated | not stated |  |  |  |
+| `saya-takagi-manga-highschool-of-the-dead-ill-2` | not stated | not stated |  |  |  |
+| `saya-takagi-manga-highschool-of-the-dead-ill-3` | not stated | not stated |  |  |  |
+| `sb-style-brain-infusion-portable-checkpoin-ill` | not stated | not stated |  |  |  |
+| `sb-style-brain-infusion-portable-checkpoin-ill-2` | not stated | not stated |  |  |  |
+| `scarabb-artist-style-ill` | not stated | not stated |  |  |  |
+| `scolexxx-style-ill` | not stated | not stated |  |  |  |
 | `scorpion-sara-xl` | 1girl, solo, looking at viewer, blue eyes, blonde hair, jewelry, jacket, earring | not stated |  | Story https://www.kickstarter.com/projects/267062333/glorybound-erotic-dating-sim-visual-novel-18 Glorybound — | [link](https://civitai.com/models/1820948) |
+| `seiheki-master-femdom-style-ill` | not stated | not stated |  |  |  |
+| `selective-color-noir-black-and-white-color-xl` | not stated | not stated |  |  |  |
+| `shikuta-maru-style-v1-ill` | not stated | not stated |  |  |  |
+| `shindol-artist-style-ill` | not stated | not stated |  |  |  |
+| `shindol-metamorphosis-doujin-style-ill` | not stated | not stated |  |  |  |
+| `shindol-metamorphosis-doujin-style-ill-2` | not stated | not stated |  |  |  |
+| `shindol-style-ill` | not stated | not stated |  |  |  |
+| `shindol-style-ill-2` | not stated | not stated |  |  |  |
+| `shindol-style-ill-3` | not stated | not stated |  |  |  |
+| `shindol-tsf-monogatari-doujin-style-ill` | not stated | not stated |  |  |  |
+| `shizuka-marikawa-manga-highschool-of-the-d-ill` | not stated | not stated |  |  |  |
+| `shizuka-marikawa-manga-highschool-of-the-d-ill-2` | not stated | not stated |  |  |  |
+| `shizuka-marikawa-manga-highschool-of-the-d-ill-3` | not stated | not stated |  |  |  |
+| `shuffle-kozi-isekai-otokonoko-doujin-serie-ill` | not stated | not stated |  |  |  |
+| `siglk-artist-ill` | not stated | not stated |  |  |  |
+| `softwestern-style-ill` | not stated | not stated |  |  |  |
+| `starless-sei-shojou-style-ill` | not stated | not stated |  |  |  |
+| `starless-sei-shojou-style-ill-2` | not stated | not stated |  |  |  |
 | `style-amiya-kaltsit-w-rosmontis-chen-fumiz-ill` | not stated | not stated |  |  |  |
 | `style-aria-sunna-nangong-zenless-zone-zero-ill` | not stated | not stated |  |  |  |
 | `style-asa-natsume-mizu-no-iro-sora-no-iro-ill` | not stated | not stated |  |  |  |
@@ -1738,6 +1910,7 @@
 | `style-kiyora-tooko-misuzu-yachiyo-chizue-s-ill` | not stated | not stated |  |  |  |
 | `style-komichi-erika-kao-akebichan-no-sailo-ill` | not stated | not stated |  |  |  |
 | `style-kooh-arin-lucia-hana-spika-tiki-pang-ill` | not stated | not stated |  |  |  |
+| `style-masuda-style-ill` | not stated | not stated |  |  |  |
 | `style-renako-mai-ajisai-kaho-satsuki-watas-ill` | not stated | not stated |  |  |  |
 | `style-rias-akeno-asia-koneko-high-school-d-ill` | not stated | not stated |  |  |  |
 | `style-riize-seraiah-tsuyokute-new-saga-ill` | not stated | not stated |  |  |  |
@@ -1758,5 +1931,29 @@
 | `style-yakiyama-line-ill` | not stated | not stated |  |  |  |
 | `style-yuhi-sena-chroe-manaka-ayase-hanako-ill` | not stated | not stated |  |  |  |
 | `style-yumiko-seina-komi-rin-galspanic-s2-ill` | not stated | not stated |  |  |  |
+| `sweetedda-loki-femdom-style-ill` | not stated | not stated |  |  |  |
+| `sweetraspberry-femdom-style-ill` | not stated | not stated |  |  |  |
+| `t-e-project-t-femdom-style-ill` | not stated | not stated |  |  |  |
+| `tabisumika-artist-style-ill` | not stated | not stated |  |  |  |
+| `tabisumika-artist-style-ill-2` | not stated | not stated |  |  |  |
+| `tachibana-yuu-assorted-doujin-style-blend-ill` | not stated | not stated |  |  |  |
+| `takaoaya-yoppy-onee-sanseries-artstyle-ill` | not stated | not stated |  |  |  |
+| `tifa-lockhart-final-fantasy-final-fantasy-ill` | not stated | not stated |  |  |  |
+| `tmk-style-test-ill` | not stated | not stated |  |  |  |
+| `toonish-style-ill` | not stated | not stated |  |  |  |
+| `tyunre-style-ill` | not stated | not stated |  |  |  |
+| `umino-ryo-femdom-style-ill` | not stated | not stated |  |  |  |
+| `warabimochi-femdom-style-ill` | not stated | not stated |  |  |  |
+| `werid-style-ill` | not stated | not stated |  |  |  |
+| `westbeauty-style-ill` | not stated | not stated |  |  |  |
+| `wetblush-doxy-onta-tokifuji-laid-comic-sty-ill` | not stated | not stated |  |  |  |
 | `wyerframez-artstyle-ill` | WyerframeZ by | not stated |  | Artstyle 3D BLENDER V1 WyerframeZ | [link](https://civitai.com/models/2907016?modelVersionId=3287675) |
+| `yamahata-rian-femdom-style-ill` | not stated | not stated |  |  |  |
+| `yamamuro-momiji-femdom-style-ill` | not stated | not stated |  |  |  |
+| `yan-yam-style-ill` | not stated | not stated |  |  |  |
+| `yukimi-biyori-femdom-style-ill` | not stated | not stated |  |  |  |
+| `yuko-sagiri-manga-triage-x-ill` | not stated | not stated |  |  |  |
+| `yuko-sagiri-manga-triage-x-ill-2` | not stated | not stated |  |  |  |
+| `yuko-sagiri-manga-triage-x-ill-3` | not stated | not stated |  |  |  |
+| `yuruyakatou-assorted-doujin-style-blend-ill` | not stated | not stated |  |  |  |
 | `zenra-humiliation-game-cg-ill` | not stated | not stated |  |  |  |

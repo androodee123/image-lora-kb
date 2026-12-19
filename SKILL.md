@@ -9,20 +9,20 @@ description: >-
 
 # Skill: choose text-to-image LoRAs (Illustrious · SDXL · Pony · Anima · Krea2 · MOSS)
 
-Snapshot 2026-12-14. Describe NSFW factually, adults (18+) only. LoRAs flagged `minor_coded` (minor/school-age characters, age sliders) are for SFW renders only and never go in an NSFW stack.
+Snapshot 2026-12-19. Describe NSFW factually, adults (18+) only. LoRAs flagged `minor_coded` (minor/school-age characters, age sliders) are for SFW renders only and never go in an NSFW stack.
 
 ## Inventory at a glance
 
 | family | on Graydient | HF repo only (needs adding) | ingest candidates |
 |---|---:|---:|---:|
-| Illustrious / NoobAI (Illustrious-XL based) | 8859 | 14 | 5955 |
-| SDXL | 641 | 0 | 2055 |
-| Pony (Pony Diffusion XL) | 2178 | 7 | 1971 |
-| Anima | 6061 | 0 | 2676 |
-| Krea2 (detailed-krea2) | 5349 | 3 | 2999 |
-| MOSS (Moss Image / kromoss) | 1424 | 0 | 1567 |
+| Illustrious / NoobAI (Illustrious-XL based) | 10499 | 14 | 5777 |
+| SDXL | 641 | 0 | 2050 |
+| Pony (Pony Diffusion XL) | 2376 | 7 | 1966 |
+| Anima | 6402 | 0 | 2637 |
+| Krea2 (detailed-krea2) | 5502 | 3 | 2965 |
+| MOSS (Moss Image / kromoss) | 1514 | 0 | 1553 |
 
-**Recommend only LoRAs registered on Graydient** (files in HF `Octavian123/civit`, `civit2`, `civit3`, `private`). LoRAs found only in other Octavian123 HF repos are listed *flagged* as needing to be added to Graydient. Candidates (CivitAI/HF, not available) appear only as capped *Suggest ingest* lines.
+**Recommend only LoRAs registered on Graydient** (files in HF `Octavian123/civit`, `civit2`, `civit3`, `civit4`, `private`). LoRAs found only in other Octavian123 HF repos are listed *flagged* as needing to be added to Graydient. Candidates (CivitAI/HF, not available) appear only as capped *Suggest ingest* lines.
 
 **Never invent a trigger or a strength.** If a pick says `trigger not stated` or `strength not stated`, say so and tune on a short test render. Workflow defaults (e.g. 0.7 on detailed-krea2) are workflow rules, not per-file data.
 
@@ -51,32 +51,32 @@ Use this whenever someone hands you a draft prompt, a render to improve, or an i
 Worked examples with real slugs: `guides/prompt-matching.md`. The catalog is rebuilt weekly by `scripts/update.sh` (`scripts/build_semantic.py`), and `scripts/check_new.py` reports new/untagged LoRAs.
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-12-14)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-12-19)
 
-On Graydient: illustrious **8859** · sdxl **641** · pony **2178** · anima **6061** · krea2 **5349** · moss **1424**. Ingest candidates: illustrious 5955 · sdxl 2055 · pony 1971 · anima 2676 · krea2 2999 · moss 1567.
+On Graydient: illustrious **10499** · sdxl **641** · pony **2376** · anima **6402** · krea2 **5502** · moss **1514**. Ingest candidates: illustrious 5777 · sdxl 2050 · pony 1966 · anima 2637 · krea2 2965 · moss 1553.
 
 **Recently available (newest first, max 20):**
 
-- 2026-12-14 `concept-nipple-pull-pinching-anima` (anima/anatomy) — nipple pull, pinching, pinching another's nipples, pinching own nipples — https://civitai.com/models/2959217?modelVersionId=3352318
-- 2026-12-14 `floor-stock-ass-up-hogtie-anima` (anima/anatomy) — floor_stock_anima — https://civitai.com/models/2216324?modelVersionId=3513228
-- 2026-12-14 `penis-orament-anima` (anima/anatomy) — ppballbra, ppcover, ppsheath, ppsleeve — https://civitai.com/models/376863?modelVersionId=3426106
-- 2026-12-14 `dark-anus-anima` (anima/anatomy) — dark anus — https://civitai.com/models/3076326?modelVersionId=3506039
-- 2026-12-14 `hishizaki-shaia-angel-ender-hentai-angel-b-anima` (anima/character) — hishizaki shaia, mature female, 1girl, blonde hair, long hair, blue eyes, earrings, makeup, heart armlet, white swimsuit, white slingshot swimsuit, o-ring swimsuit, o-ring strap, halterneck, purple slingshot swimsuit, o-ring swimsuit, heart o-ring, slingshot swimsuit, crop top, purple shirt, turtleneck, highleg bikini, bikini bottom only — https://civitai.com/models/154919?modelVersionId=3505598
-- 2026-12-14 `maezono-chika-kenzen-living-a-healthy-life-anima` (anima/character) — Maezono Chika, gloves, necktie, bodysuit, nipple piercing, police uniform, — https://civitai.com/models/1728032?modelVersionId=3483346
-- 2026-12-14 `character-base-princess-peach-toadstool-pi-anima` (anima/character) — PRP34CH, (The Super Mario Movie 1-2), masterpiece, best quality, score_9, score_8, score_7, year 2025, newest, highres, absurdres, very aesthetic, 3d, rendered, cgi, scenery, long hair, blue eyes, blonde hair, earrings, eyelashes, lips, crown, mini crown, sphere earrings, long hair, blue eyes, blonde hair, earrings, eyelashes, lips, sphere earrings — https://civitai.com/models/3076402?modelVersionId=3506148
-- 2026-12-14 `ayako-kawai-hajimete-no-hitozuma-dragons-k-anima` (anima/character) — Ayako Kawai — https://civitai.com/models/3054515?modelVersionId=3508906
-- 2026-12-14 `edelyn-chaos-zero-nightmare-anima` (anima/character) — edelyn_czn, edelyn_outfit — https://civitai.com/models/3076101?modelVersionId=3505681
-- 2026-12-14 `mandy-vi-fan-inspired-character-anima` (anima/character) — trigger not stated — https://civitai.com/models/3076215?modelVersionId=3505880
-- 2026-12-14 `drinking-from-condom-anima` (anima/clothing) — holding used condom, arm up, cum trail, open mouth, tongue out, cum on tongue — https://civitai.com/models/2855244?modelVersionId=3224702
-- 2026-12-14 `slave-clothes-anima` (anima/clothing) — slave clothes, collar, chain, cuffs — https://civitai.com/models/2412529?modelVersionId=2960412
-- 2026-12-14 `cupless-body-harness-anima` (anima/clothing) — body harness, bondage outfit, crotchless harness, completely nude, pussy — https://civitai.com/models/2361372?modelVersionId=3045172
-- 2026-12-14 `rietta-s-slutty-nun-costume-il-anima` (anima/clothing) — slutty nun outfits, purple habit, penis-shaped earrings, choker with ♂, fishnets, pink one-piece swimsuit, sideless, backless, heart cutout, nipple cutout, detached sleeves, crotchless, thong, fishnets thighhighs,, praying, arms up, arms above head, — https://civitai.com/models/1623776?modelVersionId=3377335
-- 2026-12-14 `bow-bra-panties-lingerie-anima` (anima/clothing) — bow, lace, underwear, panties, side-tie panties, strappy bra — https://civitai.com/models/3076431?modelVersionId=3506188
-- 2026-12-14 `demoness-attire-anima` (anima/clothing) — corset,small breasts, nipples, cupless bikini, bridal gauntlets, spiked pauldron, spiked armlet, cowboy shot, short shorts, long eyelashes, puffy lips, blood from eyes, ponytail, holding a chainsaw, revving up a chainsaw, sadistic smile with open mouth, holding the chainsaw upright so it fits within the center of the image, skull \(symbol\), 1girl,solo, cowboy shot, glowing eyes, spikes, wearing edgDemoness, crown,, corset, nipples, cupless bikini, bridal gauntlets, spiked pauldron,asian, k-pop, spiked armlet, cowboy shot, short shorts, long eyelashes, puffy lips, blood from eyes, ponytail, holding a whip, 1girl,solo, cowboy shot, glowing eyes, spikes, wearing edgDemoness, crown,, armor, spiked armlet, cowboy shot, long eyelashes, puffy lips, blood from eyes, 1girl,solo, cowboy shot, glowing eyes, spikes, wearing edgDemoness, crown, lingerie, fingerless gloves, painted nails, barbed wire around waist, panties around one leg, exposed midriff, medium breasts, — https://civitai.com/models/3033873?modelVersionId=3447087
-- 2026-12-14 `artery-frontier-collection-2-anima` (anima/clothing) — AF_ArteryFrontier_FrostPanther,, large_breasts,skin_tight,joint,  bodysuit,mechanical_parts,  high_heels, — https://civitai.com/models/3050933?modelVersionId=3515126
-- 2026-12-14 `harem-anima` (anima/concept) — harem, multiple girls — https://civitai.com/models/1912095?modelVersionId=2922803
-- 2026-12-14 `plantvore-illus-anima` (anima/concept) — plantsex, pitcher plant, tentacle sex, vines, thorns, carnivorous plant — https://civitai.com/models/391106?modelVersionId=2980861
-- 2026-12-14 `goblin-ntr-anima` (anima/concept) — trigger not stated — https://civitai.com/models/3056392?modelVersionId=3476890
+- 2026-12-19 `silvana-anima` (anima/style) — @silvana — https://civitai.com/models/2627091
+- 2026-12-19 `balloons-round-breast-implants-v1-anima` (anima/anatomy) — breast implants — https://civitai.com/models/1975088?modelVersionId=3192655
+- 2026-12-19 `aletta-witch-of-eclipse-illustriousxl-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `anime-foot-sole-hosiery-specialty-v2-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `bimbo-body-bubble-butt-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `breast-smother-il-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `cock-vore-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `colored-glowing-testicles-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `concept-meme-balls-touching-take-your-pick-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `dakimakura-body-pillow-concept-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `eye-of-the-abyss-fumyr-epic-seven-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `fake-breasts-bolt-ons-v1-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `fake-breasts-bolt-ons-v3-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `foot-on-testicles-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `freaky-dicks-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `hand-in-cloth-illustriousmoss-image-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `high-caliber-penis-thick-base-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `high-caliber-penis-thick-base-v8387-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `milking-table-full-body-anima` (anima/anatomy) — trigger not stated
+- 2026-12-19 `musclematt-body-style-anima` (anima/anatomy) — trigger not stated
 
 **Newest ingest candidates from the weekly update (proposals only; max 10):**
 
@@ -593,7 +593,7 @@ Use an anatomy LoRA only if the base model draws the area poorly.
 
 - Suggest ingest: [[Flux/Pony] Perfect Full Round Breasts & Slim Waist](https://civitai.com/models/61099) (pony, 143,865 dl) — `busty breasts` · strength not stated — **downloads 143865 >= 2x best available (13926) in same family+category**
 - Suggest ingest: [Sagging Breasts](https://civitai.com/models/139131) (illustrious, 93,244 dl) — `sagging breasts`, `breasts apart` · strength `1.0` (stated) — **downloads 93244 >= 2x best available (13466) in same family+category**
-- Suggest ingest: [PornMaster-颜射，內射，精液滴下，精液，肛交後，做愛後-bukkake,creampie,cumdrip,cum,after an](https://civitai.com/models/96933) (illustrious, 77,853 dl) — `(realistic, real skin:1.2)`, `cum, bukkake, cum on her face`, `cum on glasses`, `creampie, cum in ass, cum in pussy, cum on crotch` · strength not stated — **downloads 77853 >= 2x best available (38542) in same family+category**
+- Suggest ingest: [Nipples XL](https://civitai.com/models/171014) (sdxl, 73,706 dl) — `oval nipples`, `puffy nipples`, `dark nipples`, `ghost nipples` · strength not stated — **downloads 73706 >= 2x best available (17643) in same family+category**
 
 ### 16. Penis, scrotum and futa anatomy
 
@@ -993,9 +993,9 @@ Use ONE position LoRA per image.
 - `ek-s-double-multi-anal-penetration-for-moss` — `double anal penetration`, `multiple anal penetration` · strength not stated · 1,045 dl · This is a dual anal / multi anal penetration lora for MOSS image Trained on 309 photo, comic and car · [source](https://civitai.com/models/3029814?modelVersionId=3441670)
 - `after-sex-creampie-concept-flux-2-klein-9b-moss` — `After Sex Creampie`, `Cum oozing out of pussy` · strength not stated · 630 dl · Built on pornographic images of thick creampie. This model replicates the image of a girl having thi · [source](https://civitai.com/models/1741619?modelVersionId=3507739)
 
-- Suggest ingest: [PornMaster-颜射，內射，精液滴下，精液，肛交後，做愛後-bukkake,creampie,cumdrip,cum,after an](https://civitai.com/models/96933) (illustrious, 77,853 dl) — `(realistic, real skin:1.2)`, `cum, bukkake, cum on her face`, `cum on glasses`, `creampie, cum in ass, cum in pussy, cum on crotch` · strength not stated — **downloads 77853 >= 2x best available (38542) in same family+category**
 - Suggest ingest: [Mating press](https://civitai.com/models/90532) (pony, 61,812 dl) — `mating press` · strength not stated — **downloads 61812 >= 2x best available (8495) in same family+category**
 - Suggest ingest: [Upright straddle sex front view](https://civitai.com/models/82128) (sdxl, 59,134 dl) — `1boy, sex, hetero, upright straddle, straddling, girl on top` · strength `1.0` (stated) — **downloads 59134 >= 2x best available (7022) in same family+category**
+- Suggest ingest: [Doggystyle face down](https://civitai.com/models/124027) (pony, 55,360 dl) — `top-down bottom-up`, `from behind`, `ass`, `doggystyle` · strength not stated — **downloads 55360 >= 2x best available (14402) in same family+category**
 
 ### 29. Cum, fluids and aftermath
 
@@ -1029,7 +1029,7 @@ Use ONE position LoRA per image.
 
 - Suggest ingest: [NSFW POV All In One SDXL (Realistic/Anime/WD14 - 74MB Version Availabl](https://civitai.com/models/144203) (sdxl, 222,847 dl) — `blowjob`, `butterfly sex`, `cumshot`, `doggy style` · strength `0.5 - 0.8` (stated) — **downloads 222847 >= 2x best available (1779) in same family+category**
 - Suggest ingest: [Bukkake / excessive cum](https://civitai.com/models/109745) (pony, 105,734 dl) — `excessive cum` · strength not stated — **downloads 105734 >= 2x best available (14402) in same family+category**
-- Suggest ingest: [PornMaster-颜射，內射，精液滴下，精液，肛交後，做愛後-bukkake,creampie,cumdrip,cum,after an](https://civitai.com/models/96933) (illustrious, 77,853 dl) — `(realistic, real skin:1.2)`, `cum, bukkake, cum on her face`, `cum on glasses`, `creampie, cum in ass, cum in pussy, cum on crotch` · strength not stated — **downloads 77853 >= 2x best available (38542) in same family+category**
+- Suggest ingest: [Cumflood](https://civitai.com/models/18665) (illustrious, 36,366 dl) — `cumallover`, `cumflooding`, `fillingpool`, `hyperejaculation` · strength not stated — **downloads 36366 >= 2x best available (9653) in same family+category**
 
 ### 30. Solo, masturbation and fingering
 
@@ -1057,7 +1057,6 @@ Use ONE position LoRA per image.
 - `base-fingering-masturbation-moss` — `f1ng3r1ng	she is masturbating with fingers in pussy`, `see notes` · strength not stated · 679 dl · tired of tame weak masturbation visuals? this lora focuses on showing not just 'fingers in pussy' bu · [source](https://civitai.com/models/3057259?modelVersionId=3478152)
 - `deep-throat-dildo-gag-moss` — `deep throating deepdilgag`, `dildo gag strapped into throat`, `bulging throat` · strength not stated · 642 dl · Generates big, thick cock gags in the subject's throat. Currently only trained on a pool of female i · [source](https://civitai.com/models/2383141?modelVersionId=3425010)
 
-- Suggest ingest: [Multiple Boys - Concept](https://civitai.com/models/1431750) (illustrious, 23,068 dl) — `<lora:multiple-boys-v9-illustriousxl-lora-nochekaiser:1>, multiple boy` · strength `1.0` (stated) — **downloads 23068 >= 2x best available (9653) in same family+category**
 - Suggest ingest: [仕込みローター/ vibrator under clothes(ILL,pony)](https://civitai.com/models/534430) (illustrious, 19,900 dl) — `vibrator under clothes`, `remote control vibrator`, `vibrator in thighhighs` · strength not stated — **downloads 19900 >= 2x best available (9653) in same family+category**
 
 ### 31. BDSM, bondage and restraints

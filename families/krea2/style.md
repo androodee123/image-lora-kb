@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — style
 
-1300 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+1317 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -1299,12 +1299,29 @@
 | `pink-vomit-krea2` | not stated | not stated |  | Sometimes all a BITCH needs is gemstones and Satan. Rhinestones are relics. Lace is a veil. Glitter is the off | [link](https://civitai.com/models/3045209?modelVersionId=3461815) |
 | `80s-movie-poster-krea2` | not stated | not stated |  |  |  |
 | `aesthetic-amateur-photo-krea2` | aesthetic amateur photo krea2 | 1 |  | Another amateur photo LoRA aimed at making images feel more realistic and closer to everyday smartphone or soc | [link](https://civitai.com/models/689192?modelVersionId=3180950) |
+| `ahageao49-artist-style-krea2` | not stated | not stated |  |  |  |
+| `amanda-amy-90s-inspired-college-girls-dual-krea2` | not stated | not stated |  |  |  |
 | `andr01d-style-krea2` | andr01dstyle | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `andr01d-style-krea2-v2` | andr01dstyle | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `bree-betty-90s-inspired-college-girls-dual-krea2` | not stated | not stated |  |  |  |
+| `caricature-one-by-stx-krea2` | not stated | not stated |  |  |  |
+| `city-worlds-dark-cyberpunk-krea2` | not stated | not stated |  |  |  |
+| `city-worlds-dark-cyberpunk-krea2-2` | not stated | not stated |  |  |  |
+| `claire-lynn-90s-inspired-college-girls-dua-krea2` | not stated | not stated |  |  |  |
+| `comic-book-print-style-krea2` | not stated | not stated |  |  |  |
 | `dmilf-by-dgirls-multiple-females-krea2` | not stated | not stated |  |  |  |
+| `gokusai-candy-pop-anime-art-krea2` | not stated | not stated |  |  |  |
+| `grunge-anime-style-mrw-krea2` | not stated | not stated |  |  |  |
+| `john-northa-style-cartoon-nsfw-comics-for-krea2` | not stated | not stated |  |  |  |
+| `kawaii-chibi-pop-anime-style-krea2` | not stated | not stated |  |  |  |
+| `kr2-sekali-p-style-krea2` | not stated | not stated |  |  |  |
+| `liu2e3ing-artist-style-krea2` | not stated | not stated |  |  |  |
+| `magma00-style-krea2` | not stated | not stated |  |  |  |
 | `mimasaka-hideaki-krea2` | h1deak1m1masaka | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `neo-graffiti-anime-sticker-tattoo-krea2` | not stated | not stated |  |  |  |
 | `norman-rockwell-style-krea2` | not stated | not stated |  |  |  |
 | `rjbstyle-krea2` | rjbstyle | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `sbsdv-style-prototype-krea2` | not stated | not stated |  |  |  |
 | `style-gptimage-2-krea2` | not stated | not stated |  |  |  |
 | `suze-randall-krea2` | suze_randall_style | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `suze_randall_style-krea2-v1e02` | not stated | not stated |  |  |  |

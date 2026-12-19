@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — nsfw-act
 
-67 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+69 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -69,5 +69,7 @@
 | `mr-piglets-chavettes-and-essex-women-for-moss` | not stated | not stated | 67 | You don't have to like the LoRa, but you can show your appreciation for the work put into it with a thumbs-up  | [link](https://civitai.com/models/3028633?modelVersionId=3440043) |
 | `kaori-variable-geo-v7869-moss` | 1990s style,, K@0r1Y | not stated | 58 | K@0r1Y, glasses, striped shirt, pencil skirt, stockings | [link](https://civitai.com/models/3063432?modelVersionId=3487869) |
 | `better-cum-moss` | not stated | not stated |  |  |  |
+| `cohf-cum-on-her-face-moss` | not stated | not stated |  |  |  |
 | `huge-anal` | not stated | not stated |  |  |  |
 | `mcb-greyscale-bondage-moss` | not stated | not stated |  |  |  |
+| `pegging-moss-2` | not stated | not stated |  |  |  |

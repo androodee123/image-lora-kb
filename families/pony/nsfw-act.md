@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — nsfw-act
 
-275 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+333 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -283,5 +283,63 @@
 | `ggg-mixed-blowjobs-pony` | ggg mixed blowjobs pony | not stated | 29 | Pony ver | [link](https://civitai.com/models/2513452?modelVersionId=3282915) |
 | `scarlet-skips-pony` | scarlet skips, pink hair, medium hair, wavy hair, hair bow, blue bow, blue eyes, | not stated | 19 | Why just make Scarlet skip rope? Have her do whatever you want. Have fun! | [link](https://civitai.com/models/2909398?modelVersionId=3290667) |
 | `stepped-on-penis-pony` | not stated | not stated | 17 |  | [link](https://civitai.com/models/2730497?modelVersionId=3069621) |
+| `4-armed-partner-dom-sub-fantasy-sex-concep-pony` | not stated | not stated |  |  |  |
+| `4-armed-partner-dom-sub-fantasy-sex-concep-pony-2` | not stated | not stated |  |  |  |
+| `4-armed-partner-dom-sub-fantasy-sex-concep-pony-3` | not stated | not stated |  |  |  |
+| `4-armed-partner-dom-sub-fantasy-sex-concep-pony-4` | not stated | not stated |  |  |  |
+| `4-armed-partner-dom-sub-fantasy-sex-concep-pony-5` | not stated | not stated |  |  |  |
 | `Viper Pose Femdom Cunnilingus Pony - v1.0 - viper` | not stated | not stated |  |  |  |
+| `after-sex-pose-hiiro-h-pony` | not stated | not stated |  |  |  |
+| `anal-beads-pony` | not stated | not stated |  |  |  |
+| `anal-cereal-bowl-by-aixplosion-for-pony` | not stated | not stated |  |  |  |
+| `anal-faucet-pony` | not stated | not stated |  |  |  |
+| `anal-rose-pony` | not stated | not stated |  |  |  |
+| `anal-speculum-pony` | not stated | not stated |  |  |  |
 | `bondage-queen-kate-kate-curtis-pony` | not stated | not stated |  |  |  |
+| `bridge-sex-position-girl-on-top-cowgirl-pony` | not stated | not stated |  |  |  |
+| `bridge-sex-position-girl-on-top-cowgirl-pony-2` | not stated | not stated |  |  |  |
+| `concept-autofellatio-futa-pony` | not stated | not stated |  |  |  |
+| `cum-dildo-pony` | not stated | not stated |  |  |  |
+| `double-penetration-male-on-top-and-down-pony` | not stated | not stated |  |  |  |
+| `fellatio-and-anal-fingering-v1-pony` | not stated | not stated |  |  |  |
+| `female-masturbation-pony` | not stated | not stated |  |  |  |
+| `female-masturbation-top-down-bottom-up-pony` | not stated | not stated |  |  |  |
+| `femdom-cunnilingus-trap-cunnilingus-pony` | not stated | not stated |  |  |  |
+| `flaccid-after-cum-xl-pony` | not stated | not stated |  |  |  |
+| `gay-bathhouse-sauna-sex-club-vibes-pony` | not stated | not stated |  |  |  |
+| `gay-bathhouse-sauna-sex-club-vibes-pony-2` | not stated | not stated |  |  |  |
+| `giantess-fellatio-blowjob-pony` | not stated | not stated |  |  |  |
+| `giantess-fellatio-blowjob-pony-2` | not stated | not stated |  |  |  |
+| `giantess-fellatio-blowjob-pony-3` | not stated | not stated |  |  |  |
+| `head-between-breasts-missionary-motorboat-pony` | not stated | not stated |  |  |  |
+| `head-between-breasts-missionary-motorboat-pony-2` | not stated | not stated |  |  |  |
+| `huge-anal-speculum-pony` | not stated | not stated |  |  |  |
+| `long-distance-masturbation-pony` | not stated | not stated |  |  |  |
+| `male-masturbators-pony` | not stated | not stated |  |  |  |
+| `male-spread-legs-anal-fingering-masturbati-pony` | not stated | not stated |  |  |  |
+| `masturbation-with-dildo-object-insertion-pony` | not stated | not stated |  |  |  |
+| `multiple-male-masturbation-pony` | not stated | not stated |  |  |  |
+| `mutual-masturbation-wan-pony` | not stated | not stated |  |  |  |
+| `mutual-masturbation-wan-pony-2` | not stated | not stated |  |  |  |
+| `nipple-tweak-and-handjob-ruined-orgasms-pony` | not stated | not stated |  |  |  |
+| `nipple-tweak-and-handjob-ruined-orgasms-pony-2` | not stated | not stated |  |  |  |
+| `orc-fuck-monsters-need-love-too-pony` | not stated | not stated |  |  |  |
+| `pornmaster-bukkake-creampie-cumdrip-cum-af-pony` | not stated | not stated |  |  |  |
+| `pornmaster-double-penetrationtriple-penetr-pony` | not stated | not stated |  |  |  |
+| `pornmaster-squirting-female-ejaculation-pu-pony` | not stated | not stated |  |  |  |
+| `pov-bondage-chair-remake-pony` | not stated | not stated |  |  |  |
+| `pov-bondage-chair-remake-pony-2` | not stated | not stated |  |  |  |
+| `princess-carry-fellatio-blowjob-pony` | not stated | not stated |  |  |  |
+| `princess-carry-fellatio-blowjob-pony-2` | not stated | not stated |  |  |  |
+| `recorder-recorder-masturbation-concept-pony` | not stated | not stated |  |  |  |
+| `sex-toy-shop-lesbian-action-pony` | not stated | not stated |  |  |  |
+| `sitting-on-lap-femdom-handjob-anal-fingeri-pony` | not stated | not stated |  |  |  |
+| `solo-anal-fingering-ponyxl-xl-pony` | not stated | not stated |  |  |  |
+| `solo-anal-masturbation-ponyxl-xl-pony` | not stated | not stated |  |  |  |
+| `stuck-in-wall-pegging-femdom-pony` | not stated | not stated |  |  |  |
+| `suction-cup-shower-dildo-suck-and-fuck-pony` | not stated | not stated |  |  |  |
+| `thick-cum-pony` | not stated | not stated |  |  |  |
+| `upside-down-self-dildo-fucking-with-feet-p-pony` | not stated | not stated |  |  |  |
+| `urethral-penetration-pony` | not stated | not stated |  |  |  |
+| `urethral-penetration-pony-2` | not stated | not stated |  |  |  |
+| `wooden-horse-femdom-bondage-pony` | not stated | not stated |  |  |  |

@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — style
 
-512 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+528 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -515,10 +515,26 @@
 | `il-6-in-1-yoshikazu-yasuhiko-mobile-suit-g-moss` | Yoshikazu Yasuhiko Style, watercolor \(medium\), Amuro Ray, Char Aznable, Sayla  | not stated | 33 | Help fuel my passion! Even $1 makes a difference. ☕ https://ko-fi.com/flyx3 让我保持创作热情，付费款/隐藏款模型可以在 爱发电 获取~ (202 | [link](https://civitai.com/models/1481958?modelVersionId=3516541) |
 | `drid-style-moss` | not stated | not stated | 15 | Style similar to Drid's | [link](https://civitai.com/models/3083267?modelVersionId=3516563) |
 | `russian-fashion-from-90s-by-dizzy-moss` | Russiangirlsfrom90 | not stated |  | Russian Fashion from 90s/ Perestroyka | [link](https://civitai.com/models/3054871?modelVersionId=3474768) |
+| `12003-2864095-2026-11-27-imageset-style-moss` | not stated | not stated |  |  |  |
+| `80s-cyberpunk-movie-moss` | not stated | not stated |  |  |  |
+| `80s-vintage-style-moss` | not stated | not stated |  |  |  |
 | `andr01d-style` | not stated | not stated |  |  |  |
 | `artist-kanzarin-moss` | not stated | not stated |  |  |  |
+| `diathorn-style-moss` | not stated | not stated |  |  |  |
 | `hana-kazari-artist-styles-moss` | not stated | not stated |  |  |  |
+| `hoyhoy-colo-weekend-shagger-rush-doujin-st-moss` | not stated | not stated |  |  |  |
+| `magma00-style-moss` | not stated | not stated |  |  |  |
+| `milf-hunter-in-another-world-art-style-moss` | not stated | not stated |  |  |  |
+| `nai-style-moss` | not stated | not stated |  |  |  |
 | `puddingtiger-style-moss` | not stated | not stated |  |  |  |
+| `raikageart-artist-style-moss` | not stated | not stated |  |  |  |
 | `retro-sweeties-moss` | not stated | not stated |  |  |  |
+| `sachinama-karryn-s-prison-gamecg-style-moss` | not stated | not stated |  |  |  |
+| `sakimichan-style-moss` | not stated | not stated |  |  |  |
 | `sekali-p-style-moss` | not stated | not stated |  |  |  |
+| `smollaicuties-ai-style-moss` | not stated | not stated |  |  |  |
+| `starworks-assorted-2016-2011-gamecg-style-moss` | not stated | not stated |  |  |  |
 | `suze-moss` | not stated | 0.1 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `tg-girls-anime-moss-2` | not stated | not stated |  |  |  |
+| `ultra-mature-style-moss` | not stated | not stated |  |  |  |
+| `unkai-daraku-style-moss` | not stated | not stated |  |  |  |

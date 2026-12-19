@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — character
 
-1431 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+1443 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -1415,17 +1415,24 @@
 | `big-dick-girl-krea2` | BigDickGirlRK | 1 | 9 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3028230?modelVersionId=3439512) |
 | `roxy-migurdia-kr2-krea2` | Roxy, Roxy, blue hair, long hair, braid, bangs, blue eyes,, Roxy, blue hair, lon | not stated | 9 | Roxy is a thin young Migurd woman of short height with pale skin and long, blue, water colored hair and eyes o | [link](https://civitai.com/models/2945943?modelVersionId=3335819) |
 | `ai-cosplayer-krea2` | ai cosplayer krea2 | not stated |  | Download ai cosplayer v1.1, a LORA for Krea 2. 1 file: ai_cosplayer_krea2_3270441_epoch_7.safete… (218 MB). Pu | [link](https://civitai.com/models/2892580?modelVersionId=3271511) |
+| `ai-influencer-hannah-not-a-real-person-krea2` | not stated | not stated |  |  |  |
 | `andybara-krea2` | beardedandr | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `barb-a-90s-inspired-college-girl-character-krea2` | not stated | not stated |  |  |  |
 | `bella-not-a-real-person-krea2` | not stated | not stated |  |  |  |
 | `belledelphine-krea2` | b3ll3d3lphin | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `diffuseddamsel-s-luna-trans-woman-krea2` | not stated | not stated |  |  |  |
 | `emma-character-krea2` | not stated | not stated |  |  |  |
 | `erica-krea2` | erica krea2 | not stated |  | Download Erica Erica - V1, a LORA for Krea 2. 1 file: K2-Er1caV1.safetensors (218 MB). Published Sep 1, 2026.  | [link](https://civitai.com/models/2906029?modelVersionId=3286455) |
+| `flannel-girl-krea2` | not stated | not stated |  |  |  |
 | `gillianxyoung-krea2` | GillianXYoung | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `gmoe-aino-krea2` | gmoe-Aino | not stated |  | gmoe-Aino fictional character, LoRA made up of generated images Character Profile Name: Aino Age: 24 Nationali | [link](https://civitai.com/models/2873265?modelVersionId=3246538) |
 | `greta-ai-model-krea2` | not stated | not stated |  |  |  |
 | `jennypoussin-krea2` | j3nnyp0ussin | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `jess-ai-girl-krea2` | not stated | not stated |  |  |  |
+| `koko-amari-retro-gyaru-character-krea2` | not stated | not stated |  |  |  |
+| `komal-a-90s-inspired-college-girl-characte-krea2` | not stated | not stated |  |  |  |
+| `lily-character-kr2-krea2` | not stated | not stated |  |  |  |
+| `lily-character-kr2-krea2-2` | not stated | not stated |  |  |  |
 | `linda-character-krea2` | not stated | not stated |  |  |  |
 | `linsey-krea2` | l1nseydmck | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `mandy-gta-vi-character-krea2` | not stated | not stated |  |  |  |
@@ -1434,8 +1441,13 @@
 | `mcb-core-krea2-v1` | mcbcore | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
 | `melancholy-girl-krea2` | not stated | not stated |  |  |  |
 | `mixed-race-model-krea2` | not stated | not stated |  |  |  |
+| `oc-original-character-goggle-man-krea2` | not stated | not stated |  |  |  |
 | `perfect-girl-krea2` | not stated | not stated |  |  |  |
 | `remy-character-krea2` | not stated | not stated |  |  |  |
+| `ruby-dasher-reindeer-girl-original-charact-krea2` | not stated | not stated |  |  |  |
+| `sigrid-varg-gothic-viking-girl-original-ch-krea2` | not stated | not stated |  |  |  |
 | `skinny-woman-krea2` | not stated | not stated |  |  |  |
 | `stacy-moran-krea2` | st4ceymoran | not stated |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `tank-girl-jamie-hewlett-punk-comic-style-krea2` | not stated | not stated |  |  |  |
+| `woman-withtongue-in-cheek-krea2` | not stated | not stated |  |  |  |
 | `xochitzin-ximenez-krea2` | Xochitzin, Mexican girl, Latina, Brown Skin, Tan Skin, Brown Eyes, Black Hair,me | not stated |  | Here is another OC Latina character. Her name is Xochitzin Ximenez. This character is purely an AI creation an | [link](https://civitai.com/models/2874488?modelVersionId=3248048) |

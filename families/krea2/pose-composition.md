@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — pose-composition
 
-149 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+154 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -154,6 +154,11 @@
 | `add-intricate-composition-krea2` | endlesspossibilities | not stated | 66 | this lora is meant to bring a lot of details and complexity. some use cases: from shield and weapon details, l | [link](https://civitai.com/models/739343?modelVersionId=3407505) |
 | `snofs-nsfw-lower-rank-krea2` | not stated | not stated | 42 | all credits go to SNOFS https://civitai.red/models/1972981/snofs-sex-nudes-other-fun-stuff @ https://civitai.r | [link](https://civitai.com/models/3052077?modelVersionId=3471000) |
 | `kreaclassicframing` | not stated | not stated | 9 | Unlock 3 premium checkpoints + the entire LoRA Lab with the Event Horizon Pass — just $20/month, and everythin | [link](https://civitai.com/models/2958510?modelVersionId=3354171) |
+| `add-sexy-pose-krea2-2` | not stated | not stated |  |  |  |
+| `bow-pose-krea2` | not stated | not stated |  |  |  |
+| `class37-pov-stomp-krea2` | not stated | not stated |  |  |  |
 | `endoscopicview-krea2-v1-e10` | not stated | not stated |  |  |  |
+| `gay-69pose-krea2` | not stated | not stated |  |  |  |
 | `mcb-photospread-krea2` | not stated | not stated |  |  |  |
+| `retro-film-90s-disposable-camera-look-krea2` | not stated | not stated |  |  |  |
 | `toilet-hidden-camera-krea2` | cepai | not stated |  | Download 厕拍-Toilet Hidden camera-Lora v1.0, a LORA for Krea 2. 1 file: krea2_cepai_lora.safetensors (448 MB).  | [link](https://civitai.com/models/2919523?modelVersionId=3303124) |

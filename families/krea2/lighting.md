@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — lighting
 
-131 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+133 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -139,4 +139,6 @@
 | `pixxie-retro-neon-edition-krea2` | Pixxi3 | not stated | 48 | Based on a previous design of my character Pixxie. I abandoned the design because I couldn’t reliably prompt f | [link](https://civitai.com/models/3055235?modelVersionId=3475270) |
 | `mcb-neon-krea2` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light-krea2` | not stated | not stated |  |  |  |
+| `realism-rush-photoreal-skin-light-krea2` | not stated | not stated |  |  |  |
+| `realism-rush-photoreal-skin-light-krea2-2` | not stated | not stated |  |  |  |
 | `shadow-circuit-style-for-krea2` | not stated | not stated |  |  |  |

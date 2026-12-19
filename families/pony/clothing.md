@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — clothing
 
-317 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+324 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -322,6 +322,13 @@
 | `briefs-pony` | bbri | not stated | 23 | sometimes these briefs are nice on women | [link](https://civitai.com/models/3022180?modelVersionId=3431755) |
 | `discovery-mirror-verse-armor-star-trek-pony` | mdiscou | not stated | 23 |  | [link](https://civitai.com/models/2924932?modelVersionId=3309691) |
 | `pilgrim-pony` | pgrim | not stated | 22 | yar harvest time | [link](https://civitai.com/models/3037327?modelVersionId=3451533) |
+| `backless-panties-goofy-ai-pony` | not stated | not stated |  |  |  |
+| `ball-bra-ea-goofy-ai-pony` | not stated | not stated |  |  |  |
+| `cosplay-photoshoot-pony` | not stated | not stated |  |  |  |
+| `cutting-panties-concept-pony` | not stated | not stated |  |  |  |
+| `dildo-under-panties-pony` | not stated | not stated |  |  |  |
+| `glass-buttplug-pony` | not stated | not stated |  |  |  |
+| `penis-plus-cockring-piercing-veins-pump-pi-pony` | not stated | not stated |  |  |  |
 | `red-cockring-pony` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v3-14-pony-xl` | not stated | not stated |  |  |  |
 | `stretched-nipple-piercing-v4-pony-xl` | not stated | not stated |  |  |  |

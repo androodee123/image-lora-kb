@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — utility
 
-92 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+99 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -102,3 +102,10 @@
 | `hyper-balls-and-penis-testlora-v2-ill` | not stated | not stated | 36 | mainly for gigantic hyper balls and penis | [link](https://civitai.com/models/3068664?modelVersionId=3496112) |
 | `hyper-cumfilled-balls-v1-ill` | hyper_cumfilled_balls, | not stated | 23 | im still working on this lora. if your able too get a better out put for a image plz share with me so i can po | [link](https://civitai.com/models/3065263?modelVersionId=3489883) |
 | `hyper-balls-and-penis-testlora-ill` | not stated | not stated | 22 | mainly for gigantic hyper balls and penis | [link](https://civitai.com/models/3068664?modelVersionId=3494632) |
+| `hyper-dual-gape-concept-illustriousxl-ill` | not stated | not stated |  |  |  |
+| `hyper-sagging-testicles-ill` | not stated | not stated |  |  |  |
+| `hyper-sagging-testicles-ill-2` | not stated | not stated |  |  |  |
+| `hyper-sperm-concept-noob-ill` | not stated | not stated |  |  |  |
+| `hyper-sperm-concept-noob-pony` | not stated | not stated |  |  |  |
+| `hyper-sperm-concept-noob-pony-2` | not stated | not stated |  |  |  |
+| `penis-dildo-size-slider-ill` | not stated | not stated |  |  |  |

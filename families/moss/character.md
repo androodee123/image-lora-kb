@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — character
 
-178 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+185 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -181,4 +181,11 @@
 | `gojo-satoru-jujutsu-kaisen-moss` | not stated | not stated | 35 | A LoRA trained on 600 pieces of material can better restore the character image in specific scenarios (the off | [link](https://civitai.com/models/3045646?modelVersionId=3462406) |
 | `deepseek-whale-girl-moss` | dafeiyu | not stated | 33 | **DeepSeek 娘「大肥鱼」/ 鲸鱼娘 —— 穿女仆装、长着兽耳和鲸鱼尾巴的少女** 基于 [MOSS-Image](https://huggingface.co/OpenMOSS-Team/MOSS-Image- | [link](https://civitai.com/models/3050927?modelVersionId=3469543) |
 | `riko-ichinose-from-ran-sem-v3-moss` | #RanSem#-Riko-Ichinose, single mole under mouth, blonde hair, brown eyes, long h | not stated | 33 | Riko Ichinose from Ran Sem https://www.animecharactersdatabase.com/characters.php?id=22746 caution This Lora m | [link](https://civitai.com/models/3052106?modelVersionId=3515603) |
+| `ariel-fictional-character-moss` | not stated | not stated |  |  |  |
+| `character-base-aunt-cass-style-dezmall-big-moss` | not stated | not stated |  |  |  |
+| `character-base-elsa-slim-style-dezmall-fro-moss` | not stated | not stated |  |  |  |
+| `character-imagen-base-bulma-style-cyberboi-moss` | not stated | not stated |  |  |  |
+| `character-imagen-base-chel-style-cyberboi-moss` | not stated | not stated |  |  |  |
+| `character-imagen-base-courtney-ingrid-babc-moss` | not stated | not stated |  |  |  |
 | `mcbcore-moss` | mcbcore | 0.8 |  | Andrew's private LoRA (identity/style/anatomy helper). |  |
+| `rosaria-thorny-benevolence-genshin-impact-moss` | not stated | not stated |  |  |  |

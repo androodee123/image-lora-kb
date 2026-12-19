@@ -1,6 +1,6 @@
 # MOSS (Moss Image / kromoss) — utility
 
-40 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+43 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -43,4 +43,7 @@
 | `3d-skingrad-slider-moss` | not stated | not stated | 92 | This Slider LoRA is designed to control the skin shading (3D rendering) of anime-style characters. caution For | [link](https://civitai.com/models/3049827?modelVersionId=3468108) |
 | `realistic-hyper-muscular-arms-flux-moss` | not stated | not stated | 90 | Oversized/Hyper muscular arms. Use trigger words: "hyper muscular arms" The model will create massively oversi | [link](https://civitai.com/models/1101505?modelVersionId=3455054) |
 | `skin-highlight-boost-slider-moss` | not stated | not stated | 83 | This Slider LoRA is designed to control the skin highlights on anime-style characters. caution For this Slider | [link](https://civitai.com/models/3049849?modelVersionId=3468136) |
+| `detail-slider-moss` | not stated | not stated |  |  |  |
 | `nipple-areola-size-slider-moss` | not stated | not stated |  |  |  |
+| `nipple-color-slider-light-dark-nipples-moss` | not stated | not stated |  |  |  |
+| `penis-real-diffusion-turbo-moss` | not stated | not stated |  |  |  |

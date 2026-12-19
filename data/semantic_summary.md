@@ -1,23 +1,23 @@
 # Semantic LoRA catalog summary
 
-Built 2026-12-14 by `scripts/build_semantic.py` from `data/loras.jsonl`, the AIOps library snapshot and the ingest plans. Only LoRAs with an explicit loli/shota/underage-type term in their own name, triggers or tags (or a forbidden identity) are excluded. 2290 entries are kept but flagged `minor_coded` (canonically minor/school-age characters, age sliders/de-aging, ingest-review safety skips, or a child term in the description): the matcher offers them only for SFW prompts and never stacks them with NSFW/anatomy LoRAs. 15187 entries are marked `nsfw`.
+Built 2026-12-19 by `scripts/build_semantic.py` from `data/loras.jsonl`, the AIOps library snapshot and the ingest plans. Only LoRAs with an explicit loli/shota/underage-type term in their own name, triggers or tags (or a forbidden identity) are excluded. 2299 entries are kept but flagged `minor_coded` (canonically minor/school-age characters, age sliders/de-aging, ingest-review safety skips, or a child term in the description): the matcher offers them only for SFW prompts and never stacks them with NSFW/anatomy LoRAs. 16328 entries are marked `nsfw`.
 
 | family | entries | on Graydient | own (onemoreepoch) | no trigger | with semantic tags |
 |---|---:|---:|---:|---:|---:|
-| illustrious | 17828 | 17204 | 53 | 3466 | 16894 |
-| anima | 6940 | 6858 | 39 | 1368 | 6471 |
-| krea2 | 6149 | 6032 | 99 | 1951 | 5745 |
-| moss | 2461 | 2443 | 20 | 611 | 1867 |
+| illustrious | 19487 | 18847 | 53 | 5121 | 18180 |
+| anima | 7284 | 7200 | 39 | 1711 | 6690 |
+| krea2 | 6303 | 6185 | 99 | 2105 | 5847 |
+| moss | 2551 | 2533 | 20 | 701 | 1910 |
 | sdxl | 642 | 641 | 0 | 300 | 418 |
-| pony | 6731 | 6676 | 2 | 1276 | 6345 |
+| pony | 6928 | 6873 | 2 | 1474 | 6514 |
 | flux | 255 | 229 | 5 | 72 | 229 |
 | zimage | 182 | 174 | 0 | 47 | 151 |
 | qwen | 67 | 66 | 0 | 35 | 63 |
 | chroma | 15 | 14 | 0 | 3 | 13 |
-| unknown | 175 | 34 | 0 | 142 | 143 |
-| **total** | 41445 | 40371 | 218 | 9271 | 38339 |
+| unknown | 183 | 34 | 0 | 150 | 150 |
+| **total** | 43897 | 42796 | 218 | 11719 | 40165 |
 
-Entries per semantic category: subject/character 20612, concept/intent 19109, clothing/outfit 10728, expression 2914, object/prop 5546, pose/action/camera 6025, style/medium 24688, anatomy 17264.
+Entries per semantic category: subject/character 21062, concept/intent 20118, clothing/outfit 10872, expression 2933, object/prop 5864, pose/action/camera 6339, style/medium 24955, anatomy 17734.
 
 Excluded while building: explicit minor term / forbidden identity in name/triggers/tags 16, intermediate epoch (final kept) 316, KB excluded (explicit minor term / forbidden identity / not a LoRA) 47.
 

@@ -1,6 +1,6 @@
 # Anima — quality-detail
 
-86 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+92 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -96,3 +96,9 @@
 | `enhanced-environment-miniature-island-ee-4-anima` | intricate environment | not stated | 68 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3047132?modelVersionId=3464318) |
 | `enhanced-environment-desert-ee-100-anima` | intricate environment | not stated | 66 | Tag: intricate environment This LORA is for enhancing the environment in a genetated image | [link](https://civitai.com/models/3075855?modelVersionId=3505311) |
 | `andrd_peekaboostring-anima-000012.TA_trained` | not stated | not stated |  |  |  |
+| `enhanced-environment-alien-planet-magnific-anima` | not stated | not stated |  |  |  |
+| `enhanced-environment-alien-planet-magnific-anima-2` | not stated | not stated |  |  |  |
+| `enhanced-environment-future-city-cyberpunk-anima` | not stated | not stated |  |  |  |
+| `enhanced-environment-future-city-monumenta-anima` | not stated | not stated |  |  |  |
+| `enhanced-environment-kitchen-modern-europe-anima` | not stated | not stated |  |  |  |
+| `enhanced-environment-orbital-station-ee-11-anima` | not stated | not stated |  |  |  |

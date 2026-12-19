@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — style
 
-275 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+289 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -282,4 +282,18 @@
 | `style-takagi-urushi-tsubaki-iori-sazanka-m-pony` | yamamoto | not stated |  |  | [link](https://civitai.com/models/1091325?modelVersionId=1225681) |
 | `style-totori-rorona-cuderia-meruru-mimi-lu-pony` | kishida, totori, rorona, cuderia, meruru, mimi, lulua | not stated |  |  | [link](https://civitai.com/models/1109422?modelVersionId=1246508) |
 | `style-yayoi-hibiki-iori-haruka-ritsuko-tak-pony` | tsurui | not stated |  |  | [link](https://civitai.com/models/976973?modelVersionId=1094124) |
+| `artist-style-zenra-qq-pony` | not stated | not stated |  |  |  |
+| `jairou-kozi-s-bus-tour-guide-doujin-art-st-pony` | not stated | not stated |  |  |  |
+| `jairou-s-poochie-series-doujin-artstyle-re-pony` | not stated | not stated |  |  |  |
+| `kobenidou-artstyle-pixiv-etc-pony` | not stated | not stated |  |  |  |
+| `kobinbin-artist-style-ponyxl-pony` | not stated | not stated |  |  |  |
+| `lara-croft-3d-by-wildeerstudio-pony` | not stated | not stated |  |  |  |
+| `mad8nana-artist-style-ponyxl-pony` | not stated | not stated |  |  |  |
+| `martial-artist-seiyoku-ni-shoujiki-sugiru-pony` | not stated | not stated |  |  |  |
+| `mattsu-style-pony` | not stated | not stated |  |  |  |
 | `miku-hatsune-wokada-s-style-v0-1-pony` | not stated | not stated |  |  |  |
+| `neku-oneneko-artist-style-ponyxl-pony` | not stated | not stated |  |  |  |
+| `shindol-style-pony` | not stated | not stated |  |  |  |
+| `shindol-style-pony-2` | not stated | not stated |  |  |  |
+| `takaoaya-yoppy-onee-sanseries-artstyle-pony` | not stated | not stated |  |  |  |
+| `xil-jairou-style-pony` | not stated | not stated |  |  |  |

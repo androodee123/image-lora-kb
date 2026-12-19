@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — anatomy
 
-311 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+342 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -315,9 +315,40 @@
 | `hair-slicked-backwards-pony` | not stated | not stated | 25 |  | [link](https://civitai.com/models/3017203?modelVersionId=3425259) |
 | `sea-hag-popeye-pony` | pshag | not stated | 19 | use the provided prompts in the images | [link](https://civitai.com/models/2914725?modelVersionId=3297414) |
 | `Prominent-clitoris_epoch_10-pony` | not stated | not stated |  |  |  |
+| `ass-smother-against-wall-face-in-ass-pony` | not stated | not stated |  |  |  |
+| `ass-smother-against-wall-face-in-ass-pony-2` | not stated | not stated |  |  |  |
+| `balloons-round-breast-implants-pony` | not stated | not stated |  |  |  |
+| `balloons-round-breast-implants-pony-2` | not stated | not stated |  |  |  |
+| `balloons-round-breast-implants-pony-3` | not stated | not stated |  |  |  |
+| `balls-with-ridges-pony` | not stated | not stated |  |  |  |
+| `bimbo-body-bubble-butt-pony` | not stated | not stated |  |  |  |
+| `breast-contest-pony` | not stated | not stated |  |  |  |
+| `breast-contest-pony-2` | not stated | not stated |  |  |  |
+| `breasts-against-glass-head-between-breasts-pony` | not stated | not stated |  |  |  |
+| `breasts-pressing-horny-models-pony` | not stated | not stated |  |  |  |
 | `clrscantchair-pony` | not stated | not stated |  |  |  |
+| `concept-meme-balls-touching-take-your-pick-pony` | not stated | not stated |  |  |  |
+| `futa-ball-testicles-grab-pony` | not stated | not stated |  |  |  |
 | `futa-taker-pov-concept-pony` | not stated | not stated |  |  |  |
+| `futadom-world-style-pony` | not stated | not stated |  |  |  |
+| `head-between-breasts-concept-for-pony` | not stated | not stated |  |  |  |
+| `huge-fake-lips-illustrios-flux-pony` | not stated | not stated |  |  |  |
+| `leg-between-thighs-thigh-against-crotch-pony` | not stated | not stated |  |  |  |
+| `looking-pleasured-face-mleonheart-version-pony` | not stated | not stated |  |  |  |
+| `meat-shield-human-cock-sleeve-fanny-packin-pony` | not stated | not stated |  |  |  |
+| `meat-shield-human-cock-sleeve-fanny-packin-pony-2` | not stated | not stated |  |  |  |
+| `musclematt-body-style-pony` | not stated | not stated |  |  |  |
+| `musclematt-body-style-pony-2` | not stated | not stated |  |  |  |
 | `nipple_extender2-pony` | not stated | not stated |  |  |  |
+| `no-testicles-pony` | not stated | not stated |  |  |  |
+| `penis-pump-milking-machine-penis-dick-cock-pony` | not stated | not stated |  |  |  |
+| `penis-urethral-insertion-pony` | not stated | not stated |  |  |  |
+| `penis-urethral-insertion-pony-2` | not stated | not stated |  |  |  |
+| `pump-it-penis-pumping-pony` | not stated | not stated |  |  |  |
+| `realistic-pussy-detailer-experimental-pony` | not stated | not stated |  |  |  |
+| `realistic-pussy-detailer-experimental-pony-2` | not stated | not stated |  |  |  |
+| `spread-pussy-with-speculum-exoscope-pony` | not stated | not stated |  |  |  |
+| `spread-pussy-with-speculum-exoscope-pony-2` | not stated | not stated |  |  |  |
 | `MCB_hands_pony_epoch_10` **[HF only]** | not stated | not stated |  |  |  |
 | `Marie-pussyplayground_v3_epoch_12-pony` **[HF only]** | not stated | not stated |  |  |  |
 | `mcb-pussy-helper_epoch_10-pony` **[HF only]** | not stated | not stated |  |  |  |

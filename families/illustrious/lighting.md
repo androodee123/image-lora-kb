@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — lighting
 
-69 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+72 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -79,3 +79,6 @@
 | `space-age-farming-background-ad-ill` | SpAgFa, agriculture | 0.6 to 1.15 | 27 | This is a NoobAI lora for Space Age style farming backgrounds.  A weight of 0.6 to 1.15 works well with this w | [link](https://civitai.com/models/2952642?modelVersionId=3344248) |
 | `mcb-neon-ill` | not stated | not stated |  |  |  |
 | `mcb-ray-of-light-ill` | not stated | not stated |  |  |  |
+| `poppenheim-kamisyakujii-yubeshi-shadow-wor-ill` | not stated | not stated |  |  |  |
+| `portal-fleshlight-ill` | not stated | not stated |  |  |  |
+| `stlye-hwaran-miranda-neon-soline-kim-hyung-ill` | not stated | not stated |  |  |  |

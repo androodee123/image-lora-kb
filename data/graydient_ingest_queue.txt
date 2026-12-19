@@ -50,7 +50,6 @@ https://civitai.com/models/927305
 https://civitai.com/models/200251
 https://civitai.com/models/195519
 https://civitai.com/models/468146
-https://civitai.com/models/96933
 https://civitai.com/models/1098033
 https://civitai.com/models/960593
 https://civitai.com/models/723360
@@ -237,7 +236,6 @@ https://civitai.com/models/485121
 https://civitai.com/models/377097
 https://civitai.com/models/362837
 https://civitai.com/models/105328
-https://civitai.com/models/1431750
 https://civitai.com/models/213206
 https://civitai.com/models/130049
 https://civitai.com/models/422657
@@ -298,3 +296,5 @@ https://civitai.com/models/7624
 https://civitai.com/models/2299086
 https://civitai.com/models/137296
 https://civitai.com/models/126879
+https://civitai.com/models/132578
+https://civitai.com/models/308237

@@ -1,6 +1,6 @@
 # Anima — style
 
-2352 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+2444 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -442,7 +442,7 @@
 | `shinori-style-nsfw-anima` | sinor1 | 1.0 | 316 | ~✦~ shinori Style ~✦~ Trigger word: sinor1 Recommended strength: 1.0 — 0.8 ~✦~ If you like this model, [follow | [link](https://civitai.com/models/3056507?modelVersionId=3477051) |
 | `shiny-foot-style-illustriousxl-anima` | shiny_foot_style, shiny skin, sweaty feet, foot focus, barefoot, | 0.8 | 316 | best weight at 0.8 basic prompt : shiny_foot_style, shiny skin, sweaty feet, foot focus, barefoot, | [link](https://civitai.com/models/1813811?modelVersionId=3329391) |
 | `stevencarsn-3d-style-anima` | @stevencarsn | 0.9 - 1.0 | 315 | 🎨 Style LoRA Weight : 0.9 - 1.0 Trigger : @stevencarsn ⚠️ Support the original artist / Removal on request. ht | [link](https://civitai.com/models/3018259?modelVersionId=3426638) |
-| `gay_comic_anima_epoch_10` | comic,, 3boys+,, bottomless, completely nude, masturbation, object insertion, ma | not stated | 314 | Situations that lead to men having sex! This LORA will create a one page manga depicting a sexual scene betwee | [link](https://civitai.com/models/1411402?modelVersionId=3093636) |
+| `gay-comic-anima` | comic,, 3boys+,, bottomless, completely nude, masturbation, object insertion, ma | not stated | 314 | Situations that lead to men having sex! This LORA will create a one page manga depicting a sexual scene betwee | [link](https://civitai.com/models/1411402?modelVersionId=3093636) |
 | `style-mix-slider-for-anima` | style mix slider for anima | not stated | 314 | Concept slider LoRA for Anima This model is designed to apply LoRA to a base model in order to produce a consi | [link](https://civitai.com/models/2860423?modelVersionId=3248603) |
 | `mistress-kanan-is-devilishly-easy-anime-st-anima` | not stated | 0.8 | 313 | Mistress Kanan is Devilishly Easy Weight: 0.8 Trigger word: anime coloring Recommended Checkpoint: Anima | [link](https://civitai.com/models/2993142?modelVersionId=3394290) |
 | `spammayo-style-anima` | SpamMayo | not stated | 313 | SpamMayo さんのスタイルLORAです。 https://x.com/spmy0495 ローカルや、CIVITAI以外での利用はしないで下さい。 削除の申し入れや、問題があれば削除します。 | [link](https://civitai.com/models/2996100?modelVersionId=3398009) |
@@ -655,7 +655,7 @@
 | `art-of-jaguar-anima` | not stated | not stated | 235 | Lora for Illustrios trained to generate images similar to Art of Jaguar style.  Trigger word: 4rtj4gu4r | [link](https://civitai.com/models/1372817?modelVersionId=3010195) |
 | `dimension-blank-s-style-anima` | not stated | not stated | 235 | 感谢Dimension Blank大佬的同意 这是两种风格 无触发词 多多返图 使用前记得关注他的pixivDimension Blank - pixiv Thanks to Dimension Blank for ag | [link](https://civitai.com/models/2962424?modelVersionId=3389154) |
 | `haruki-style-characters-anima` | No style tag needed, Character tags in description (too many to list here) | not stated | 235 | Finally done with the Anima version - took a lot of work and experimenting to get it right. If you like the mo | [link](https://civitai.com/models/2735105?modelVersionId=3304828) |
-| `Aroma Sensei - 1.0-anima - aroma sensei` | not stated | not stated | 234 | A style LoRA trained on the style of the artist aroma sensei | [link](https://civitai.com/models/1686829?modelVersionId=3250729) |
+| `aroma-sensei-v0729-anima` | not stated | not stated | 234 | A style LoRA trained on the style of the artist aroma sensei | [link](https://civitai.com/models/1686829?modelVersionId=3250729) |
 | `hal-style-anima` | hal_Style | not stated | 234 | I’ve wanted to create this LoRA for a long time, as this artist—*Goshujin-sama no Omochabako* (hal)—has been a | [link](https://civitai.com/models/2991525?modelVersionId=3392307) |
 | `ligmasugmadi-nai4-style-anima` | not stated | not stated | 234 | Based on Anima (base v1.0). Trigger word: @LIGMA_V4 This is a LoRA for NAi4 style of the artist: LigmaSugmadi. | [link](https://civitai.com/models/3011642?modelVersionId=3417966) |
 | `lovelacea-a-style-anima` | not stated | not stated | 234 | Based on Anima (base v1.0). Trigger word: @LOVELACEA2 This is a LoRA for the art style of the artist: Lovelace | [link](https://civitai.com/models/3030709?modelVersionId=3442882) |
@@ -2343,22 +2343,114 @@
 | `park-ah-yeon-i-like-sports-girls-gamang-ar-anima` | yeon, long hair, blonde hair, ponytail, brown eyes, large breasts | not stated |  | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/2931595?modelVersionId=3318107) |
 | `niji-listic-semi-realistic-niji-style-zit-anima` | niji-listic | 0.8-1 | 2777 | Trained on some choice Niji v6 gens. My attempt at the semi-realistic style we all know and love, but for Z-im | [link](https://civitai.com/models/2565651?modelVersionId=2946218) |
 | `2-anima` | 2 anima | not stated |  | Download 2 Anima 1.0, a LORA for Anima. 1 file: V1.safetensors (132 MB). Published Sep 1, 2026. No live mirror | [link](https://civitai.com/models/2902923?modelVersionId=3282621) |
+| `4kkc-style-illu-anima` | not stated | not stated |  |  |  |
 | `BuAnime NSFW Style Pack Anima - BuAnime - BuAnime_NSFW_Style_Anima_BuAnime` | not stated | not stated |  |  |  |
 | `Mimasaka_Hideaki_Sketch-anima_v1-e06` | not stated | not stated |  |  |  |
 | `aeldari-dark-reaper-grimdark40k-anima` | darkreaper | not stated |  | Dark Reapers are Aeldari Aspect Warriors specialised in disciplined long-range destruction, most recognisable  | [link](https://civitai.com/models/2874370?modelVersionId=3247906) |
+| `afk-konnosukeluv-artist-style-anima` | not stated | not stated |  |  |  |
+| `akan-mori-style-anima` | not stated | not stated |  |  |  |
+| `aniframe-anime-through-the-lens-anima` | not stated | not stated |  |  |  |
+| `anima2-9b-artist-style-poki-anima` | not stated | not stated |  |  |  |
 | `animasanimus-style-anima` | not stated | not stated |  |  |  |
+| `aphrodos-style-anima` | not stated | not stated |  |  |  |
+| `applezandmelon-lvl-admiralegg-artist-style-anima` | not stated | not stated |  |  |  |
+| `arresting-situations-90s-anime-anima` | not stated | not stated |  |  |  |
 | `artist-nekotewi-style-anima` | not stated | not stated |  |  |  |
+| `artist-style-zenra-qq-anima` | not stated | not stated |  |  |  |
+| `azuki-kurenai-style-anima` | not stated | not stated |  |  |  |
 | `banana-batter-xerbatt-style-anima` | ban | not stated |  | Tag: ban | [link](https://civitai.com/models/2864132?modelVersionId=3235596) |
+| `bell-da-late-90s-early-00s-eroge-style-anima` | not stated | not stated |  |  |  |
+| `bigbig-style-chroma-boogu-anima` | not stated | not stated |  |  |  |
+| `bobtheneet-artist-style-anima` | not stated | not stated |  |  |  |
+| `boqcat-soleiltitor-artist-style-anima` | not stated | not stated |  |  |  |
+| `buanime-nsfw-style-pack-v4-anima` | not stated | not stated |  |  |  |
 | `burning-effect-artstyle-commission-nsfw-su-anima` | not stated | not stated |  |  |  |
 | `carbon-style-anima` | not stated | not stated |  |  |  |
+| `cessa-cessa-the-dandy-penguin-artist-style-anima` | not stated | not stated |  |  |  |
+| `comics-anima` | not stated | not stated |  |  |  |
+| `commission-anteiru-style-anima` | not stated | not stated |  |  |  |
+| `commission-sadakage-style-anima` | not stated | not stated |  |  |  |
+| `condorito-girls-style-anima` | not stated | not stated |  |  |  |
+| `costa-del-sol-street-final-fantasy-vii-anima` | not stated | not stated |  |  |  |
 | `cunnyfunky-style-anima` | cunnyfunky style anima | not stated |  | Download cunnyfunky style-LoRA v3.0, a LORA for Anima. 2 files: cf_style_v3f05clean.safetensors (263 MB), cf_s | [link](https://civitai.com/models/2890905?modelVersionId=3271082) |
 | `doctorplato-artist-style-anima` | not stated | not stated |  |  |  |
+| `doors-drop-artist-style-anima` | not stated | not stated |  |  |  |
+| `druuna-comic-anima-2` | not stated | not stated |  |  |  |
 | `echosaber-style-anima` | not stated | not stated |  |  |  |
+| `enokido-style-anima` | not stated | not stated |  |  |  |
+| `eversoul-in-game-style-anima` | not stated | not stated |  |  |  |
 | `fantasy-anne-stokes-style-anima` | fantasy anne stokes style anima | not stated |  | Fantasy style | [link](https://civitai.com/models/2870085?modelVersionId=3242692) |
+| `fantasy-city-vi-v2-anima` | not stated | not stated |  |  |  |
+| `gabu121213-style-anima` | not stated | not stated |  |  |  |
+| `gay-cartoon-anima` | not stated | not stated |  |  |  |
+| `handfulhappiness-nanahara-fuyuki-doujinsty-anima` | not stated | not stated |  |  |  |
+| `handfulhappiness-nanahara-fuyuki-doujinsty-anima-2` | not stated | not stated |  |  |  |
+| `hardcore-bbc-ntr-concept-style-anima` | not stated | not stated |  |  |  |
+| `hardcore-bbc-ntr-concept-style-anima-2` | not stated | not stated |  |  |  |
+| `it-s-mygo-ave-mujica-anime-screenshot-styl-anima` | not stated | not stated |  |  |  |
+| `jcm2-artstyle-anima` | not stated | not stated |  |  |  |
+| `jtveemo-style-anima` | not stated | not stated |  |  |  |
+| `juswa-style-anima` | not stated | not stated |  |  |  |
+| `juswa-style-anima-2` | not stated | not stated |  |  |  |
+| `kobenidou-artstyle-pixiv-etc-anima` | not stated | not stated |  |  |  |
+| `kona-konaloid-artist-style-anima` | not stated | not stated |  |  |  |
+| `kunaboto-art-style-anima` | not stated | not stated |  |  |  |
+| `kurosui-kurosidia-style-anima` | not stated | not stated |  |  |  |
+| `lara-croft-3d-by-wildeerstudio-v2-update-anima` | not stated | not stated |  |  |  |
+| `lara-croft-3d-by-wildeerstudio-v2-update-anima-2` | not stated | not stated |  |  |  |
+| `lara-croft-3d-by-wildeerstudio-v2-update-anima-3` | not stated | not stated |  |  |  |
+| `little-annie-fanny-comic-l-anima` | not stated | not stated |  |  |  |
+| `liu2e3ing-artist-style-anima` | not stated | not stated |  |  |  |
 | `lula-the-sexy-empire-artstyle-commission-n-anima` | score_9, lula_style, lula, source_artwork | 1 - 0.7 |  | Lula: The Sexy Empire (Artstyle) - Commission LoRA ANIMA [NSFW Support] This LoRa is from the Lula: The Sexy E | [link](https://civitai.com/models/2905453?modelVersionId=3285744) |
+| `monakapai-style-anima` | not stated | not stated |  |  |  |
 | `mournas-dark-fantasy-style-anima` | not stated | not stated |  |  |  |
+| `mr-way-style-anima` | not stated | not stated |  |  |  |
 | `mtyhwz7-style-anima` | not stated | not stated |  |  |  |
+| `muldeok-style-so-eun-everything-is-agreed-anima` | not stated | not stated |  |  |  |
+| `nel-zel-formula-style-anima` | not stated | not stated |  |  |  |
+| `neromashin-artist-style-anima` | not stated | not stated |  |  |  |
+| `nompang0213-style-anima` | not stated | not stated |  |  |  |
+| `nompang0213-style-anima-2` | not stated | not stated |  |  |  |
+| `oki-senpai-style-anima` | not stated | not stated |  |  |  |
 | `old-style-anima` | not stated | not stated |  |  |  |
+| `p4n1-style-anima` | not stated | not stated |  |  |  |
+| `quin-nsfw-style-anima` | not stated | not stated |  |  |  |
+| `radicaljules-style-anima` | not stated | not stated |  |  |  |
+| `raikageart-artist-style-anima` | not stated | not stated |  |  |  |
+| `ruru-raida-style-anima` | not stated | not stated |  |  |  |
+| `sabu-style-anima` | not stated | not stated |  |  |  |
+| `sachinama-karryn-s-prison-gamecg-style-anima` | not stated | not stated |  |  |  |
+| `sadistic-alice-hiyokobanchou-femdom-style-anima` | not stated | not stated |  |  |  |
+| `saitou-natsuki-artist-style-anima` | not stated | not stated |  |  |  |
+| `shindol-style-anima` | not stated | not stated |  |  |  |
+| `shumiiberry-style-anima` | not stated | not stated |  |  |  |
+| `siglk-artist-anima` | not stated | not stated |  |  |  |
+| `sigurdhosenfeld-style-anima` | not stated | not stated |  |  |  |
+| `silvana-anima` | @silvana | not stated |  | Silvana's Style Lora trained on my own images, just so I can continue using my style even on the shiny new ani | [link](https://civitai.com/models/2627091) |
+| `sinedahh-style-anima` | not stated | not stated |  |  |  |
+| `slush-slush5244-artist-style-anima` | not stated | not stated |  |  |  |
 | `smolblaz-blazinahegao-style-anima` | not stated | not stated |  |  |  |
+| `smollaicuties-ai-style-anima` | not stated | not stated |  |  |  |
+| `snao-style-anima` | not stated | not stated |  |  |  |
+| `starless-sei-shojou-style-anima` | not stated | not stated |  |  |  |
+| `starworks-assorted-2016-2011-gamecg-style-anima` | not stated | not stated |  |  |  |
+| `style-csaurageul-anima` | not stated | not stated |  |  |  |
+| `style-thereus5-cetta-anima` | not stated | not stated |  |  |  |
+| `tabigarasu-punishing-a-slut-doujin-style-anima` | not stated | not stated |  |  |  |
+| `tabisumika-artist-style-anima` | not stated | not stated |  |  |  |
 | `tak-ki-style-anima` | not stated | not stated |  |  |  |
+| `thegxjudgement-artstyle-anima` | not stated | not stated |  |  |  |
+| `themightfenek-artstyle-anima` | not stated | not stated |  |  |  |
+| `thiccner-artist-style-anima` | not stated | not stated |  |  |  |
+| `tyunre-style-anima` | not stated | not stated |  |  |  |
+| `undead-slink-style-anima` | not stated | not stated |  |  |  |
+| `uno-makoto-ozone-maru-artist-style-anima` | not stated | not stated |  |  |  |
+| `v1-0-nora-valkyrie-rwby-anima` | not stated | not stated |  |  |  |
+| `vega-versio-style-anima` | not stated | not stated |  |  |  |
+| `warashibe-art-style-anima` | not stated | not stated |  |  |  |
+| `waroffree-style-anima` | not stated | not stated |  |  |  |
+| `wtgn-grim-style-anima` | not stated | not stated |  |  |  |
 | `xdomikami-style-anima` | not stated | not stated |  |  |  |
+| `yan-yam-style-anima` | not stated | not stated |  |  |  |
+| `yemeyami-style-anima` | not stated | not stated |  |  |  |
+| `zenokidon-style-anima` | not stated | not stated |  |  |  |

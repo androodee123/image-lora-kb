@@ -1276,6 +1276,214 @@
 {"slug": "andr3w-anima-000007.TA_trained", "repo": "Octavian123/civit3", "path": "andr3w-anima-000007.TA_trained.safetensors", "reason": "intermediate training epoch (kept highest epoch andr3w-anima-000010.TA_trained)", "family": null}
 {"slug": "andr3w-anima-000008.TA_trained", "repo": "Octavian123/civit3", "path": "andr3w-anima-000008.TA_trained.safetensors", "reason": "intermediate training epoch (kept highest epoch andr3w-anima-000010.TA_trained)", "family": null}
 {"slug": "andr3w-anima-000009.TA_trained", "repo": "Octavian123/civit3", "path": "andr3w-anima-000009.TA_trained.safetensors", "reason": "intermediate training epoch (kept highest epoch andr3w-anima-000010.TA_trained)", "family": null}
+{"slug": "belledelphine-moss_000000250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000000500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000000750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000001000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000001250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000001500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000001750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000002000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000002250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000002500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000002750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000003000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000003000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000003250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000003250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000003500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000003500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000003750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000003750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000004000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000004000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000004250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000004250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000004500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000004500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000004750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000004750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000005000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000005000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000005250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000005250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000005500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000005500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000005750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000005750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000006000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000006000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000006250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000006250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000006500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000006500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000006750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000006750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000007000", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000007000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000007250", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000007250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000007500", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000007500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine-moss_000007750", "repo": "Octavian123/civit3", "path": "belledelphine-moss_000007750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000000250", "repo": "Octavian123/civit3", "path": "belledelphine_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000000500", "repo": "Octavian123/civit3", "path": "belledelphine_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000000750", "repo": "Octavian123/civit3", "path": "belledelphine_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000001000", "repo": "Octavian123/civit3", "path": "belledelphine_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000001250", "repo": "Octavian123/civit3", "path": "belledelphine_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000001500", "repo": "Octavian123/civit3", "path": "belledelphine_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000001750", "repo": "Octavian123/civit3", "path": "belledelphine_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000002000", "repo": "Octavian123/civit3", "path": "belledelphine_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000002250", "repo": "Octavian123/civit3", "path": "belledelphine_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000002500", "repo": "Octavian123/civit3", "path": "belledelphine_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000002750", "repo": "Octavian123/civit3", "path": "belledelphine_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000003000", "repo": "Octavian123/civit3", "path": "belledelphine_000003000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000003250", "repo": "Octavian123/civit3", "path": "belledelphine_000003250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000003500", "repo": "Octavian123/civit3", "path": "belledelphine_000003500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000003750", "repo": "Octavian123/civit3", "path": "belledelphine_000003750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000004000", "repo": "Octavian123/civit3", "path": "belledelphine_000004000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000004250", "repo": "Octavian123/civit3", "path": "belledelphine_000004250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000004500", "repo": "Octavian123/civit3", "path": "belledelphine_000004500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000004750", "repo": "Octavian123/civit3", "path": "belledelphine_000004750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000005000", "repo": "Octavian123/civit3", "path": "belledelphine_000005000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000005250", "repo": "Octavian123/civit3", "path": "belledelphine_000005250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000005500", "repo": "Octavian123/civit3", "path": "belledelphine_000005500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000005750", "repo": "Octavian123/civit3", "path": "belledelphine_000005750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000006000", "repo": "Octavian123/civit3", "path": "belledelphine_000006000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000006250", "repo": "Octavian123/civit3", "path": "belledelphine_000006250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000006500", "repo": "Octavian123/civit3", "path": "belledelphine_000006500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000006750", "repo": "Octavian123/civit3", "path": "belledelphine_000006750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000007000", "repo": "Octavian123/civit3", "path": "belledelphine_000007000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000007250", "repo": "Octavian123/civit3", "path": "belledelphine_000007250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000007500", "repo": "Octavian123/civit3", "path": "belledelphine_000007500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "belledelphine_000007750", "repo": "Octavian123/civit3", "path": "belledelphine_000007750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000000250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000000500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000000750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000001000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000001250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000001500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000001750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000002000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000002250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000002500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-anima_000002750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-anima_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000000250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000000500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000000750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000001000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000001250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000001500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000001750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000002000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000002250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000002500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-ill_000002750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-ill_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000000250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000000500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000000750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000001000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000001250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000001500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000001750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000002000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000002250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000002500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-krea2_000002750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-krea2_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000000250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000000500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000000750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000001000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000001250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000001500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000001750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000002000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000002250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000002500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-moss_000002750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-moss_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000000250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000000500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000000750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002000", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002250", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002500", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002750", "repo": "Octavian123/civit3", "path": "wacom-cintiq/wacom-cintiq-pony_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000000250", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000000500", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000000750", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000001000", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000001250", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000001500", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000001750", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000002000", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000002250", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000002500", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-anima_000002750", "repo": "Octavian123/civit4", "path": "apple-hardware-anima_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000000250", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000000500", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000000750", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000001000", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000001250", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000001500", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000001750", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000002000", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000002250", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000002500", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-ill_000002750", "repo": "Octavian123/civit4", "path": "apple-hardware-ill_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000000250", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000000500", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000000750", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000001000", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000001250", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000001500", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000001750", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000002000", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000002250", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000002500", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-moss_000002750", "repo": "Octavian123/civit4", "path": "apple-hardware-moss_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000000250", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000000500", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000000750", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000001000", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000001250", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000001500", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000001750", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000002000", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000002250", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000002500", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "apple-hardware-pony_000002750", "repo": "Octavian123/civit4", "path": "apple-hardware-pony_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000001500", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000001750", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000002000", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000002250", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000002500", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000002750", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000003000", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000003000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000003250", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000003250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000003500", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000003500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000003750", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000003750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000004000", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000004000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-ill_000004250", "repo": "Octavian123/civit4", "path": "rjbstyle-ill_000004250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000001500", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000001750", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000002000", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000002250", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000002500", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000002750", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000003000", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000003000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000003250", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000003250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000003500", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000003500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000003750", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000003750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000004000", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000004000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-moss_000004250", "repo": "Octavian123/civit4", "path": "rjbstyle-moss_000004250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000001500", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000001750", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000002000", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000002250", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000002500", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000002750", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000003000", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000003000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000003250", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000003250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000003500", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000003500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000003750", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000003750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000004000", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000004000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "rjbstyle-pony_000004250", "repo": "Octavian123/civit4", "path": "rjbstyle-pony_000004250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000000250", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000000250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000000500", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000000500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000000750", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000000750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001000", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000001000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001250", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000001250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001500", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000001500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000001750", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000001750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002000", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000002000.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002250", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000002250.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002500", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000002500.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
+{"slug": "wacom-cintiq-pony_000002750", "repo": "Octavian123/civit4", "path": "wacom-cintiq-pony_000002750.safetensors", "reason": "intermediate training epoch (final file exists)", "family": null}
 {"slug": "Aimsee_Ill_epoch_10-pony", "repo": "Octavian123/mcb", "path": "Aimsee_Ill_epoch_10-pony.safetensors", "reason": "intermediate training epoch (kept highest epoch Aimsee_Ill_epoch_10-ill)", "family": null}
 {"slug": "Aimsee_Ill_epoch_10-sdxl", "repo": "Octavian123/mcb", "path": "Aimsee_Ill_epoch_10-sdxl.safetensors", "reason": "intermediate training epoch (kept highest epoch Aimsee_Ill_epoch_10-ill)", "family": null}
 {"slug": "MCB Lubed krea2 v1-01", "repo": "Octavian123/mcb", "path": "MCB Lubed krea2 v1-01.safetensors", "reason": "intermediate training epoch (kept highest epoch MCB Lubed krea2 v1-08)", "family": null}
@@ -3247,10 +3455,15 @@
 {"slug": "80s-commercial-essential-1983-zimage", "repo": "Octavian123/civit3", "path": "80s-commercial-essential-1983-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "90sinkcelanime-minimaxh3-h3", "repo": "Octavian123/civit3", "path": "90sinkcelanime-minimaxh3-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "a-a-h3", "repo": "Octavian123/civit3", "path": "a-a-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
+{"slug": "add-sexy-pose-flux", "repo": "Octavian123/civit3", "path": "add-sexy-pose-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "add-sexy-pose-zimage", "repo": "Octavian123/civit3", "path": "add-sexy-pose-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "after-sex-creampie-concept-flux-2-klein-9b-flux2", "repo": "Octavian123/civit3", "path": "after-sex-creampie-concept-flux-2-klein-9b-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "after-sex-creampie-concept-flux-2-klein-9b-v7598-flux2", "repo": "Octavian123/civit3", "path": "after-sex-creampie-concept-flux-2-klein-9b-v7598-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 4B)", "family": null}
 {"slug": "after-sex-creampie-concept-flux-2-klein-9b-zimage", "repo": "Octavian123/civit3", "path": "after-sex-creampie-concept-flux-2-klein-9b-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
+{"slug": "against-glass-minimax-h3", "repo": "Octavian123/civit3", "path": "against-glass-minimax-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "ahegao-wan-2", "repo": "Octavian123/civit3", "path": "ahegao-wan-2.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 I2V-A14B)", "family": null}
+{"slug": "ai-influencer-hannah-not-a-real-person-zimage-2", "repo": "Octavian123/civit3", "path": "ai-influencer-hannah-not-a-real-person-zimage-2.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
+{"slug": "ai-influencer-hannah-not-a-real-person-zimage", "repo": "Octavian123/civit3", "path": "ai-influencer-hannah-not-a-real-person-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "aimami-rani-ai-influencer-flux2", "repo": "Octavian123/civit3", "path": "aimami-rani-ai-influencer-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "aimami-rani-ai-influencer-zimage", "repo": "Octavian123/civit3", "path": "aimami-rani-ai-influencer-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "al-kikuichimonji-ill", "repo": "Octavian123/civit3", "path": "al-kikuichimonji-ill.safetensors", "reason": "checkpoint, not a LoRA", "family": "illustrious"}
@@ -3259,6 +3472,7 @@
 {"slug": "allure-forbidden-crisscross-blast-zimage", "repo": "Octavian123/civit3", "path": "allure-forbidden-crisscross-blast-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "allure-forbidden-crisscross-labyrinth-zimage", "repo": "Octavian123/civit3", "path": "allure-forbidden-crisscross-labyrinth-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "allure-forbidden-dark-desire-zimage", "repo": "Octavian123/civit3", "path": "allure-forbidden-dark-desire-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
+{"slug": "alyssa-belwyn-zimage", "repo": "Octavian123/civit3", "path": "alyssa-belwyn-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "amos-sewell-style-xl-and-il-ill", "repo": "Octavian123/civit3", "path": "amos-sewell-style-xl-and-il-ill.safetensors", "reason": "checkpoint, not a LoRA", "family": "illustrious"}
 {"slug": "amos-sewell-style-xl-and-il-xl", "repo": "Octavian123/civit3", "path": "amos-sewell-style-xl-and-il-xl.safetensors", "reason": "checkpoint, not a LoRA", "family": "sdxl"}
 {"slug": "anime-nsfw-yaoi-ltx-2-3-i2v-ltx2", "repo": "Octavian123/civit3", "path": "anime-nsfw-yaoi-ltx-2-3-i2v-ltx2.safetensors", "reason": "out of scope (base/family: LTXV 2.3)", "family": null}
@@ -3303,6 +3517,7 @@
 {"slug": "big-nipples-wan", "repo": "Octavian123/civit3", "path": "big-nipples-wan.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 T2V-A14B)", "family": null}
 {"slug": "bikini-extremly-highcut-qwen", "repo": "Octavian123/civit3", "path": "bikini-extremly-highcut-qwen.safetensors", "reason": "out of scope (base/family: Qwen 2.1)", "family": null}
 {"slug": "bimbocore-aesthetic-fashion-style-sd15", "repo": "Octavian123/civit3", "path": "bimbocore-aesthetic-fashion-style-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
+{"slug": "bloody-flux", "repo": "Octavian123/civit3", "path": "bloody-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "blowjob-ass-up-101-h3", "repo": "Octavian123/civit3", "path": "blowjob-ass-up-101-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "bondage-flux", "repo": "Octavian123/civit3", "path": "bondage-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "bondage-outfit-v3-flux-2", "repo": "Octavian123/civit3", "path": "bondage-outfit-v3-flux-2.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
@@ -3319,8 +3534,10 @@
 {"slug": "breast-implants-pony-4", "repo": "Octavian123/civit3", "path": "breast-implants-pony-4.safetensors", "reason": "checkpoint, not a LoRA", "family": "pony"}
 {"slug": "breasts-clamp-clamp2-for-qwen2-1-zit-qwen", "repo": "Octavian123/civit3", "path": "breasts-clamp-clamp2-for-qwen2-1-zit-qwen.safetensors", "reason": "out of scope (base/family: Qwen 2.1)", "family": null}
 {"slug": "breasts-clamp-clamp2-for-qwen2-1-zit-zimage", "repo": "Octavian123/civit3", "path": "breasts-clamp-clamp2-for-qwen2-1-zit-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
+{"slug": "brnees-zimage", "repo": "Octavian123/civit3", "path": "brnees-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "bullet-bra-zimage", "repo": "Octavian123/civit3", "path": "bullet-bra-zimage.safetensors", "reason": "out of scope (base/family: ZImageBase)", "family": null}
 {"slug": "bury-in-breasts-pony", "repo": "Octavian123/civit3", "path": "bury-in-breasts-pony.safetensors", "reason": "possible minor-coded term: shota", "family": "pony"}
+{"slug": "buttplug-qwen-image-2-1-qwen", "repo": "Octavian123/civit3", "path": "buttplug-qwen-image-2-1-qwen.safetensors", "reason": "out of scope (base/family: qwen)", "family": null}
 {"slug": "caitlin-fairchild-gen13-z-image-turbo-zimage", "repo": "Octavian123/civit3", "path": "caitlin-fairchild-gen13-z-image-turbo-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "cervical-cancer-test-sd15", "repo": "Octavian123/civit3", "path": "cervical-cancer-test-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "character-concepts-xl", "repo": "Octavian123/civit3", "path": "character-concepts-xl.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
@@ -3347,14 +3564,20 @@
 {"slug": "cortana-xl-sd-1-5-f1d-zib-sd15", "repo": "Octavian123/civit3", "path": "cortana-xl-sd-1-5-f1d-zib-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "cortana-xl-sd-1-5-f1d-zib-zimage", "repo": "Octavian123/civit3", "path": "cortana-xl-sd-1-5-f1d-zib-zimage.safetensors", "reason": "out of scope (base/family: ZImageBase)", "family": null}
 {"slug": "cowgirl-minimax-h3-i2v-renderoverse-editio-h3", "repo": "Octavian123/civit3", "path": "cowgirl-minimax-h3-i2v-renderoverse-editio-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
+{"slug": "crochet-bikini-flux-2-klein-9b-4b-zimage-t-flux2-2", "repo": "Octavian123/civit3", "path": "crochet-bikini-flux-2-klein-9b-4b-zimage-t-flux2-2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
+{"slug": "crochet-bikini-flux-2-klein-9b-4b-zimage-t-flux2", "repo": "Octavian123/civit3", "path": "crochet-bikini-flux-2-klein-9b-4b-zimage-t-flux2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
+{"slug": "crochet-bikini-flux-2-klein-9b-4b-zimage-t-zimage", "repo": "Octavian123/civit3", "path": "crochet-bikini-flux-2-klein-9b-4b-zimage-t-zimage.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "cruzflesh-s-foreskin-circumcised-penis-and-sd15-2", "repo": "Octavian123/civit3", "path": "cruzflesh-s-foreskin-circumcised-penis-and-sd15-2.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "cruzflesh-s-foreskin-circumcised-penis-and-sd15", "repo": "Octavian123/civit3", "path": "cruzflesh-s-foreskin-circumcised-penis-and-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
+{"slug": "cum-anywhere-concept-flux2-2", "repo": "Octavian123/civit3", "path": "cum-anywhere-concept-flux2-2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
+{"slug": "cum-anywhere-concept-flux2", "repo": "Octavian123/civit3", "path": "cum-anywhere-concept-flux2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
 {"slug": "cum-inside-minimax-h3-i2v-renderoverse-edi-h3", "repo": "Octavian123/civit3", "path": "cum-inside-minimax-h3-i2v-renderoverse-edi-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "cum-on-face-klein-9b-flux2-2", "repo": "Octavian123/civit3", "path": "cum-on-face-klein-9b-flux2-2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "cum-on-face-klein-9b-flux2", "repo": "Octavian123/civit3", "path": "cum-on-face-klein-9b-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "cum-on-leggings-v2-flux2-2", "repo": "Octavian123/civit3", "path": "cum-on-leggings-v2-flux2-2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B-base)", "family": null}
 {"slug": "cum-on-leggings-v2-flux2", "repo": "Octavian123/civit3", "path": "cum-on-leggings-v2-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B-base)", "family": null}
 {"slug": "cum-on-tits-h3", "repo": "Octavian123/civit3", "path": "cum-on-tits-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
+{"slug": "cum-pov-pov-climax-motion-concept-minimax-h3", "repo": "Octavian123/civit3", "path": "cum-pov-pov-climax-motion-concept-minimax-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "cum-splash-on-pov-ltx2", "repo": "Octavian123/civit3", "path": "cum-splash-on-pov-ltx2.safetensors", "reason": "out of scope (base/family: LTXV2)", "family": null}
 {"slug": "cumshot-minimax-h3-i2v-renderoverse-editio-h3", "repo": "Octavian123/civit3", "path": "cumshot-minimax-h3-i2v-renderoverse-editio-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "cxy-kiss-h3", "repo": "Octavian123/civit3", "path": "cxy-kiss-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
@@ -3395,6 +3618,9 @@
 {"slug": "farimah-old-world-beauty-flux", "repo": "Octavian123/civit3", "path": "farimah-old-world-beauty-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "fatalpulse-asanagi-style-sd15", "repo": "Octavian123/civit3", "path": "fatalpulse-asanagi-style-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "female-anatomy-pussy-vagina-anus-etc-h3", "repo": "Octavian123/civit3", "path": "female-anatomy-pussy-vagina-anus-etc-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
+{"slug": "female-masturbation-helper-101-h3", "repo": "Octavian123/civit3", "path": "female-masturbation-helper-101-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
+{"slug": "female-masturbation-wan-2", "repo": "Octavian123/civit3", "path": "female-masturbation-wan-2.safetensors", "reason": "out of scope (base/family: wan)", "family": null}
+{"slug": "female-masturbation-wan", "repo": "Octavian123/civit3", "path": "female-masturbation-wan.safetensors", "reason": "out of scope (base/family: wan)", "family": null}
 {"slug": "female-penis-flux", "repo": "Octavian123/civit3", "path": "female-penis-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "female-penis-v2-flux", "repo": "Octavian123/civit3", "path": "female-penis-v2-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "female-surgeon-and-nurse-sd15", "repo": "Octavian123/civit3", "path": "female-surgeon-and-nurse-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
@@ -3428,8 +3654,10 @@
 {"slug": "futanari-style-gura-sd15", "repo": "Octavian123/civit3", "path": "futanari-style-gura-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "futanari-style-musafuta-sd15", "repo": "Octavian123/civit3", "path": "futanari-style-musafuta-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "gala-pretty-trouble-flux", "repo": "Octavian123/civit3", "path": "gala-pretty-trouble-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "gay-porn-megapack-3-v3-zimage", "repo": "Octavian123/civit3", "path": "gay-porn-megapack-3-v3-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "gayoung-geumbit-golden-light-flux", "repo": "Octavian123/civit3", "path": "gayoung-geumbit-golden-light-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "girls-in-glass-jars-xl", "repo": "Octavian123/civit3", "path": "girls-in-glass-jars-xl.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
+{"slug": "glam-girl-makeup-zimage", "repo": "Octavian123/civit3", "path": "glam-girl-makeup-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "gloryhole-close-view-v3-sd15", "repo": "Octavian123/civit3", "path": "gloryhole-close-view-v3-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "grippy-pussy-chroma", "repo": "Octavian123/civit3", "path": "grippy-pussy-chroma.safetensors", "reason": "out of scope (base/family: Chroma)", "family": null}
 {"slug": "grippy-pussy-h3", "repo": "Octavian123/civit3", "path": "grippy-pussy-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
@@ -3439,6 +3667,7 @@
 {"slug": "gynecology-chair-wan-2", "repo": "Octavian123/civit3", "path": "gynecology-chair-wan-2.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 T2V-A14B)", "family": null}
 {"slug": "gynecology-chair-wan", "repo": "Octavian123/civit3", "path": "gynecology-chair-wan.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 T2V-A14B)", "family": null}
 {"slug": "h3-reverse-footjob-h3", "repo": "Octavian123/civit3", "path": "h3-reverse-footjob-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
+{"slug": "halloween-anatomica-flux", "repo": "Octavian123/civit3", "path": "halloween-anatomica-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "hammer-vampire-film-style-flux-2", "repo": "Octavian123/civit3", "path": "hammer-vampire-film-style-flux-2.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "hammer-vampire-film-style-flux", "repo": "Octavian123/civit3", "path": "hammer-vampire-film-style-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "hammer-vampire-film-style-h3", "repo": "Octavian123/civit3", "path": "hammer-vampire-film-style-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
@@ -3447,8 +3676,13 @@
 {"slug": "helia-elegance-in-form-flux", "repo": "Octavian123/civit3", "path": "helia-elegance-in-form-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "hip-grinding-h3", "repo": "Octavian123/civit3", "path": "hip-grinding-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "hmcumshot-cumshot-for-minimax-v4-h3", "repo": "Octavian123/civit3", "path": "hmcumshot-cumshot-for-minimax-v4-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
+{"slug": "hmnsfw-aio-sex-v4-h3", "repo": "Octavian123/civit3", "path": "hmnsfw-aio-sex-v4-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "hoda-naturally-stunning-flux", "repo": "Octavian123/civit3", "path": "hoda-naturally-stunning-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "hot-milfs-hunyuanvideo-k3nk-huny", "repo": "Octavian123/civit3", "path": "hot-milfs-hunyuanvideo-k3nk-huny.safetensors", "reason": "out of scope (base/family: Hunyuan Video)", "family": null}
+{"slug": "huge-fake-lips-illustrios-flux-chroma", "repo": "Octavian123/civit3", "path": "huge-fake-lips-illustrios-flux-chroma.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "huge-fake-lips-illustrios-flux-zimage", "repo": "Octavian123/civit3", "path": "huge-fake-lips-illustrios-flux-zimage.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "huge-fake-lips-illustrios-flux", "repo": "Octavian123/civit3", "path": "huge-fake-lips-illustrios-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "human-onahole-fantasy-sex-concept-collecti-zimage", "repo": "Octavian123/civit3", "path": "human-onahole-fantasy-sex-concept-collecti-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "hyper-long-foreskin-monster-cock-collectio-sd15", "repo": "Octavian123/civit3", "path": "hyper-long-foreskin-monster-cock-collectio-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "ideogram-cum-xl-2", "repo": "Octavian123/civit3", "path": "ideogram-cum-xl-2.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
 {"slug": "ideogram-cum-xl", "repo": "Octavian123/civit3", "path": "ideogram-cum-xl.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
@@ -3463,15 +3697,19 @@
 {"slug": "isla-moonlit-allure-flux", "repo": "Octavian123/civit3", "path": "isla-moonlit-allure-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "israeli-gas-mask-h3-image-h3", "repo": "Octavian123/civit3", "path": "israeli-gas-mask-h3-image-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "isu-warm-ember-flux", "repo": "Octavian123/civit3", "path": "isu-warm-ember-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "itserika-3dx-minimax-h3", "repo": "Octavian123/civit3", "path": "itserika-3dx-minimax-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "japanese-cafeteria-background-flux-ad-flux", "repo": "Octavian123/civit3", "path": "japanese-cafeteria-background-flux-ad-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "japanese-public-bathroom-interior-backgrou-flux", "repo": "Octavian123/civit3", "path": "japanese-public-bathroom-interior-backgrou-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "japanese-shibari-kinbaku-box-tie-hogtie-qw-qwen", "repo": "Octavian123/civit3", "path": "japanese-shibari-kinbaku-box-tie-hogtie-qw-qwen.safetensors", "reason": "out of scope (base/family: Qwen 2.1)", "family": null}
 {"slug": "jasmina-visual-gravity-flux", "repo": "Octavian123/civit3", "path": "jasmina-visual-gravity-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "jav-moans-audio-only-minimax-v2-h3", "repo": "Octavian123/civit3", "path": "jav-moans-audio-only-minimax-v2-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "jeehyeon-k-atelier-flux", "repo": "Octavian123/civit3", "path": "jeehyeon-k-atelier-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "jericho-older-sd15", "repo": "Octavian123/civit3", "path": "jericho-older-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "jessica-diamond-holiday-island-flux", "repo": "Octavian123/civit3", "path": "jessica-diamond-holiday-island-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "john-perns-persons-art-style-sd15", "repo": "Octavian123/civit3", "path": "john-perns-persons-art-style-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "joschek-s-pulled-nipple-clamps-for-flux", "repo": "Octavian123/civit3", "path": "joschek-s-pulled-nipple-clamps-for-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "josh-collection-gay-missionary-bottom-pov-flux-2", "repo": "Octavian123/civit3", "path": "josh-collection-gay-missionary-bottom-pov-flux-2.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "josh-collection-gay-missionary-bottom-pov-flux", "repo": "Octavian123/civit3", "path": "josh-collection-gay-missionary-bottom-pov-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "joussi-zimage", "repo": "Octavian123/civit3", "path": "joussi-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "jua-korean-high-fashion-edge-flux", "repo": "Octavian123/civit3", "path": "jua-korean-high-fashion-edge-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "juliana-love-at-first-glance-flux", "repo": "Octavian123/civit3", "path": "juliana-love-at-first-glance-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
@@ -3489,6 +3727,8 @@
 {"slug": "kiss-tongue-roll-minimax-h3-i2v-renderover-h3", "repo": "Octavian123/civit3", "path": "kiss-tongue-roll-minimax-h3-i2v-renderover-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "klein-pp-uncut-flaccid-penis-flux2", "repo": "Octavian123/civit3", "path": "klein-pp-uncut-flaccid-penis-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "klein-real-penis-flux2", "repo": "Octavian123/civit3", "path": "klein-real-penis-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
+{"slug": "knight-seiyoku-ni-shoujiki-sugiru-shota-yu-ill", "repo": "Octavian123/civit3", "path": "knight-seiyoku-ni-shoujiki-sugiru-shota-yu-ill.safetensors", "reason": "possible minor-coded term: shota", "family": "illustrious"}
+{"slug": "knight-seiyoku-ni-shoujiki-sugiru-shota-yu-pony", "repo": "Octavian123/civit3", "path": "knight-seiyoku-ni-shoujiki-sugiru-shota-yu-pony.safetensors", "reason": "possible minor-coded term: shota", "family": "pony"}
 {"slug": "kontext-foreskin-flux-2", "repo": "Octavian123/civit3", "path": "kontext-foreskin-flux-2.safetensors", "reason": "out of scope (base/family: Flux.1 Kontext)", "family": null}
 {"slug": "kontext-foreskin-flux-3", "repo": "Octavian123/civit3", "path": "kontext-foreskin-flux-3.safetensors", "reason": "out of scope (base/family: Flux.1 Kontext)", "family": null}
 {"slug": "kontext-foreskin-flux-4", "repo": "Octavian123/civit3", "path": "kontext-foreskin-flux-4.safetensors", "reason": "out of scope (base/family: Flux.1 Kontext)", "family": null}
@@ -3572,6 +3812,13 @@
 {"slug": "microbikini-h3", "repo": "Octavian123/civit3", "path": "microbikini-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "milkingmachinereal-sd15", "repo": "Octavian123/civit3", "path": "milkingmachinereal-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "minamoto-chroma", "repo": "Octavian123/civit3", "path": "minamoto-chroma.safetensors", "reason": "out of scope (base/family: Chroma)", "family": null}
+{"slug": "minigiantess-zit-flux-flux2-2", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux-flux2-2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
+{"slug": "minigiantess-zit-flux-flux2", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux-flux2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
+{"slug": "minigiantess-zit-flux-xl-2", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux-xl-2.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "minigiantess-zit-flux-xl", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux-xl.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "minigiantess-zit-flux-zimage-2", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux-zimage-2.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "minigiantess-zit-flux-zimage", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux-zimage.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "minigiantess-zit-flux", "repo": "Octavian123/civit3", "path": "minigiantess-zit-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "minimax-h3-image-extend-into-pussy-h3", "repo": "Octavian123/civit3", "path": "minimax-h3-image-extend-into-pussy-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "minimax-h3-image-low-rise-panties-h3", "repo": "Octavian123/civit3", "path": "minimax-h3-image-low-rise-panties-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "minimax-h3-image-real-pussy-v2-h3", "repo": "Octavian123/civit3", "path": "minimax-h3-image-real-pussy-v2-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
@@ -3593,6 +3840,9 @@
 {"slug": "modern-operating-room-sd15", "repo": "Octavian123/civit3", "path": "modern-operating-room-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "momofuki-rio-style-sd15", "repo": "Octavian123/civit3", "path": "momofuki-rio-style-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "mounted-lying-facehumping-implied-facefuck-flux2", "repo": "Octavian123/civit3", "path": "mounted-lying-facehumping-implied-facefuck-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
+{"slug": "mugshots-minimax-h3-image-h3", "repo": "Octavian123/civit3", "path": "mugshots-minimax-h3-image-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
+{"slug": "mutual-masturbation-wan-2", "repo": "Octavian123/civit3", "path": "mutual-masturbation-wan-2.safetensors", "reason": "out of scope (base/family: wan)", "family": null}
+{"slug": "mutual-masturbation-wan", "repo": "Octavian123/civit3", "path": "mutual-masturbation-wan.safetensors", "reason": "out of scope (base/family: wan)", "family": null}
 {"slug": "nacnac-style-sd15-2", "repo": "Octavian123/civit3", "path": "nacnac-style-sd15-2.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "nacnac-style-sd15-3", "repo": "Octavian123/civit3", "path": "nacnac-style-sd15-3.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "nacnac-style-sd15-4", "repo": "Octavian123/civit3", "path": "nacnac-style-sd15-4.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
@@ -3600,6 +3850,8 @@
 {"slug": "nacnac-style-sd15-6", "repo": "Octavian123/civit3", "path": "nacnac-style-sd15-6.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "nacnac-style-sd15", "repo": "Octavian123/civit3", "path": "nacnac-style-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "nadya-precision-beauty-flux", "repo": "Octavian123/civit3", "path": "nadya-precision-beauty-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "nakayama-miyuki-yaoi-style-shota-x-oni-sty-ill-2", "repo": "Octavian123/civit3", "path": "nakayama-miyuki-yaoi-style-shota-x-oni-sty-ill-2.safetensors", "reason": "possible minor-coded term: shota", "family": "illustrious"}
+{"slug": "nakayama-miyuki-yaoi-style-shota-x-oni-sty-ill", "repo": "Octavian123/civit3", "path": "nakayama-miyuki-yaoi-style-shota-x-oni-sty-ill.safetensors", "reason": "possible minor-coded term: shota", "family": "illustrious"}
 {"slug": "nasim-the-confident-fitness-beauty-flux", "repo": "Octavian123/civit3", "path": "nasim-the-confident-fitness-beauty-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "naya-the-gorgeous-ai-girl-flux", "repo": "Octavian123/civit3", "path": "naya-the-gorgeous-ai-girl-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "nayra-the-enchantress-flux", "repo": "Octavian123/civit3", "path": "nayra-the-enchantress-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
@@ -3611,6 +3863,8 @@
 {"slug": "nika-slow-chemistry-flux", "repo": "Octavian123/civit3", "path": "nika-slow-chemistry-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "nina-williams-from-tekken-flux", "repo": "Octavian123/civit3", "path": "nina-williams-from-tekken-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "nipple-clamps-sd15", "repo": "Octavian123/civit3", "path": "nipple-clamps-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
+{"slug": "nipple-clamps-with-the-chain-her-her-mouth-qwen", "repo": "Octavian123/civit3", "path": "nipple-clamps-with-the-chain-her-her-mouth-qwen.safetensors", "reason": "out of scope (base/family: qwen)", "family": null}
+{"slug": "nipple-clamps-with-the-chain-her-her-mouth-zimage", "repo": "Octavian123/civit3", "path": "nipple-clamps-with-the-chain-her-her-mouth-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "nipple-heart-pose-v2-sd15-2", "repo": "Octavian123/civit3", "path": "nipple-heart-pose-v2-sd15-2.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "nipple-heart-pose-v2-sd15", "repo": "Octavian123/civit3", "path": "nipple-heart-pose-v2-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "nipple-pasties-and-overcoat-sd15", "repo": "Octavian123/civit3", "path": "nipple-pasties-and-overcoat-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
@@ -3628,9 +3882,13 @@
 {"slug": "nsfw-anal-doggystyle-zit-flux1-d-h3", "repo": "Octavian123/civit3", "path": "nsfw-anal-doggystyle-zit-flux1-d-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "nsfw-anal-doggystyle-zit-flux1-d-zimage", "repo": "Octavian123/civit3", "path": "nsfw-anal-doggystyle-zit-flux1-d-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "nsfw-z-image-a-sexual-encounter-involving-zimage", "repo": "Octavian123/civit3", "path": "nsfw-z-image-a-sexual-encounter-involving-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
+{"slug": "nsfw-z-image-sultry-black-lace-lingerie-lo-zimage", "repo": "Octavian123/civit3", "path": "nsfw-z-image-sultry-black-lace-lingerie-lo-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "nude-collection-asian-woman-legswithstocki-h3", "repo": "Octavian123/civit3", "path": "nude-collection-asian-woman-legswithstocki-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
+{"slug": "nude-collection-western-woman-legswithstoc-h3-2", "repo": "Octavian123/civit3", "path": "nude-collection-western-woman-legswithstoc-h3-2.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
+{"slug": "nude-collection-western-woman-legswithstoc-h3", "repo": "Octavian123/civit3", "path": "nude-collection-western-woman-legswithstoc-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "nunscomic-qwen", "repo": "Octavian123/civit3", "path": "nunscomic-qwen.safetensors", "reason": "out of scope (base/family: Qwen)", "family": null}
 {"slug": "ophelia-a-taste-for-darkness-flux", "repo": "Octavian123/civit3", "path": "ophelia-a-taste-for-darkness-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "opsint-anime-opening-multi-shot-cuts-minim-h3", "repo": "Octavian123/civit3", "path": "opsint-anime-opening-multi-shot-cuts-minim-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "pantyhose-encasement-flux", "repo": "Octavian123/civit3", "path": "pantyhose-encasement-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "pantyhose-zimage", "repo": "Octavian123/civit3", "path": "pantyhose-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "parnia-chubby-and-charming-v0-flux", "repo": "Octavian123/civit3", "path": "parnia-chubby-and-charming-v0-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
@@ -3673,6 +3931,9 @@
 {"slug": "pornmaster-doggy-style-sex-front-view-ass-sd15", "repo": "Octavian123/civit3", "path": "pornmaster-doggy-style-sex-front-view-ass-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "pornmaster-flux-2-klein-9b-cum-flux2", "repo": "Octavian123/civit3", "path": "pornmaster-flux-2-klein-9b-cum-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B-base)", "family": null}
 {"slug": "pornmaster-flux-2-klein-9b-speculum-flux2", "repo": "Octavian123/civit3", "path": "pornmaster-flux-2-klein-9b-speculum-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B-base)", "family": null}
+{"slug": "pornmaster-speculum-z-image-zimage-2", "repo": "Octavian123/civit3", "path": "pornmaster-speculum-z-image-zimage-2.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
+{"slug": "pornmaster-speculum-z-image-zimage-3", "repo": "Octavian123/civit3", "path": "pornmaster-speculum-z-image-zimage-3.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
+{"slug": "pornmaster-speculum-z-image-zimage", "repo": "Octavian123/civit3", "path": "pornmaster-speculum-z-image-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "porsche-911-targa-1970s-flux-2", "repo": "Octavian123/civit3", "path": "porsche-911-targa-1970s-flux-2.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "porsche-911-targa-1970s-flux", "repo": "Octavian123/civit3", "path": "porsche-911-targa-1970s-flux.safetensors", "reason": "out of scope (base/family: Flux.3 Klein-base)", "family": null}
 {"slug": "porsche-911-targa-1970s-flux2-2", "repo": "Octavian123/civit3", "path": "porsche-911-targa-1970s-flux2-2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B-base)", "family": null}
@@ -3687,10 +3948,13 @@
 {"slug": "porsche-911-targa-1970s-xl", "repo": "Octavian123/civit3", "path": "porsche-911-targa-1970s-xl.safetensors", "reason": "out of scope (base/family: Boogu)", "family": null}
 {"slug": "porsche-911-targa-1970s-zimage", "repo": "Octavian123/civit3", "path": "porsche-911-targa-1970s-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "pose-fixing-helper-xl", "repo": "Octavian123/civit3", "path": "pose-fixing-helper-xl.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
+{"slug": "postcard-pinups-office-tease-zimage", "repo": "Octavian123/civit3", "path": "postcard-pinups-office-tease-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "pov-blowjob-minimax-h3-images-h3", "repo": "Octavian123/civit3", "path": "pov-blowjob-minimax-h3-images-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "pov-sitting-on-lap-remake-flux", "repo": "Octavian123/civit3", "path": "pov-sitting-on-lap-remake-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "pov-sitting-on-lap-remake-flux2", "repo": "Octavian123/civit3", "path": "pov-sitting-on-lap-remake-flux2.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "preoperating-surgery-in-the-operating-room-sd15", "repo": "Octavian123/civit3", "path": "preoperating-surgery-in-the-operating-room-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
+{"slug": "priestess-seiyoku-ni-shoujiki-sugiru-shota-ill", "repo": "Octavian123/civit3", "path": "priestess-seiyoku-ni-shoujiki-sugiru-shota-ill.safetensors", "reason": "possible minor-coded term: shota", "family": "illustrious"}
+{"slug": "priestess-seiyoku-ni-shoujiki-sugiru-shota-pony", "repo": "Octavian123/civit3", "path": "priestess-seiyoku-ni-shoujiki-sugiru-shota-pony.safetensors", "reason": "possible minor-coded term: shota", "family": "pony"}
 {"slug": "prolapse-vaginal-for-flux-2-0-klein-9b-flux2", "repo": "Octavian123/civit3", "path": "prolapse-vaginal-for-flux-2-0-klein-9b-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "prone-bone-split-h3-101-h3", "repo": "Octavian123/civit3", "path": "prone-bone-split-h3-101-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "prone-sunbathing-zit-zimage", "repo": "Octavian123/civit3", "path": "prone-sunbathing-zit-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
@@ -3700,6 +3964,7 @@
 {"slug": "puffyluv-minimax-h3-puffy-nipples-h3", "repo": "Octavian123/civit3", "path": "puffyluv-minimax-h3-puffy-nipples-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "purple-graphics-poster-h3", "repo": "Octavian123/civit3", "path": "purple-graphics-poster-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "pussy-gaping-patch-sd15", "repo": "Octavian123/civit3", "path": "pussy-gaping-patch-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
+{"slug": "pussyjob-minimax-h3-i2v-renderoverse-editi-h3", "repo": "Octavian123/civit3", "path": "pussyjob-minimax-h3-i2v-renderoverse-editi-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "q21-h3i-angle-character-creation-h3", "repo": "Octavian123/civit3", "path": "q21-h3i-angle-character-creation-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
 {"slug": "q21-h3i-angle-character-creation-qwen", "repo": "Octavian123/civit3", "path": "q21-h3i-angle-character-creation-qwen.safetensors", "reason": "out of scope (base/family: Qwen 2.1)", "family": null}
 {"slug": "raha-the-everyday-goddess-flux", "repo": "Octavian123/civit3", "path": "raha-the-everyday-goddess-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
@@ -3766,6 +4031,8 @@
 {"slug": "side-missionary-wan", "repo": "Octavian123/civit3", "path": "side-missionary-wan.safetensors", "reason": "out of scope (base/family: Wan Video 14B t2v)", "family": null}
 {"slug": "siena-the-cool-kind-of-beautiful-flux", "repo": "Octavian123/civit3", "path": "siena-the-cool-kind-of-beautiful-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "sima-the-irresistible-charm-flux", "repo": "Octavian123/civit3", "path": "sima-the-irresistible-charm-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "sint-sprite-motion-game-sprite-animation-c-wan-2", "repo": "Octavian123/civit3", "path": "sint-sprite-motion-game-sprite-animation-c-wan-2.safetensors", "reason": "out of scope (base/family: wan)", "family": null}
+{"slug": "sint-sprite-motion-game-sprite-animation-c-wan", "repo": "Octavian123/civit3", "path": "sint-sprite-motion-game-sprite-animation-c-wan.safetensors", "reason": "out of scope (base/family: wan)", "family": null}
 {"slug": "sistermaryh3-h3", "repo": "Octavian123/civit3", "path": "sistermaryh3-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "snowballing-cum-swap-cumswap-cum-sharing-c-sd15", "repo": "Octavian123/civit3", "path": "snowballing-cum-swap-cumswap-cum-sharing-c-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "sogand-ethereal-beauty-flux", "repo": "Octavian123/civit3", "path": "sogand-ethereal-beauty-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
@@ -3786,11 +4053,13 @@
 {"slug": "surgery-pov-view-from-operating-table-sd15", "repo": "Octavian123/civit3", "path": "surgery-pov-view-from-operating-table-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "surgery-sd15", "repo": "Octavian123/civit3", "path": "surgery-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "suzan-classic-hollywood-bombshell-flux", "repo": "Octavian123/civit3", "path": "suzan-classic-hollywood-bombshell-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "taiwan-vhs-flux", "repo": "Octavian123/civit3", "path": "taiwan-vhs-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "talia-too-pretty-to-pretend-flux", "repo": "Octavian123/civit3", "path": "talia-too-pretty-to-pretend-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "tanin-resonance-flux", "repo": "Octavian123/civit3", "path": "tanin-resonance-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "tayane-sol-dourado-flux", "repo": "Octavian123/civit3", "path": "tayane-sol-dourado-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "tentacle-pit-for-mi-f1-flux", "repo": "Octavian123/civit3", "path": "tentacle-pit-for-mi-f1-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "teruaki-murakami-anime-style-kangoku-senka-h3", "repo": "Octavian123/civit3", "path": "teruaki-murakami-anime-style-kangoku-senka-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
+{"slug": "testicless-zimage", "repo": "Octavian123/civit3", "path": "testicless-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "tgirls-xl-and-sd1-5-sd15-2", "repo": "Octavian123/civit3", "path": "tgirls-xl-and-sd1-5-sd15-2.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "tgirls-xl-and-sd1-5-sd15-3", "repo": "Octavian123/civit3", "path": "tgirls-xl-and-sd1-5-sd15-3.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "tgirls-xl-and-sd1-5-sd15-4", "repo": "Octavian123/civit3", "path": "tgirls-xl-and-sd1-5-sd15-4.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
@@ -3800,6 +4069,7 @@
 {"slug": "the-i-n-s-e-r-t-kit-internal-fingering-sel-zimage", "repo": "Octavian123/civit3", "path": "the-i-n-s-e-r-t-kit-internal-fingering-sel-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "thicccurvystyle-minimax-zit-sd-sd15", "repo": "Octavian123/civit3", "path": "thicccurvystyle-minimax-zit-sd-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "thick-women-cellulite-minimax-h3-image-k3n-h3", "repo": "Octavian123/civit3", "path": "thick-women-cellulite-minimax-h3-image-k3n-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3 Image)", "family": null}
+{"slug": "thong-madness-flux2", "repo": "Octavian123/civit3", "path": "thong-madness-flux2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
 {"slug": "three-quarter-rear-doggy-h3", "repo": "Octavian123/civit3", "path": "three-quarter-rear-doggy-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "throatfuck-minimax-h3", "repo": "Octavian123/civit3", "path": "throatfuck-minimax-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
 {"slug": "throatfucking-blowjob-minimax-h3-k3nk-h3", "repo": "Octavian123/civit3", "path": "throatfucking-blowjob-minimax-h3-k3nk-h3.safetensors", "reason": "out of scope (base/family: MiniMax H3)", "family": null}
@@ -3811,13 +4081,16 @@
 {"slug": "transparent-body-skeleton-xl", "repo": "Octavian123/civit3", "path": "transparent-body-skeleton-xl.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
 {"slug": "tray-nipple-piercing-flux-2", "repo": "Octavian123/civit3", "path": "tray-nipple-piercing-flux-2.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "tray-nipple-piercing-flux", "repo": "Octavian123/civit3", "path": "tray-nipple-piercing-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "tsubaki-sawashiro-shota-oni-ore-to-yuu-nii-ill", "repo": "Octavian123/civit3", "path": "tsubaki-sawashiro-shota-oni-ore-to-yuu-nii-ill.safetensors", "reason": "possible minor-coded term: shota", "family": "illustrious"}
 {"slug": "ultimate-mommy-milf-tall-woman-xl", "repo": "Octavian123/civit3", "path": "ultimate-mommy-milf-tall-woman-xl.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
+{"slug": "unbirth-flux", "repo": "Octavian123/civit3", "path": "unbirth-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "unbuttoning-jeans-wan-2-2-i2v-wan-2", "repo": "Octavian123/civit3", "path": "unbuttoning-jeans-wan-2-2-i2v-wan-2.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 I2V-A14B)", "family": null}
 {"slug": "unbuttoning-jeans-wan-2-2-i2v-wan", "repo": "Octavian123/civit3", "path": "unbuttoning-jeans-wan-2-2-i2v-wan.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 I2V-A14B)", "family": null}
 {"slug": "uncut-gems-long-foreskin-for-flux-chroma-2", "repo": "Octavian123/civit3", "path": "uncut-gems-long-foreskin-for-flux-chroma-2.safetensors", "reason": "out of scope (base/family: Chroma)", "family": null}
 {"slug": "uncut-gems-long-foreskin-for-flux-chroma", "repo": "Octavian123/civit3", "path": "uncut-gems-long-foreskin-for-flux-chroma.safetensors", "reason": "out of scope (base/family: Chroma)", "family": null}
 {"slug": "unretracted-foreskin-penis-hunyuanvideo-huny", "repo": "Octavian123/civit3", "path": "unretracted-foreskin-penis-hunyuanvideo-huny.safetensors", "reason": "out of scope (base/family: Hunyuan Video)", "family": null}
 {"slug": "unretracted-foreskin-penis-ponyxl-xl-chrom-chroma", "repo": "Octavian123/civit3", "path": "unretracted-foreskin-penis-ponyxl-xl-chrom-chroma.safetensors", "reason": "out of scope (base/family: Other)", "family": null}
+{"slug": "v67-selfie-zimage", "repo": "Octavian123/civit3", "path": "v67-selfie-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "v67-twins-and-mirror-xl", "repo": "Octavian123/civit3", "path": "v67-twins-and-mirror-xl.safetensors", "reason": "out of scope (base/family: Ernie)", "family": null}
 {"slug": "v67-twins-and-mirror-zimage", "repo": "Octavian123/civit3", "path": "v67-twins-and-mirror-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "vaginal-fisting-flux2", "repo": "Octavian123/civit3", "path": "vaginal-fisting-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
@@ -3837,6 +4110,7 @@
 {"slug": "vessa-feu-velours-flux", "repo": "Octavian123/civit3", "path": "vessa-feu-velours-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "vintage-gay-porn-magazine-sd15-2", "repo": "Octavian123/civit3", "path": "vintage-gay-porn-magazine-sd15-2.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "vintage-gay-porn-magazine-sd15", "repo": "Octavian123/civit3", "path": "vintage-gay-porn-magazine-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
+{"slug": "vintage-graphic-novel-style-warm-ink-cross-flux", "repo": "Octavian123/civit3", "path": "vintage-graphic-novel-style-warm-ink-cross-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "void-car-leila-flux", "repo": "Octavian123/civit3", "path": "void-car-leila-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "wan-2-2-femdom-ass-worship-v1-wan", "repo": "Octavian123/civit3", "path": "wan-2-2-femdom-ass-worship-v1-wan.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 T2V-A14B)", "family": null}
 {"slug": "wan-2-2-x-ray-nsfw-anime-i2v-t2v-wan-2", "repo": "Octavian123/civit3", "path": "wan-2-2-x-ray-nsfw-anime-i2v-t2v-wan-2.safetensors", "reason": "out of scope (base/family: Wan Video 2.2 I2V-A14B)", "family": null}
@@ -3862,6 +4136,10 @@
 {"slug": "woomy-4-flux", "repo": "Octavian123/civit3", "path": "woomy-4-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "woomy-4-flux2", "repo": "Octavian123/civit3", "path": "woomy-4-flux2.safetensors", "reason": "out of scope (base/family: Flux.2 Klein 9B)", "family": null}
 {"slug": "woomy-4-zimage", "repo": "Octavian123/civit3", "path": "woomy-4-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
+{"slug": "woomy-7-lara-croft-flux-2", "repo": "Octavian123/civit3", "path": "woomy-7-lara-croft-flux-2.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "woomy-7-lara-croft-flux", "repo": "Octavian123/civit3", "path": "woomy-7-lara-croft-flux.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
+{"slug": "woomy-7-lara-croft-flux2", "repo": "Octavian123/civit3", "path": "woomy-7-lara-croft-flux2.safetensors", "reason": "out of scope (base/family: flux2)", "family": null}
+{"slug": "woomy-7-lara-croft-zimage", "repo": "Octavian123/civit3", "path": "woomy-7-lara-croft-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
 {"slug": "xenomorph-xl-sd1-5-f1d-zib-flux", "repo": "Octavian123/civit3", "path": "xenomorph-xl-sd1-5-f1d-zib-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
 {"slug": "xenomorph-xl-sd1-5-f1d-zib-sd15", "repo": "Octavian123/civit3", "path": "xenomorph-xl-sd1-5-f1d-zib-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
 {"slug": "xoxo-luxe-fetish-fishnet-latex-leotard-sd15", "repo": "Octavian123/civit3", "path": "xoxo-luxe-fetish-fishnet-latex-leotard-sd15.safetensors", "reason": "out of scope (base/family: SD 1.5)", "family": null}
@@ -3901,6 +4179,9 @@
 {"slug": "zit-shego-kim-possible-zimage", "repo": "Octavian123/civit3", "path": "zit-shego-kim-possible-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "zit-starfire-teen-titans-zimage", "repo": "Octavian123/civit3", "path": "zit-starfire-teen-titans-zimage.safetensors", "reason": "out of scope (base/family: ZImageTurbo)", "family": null}
 {"slug": "zohal-bad-habit-flux", "repo": "Octavian123/civit3", "path": "zohal-bad-habit-flux.safetensors", "reason": "out of scope (base/family: Flux.1 D)", "family": null}
+{"slug": "for-ass-massage-zimage", "repo": "Octavian123/civit4", "path": "for-ass-massage-zimage.safetensors", "reason": "out of scope (base/family: zimage)", "family": null}
+{"slug": "gay-frottage-minimax-h3", "repo": "Octavian123/civit4", "path": "gay-frottage-minimax-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
+{"slug": "sith-eyes-h3", "repo": "Octavian123/civit4", "path": "sith-eyes-h3.safetensors", "reason": "out of scope (base/family: h3)", "family": null}
 {"slug": "mcb-core-flux-v1", "repo": "Octavian123/mcb", "path": "mcb-core-flux-v1.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "mcb-core-flux-v2-6", "repo": "Octavian123/mcb", "path": "mcb-core-flux-v2-6.safetensors", "reason": "out of scope (base/family: flux)", "family": null}
 {"slug": "andrewpns-v2-e04-KREA2", "repo": "Octavian123/mine", "path": "andrewpns-v2-e04-KREA2.safetensors", "reason": "zero-byte placeholder", "family": "krea2"}

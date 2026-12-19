@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — quality-detail
 
-180 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+183 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 | slug | triggers | strength | dl | what | source |
 |---|---|---|---:|---|---|
@@ -176,11 +176,14 @@
 | `girlskiss-krea2` | girlskiss | not stated | 13 | NSFW, hi quality | [link](https://civitai.com/models/2966468?modelVersionId=3471032) |
 | `girls-with-iphones-krea2` | iPhoneSelfieRK | 1 | 5 | Premium character LoRAs Original synthetic characters, bundles and AI tools are in my shop: https://rkrra.com/ | [link](https://civitai.com/models/3033761?modelVersionId=3446944) |
 | `cosmo2-0-krea2` | Cosmo2 | not stated |  | Cosmo is a character-identity LoRA designed to reproduce a consistent, photorealistic appearance of a fictiona | [link](https://civitai.com/models/3007267?modelVersionId=3412265) |
+| `adult-twinks-twunks-universal-candid-reali-krea2` | not stated | not stated |  |  |  |
 | `andrd_peekaboostring-krea2-000010.TA_trained` | not stated | not stated |  |  |  |
 | `catalyst-ultimate-image-enhancer-style-xal-krea2` | not stated | not stated |  |  |  |
 | `cunnyfunky-style-semi-realistic-anime-skin-krea2` | not stated | not stated |  |  |  |
 | `dark-skin-krea2` | not stated | not stated |  |  |  |
 | `gotd-realistic-nsfw-booster-krea2` | not stated | not stated |  |  |  |
+| `real-amateur-nsfw-krea2` | not stated | not stated |  |  |  |
+| `realistic-night-indoor-phone-photo-krea2` | not stated | not stated |  |  |  |
 | `realistic-pregnant-bodies-krea2` | Pregnant | not stated |  | Built on pornographic images of pregnant women. This models replicates a realistic pregnant body. | [link](https://civitai.com/models/2886591?modelVersionId=3263065) |
 | `snakeskin-pumps-krea2` | not stated | not stated |  |  |  |
 | `trans-smartphone-realism-krea2` | not stated | not stated |  |  |  |

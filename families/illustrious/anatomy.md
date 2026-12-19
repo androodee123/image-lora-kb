@@ -1,6 +1,6 @@
 # Illustrious / NoobAI (Illustrious-XL based) — anatomy
 
-965 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+1137 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -512,7 +512,7 @@
 | `tentacle-on-penis-ilxl-ill` | tentacle on penis | not stated | 515 | testing have fun^^ For only using this model, you can choose version 0.6, and you can choose version 1.0 when  | [link](https://civitai.com/models/1731013?modelVersionId=1959273) |
 | `anna-clement-code-geass-akito-the-exiled-ill` | 1girl,green eyes,purple hair,long hair,wavy hair,very long hair, necktie,armband | not stated | 512 | Anna Clément (アンナ・クレマン) from Code Geass: Akito the Exiled Appearance: 1girl,green eyes,purple hair,long hair,w | [link](https://civitai.com/models/1920615?modelVersionId=2173842) |
 | `body-tape-by-edg-ill` | edgbodytape, 1girl, solo, breasts, lips ,wearing edgbodytape, | not stated | 508 | If you'd like to support me or donate: https://ko-fi.com/edgonkofi - commissions open! I can make models for y | [link](https://civitai.com/models/977411?modelVersionId=1094632) |
-| `Femdom_Displaying_Anus-000001` | femdom, dominant female, submissive male, female lifting male, penis, spread anu | not stated | 505 | femdom lora for humiliating a male by displaying his pretty anus | [link](https://civitai.com/models/2177907?modelVersionId=2452495) |
+| `femdom-displaying-anus-ill` | femdom, dominant female, submissive male, female lifting male, penis, spread anu | not stated | 505 | femdom lora for humiliating a male by displaying his pretty anus | [link](https://civitai.com/models/2177907?modelVersionId=2452495) |
 | `hairy-trans-women-ill` | tghairy | not stated | 505 | It's so hard to get a good hairy trans woman on this site -- this should help with that. | [link](https://civitai.com/models/1921593?modelVersionId=2349554) |
 | `monster-faced-penis-sex-ill` | <lora:Monster_faced_penis_Sex:.6> 1 male monster and 1 mature female, | not stated | 504 | There was not existing data, the data used to train this lora is generated with lora "Monster faced penis". So | [link](https://civitai.com/models/916578?modelVersionId=1025893) |
 | `futa-sushi-pose-prone-on-hyper-penis-ill` | futasushi, futanari, huge penis, on stomach, prone, legs up, open arms | not stated | 502 | https://www.pixiv.net/tags/スシ化 Trained on merely 15 pics. It's a small genre. Trigger word: futasushi Helper w | [link](https://civitai.com/models/1241127?modelVersionId=1398803) |
@@ -957,21 +957,193 @@
 | `nice-body-solo-ill` | nice body.solo | not stated | 14 | This is an anime style illustration featuring a single young woman in a close-up centered shot. She has long s | [link](https://civitai.com/models/3082354?modelVersionId=3515171) |
 | `penis-envy-daberry-ill` | penis envy-looking at penis focus, penis size difference,, !, gay couple focus,  | 0.8 |  | Got Something BIG, Seethe Envy Bruh 🌳🌳🌳You Can download my "on-site generation only models" through being a Le | [link](https://civitai.com/models/1868493?modelVersionId=2114895) |
 | `abyssal-corruption-wo-class-carrier-anm-il-ill` | not stated | not stated |  |  |  |
+| `ass-against-glass-concept-ill` | not stated | not stated |  |  |  |
+| `ass-smother-against-wall-face-in-ass-ill` | not stated | not stated |  |  |  |
+| `asshole-pussy-detailer-uhd-ill` | not stated | not stated |  |  |  |
+| `balloons-round-breast-implants-ill` | not stated | not stated |  |  |  |
+| `balls-with-ridges-ill` | not stated | not stated |  |  |  |
 | `bat-shaped-nipple-covers-and-a-c-string-ill` | not stated | not stated |  |  |  |
+| `better-anilingus-ass-licking-ill` | not stated | not stated |  |  |  |
+| `better-anilingus-ass-licking-ill-2` | not stated | not stated |  |  |  |
+| `big-ass-test-ill` | not stated | not stated |  |  |  |
+| `big-ass-test-legs-ill` | not stated | not stated |  |  |  |
+| `bimbo-body-bubble-butt-ill` | not stated | not stated |  |  |  |
+| `breast-contest-ill` | not stated | not stated |  |  |  |
+| `breast-sucking-upright-straddle-concept-ill` | not stated | not stated |  |  |  |
+| `breast-sucking-upright-straddle-concept-ill-2` | not stated | not stated |  |  |  |
+| `breast-sucking-upright-straddle-concept-ill-3` | not stated | not stated |  |  |  |
+| `breasts-against-glass-head-between-breasts-ill` | not stated | not stated |  |  |  |
+| `breasts-pressing-horny-models-ill` | not stated | not stated |  |  |  |
+| `breasts-pressing-horny-models-xl` | not stated | not stated |  |  |  |
+| `breasts-pressing-horny-models-xl-2` | not stated | not stated |  |  |  |
 | `bumpy-penis-ill` | not stated | not stated |  |  |  |
+| `bussy-boy-pussy-male-ass-and-testicles-pos-xl` | not stated | not stated |  |  |  |
+| `butt-from-behind-from-below-ill` | not stated | not stated |  |  |  |
+| `butt-massage-concept-ill` | not stated | not stated |  |  |  |
+| `buttercup-from-powerpuff-girls-ill` | not stated | not stated |  |  |  |
+| `butterfly-lace-ill` | not stated | not stated |  |  |  |
+| `cameltoe-grab-ill` | not stated | not stated |  |  |  |
+| `civitai-nsfw-limited-use-pussy-grip-ill` | not stated | not stated |  |  |  |
+| `clitoral-stimulation-concept-ill` | not stated | not stated |  |  |  |
+| `clitoral-stimulation-concept-ill-2` | not stated | not stated |  |  |  |
 | `clitoromegaly_epoch_10-ill` | not stated | not stated |  |  |  |
 | `clrscantchair-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-v1-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-v2-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-v3-2-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-v3-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-v4-2-ill` | not stated | not stated |  |  |  |
+| `colored-glowing-testicles-v4-ill` | not stated | not stated |  |  |  |
+| `conceptdildo-out-of-pussy-ill` | not stated | not stated |  |  |  |
+| `conceptdildo-out-of-pussy-ill-2` | not stated | not stated |  |  |  |
+| `conceptdildo-out-of-pussy-ill-3` | not stated | not stated |  |  |  |
+| `crotchmouth-buttmouth-ill` | not stated | not stated |  |  |  |
+| `dakimakura-body-pillow-concept-ill` | not stated | not stated |  |  |  |
+| `dakimakura-body-pillow-concept-ill-2` | not stated | not stated |  |  |  |
+| `dakimakura-body-pillow-front-behind-concep-ill` | not stated | not stated |  |  |  |
+| `dakimakura-body-pillow-ill` | not stated | not stated |  |  |  |
+| `dick-pic-selfie-double-camera-concept-ill` | not stated | not stated |  |  |  |
+| `dripping-pussy-juice-from-behind-concept-c-ill` | not stated | not stated |  |  |  |
+| `dripping-pussy-juice-from-behind-concept-c-ill-2` | not stated | not stated |  |  |  |
+| `fake-breasts-bolt-ons-ill` | not stated | not stated |  |  |  |
 | `feet-on-face-ill` | not stated | not stated |  |  |  |
+| `fingers-tail-internal-view-for-ill` | not stated | not stated |  |  |  |
+| `flaccid-futa-v1-ill` | not stated | not stated |  |  |  |
+| `flaccid-futa-v2-ill` | not stated | not stated |  |  |  |
+| `flaccid-hand-on-another-s-head-concept-ill` | not stated | not stated |  |  |  |
+| `flaccid-hand-on-another-s-head-concept-ill-2` | not stated | not stated |  |  |  |
+| `fleur-de-lis-shaped-pubic-hair-ill` | not stated | not stated |  |  |  |
+| `for-ass-licking-ill` | not stated | not stated |  |  |  |
+| `for-ass-massage-ill` | not stated | not stated |  |  |  |
+| `freaky-dicks-v1-ill` | not stated | not stated |  |  |  |
+| `freaky-dicks-v2-ill` | not stated | not stated |  |  |  |
+| `from-below-ass-focus-stand-and-carry-posit-ill` | not stated | not stated |  |  |  |
+| `fue-fella-hame-lips-manga-style-ill` | not stated | not stated |  |  |  |
+| `futaguitar-ill` | not stated | not stated |  |  |  |
+| `futanari-dildo-sounding-ill` | not stated | not stated |  |  |  |
+| `futanari-squeeze-crush-cbt-ballbusting-ill` | not stated | not stated |  |  |  |
+| `gaping-pussy-xl-ill` | not stated | not stated |  |  |  |
+| `gaping-pussy-xl-ill-2` | not stated | not stated |  |  |  |
+| `gaping-pussy-xl-ill-3` | not stated | not stated |  |  |  |
 | `god-pussy-xl` | not stated | not stated |  |  |  |
+| `grabbing-balls-testicles-concept-v1-ill` | not stated | not stated |  |  |  |
+| `hair-pull-grab-pack-shrekman-hentai-loras-ill` | not stated | not stated |  |  |  |
+| `hair-pull-grab-pack-shrekman-hentai-loras-ill-2` | not stated | not stated |  |  |  |
+| `hair-pull-grab-pack-shrekman-hentai-loras-ill-3` | not stated | not stated |  |  |  |
+| `hair-pull-grab-pack-shrekman-hentai-loras-ill-4` | not stated | not stated |  |  |  |
+| `hairy-pussy-ill` | not stated | not stated |  |  |  |
+| `hand-in-cloth-illustriousmoss-image-ill` | not stated | not stated |  |  |  |
+| `head-between-breasts-concept-for-ill` | not stated | not stated |  |  |  |
+| `heart-cutout-ass-clothing-ill` | not stated | not stated |  |  |  |
+| `heart-hands-on-testicles-ill` | not stated | not stated |  |  |  |
+| `hentai-pussy-inspection-2shot-2-animagine-ill` | not stated | not stated |  |  |  |
+| `huge-fake-lips-illustrios-flux-ill` | not stated | not stated |  |  |  |
+| `internal-double-vaginal-ill` | not stated | not stated |  |  |  |
+| `internal-double-vaginal-ill-2` | not stated | not stated |  |  |  |
 | `itoe-kage-no-tsuru-ito-oltlo-artist-doujin-ill` | not stated | not stated |  |  |  |
+| `knotting-tugging-dildo-penis-concept-versi-ill` | not stated | not stated |  |  |  |
+| `laying-on-stomach-face-in-ass-ill` | not stated | not stated |  |  |  |
+| `leg-between-thighs-thigh-against-crotch-ill` | not stated | not stated |  |  |  |
+| `licking-base-of-penis-ill` | not stated | not stated |  |  |  |
+| `lifted-by-testicles-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v1-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v2-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v2374-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v3638-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v4330-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v7253-ill` | not stated | not stated |  |  |  |
+| `look-up-at-penis-nsfw-v7327-ill` | not stated | not stated |  |  |  |
+| `looking-pleasured-face-mleonheart-version-ill` | not stated | not stated |  |  |  |
+| `love-button-prostate-ill` | not stated | not stated |  |  |  |
+| `magic-artificial-vagina-ill` | not stated | not stated |  |  |  |
+| `malebolgia-breast-sucking-concept-ill` | not stated | not stated |  |  |  |
 | `mcb-bodypainting-ill` | not stated | not stated |  |  |  |
 | `mcb-pussy-helper-ill` | not stated | not stated |  |  |  |
 | `mcb-snowballs-ill` | not stated | not stated |  |  |  |
+| `meat-shield-human-cock-sleeve-fanny-packin-ill` | not stated | not stated |  |  |  |
+| `meaty-labia-slutty-pussy-il-ill` | not stated | not stated |  |  |  |
+| `meaty-pussy-long-labia-grotesque-pussy-ill-2` | not stated | not stated |  |  |  |
+| `meaty-pussy-long-labia-grotesque-pussy-ill-3` | not stated | not stated |  |  |  |
+| `mouth-to-pussy-dildo-ill` | not stated | not stated |  |  |  |
+| `multiple-penises-concept-v0986-ill` | not stated | not stated |  |  |  |
+| `multiple-penises-concept-v2-ill` | not stated | not stated |  |  |  |
+| `multiple-penises-concept-v3-ill` | not stated | not stated |  |  |  |
+| `multiple-penises-concept-v4-ill` | not stated | not stated |  |  |  |
+| `multiple-penises-concept-v5-ill` | not stated | not stated |  |  |  |
+| `murky-s-pdxl-il-lite-sitting-on-glass-ill` | not stated | not stated |  |  |  |
+| `murky-s-pdxl-il-lite-sitting-on-glass-pony` | not stated | not stated |  |  |  |
+| `musclematt-body-style-ill` | not stated | not stated |  |  |  |
+| `nicebigclit-big-clit-for-illustrios-a-bit-ill` | not stated | not stated |  |  |  |
 | `nipple_extender2-ill` | not stated | not stated |  |  |  |
+| `ofuda-on-pussy-ofuda-on-nipples-concept-ill` | not stated | not stated |  |  |  |
+| `one-hand-two-penises-penises-touching-hand-ill` | not stated | not stated |  |  |  |
+| `onsen-bath-huge-ass-concept-single-image-c-ill` | not stated | not stated |  |  |  |
+| `penis-grab-concept-ill` | not stated | not stated |  |  |  |
+| `penis-in-penis-ill` | not stated | not stated |  |  |  |
+| `penis-juice-drinking-straw-ill` | not stated | not stated |  |  |  |
+| `penis-measuring-concept-v4338-ill` | not stated | not stated |  |  |  |
+| `penis-poking-cheek-concept-ill` | not stated | not stated |  |  |  |
+| `penis-poking-cheek-concept-ill-2` | not stated | not stated |  |  |  |
+| `penis-poking-cheek-concept-ill-3` | not stated | not stated |  |  |  |
+| `penis-slap-concept-ill` | not stated | not stated |  |  |  |
+| `penis-urethral-insertion-v2-ill` | not stated | not stated |  |  |  |
+| `penis-urethral-insertion-v2227-ill` | not stated | not stated |  |  |  |
+| `pornmaster-darkened-pussydark-anuspubic-ha-xl-2` | not stated | not stated |  |  |  |
+| `presenting-pussy-concept-ill` | not stated | not stated |  |  |  |
+| `presenting-pussy-concept-ill-2` | not stated | not stated |  |  |  |
+| `presenting-pussy-concept-ill-3` | not stated | not stated |  |  |  |
+| `presenting-pussy-concept-ill-4` | not stated | not stated |  |  |  |
+| `pubes-and-armpits-ill` | not stated | not stated |  |  |  |
+| `pussy-chart-il-ill` | not stated | not stated |  |  |  |
+| `pussy-spread-with-two-hands-ill` | not stated | not stated |  |  |  |
 | `rapeface-meme-ill` | not stated | not stated |  |  |  |
+| `realistic-pussy-detailer-experimental-ill` | not stated | not stated |  |  |  |
+| `sagging-testicles-better-balls-ill` | not stated | not stated |  |  |  |
+| `saria-mage-kanade-s-futanari-dungeon-quest-ill` | not stated | not stated |  |  |  |
+| `seducing-butt-v1-ill` | not stated | not stated |  |  |  |
+| `seducing-butt-v2407-ill` | not stated | not stated |  |  |  |
 | `selfie-poses-big-ass-ill` | not stated | not stated |  |  |  |
+| `sexy-defined-muscles-ill` | not stated | not stated |  |  |  |
+| `sith-eyes-ill` | not stated | not stated |  |  |  |
+| `sith-eyes-xl` | not stated | not stated |  |  |  |
+| `sith-eyes-xl-2` | not stated | not stated |  |  |  |
+| `sitting-on-face-concept-ill` | not stated | not stated |  |  |  |
+| `sitting-on-own-testicles-ill` | not stated | not stated |  |  |  |
+| `slimbody-largebreasts-minimax-zit-sd-xl` | not stated | not stated |  |  |  |
+| `slit-play-penis-tip-2-penises-noob-ill` | not stated | not stated |  |  |  |
+| `slit-play-penis-tip-2-penises-noob-ill-2` | not stated | not stated |  |  |  |
+| `slit-play-penis-tip-2-penises-noob-pony` | not stated | not stated |  |  |  |
+| `small-but-hung-size-difference-body-concep-ill` | not stated | not stated |  |  |  |
+| `small-penis-anime-flaccid-and-erect-ill` | not stated | not stated |  |  |  |
+| `spread-ass-pov-concept-ill` | not stated | not stated |  |  |  |
+| `spread-pussy-from-behind-concept-ill` | not stated | not stated |  |  |  |
+| `spread-pussy-with-speculum-exoscope-xl` | not stated | not stated |  |  |  |
+| `spreading-another-s-pussy-concept-ill` | not stated | not stated |  |  |  |
+| `spreading-pussy-extreme-close-up-ill` | not stated | not stated |  |  |  |
 | `squatting-on-chair-pet-play-concept-versio-ill` | not stated | not stated |  |  |  |
+| `summer-vacation-illicit-relationship-blast-ill` | not stated | not stated |  |  |  |
 | `surgery-body-xl` | not stated | not stated |  |  |  |
+| `suspended-by-testicles-ill` | not stated | not stated |  |  |  |
+| `swimming-class-oneesan-onaho-de-gomennasai-ill` | not stated | not stated |  |  |  |
+| `tentacle-pit-normal-nf-ui-preg-futa-ill` | not stated | not stated |  |  |  |
+| `testicle-bulge-pregnancy-ill` | not stated | not stated |  |  |  |
+| `testicle-licking-ill` | not stated | not stated |  |  |  |
+| `testicle-rupture-ballbusting-x-ray-inset-f-ill` | not stated | not stated |  |  |  |
+| `testicle-tickling-ill` | not stated | not stated |  |  |  |
+| `testicles-clench-ill` | not stated | not stated |  |  |  |
+| `testicles-on-face-ill` | not stated | not stated |  |  |  |
+| `touching-testicles-grabbing-caressing-and-ill` | not stated | not stated |  |  |  |
+| `trapped-in-testicle-concept-ill` | not stated | not stated |  |  |  |
+| `triforce-shaped-pubic-hair-ill` | not stated | not stated |  |  |  |
+| `vaginal-balls-ill` | not stated | not stated |  |  |  |
+| `vaginal-dildo-insertion-concept-ill` | not stated | not stated |  |  |  |
+| `vaginal-fisting-il-ver-ill` | not stated | not stated |  |  |  |
+| `veiny-testicles-veiny-pussy-for-ill` | not stated | not stated |  |  |  |
+| `very-long-futanari-1-0-il-ill` | not stated | not stated |  |  |  |
+| `very-long-futanari-1-0-il-pony` | not stated | not stated |  |  |  |
+| `weighing-testicles-concept-il-ill` | not stated | not stated |  |  |  |
+| `xl-cross-section-for-small-penis-ill` | not stated | not stated |  |  |  |
 | `Marie-PussyPlayground_2_epoch_10-ill` **[HF only]** | not stated | not stated |  |  |  |
 | `Marie-PussyPlayground_epoch_10-ill` **[HF only]** | not stated | not stated |  |  |  |
 | `marie-breast-helper_epoch_12-ill` **[HF only]** | not stated | not stated |  |  |  |

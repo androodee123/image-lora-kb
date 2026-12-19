@@ -1,6 +1,6 @@
 # Anima — character
 
-1300 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+1311 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -1298,13 +1298,24 @@
 | `black-templars-grimdark40k-anima` | blacktemplar | not stated |  | This dataset focuses on male Space Marines in black power armour with white pauldrons, Maltese crosses, purity | [link](https://civitai.com/models/2875509?modelVersionId=3249365) |
 | `chun-li-street-fighter-lora-anima-nsfw-support-anima` | ChunLi, 1girl, chun-li, spiked bracelet, brown pantyhose, double bun, spikes, ch | 1 - 0.7 |  | Chun-Li (Street Fighter) - LoRA Anima [NSFW Support] This LoRa is from the character "Chun-Li" from the "Stree | [link](https://civitai.com/models/2880440) |
 | `cui-chunhua-anima` | Chunhua, Asian Female, Chinese Female, soft jawline, gentle cheekbones, dark bro | not stated |  | Here is another OC character originally based on an image found on Civitai. This character's name is Cui Chunh | [link](https://civitai.com/models/2874260?modelVersionId=3247776) |
+| `cut-out-bunny-girl-lingerie-anima` | not stated | not stated |  |  |  |
+| `elorapard-vtuber-anima` | not stated | not stated |  |  |  |
+| `idol-disqualification-comics-anima` | not stated | not stated |  |  |  |
+| `iono-pokemon-anima` | not stated | not stated |  |  |  |
 | `kotoka-saionji-from-the-idolm-ster-series-anima` | not stated | not stated |  |  |  |
 | `kusakabe-wakaba-the-idolm-ster-cinderella-anima` | not stated | not stated |  |  |  |
+| `mahjong-fight-girl-anima` | not stated | not stated |  |  |  |
+| `mahjong-fight-girl-style-anima` | not stated | not stated |  |  |  |
 | `matsuura-kanan-for-anima` | Matsuura, blue hair, side locks, high ponytail, purple eyes | not stated |  | Matsuura Kanan Lora for Anima, same training set as earlier Illustrious model. Retraining based on Image to Vi | [link](https://civitai.com/models/2741248?modelVersionId=3249026) |
 | `megumi-ijuin-from-the-idolm-ster-series-anima` | not stated | not stated |  |  |  |
+| `natalya-ivanova-character-catsuit-destroy-anima` | not stated | not stated |  |  |  |
+| `persona-high-cut-bikini-armor-concept-anima` | not stated | not stated |  |  |  |
 | `power-girl-dc-comics-nsfw-support-anima` | not stated | not stated |  |  |  |
+| `raw-waifus-style-anima` | not stated | not stated |  |  |  |
 | `rei-shinohara-from-the-idolm-ster-series-anima` | not stated | not stated |  |  |  |
+| `sheer-fabric-playboy-bunny-girl-anima` | not stated | not stated |  |  |  |
 | `shioriha-ruri-character-3-anima` | Shioriha Ruri, Ruri in police uniform, hair styled like dog ears, wearing a poli | 1.0 - 1.2 |  | # 栞葉るり / Shioriha Ruri Character LoRA にじさんじ所属、栞葉るりさんのAnima用キャラクターLoRAです。 v2.0ではキャラクター本体と合計3種類の衣装をまとめて学習しています。  | [link](https://civitai.com/models/2808517?modelVersionId=3248062) |
+| `shizuku-ogisato-no-waifu-no-life-no-no-lif-anima` | not stated | not stated |  |  |  |
 | `takatsuki-yayoi-idolm-ster-cinderella-girl-anima` | not stated | not stated |  |  |  |
 | `tokiko-zaizen-from-the-idolm-ster-series-anima` | not stated | not stated |  |  |  |
 | `tomoka-wakabayashi-from-the-idolm-ster-ser-anima` | not stated | not stated |  |  |  |

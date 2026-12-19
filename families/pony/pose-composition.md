@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — pose-composition
 
-69 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+75 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -78,4 +78,10 @@
 | `nicki-minaj-challenge-nicki-minaj-leg-pose-pony` | Nminaj_pose, crossed legs, balanced on object, balance on one foot | not stated | 36 | Recreates the Nicki Minaj pose challenge (not based on her or any one specific person, just the pose itself).  | [link](https://civitai.com/models/2053008?modelVersionId=2323480) |
 | `soryu-asuka-langley-neon-genesis-evangelio-xl` | asuka_a_pxl, souryuu asuka langley, long hair, bangs, blue eyes, brown hair, hai | not stated | 36 |  | [link](https://civitai.com/models/3045453?modelVersionId=3462148) |
 | `three-quarters-view-three-quarters-angle-3-pony` | Three quarters view | not stated | 31 | More consistent three-quarters view. Have fun! | [link](https://civitai.com/models/2604399?modelVersionId=2924401) |
+| `against-wall-solo-and-femdom-poses-illus-pony` | not stated | not stated |  |  |  |
+| `ccd-camera-insertion-concept-pony` | not stated | not stated |  |  |  |
 | `facesitting-splits-pony` | not stated | not stated |  |  |  |
+| `pov-against-the-wall-remake-pony` | not stated | not stated |  |  |  |
+| `pov-against-the-wall-remake-pony-2` | not stated | not stated |  |  |  |
+| `spread-legs-dakimakura-pony` | not stated | not stated |  |  |  |
+| `spread-legs-dakimakura-pony-2` | not stated | not stated |  |  |  |

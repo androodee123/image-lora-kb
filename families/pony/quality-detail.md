@@ -1,6 +1,6 @@
 # Pony (Pony Diffusion XL) — quality-detail
 
-30 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+32 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -40,3 +40,5 @@
 | `drag-queen-il-sd-flux-pony` | dr4g-queen, 1femboy, drag makeup, big hair | not stated | 104 | Creates lovely drag queens, have fun! | [link](https://civitai.com/models/1544954?modelVersionId=1748109) |
 | `egirlcore-style-aesthetic-pony` | egirlcore | not stated | 85 | (Please forgive the mess, using Civitai to host these LoRAs with different training settings to compare.) V 1. | [link](https://civitai.com/models/1441771?modelVersionId=3160328) |
 | `saniya-your-new-obsession-pony` | Snly | not stated | 77 | Saniya’s got style, charm, and a vibe all her own. Playful, sexy, and effortlessly confident. Fit for any arti | [link](https://civitai.com/models/2026774?modelVersionId=3151789) |
+| `enhanced-rear-shots-concept-pony` | not stated | not stated |  |  |  |
+| `second-skin-ultra-skin-tight-pony` | not stated | not stated |  |  |  |

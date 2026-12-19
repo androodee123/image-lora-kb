@@ -1,6 +1,6 @@
 # Anima — concept
 
-489 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+634 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -343,7 +343,7 @@
 | `Breeding mount_ANIMA` | solo focus, farm interior, shoes, cum in anus, sex, anal, from side, completely  | not stated | 45 | Ohayo, my hot and kinky people 🔥😈!, I find myself needing to use this intro from now on for my original models | [link](https://civitai.com/models/2020010?modelVersionId=3183528) |
 | `gawktoonanima-further-anima` | not stated | not stated | 44 | Blowjobs, with full bodies in frame, in different positions. Use example images for prompts. | [link](https://civitai.com/models/3007330?modelVersionId=3412336) |
 | `tentacles-from-book-anm-il-anima` | tentacles from book, floating book, holding book, book on ground | not stated | 44 | LoRA for tentacles coming out of a book.  Anm_a1: Same dataset as IL_a1, just on Anima now. Works decently wel | [link](https://civitai.com/models/3010998?modelVersionId=3469767) |
-| `influential-apothecary-anima` | not stated | not stated | 43 | Influential Apothecary is a merged model based on Krea 2 Turbo imagery for Illustrious/Anima. It excels at gen | [link](https://civitai.com/models/3061311?modelVersionId=3484128) |
+| `velma-2027-ill` | not stated | not stated | 43 | Influential Apothecary is a merged model based on Krea 2 Turbo imagery for Illustrious/Anima. It excels at gen | [link](https://civitai.com/models/3061311?modelVersionId=3484128) |
 | `moire-side-effects-op-art-anima` | moire effect | not stated | 39 | Moiré Side Effects Laconic: Moiré Side Effects is, as you can probably guess by the title, not the intention t | [link](https://civitai.com/models/3055142?modelVersionId=3475141) |
 | `poc-esculptur-anima` | esculptur | not stated | 39 | A Proof of Concept LoRa aiming to replicate 3D printer statues. The dataset wasn't the best, but the result ga | [link](https://civitai.com/models/3052869?modelVersionId=3472110) |
 | `pedal-pumping-cranking-anima` | pedal pushing, barefoot, shoes, car interior | not stated | 35 | I wanted to create some driving pictures, but found the options lacking. This model focuses on pedal pushing/p | [link](https://civitai.com/models/2139130?modelVersionId=3408845) |
@@ -357,35 +357,115 @@
 | `Mimasaka_Hideaki_anima_v1-e14` | not stated | not stated |  |  |  |
 | `aeldari-ranger-grimdark40k-anima` | aeldariranger | not stated |  | Aeldari Rangers are wandering scouts and marksmen who favour concealment, patience, and long-ranged precision  | [link](https://civitai.com/models/2874417?modelVersionId=3247961) |
 | `aeldari-warp-spider-grimdark40k-anima` | warpspider | not stated |  | Warp Spiders are heavily equipped Aeldari Aspect Warriors built around short-range teleportation and warp-jump | [link](https://civitai.com/models/2874648?modelVersionId=3248258) |
+| `ahri-league-of-legends-anima` | not stated | not stated |  |  |  |
+| `alexandra-oc-anima` | not stated | not stated |  |  |  |
+| `alien-vs-predator-anima` | not stated | not stated |  |  |  |
+| `alyssa-belwyn-anima` | not stated | not stated |  |  |  |
 | `andr01dstyle-anima-v1e12` | not stated | not stated |  |  |  |
 | `andr3w-anima-000010.TA_trained` | not stated | not stated |  |  |  |
 | `andrdpna-anima-000006.TA_trained` | not stated | not stated |  |  |  |
+| `ane-wa-yanamama-anima` | not stated | not stated |  |  |  |
+| `ane-wa-yanamama-anima-2` | not stated | not stated |  |  |  |
+| `ane-wa-yanamama-anima-3` | not stated | not stated |  |  |  |
+| `ane-wa-yanamama-anima-4` | not stated | not stated |  |  |  |
+| `ane-wa-yanamama-anima-5` | not stated | not stated |  |  |  |
+| `apple-hardware-anima` | not stated | not stated |  |  |  |
+| `ark-re-code-neko-matsuri-anima` | not stated | not stated |  |  |  |
+| `assaultron-anima` | not stated | not stated |  |  |  |
+| `ayumi-anima` | not stated | not stated |  |  |  |
+| `bananarama-anima` | not stated | not stated |  |  |  |
 | `beardedandr-anima-v1e10` | not stated | not stated |  |  |  |
+| `berserk-casca-anima` | not stated | not stated |  |  |  |
+| `biolo-ragnarok-online-anima` | not stated | not stated |  |  |  |
 | `blk3ring-anima-v1e10` | not stated | not stated |  |  |  |
 | `bowsette-super-mario-nsfw-support-anima` | not stated | not stated |  |  |  |
+| `candy-dance-summit-2001-anima` | not stated | not stated |  |  |  |
+| `candy-dance-summit-2001-anima-2` | not stated | not stated |  |  |  |
+| `cardinal-ragnarok-online-anima` | not stated | not stated |  |  |  |
+| `chae-hee-dance-department-female-sunbaes-anima` | not stated | not stated |  |  |  |
+| `cheongsam-qipao-babydoll-babydoll-anima` | not stated | not stated |  |  |  |
+| `cheron-du-per-everyday-life-with-monster-g-anima` | not stated | not stated |  |  |  |
+| `chisato-hasegawa-anima` | not stated | not stated |  |  |  |
+| `chisato-hasegawa-anima-2` | not stated | not stated |  |  |  |
+| `christmas-negligee-anima` | not stated | not stated |  |  |  |
 | `claire-duchamp-anima` | not stated | not stated |  |  |  |
+| `cleo-scarlet-anima` | not stated | not stated |  |  |  |
 | `clrspeculum-anima` | not stated | not stated |  |  |  |
 | `coloncontactcross_anima_v1` | not stated | not stated |  |  |  |
 | `colonpelviscross_anima_v1` | not stated | not stated |  |  |  |
+| `commission-chifuyu-kuraoka-yomoda-yomo-anima` | not stated | not stated |  |  |  |
+| `concept-dildo-under-clothes-xl-v2-anima` | not stated | not stated |  |  |  |
+| `concept-dildo-under-clothes-xl-v3-anima` | not stated | not stated |  |  |  |
+| `concept-lower-abdomen-ruler-tattoo-anima` | not stated | not stated |  |  |  |
+| `concept-sockjob-anima` | not stated | not stated |  |  |  |
 | `concept-uncencored-anima` | spread pussy, clitoris, urethra, cervix | not stated |  | Download Concept Uncencored Anima v01, a LORA for Anima. 1 file: uncencored-Anima-v01.safetensors (171 MB). Pu | [link](https://civitai.com/models/2674345?modelVersionId=3002835) |
+| `couples-anatomy-v1-anima` | not stated | not stated |  |  |  |
+| `cozok-top-and-pants-anima` | not stated | not stated |  |  |  |
+| `deep-throat-dildo-gag-v8016-anima` | not stated | not stated |  |  |  |
+| `dialectics-v1-0-anima` | not stated | not stated |  |  |  |
+| `dildo-drop-anima` | not stated | not stated |  |  |  |
+| `dragon-bride-senya-epic-seven-anima` | not stated | not stated |  |  |  |
+| `dragon-knight-ragnarok-online-anima` | not stated | not stated |  |  |  |
+| `emily-anima-2` | not stated | not stated |  |  |  |
+| `ethereal-corruption-sequence-from-zzz-anima` | not stated | not stated |  |  |  |
 | `faye-valentine-cowboy-bebop-nsfw-support-anima` | not stated | not stated |  |  |  |
 | `flshpck-anima-v1-e14` | not stated | not stated |  |  |  |
+| `from-uwu-v2-anima` | not stated | not stated |  |  |  |
+| `fubuki-anima` | not stated | not stated |  |  |  |
 | `fubuki-kancolle-anima` | not stated | not stated |  |  |  |
+| `g00nc4ve-anima` | not stated | not stated |  |  |  |
+| `gaping-super-gaping-anima` | not stated | not stated |  |  |  |
+| `getabako-background-ad-anima` | not stated | not stated |  |  |  |
 | `giantess-stomp-anima` | not stated | not stated |  |  |  |
 | `giantess-vore-anima` | not stated | not stated |  |  |  |
+| `gift-shop-lady-anima` | not stated | not stated |  |  |  |
+| `goblin-rider-frog-embrace-position-anima` | not stated | not stated |  |  |  |
+| `goth-jinx-anima` | not stated | not stated |  |  |  |
+| `grecale-anima` | not stated | not stated |  |  |  |
 | `guinevere-a-connecticut-yankee-in-king-art-anima` | not stated | not stated |  |  |  |
+| `gummy-tf-anima` | not stated | not stated |  |  |  |
+| `hana-anima` | not stated | not stated |  |  |  |
 | `hitomi-dead-or-alive-5-nsfw-support-anima` | not stated | not stated |  |  |  |
 | `horibenny-anima-000010.TA_trained` | not stated | not stated |  |  |  |
+| `hucow-milking-anima` | not stated | not stated |  |  |  |
+| `ii-2-anima` | not stated | not stated |  |  |  |
+| `irina-shidou-highschool-dxd-anima` | not stated | not stated |  |  |  |
 | `jjmbkctm2-anima` | not stated | not stated |  |  |  |
 | `kaiser-on-kaiserart1-anima` | not stated | not stated |  |  |  |
 | `kapoymix-anima` | not stated | not stated |  |  |  |
+| `katherine-nyatorase-shared-passions-sadcat-anima` | not stated | not stated |  |  |  |
+| `kim-sojin-disciplining-the-top-delinquent-anima` | not stated | not stated |  |  |  |
+| `king-king-of-fighters-anima` | not stated | not stated |  |  |  |
 | `kirrill-anima-000010.TA_trained` | not stated | not stated |  |  |  |
 | `kiwinestyle_anima_v1` | not stated | not stated |  |  |  |
 | `komori-anima-v1e10` | not stated | not stated |  |  |  |
+| `konial-train-45-anima` | not stated | not stated |  |  |  |
+| `kotobuki-makoto-mach-breakers-numan-athlet-anima` | not stated | not stated |  |  |  |
+| `kudou-yukiko-anima` | not stated | not stated |  |  |  |
+| `kuroinu-olga-discordia-anima` | not stated | not stated |  |  |  |
+| `large-bow-open-crotch-babydoll-babydoll-anima` | not stated | not stated |  |  |  |
+| `larger-female-female-size-difference-talle-anima` | not stated | not stated |  |  |  |
+| `lee-misuk-small-beast-anima` | not stated | not stated |  |  |  |
+| `leebo-anima` | not stated | not stated |  |  |  |
+| `leucochloridium-paradoxum-parasite-corrupt-anima` | not stated | not stated |  |  |  |
+| `liana-simply-adorable-v9248-anima` | not stated | not stated |  |  |  |
+| `libeccio-anima` | not stated | not stated |  |  |  |
+| `licking-the-frenulum-anima` | not stated | not stated |  |  |  |
+| `lilian-gardihaus-i-m-dating-a-dark-summone-anima` | not stated | not stated |  |  |  |
+| `lilih-joven-anima` | not stated | not stated |  |  |  |
 | `luigi-di-savoia-duca-degli-abruzzi-kancoll-anima` | kancolle_abruzzi, medum breasts, pleated skirt, red skirt, gloves, short sleeves | not stated |  | luigi di savoia duca degli abruzzi, Kancolle, Kantai Collection | [link](https://civitai.com/models/2874920?modelVersionId=3248597) |
+| `lust-fullmetal-alchemist-anima` | not stated | not stated |  |  |  |
+| `lust-train-anima` | not stated | not stated |  |  |  |
+| `lydia-shion-the-cruel-magic-angel-anima` | not stated | not stated |  |  |  |
 | `lyssa2-anima` | not stated | not stated |  |  |  |
+| `madame-president-golden-boy-anima` | not stated | not stated |  |  |  |
 | `mai-shiranui-fatal-fury-the-motion-picture-anima` | not stated | not stated |  |  |  |
+| `maiden-timesplitters-2-anima` | not stated | not stated |  |  |  |
+| `makimura-konomi-v2-anima` | not stated | not stated |  |  |  |
+| `maria-renard-castlevania-rondo-of-blood-x-anima` | not stated | not stated |  |  |  |
+| `masaki-haneda-kankino-anima` | not stated | not stated |  |  |  |
 | `matsuura-1-0-anima` | not stated | not stated |  |  |  |
+| `mature-king-of-fighters-anima` | not stated | not stated |  |  |  |
 | `mcb-aimsee-anima` | not stated | not stated |  |  |  |
 | `mcb-assassins-creed-anima` | not stated | not stated |  |  |  |
 | `mcb-attic-antics-anima` | not stated | not stated |  |  |  |
@@ -472,30 +552,95 @@
 | `mcbph-anima-v1-e12` | not stated | not stated |  |  |  |
 | `mcbrose_anima_v1` | not stated | not stated |  |  |  |
 | `medpelvis3d_anima_v1` | not stated | not stated |  |  |  |
+| `midnightgirls-fiona-anima` | not stated | not stated |  |  |  |
+| `mimi-bond-astral-party-anima` | not stated | not stated |  |  |  |
+| `mimi-team-manager-astral-party-anima` | not stated | not stated |  |  |  |
+| `mishima-tetsuya-anima` | not stated | not stated |  |  |  |
 | `missmtf-anima` | not stated | not stated |  |  |  |
+| `misuzu-yukiko-shion-the-cruel-magic-angel-anima` | not stated | not stated |  |  |  |
+| `mrs-claus-anima` | not stated | not stated |  |  |  |
+| `mystery-treasure-alter-fate-grand-order-anima` | not stated | not stated |  |  |  |
 | `nadja-applefield-bumper-version-anima` | not stated | not stated |  |  |  |
+| `naidong-anima` | not stated | not stated |  |  |  |
 | `nikuringo-anima` | not stated | not stated |  |  |  |
 | `niplstrch-anima-v1e10` | not stated | not stated |  |  |  |
+| `nsfw-boxing-gay-anima` | not stated | not stated |  |  |  |
+| `nsfw-boxing-gay-anima-2` | not stated | not stated |  |  |  |
+| `nsfw-boxing-gay-anima-3` | not stated | not stated |  |  |  |
+| `nsfw-boxing-gay-anima-4` | not stated | not stated |  |  |  |
+| `nsfw-boxing-gay-anima-5` | not stated | not stated |  |  |  |
+| `nsfw-boxing-gay-anima-6` | not stated | not stated |  |  |  |
 | `nurse-joy-for-anima` | not stated | not stated |  |  |  |
+| `nurse-silk-anima` | not stated | not stated |  |  |  |
+| `onahole-tf-anima` | not stated | not stated |  |  |  |
 | `ongeki-shinonome-tsumugi-anima` | not stated | not stated |  |  |  |
 | `opearl-anima-000010.TA_trained` | not stated | not stated |  |  |  |
+| `open-crotch-one-piece-babydoll-babydoll-anima` | not stated | not stated |  |  |  |
 | `pelvicanatomycross-anima-v1e10` | not stated | not stated |  |  |  |
 | `pelvicprocedurecross_anima_v1` | not stated | not stated |  |  |  |
 | `porno-dohna-dohna-anima` | not stated | not stated |  |  |  |
 | `prostatecross-anima-v1e10` | not stated | not stated |  |  |  |
 | `public-test-different-styles-in-1-anima` | not stated | not stated |  |  |  |
+| `rachel-takarajo-energy-kyouka-tamatsuyada-anima` | not stated | not stated |  |  |  |
+| `rectangular-fabric-strip-slingshot-swimsui-anima` | not stated | not stated |  |  |  |
+| `red-queen-heavy-metal-1981-vpred-anima` | not stated | not stated |  |  |  |
+| `red-queen-heavy-metal-1981-vpred-anima-2` | not stated | not stated |  |  |  |
 | `red-sonja-test-anima` | not stated | not stated |  |  |  |
+| `ren-adult-astral-party-anima` | not stated | not stated |  |  |  |
+| `resort-boin-v1-anima` | not stated | not stated |  |  |  |
 | `rikei-chan-tawawa-on-monday-anima` | tawawa_rikei-chan, aqua eyes, glasses, green sweater, pants, white coat | not stated |  | Rikei Chan, Tawawa On Monday Retrained and add trigger word | [link](https://civitai.com/models/2825633?modelVersionId=3247942) |
 | `rjbstyle-anima-e02` | not stated | not stated |  |  |  |
 | `rjbstyle-anima_v1-e10` | not stated | not stated |  |  |  |
+| `rose-patterned-cutout-babydoll-babydoll-anima` | not stated | not stated |  |  |  |
 | `roxy-rm-og-anima` | not stated | not stated |  |  |  |
+| `ryusuke-kyte-hagane-anima` | not stated | not stated |  |  |  |
 | `sayama-chie-shoujo-ramune-kanzenban-anima` | not stated | not stated |  |  |  |
 | `sayuri-blue-archive-anima` | not stated | not stated |  |  |  |
+| `senpri-brahma-g-anima` | not stated | not stated |  |  |  |
+| `shanie-anothereden-anima` | not stated | not stated |  |  |  |
+| `sheer-patterned-babydoll-with-raw-edges-ba-anima` | not stated | not stated |  |  |  |
+| `shiho-chimimonryou-anima` | not stated | not stated |  |  |  |
+| `shion-tensei-shitara-slime-datta-ken-anima` | not stated | not stated |  |  |  |
+| `shiroko-blue-archive-anima` | not stated | not stated |  |  |  |
+| `sil06-anima` | not stated | not stated |  |  |  |
+| `skussy-no-man-land-anima` | not stated | not stated |  |  |  |
+| `small-dom-big-sub-anima` | not stated | not stated |  |  |  |
 | `smegma-anima` | not stated | not stated |  |  |  |
+| `sonya-timeless-form-anima` | not stated | not stated |  |  |  |
+| `strawberry-berry-berry-cake-s-dirty-little-anima` | not stated | not stated |  |  |  |
+| `tamagochiiii-cattleya-s-messy-shower-ai-ge-anima` | not stated | not stated |  |  |  |
+| `thecalciumman-anima` | not stated | not stated |  |  |  |
+| `thong-madness-anima` | not stated | not stated |  |  |  |
+| `tight-vore-internals-anima` | not stated | not stated |  |  |  |
 | `tracil-v1-anima-000020.TA_trained` | not stated | not stated |  |  |  |
+| `triss-merigold-from-witcher-for-fanfiction-anima` | not stated | not stated |  |  |  |
+| `trouvere-ragnarok-online-anima` | not stated | not stated |  |  |  |
+| `type-92-girls-frontline-anima` | not stated | not stated |  |  |  |
 | `ucagedev-anima-v1e10` | not stated | not stated |  |  |  |
+| `ueno-chiaki-shounen-ga-otona-ni-natta-nats-anima` | not stated | not stated |  |  |  |
+| `uncle-oji-solo-leeching-35-year-old-magici-anima` | not stated | not stated |  |  |  |
+| `under-hill-malicious-reload-ii-gameover-ga-anima` | not stated | not stated |  |  |  |
 | `urethracross-anima` | not stated | not stated |  |  |  |
+| `ursula-the-sea-witch-the-little-mermaid-anima` | not stated | not stated |  |  |  |
 | `urumi-kanzaki-from-the-great-teacher-onizu-anima` | not stated | not stated |  |  |  |
 | `vaia-alma-dorada-anima` | not stated | not stated |  |  |  |
+| `valentine-lildevil-dolphin-wave-anima` | not stated | not stated |  |  |  |
+| `vesta-isekai-meikyuu-de-harem-wo-harem-in-anima` | not stated | not stated |  |  |  |
+| `vocaloid-meiko-anima` | not stated | not stated |  |  |  |
+| `w-two-sluts-anima` | not stated | not stated |  |  |  |
+| `wacom-cintiq-anima` | not stated | not stated |  |  |  |
+| `wall-dildo-ill-anima` | not stated | not stated |  |  |  |
+| `white-background-for-clean-sprite-anima` | not stated | not stated |  |  |  |
+| `whitecul-anima` | not stated | not stated |  |  |  |
 | `wooden-squat-toilet-v2-0-anima` | not stated | not stated |  |  |  |
+| `yarimoku-beach-ni-anima` | not stated | not stated |  |  |  |
+| `yarimoku-beach-ni-anima-2` | not stated | not stated |  |  |  |
+| `yarimoku-beach-ni-anima-3` | not stated | not stated |  |  |  |
+| `yarimoku-beach-ni-anima-4` | not stated | not stated |  |  |  |
+| `yellow-oni-colorlust-oni-anima` | not stated | not stated |  |  |  |
+| `yet-another-asanagi-anima` | not stated | not stated |  |  |  |
+| `yet-another-mogudan-anima` | not stated | not stated |  |  |  |
+| `yet-another-shikisokuzeku76-anima` | not stated | not stated |  |  |  |
+| `yofukashi-no-heya-yonayona-netori-otoko-o-anima` | not stated | not stated |  |  |  |
+| `yofukashi-no-heya-yonayona-sekai-no-owarix-anima` | not stated | not stated |  |  |  |
 | `zanierstyle-anima` | not stated | not stated |  |  |  |

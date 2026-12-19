@@ -1,6 +1,6 @@
 # Krea2 (detailed-krea2) — utility
 
-86 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
+87 LoRAs. `[HF repo only]` = file exists in another Octavian123 HF repo but is not on Graydient yet.
 
 **Suggest ingest (max 3, nothing auto-downloads):**
 
@@ -93,5 +93,6 @@
 | `mr-piglets-uglynator-slider-krea2` | not stated | not stated | 70 | Some tool to make you get less likes at Tinder, Hinge, Grinder or wherever you hang out. It´s goes from 0 and  | [link](https://civitai.com/models/3033913?modelVersionId=3447140) |
 | `Queens Blade-Melona_Krea-2-Turbo - v1.0 - Melona_Krea-2-Turbo_000003000` | Melona | not stated | 55 | Melona_Krea-2-Turbo | [link](https://civitai.com/models/2846840?modelVersionId=3214386) |
 | `bss-aging-slider-krea2` | not stated | not stated |  |  |  |
+| `cushys-nipple-size-slider-for-krea2` | not stated | not stated |  |  |  |
 | `reaji-style-turbo-krea2` | not stated | not stated |  |  |  |
 | `yngvis-youth-look-slider-adult-krea2` | not stated | not stated |  |  |  |
